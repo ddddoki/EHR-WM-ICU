@@ -1,0 +1,2404 @@
+{
+  "status": "completed",
+  "complete": true,
+  "cohort_flow": {
+    "adult_first_valid_stays": 65354,
+    "stays_with_valid_map": 65286,
+    "stays_with_valid_hr": 65337,
+    "stays_ge24h": 51838,
+    "stays_entering_risk_set": 46388,
+    "risk_timepoints": 1154543,
+    "stays_with_uncertain_death_clock": 23,
+    "risk_stays_with_uncertain_death_clock": 5,
+    "target_events_with_uncertain_death_clock": 1,
+    "risk_stays_with_prior_hypotension": 16085,
+    "risk_stays_with_prior_pressor": 14524,
+    "online_first_discharge": 29215,
+    "risk_times_future_map_gap_gt2h": 138867,
+    "risk_times_future_map_gap_gt4h": 16155,
+    "target_events_same_source": 10241,
+    "target_events_source_conflict": 214,
+    "target_events_delayed_recognition": 10324,
+    "online_first_hypotension": 10793,
+    "pressor_segments_available_at_or_after_end": 140127,
+    "valid_pressor_segments": 542472,
+    "target_events": 10544,
+    "target_events_with_2h_advance_opportunity": 6187,
+    "online_first_pressor": 5878,
+    "online_first_death": 502
+  },
+  "first_states": {
+    "discharge": 29214,
+    "hypotension": 10544,
+    "timing_ambiguous": 3886,
+    "pressor": 2241,
+    "death": 502,
+    "exit_death_time_uncertain": 1
+  },
+  "risk_horizon_outcomes": {
+    "no_recorded_event": 1003772,
+    "discharge": 109056,
+    "timing_ambiguous": 7363,
+    "hypotension": 25939,
+    "pressor": 7135,
+    "death": 1272,
+    "exit_death_time_uncertain": 6
+  },
+  "first_24h": {
+    "hypotension_by_onset": 42055,
+    "hypotension_by_confirmation": 40655,
+    "hypotension_by_availability": 39762,
+    "pressor_by_start": 199752,
+    "pressor_by_availability": 195714,
+    "pressor_episodes_by_start": 28924,
+    "stays_with_hypotension": 22474,
+    "hypotension_events": 39762,
+    "stays_with_pressor": 18104,
+    "pressor_events": 195714,
+    "stays_with_discharge": 12368,
+    "discharge_events": 12368,
+    "stays_with_death": 1318,
+    "death_events": 1318
+  },
+  "prediction_eligibility_counts": {
+    "eligible_count": 1154543,
+    "eligible_exposure_hours": 1141160.3744444437,
+    "pause_reason_counts/no_recent_map": 344158,
+    "pause_reason_counts/recent_low_map": 149081,
+    "pre_entry_ineligible_reason_counts/recent_low_map": 262833,
+    "pre_entry_ineligible_reason_counts/no_recent_map": 64078,
+    "pre_entry_ineligible_reason_counts/known_active_pressor": 80396
+  },
+  "timing_ambiguities": {
+    "low_measurement_during_recorded_support": 285,
+    "late_support_precedes_low_confirmation": 323,
+    "late_support_started_before_risk_entry": 3587,
+    "late_low_confirmation_precedes_actual_support": 50,
+    "simultaneous_terminal_notifications": 36
+  },
+  "observation_counts": {
+    "hr": {
+      "stays": 65337,
+      "n_records": 5841594,
+      "n_unique": 5841594,
+      "same_timestamp_extra_records": 0,
+      "exact_duplicate_records": 0,
+      "negative_recording_delay_records": 46451,
+      "source_switches": 0,
+      "simultaneous_multisource_timestamps": 0,
+      "same_timestamp_value_disagreement_timestamps": 0,
+      "same_timestamp_map_threshold_discordance_timestamps": 0
+    },
+    "map": {
+      "stays": 65286,
+      "n_records": 5946292,
+      "n_unique": 5764970,
+      "same_timestamp_extra_records": 181322,
+      "exact_duplicate_records": 0,
+      "negative_recording_delay_records": 41507,
+      "source_switches": 364959,
+      "simultaneous_multisource_timestamps": 121926,
+      "same_timestamp_value_disagreement_timestamps": 170162,
+      "same_timestamp_map_threshold_discordance_timestamps": 31700
+    },
+    "rr": {
+      "stays": 65262,
+      "n_records": 6243464,
+      "n_unique": 5824535,
+      "same_timestamp_extra_records": 418929,
+      "exact_duplicate_records": 0,
+      "negative_recording_delay_records": 95852,
+      "source_switches": 133273,
+      "simultaneous_multisource_timestamps": 418929,
+      "same_timestamp_value_disagreement_timestamps": 274794,
+      "same_timestamp_map_threshold_discordance_timestamps": 0
+    },
+    "spo2": {
+      "stays": 65262,
+      "n_records": 5725741,
+      "n_unique": 5725741,
+      "same_timestamp_extra_records": 0,
+      "exact_duplicate_records": 0,
+      "negative_recording_delay_records": 54271,
+      "source_switches": 0,
+      "simultaneous_multisource_timestamps": 0,
+      "same_timestamp_value_disagreement_timestamps": 0,
+      "same_timestamp_map_threshold_discordance_timestamps": 0
+    },
+    "temperature_f": {
+      "stays": 64159,
+      "n_records": 1363518,
+      "n_unique": 1363518,
+      "same_timestamp_extra_records": 0,
+      "exact_duplicate_records": 0,
+      "negative_recording_delay_records": 216171,
+      "source_switches": 0,
+      "simultaneous_multisource_timestamps": 0,
+      "same_timestamp_value_disagreement_timestamps": 0,
+      "same_timestamp_map_threshold_discordance_timestamps": 0
+    },
+    "temperature_c": {
+      "stays": 7446,
+      "n_records": 282753,
+      "n_unique": 282753,
+      "same_timestamp_extra_records": 0,
+      "exact_duplicate_records": 0,
+      "negative_recording_delay_records": 12624,
+      "source_switches": 0,
+      "simultaneous_multisource_timestamps": 0,
+      "same_timestamp_value_disagreement_timestamps": 0,
+      "same_timestamp_map_threshold_discordance_timestamps": 0
+    }
+  },
+  "source_counts": {
+    "hr": {
+      "monitor": 5841594
+    },
+    "map": {
+      "arterial": 2467239,
+      "noninvasive": 3479053
+    },
+    "rr": {
+      "respiratory": 5738296,
+      "ventilator_total": 505168
+    },
+    "spo2": {
+      "pulseoximetry": 5725741
+    },
+    "temperature_f": {
+      "temperature_f": 1363518
+    },
+    "temperature_c": {
+      "temperature_c": 282753
+    }
+  },
+  "distributions": {
+    "hr/sampling_intervals_hours": {
+      "n": 5776257,
+      "mean": 0.9229379885039575,
+      "min": 0.016666666666424135,
+      "max": 151.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 0.16666666666666666,
+      "p25": 1.0,
+      "median": 1.0,
+      "p75": 1.0,
+      "p95": 1.0,
+      "p99": 2.0
+    },
+    "hr/recording_delays_hours": {
+      "n": 5841594,
+      "mean": 0.7171075337761139,
+      "min": -24.766666666666666,
+      "max": 542.2,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 0.016666666666666666,
+      "p25": 0.13333333333333333,
+      "median": 0.3833333333333333,
+      "p75": 0.9333333333333333,
+      "p95": 2.3333333333333335,
+      "p99": 4.4
+    },
+    "hr/available_delays_hours": {
+      "n": 5841594,
+      "mean": 0.7185235342717993,
+      "min": 0.0,
+      "max": 542.2,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 0.016666666666666666,
+      "p25": 0.13333333333333333,
+      "median": 0.3833333333333333,
+      "p75": 0.9333333333333333,
+      "p95": 2.3333333333333335,
+      "p99": 4.4
+    },
+    "hr/stay_span_hours": {
+      "n": 65337,
+      "mean": 81.59430363602208,
+      "min": 0.0,
+      "max": 3830.366666666667,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 11.05,
+      "p25": 23.45,
+      "median": 43.416666666666664,
+      "p75": 86.46666666666667,
+      "p95": 288.3,
+      "p99": 611.85
+    },
+    "hr/stay_max_sampling_gap_hours": {
+      "n": 65248,
+      "mean": 2.009887148520526,
+      "min": 0.016666666666666663,
+      "max": 151.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0,
+      "p25": 1.0,
+      "median": 1.3,
+      "p75": 2.15,
+      "p95": 5.0,
+      "p99": 8.783333333333333
+    },
+    "map/sampling_intervals_hours": {
+      "n": 5699684,
+      "mean": 0.9309153250124647,
+      "min": 0.016666666666424135,
+      "max": 151.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 0.08333333333333333,
+      "p25": 0.9833333333333333,
+      "median": 1.0,
+      "p75": 1.0,
+      "p95": 1.35,
+      "p99": 2.783333333333333
+    },
+    "map/recording_delays_hours": {
+      "n": 5946292,
+      "mean": 0.6751458612066809,
+      "min": -23.683333333333337,
+      "max": 542.2,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 0.016666666666666666,
+      "p25": 0.13333333333333333,
+      "median": 0.36666666666666664,
+      "p75": 0.8833333333333333,
+      "p95": 2.2333333333333334,
+      "p99": 4.166666666666667
+    },
+    "map/available_delays_hours": {
+      "n": 5946292,
+      "mean": 0.6761887660398707,
+      "min": 0.0,
+      "max": 542.2,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 0.016666666666666666,
+      "p25": 0.13333333333333333,
+      "median": 0.36666666666666664,
+      "p75": 0.8833333333333333,
+      "p95": 2.2333333333333334,
+      "p99": 4.166666666666667
+    },
+    "map/stay_span_hours": {
+      "n": 65286,
+      "mean": 81.2719906769176,
+      "min": 0.0,
+      "max": 3830.35,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 10.8,
+      "p25": 23.266666666666666,
+      "median": 43.15,
+      "p75": 86.05,
+      "p95": 287.98333333333335,
+      "p99": 611.8166666666666
+    },
+    "map/stay_max_sampling_gap_hours": {
+      "n": 65174,
+      "mean": 2.552745215372112,
+      "min": 0.033333333333333326,
+      "max": 151.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0,
+      "p25": 1.2166666666666666,
+      "median": 2.0,
+      "p75": 3.0,
+      "p95": 6.0,
+      "p99": 10.983333333333333
+    },
+    "rr/sampling_intervals_hours": {
+      "n": 5759273,
+      "mean": 0.9224854884742293,
+      "min": 0.016666666666424135,
+      "max": 211.43333333333334,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 0.16666666666666666,
+      "p25": 1.0,
+      "median": 1.0,
+      "p75": 1.0,
+      "p95": 1.0,
+      "p99": 2.0
+    },
+    "rr/recording_delays_hours": {
+      "n": 6243464,
+      "mean": 0.8437489535667764,
+      "min": -47.21666666666666,
+      "max": 542.2,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 0.016666666666666666,
+      "p25": 0.13333333333333333,
+      "median": 0.3833333333333333,
+      "p75": 0.8833333333333333,
+      "p95": 2.3166666666666664,
+      "p99": 4.716666666666667
+    },
+    "rr/available_delays_hours": {
+      "n": 6243464,
+      "mean": 0.8470204040518625,
+      "min": 0.0,
+      "max": 542.2,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 0.016666666666666666,
+      "p25": 0.13333333333333333,
+      "median": 0.3833333333333333,
+      "p75": 0.8833333333333333,
+      "p95": 2.3166666666666664,
+      "p99": 4.716666666666667
+    },
+    "rr/stay_span_hours": {
+      "n": 65262,
+      "mean": 81.40795204968808,
+      "min": 0.0,
+      "max": 3830.366666666667,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 10.95,
+      "p25": 23.316666666666666,
+      "median": 43.25,
+      "p75": 86.0,
+      "p95": 288.46666666666664,
+      "p99": 613.7166666666667
+    },
+    "rr/stay_max_sampling_gap_hours": {
+      "n": 65151,
+      "mean": 2.3519585271139016,
+      "min": 0.016666666666666607,
+      "max": 211.43333333333334,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0,
+      "p25": 1.0,
+      "median": 1.5,
+      "p75": 2.4166666666666665,
+      "p95": 5.8,
+      "p99": 14.0
+    },
+    "spo2/sampling_intervals_hours": {
+      "n": 5660479,
+      "mean": 0.9381605985399122,
+      "min": 0.016666666666424135,
+      "max": 151.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 0.2,
+      "p25": 1.0,
+      "median": 1.0,
+      "p75": 1.0,
+      "p95": 1.0333333333333332,
+      "p99": 2.0166666666666666
+    },
+    "spo2/recording_delays_hours": {
+      "n": 5725741,
+      "mean": 0.6953687770127562,
+      "min": -47.21666666666666,
+      "max": 542.1666666666667,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 0.016666666666666666,
+      "p25": 0.13333333333333333,
+      "median": 0.36666666666666664,
+      "p75": 0.8833333333333333,
+      "p95": 2.283333333333333,
+      "p99": 4.333333333333333
+    },
+    "spo2/available_delays_hours": {
+      "n": 5725741,
+      "mean": 0.6972390938852242,
+      "min": 0.0,
+      "max": 542.1666666666667,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 0.016666666666666666,
+      "p25": 0.13333333333333333,
+      "median": 0.36666666666666664,
+      "p75": 0.8833333333333333,
+      "p95": 2.283333333333333,
+      "p99": 4.333333333333333
+    },
+    "spo2/stay_span_hours": {
+      "n": 65262,
+      "mean": 81.37106381457461,
+      "min": 0.0,
+      "max": 3824.2000000000003,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 10.9,
+      "p25": 23.266666666666666,
+      "median": 43.21666666666667,
+      "p75": 86.16666666666667,
+      "p95": 288.26666666666665,
+      "p99": 611.8666666666667
+    },
+    "spo2/stay_max_sampling_gap_hours": {
+      "n": 65143,
+      "mean": 2.3573712192151395,
+      "min": 0.016666666666666663,
+      "max": 151.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0,
+      "p25": 1.0166666666666666,
+      "median": 1.7,
+      "p75": 2.7666666666666666,
+      "p95": 6.0,
+      "p99": 11.883333333333333
+    },
+    "temperature_f/sampling_intervals_hours": {
+      "n": 1299359,
+      "mean": 3.783825948025168,
+      "min": 0.01666666666665151,
+      "max": 701.3,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0,
+      "p25": 3.0,
+      "median": 4.0,
+      "p75": 4.0,
+      "p95": 5.116666666666666,
+      "p99": 8.783333333333333
+    },
+    "temperature_f/recording_delays_hours": {
+      "n": 1363518,
+      "mean": 0.6306959399634172,
+      "min": -48.25000000000001,
+      "max": 242.85000000000002,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": -0.36666666666666664,
+      "p25": 0.05,
+      "median": 0.36666666666666664,
+      "p75": 0.8666666666666667,
+      "p95": 2.4833333333333334,
+      "p99": 4.616666666666666
+    },
+    "temperature_f/available_delays_hours": {
+      "n": 1363518,
+      "mean": 0.6765702396306312,
+      "min": 0.0,
+      "max": 242.85000000000002,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 0.0,
+      "p25": 0.05,
+      "median": 0.36666666666666664,
+      "p75": 0.8666666666666667,
+      "p95": 2.4833333333333334,
+      "p99": 4.616666666666666
+    },
+    "temperature_f/stay_span_hours": {
+      "n": 64159,
+      "mean": 76.63068782244207,
+      "min": 0.0,
+      "max": 3828.366666666667,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 5.0,
+      "p25": 19.816666666666666,
+      "median": 39.5,
+      "p75": 80.0,
+      "p95": 282.98333333333335,
+      "p99": 603.85
+    },
+    "temperature_f/stay_max_sampling_gap_hours": {
+      "n": 62614,
+      "mean": 8.765607798043021,
+      "min": 0.06666666666666643,
+      "max": 701.3,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 4.0,
+      "p25": 4.45,
+      "median": 5.0,
+      "p75": 8.0,
+      "p95": 16.0,
+      "p99": 86.0
+    },
+    "future_observation/max_gap_hours": {
+      "n": 1154543,
+      "mean": 1.352146082909517,
+      "min": 0.00027777777776805124,
+      "max": 6.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0,
+      "p25": 1.0,
+      "median": 1.0,
+      "p75": 1.4333333333333333,
+      "p95": 3.0,
+      "p99": 4.283333333333333
+    },
+    "pressor/start_to_record_hours": {
+      "n": 542472,
+      "mean": 0.9608797934884895,
+      "min": -0.5000000000000284,
+      "max": 238.01666666666665,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": -0.05,
+      "p25": 0.0,
+      "median": 0.08333333333333333,
+      "p75": 0.7166666666666667,
+      "p95": 4.716666666666667,
+      "p99": 15.066666666666666
+    },
+    "pressor/start_to_available_hours": {
+      "n": 542472,
+      "mean": 0.9692934381862075,
+      "min": 0.0,
+      "max": 238.01666666666665,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.08333333333333333,
+      "p75": 0.7166666666666667,
+      "p95": 4.716666666666667,
+      "p99": 15.066666666666666
+    },
+    "pressor/stop_to_record_hours": {
+      "n": 542472,
+      "mean": -0.9410911223680752,
+      "min": -69.01666666666665,
+      "max": 219.49999999999997,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": -4.866666666666666,
+      "p25": -1.2833333333333332,
+      "median": -0.35,
+      "p75": 0.0,
+      "p95": 1.1833333333333333,
+      "p99": 3.3666666666666667
+    },
+    "endpoint/first_entry_to_onset_hours": {
+      "n": 10544,
+      "mean": 29.08834595241116,
+      "min": -33.44166666666666,
+      "max": 876.1738888888889,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 0.18333333333333332,
+      "p25": 3.783333333333333,
+      "median": 12.0,
+      "p75": 31.28333333333333,
+      "p95": 118.96666666666667,
+      "p99": 244.93333333333334
+    },
+    "endpoint/onset_to_recognition_hours": {
+      "n": 10544,
+      "mean": 1.6783383915022656,
+      "min": 0.5,
+      "max": 57.66666666666667,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 0.95,
+      "p25": 1.1333333333333333,
+      "median": 1.4,
+      "p75": 1.9333333333333333,
+      "p95": 3.2333333333333334,
+      "p99": 5.066666666666666
+    },
+    "temperature_c/sampling_intervals_hours": {
+      "n": 275307,
+      "mean": 1.3068729333676772,
+      "min": 0.01666666666665151,
+      "max": 1106.8166666666666,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 0.16666666666666666,
+      "p25": 1.0,
+      "median": 1.0,
+      "p75": 1.0,
+      "p95": 2.033333333333333,
+      "p99": 4.0
+    },
+    "temperature_c/recording_delays_hours": {
+      "n": 282753,
+      "mean": 0.4892575852423069,
+      "min": -22.74999999999997,
+      "max": 58.349999999999966,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 0.0,
+      "p25": 0.08333333333333333,
+      "median": 0.25,
+      "p75": 0.6166666666666667,
+      "p95": 1.7166666666666666,
+      "p99": 3.683333333333333
+    },
+    "temperature_c/available_delays_hours": {
+      "n": 282753,
+      "mean": 0.4976243694438277,
+      "min": 0.0,
+      "max": 58.349999999999966,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 0.0,
+      "p25": 0.08333333333333333,
+      "median": 0.25,
+      "p75": 0.6166666666666667,
+      "p95": 1.7166666666666666,
+      "p99": 3.683333333333333
+    },
+    "temperature_c/stay_span_hours": {
+      "n": 7446,
+      "mean": 48.32007341749483,
+      "min": 0.0,
+      "max": 2014.1333333333332,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 0.0,
+      "p25": 13.25,
+      "median": 19.7,
+      "p75": 44.0,
+      "p95": 189.25,
+      "p99": 445.6333333333333
+    },
+    "temperature_c/stay_max_sampling_gap_hours": {
+      "n": 7039,
+      "mean": 10.596067149689853,
+      "min": 0.016666666666666607,
+      "max": 1106.8166666666666,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0,
+      "p25": 1.0,
+      "median": 1.5,
+      "p75": 4.0,
+      "p95": 41.983333333333334,
+      "p99": 208.63333333333333
+    }
+  },
+  "window_coverage_counts": {
+    "all/map/12h": {
+      "windows": 1154543,
+      "with_any_observation": 1154543,
+      "full_window_within_icu": 1154543,
+      "max_gap_le2h": 957171,
+      "max_gap_le4h": 1115364
+    },
+    "no_recorded_event_within6h/map/12h": {
+      "windows": 1003772,
+      "with_any_observation": 1003772,
+      "full_window_within_icu": 1003772,
+      "max_gap_le2h": 833469,
+      "max_gap_le4h": 970579
+    },
+    "all/map/24h": {
+      "windows": 1154543,
+      "with_any_observation": 1154543,
+      "full_window_within_icu": 1154543,
+      "max_gap_le2h": 836188,
+      "max_gap_le4h": 1078505
+    },
+    "no_recorded_event_within6h/map/24h": {
+      "windows": 1003772,
+      "with_any_observation": 1003772,
+      "full_window_within_icu": 1003772,
+      "max_gap_le2h": 728625,
+      "max_gap_le4h": 938577
+    },
+    "all/map/48h": {
+      "windows": 1154543,
+      "with_any_observation": 1154543,
+      "full_window_within_icu": 701539,
+      "max_gap_le2h": 426751,
+      "max_gap_le4h": 653169
+    },
+    "no_recorded_event_within6h/map/48h": {
+      "windows": 1003772,
+      "with_any_observation": 1003772,
+      "full_window_within_icu": 633526,
+      "max_gap_le2h": 387715,
+      "max_gap_le4h": 588836
+    },
+    "all/hr/12h": {
+      "windows": 1154543,
+      "with_any_observation": 1154404,
+      "full_window_within_icu": 1154543,
+      "max_gap_le2h": 1066341,
+      "max_gap_le4h": 1140608
+    },
+    "no_recorded_event_within6h/hr/12h": {
+      "windows": 1003772,
+      "with_any_observation": 1003656,
+      "full_window_within_icu": 1003772,
+      "max_gap_le2h": 926989,
+      "max_gap_le4h": 991817
+    },
+    "all/hr/24h": {
+      "windows": 1154543,
+      "with_any_observation": 1154518,
+      "full_window_within_icu": 1154543,
+      "max_gap_le2h": 980209,
+      "max_gap_le4h": 1119806
+    },
+    "no_recorded_event_within6h/hr/24h": {
+      "windows": 1003772,
+      "with_any_observation": 1003747,
+      "full_window_within_icu": 1003772,
+      "max_gap_le2h": 852148,
+      "max_gap_le4h": 974013
+    },
+    "all/hr/48h": {
+      "windows": 1154543,
+      "with_any_observation": 1154537,
+      "full_window_within_icu": 701539,
+      "max_gap_le2h": 533872,
+      "max_gap_le4h": 694739
+    },
+    "no_recorded_event_within6h/hr/48h": {
+      "windows": 1003772,
+      "with_any_observation": 1003766,
+      "full_window_within_icu": 633526,
+      "max_gap_le2h": 481716,
+      "max_gap_le4h": 625272
+    },
+    "competing_or_uncertain_within6h/map/12h": {
+      "windows": 124832,
+      "with_any_observation": 124832,
+      "full_window_within_icu": 124832,
+      "max_gap_le2h": 100664,
+      "max_gap_le4h": 119338
+    },
+    "competing_or_uncertain_within6h/map/24h": {
+      "windows": 124832,
+      "with_any_observation": 124832,
+      "full_window_within_icu": 124832,
+      "max_gap_le2h": 86945,
+      "max_gap_le4h": 115117
+    },
+    "competing_or_uncertain_within6h/map/48h": {
+      "windows": 124832,
+      "with_any_observation": 124832,
+      "full_window_within_icu": 56605,
+      "max_gap_le2h": 30935,
+      "max_gap_le4h": 52828
+    },
+    "competing_or_uncertain_within6h/hr/12h": {
+      "windows": 124832,
+      "with_any_observation": 124809,
+      "full_window_within_icu": 124832,
+      "max_gap_le2h": 115260,
+      "max_gap_le4h": 123235
+    },
+    "competing_or_uncertain_within6h/hr/24h": {
+      "windows": 124832,
+      "with_any_observation": 124832,
+      "full_window_within_icu": 124832,
+      "max_gap_le2h": 105682,
+      "max_gap_le4h": 120763
+    },
+    "competing_or_uncertain_within6h/hr/48h": {
+      "windows": 124832,
+      "with_any_observation": 124832,
+      "full_window_within_icu": 56605,
+      "max_gap_le2h": 42857,
+      "max_gap_le4h": 57719
+    },
+    "target_within6h/map/12h": {
+      "windows": 25939,
+      "with_any_observation": 25939,
+      "full_window_within_icu": 25939,
+      "max_gap_le2h": 23038,
+      "max_gap_le4h": 25447
+    },
+    "target_within6h/map/24h": {
+      "windows": 25939,
+      "with_any_observation": 25939,
+      "full_window_within_icu": 25939,
+      "max_gap_le2h": 20618,
+      "max_gap_le4h": 24811
+    },
+    "target_within6h/map/48h": {
+      "windows": 25939,
+      "with_any_observation": 25939,
+      "full_window_within_icu": 11408,
+      "max_gap_le2h": 8101,
+      "max_gap_le4h": 11505
+    },
+    "target_within6h/hr/12h": {
+      "windows": 25939,
+      "with_any_observation": 25939,
+      "full_window_within_icu": 25939,
+      "max_gap_le2h": 24092,
+      "max_gap_le4h": 25556
+    },
+    "target_within6h/hr/24h": {
+      "windows": 25939,
+      "with_any_observation": 25939,
+      "full_window_within_icu": 25939,
+      "max_gap_le2h": 22379,
+      "max_gap_le4h": 25030
+    },
+    "target_within6h/hr/48h": {
+      "windows": 25939,
+      "with_any_observation": 25939,
+      "full_window_within_icu": 11408,
+      "max_gap_le2h": 9299,
+      "max_gap_le4h": 11748
+    }
+  },
+  "window_distributions": {
+    "all/map/12h/n_unique": {
+      "n": 1154543,
+      "mean": 11.598191665446848,
+      "min": 1,
+      "max": 126,
+      "quantile_bin_width": 1,
+      "p05": 6,
+      "p25": 11,
+      "median": 12,
+      "p75": 12,
+      "p95": 16,
+      "p99": 23
+    },
+    "all/map/12h/span_hours": {
+      "n": 1154543,
+      "mean": 10.429020053826829,
+      "min": 0.0,
+      "max": 12.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 9.433333333333334,
+      "p25": 10.0,
+      "median": 10.733333333333333,
+      "p75": 11.0,
+      "p95": 11.033333333333333,
+      "p99": 11.5
+    },
+    "all/map/12h/max_gap_hours": {
+      "n": 1154543,
+      "mean": 1.6368362777886767,
+      "min": 0.25,
+      "max": 12.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0,
+      "p25": 1.0166666666666666,
+      "median": 1.3166666666666667,
+      "p75": 1.9666666666666666,
+      "p95": 3.716666666666667,
+      "p99": 5.35
+    },
+    "no_recorded_event_within6h/map/12h/n_unique": {
+      "n": 1003772,
+      "mean": 11.599717864216176,
+      "min": 1,
+      "max": 126,
+      "quantile_bin_width": 1,
+      "p05": 6,
+      "p25": 11,
+      "median": 12,
+      "p75": 12,
+      "p95": 16,
+      "p99": 24
+    },
+    "no_recorded_event_within6h/map/12h/span_hours": {
+      "n": 1003772,
+      "mean": 10.429946674479526,
+      "min": 0.0,
+      "max": 12.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 9.433333333333334,
+      "p25": 10.0,
+      "median": 10.75,
+      "p75": 11.0,
+      "p95": 11.033333333333333,
+      "p99": 11.5
+    },
+    "no_recorded_event_within6h/map/12h/max_gap_hours": {
+      "n": 1003772,
+      "mean": 1.6294995787007607,
+      "min": 0.25,
+      "max": 12.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0,
+      "p25": 1.0166666666666666,
+      "median": 1.3,
+      "p75": 1.9666666666666666,
+      "p95": 3.683333333333333,
+      "p99": 5.3
+    },
+    "all/map/24h/n_unique": {
+      "n": 1154543,
+      "mean": 24.01201687594139,
+      "min": 1,
+      "max": 213,
+      "quantile_bin_width": 1,
+      "p05": 13,
+      "p25": 23,
+      "median": 24,
+      "p75": 25,
+      "p95": 34,
+      "p99": 46
+    },
+    "all/map/24h/span_hours": {
+      "n": 1154543,
+      "mean": 22.411754448878703,
+      "min": 0.0,
+      "max": 24.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 21.266666666666666,
+      "p25": 22.0,
+      "median": 22.683333333333334,
+      "p75": 23.0,
+      "p95": 23.05,
+      "p99": 23.5
+    },
+    "all/map/24h/max_gap_hours": {
+      "n": 1154543,
+      "mean": 1.9550279658511471,
+      "min": 0.5166666666666657,
+      "max": 23.816666666666663,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0,
+      "p25": 1.1,
+      "median": 1.6,
+      "p75": 2.05,
+      "p95": 4.283333333333333,
+      "p99": 7.116666666666666
+    },
+    "no_recorded_event_within6h/map/24h/n_unique": {
+      "n": 1003772,
+      "mean": 23.967647035382537,
+      "min": 1,
+      "max": 165,
+      "quantile_bin_width": 1,
+      "p05": 13,
+      "p25": 23,
+      "median": 24,
+      "p75": 25,
+      "p95": 34,
+      "p99": 46
+    },
+    "no_recorded_event_within6h/map/24h/span_hours": {
+      "n": 1003772,
+      "mean": 22.419219221768127,
+      "min": 0.0,
+      "max": 24.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 21.35,
+      "p25": 22.0,
+      "median": 22.733333333333334,
+      "p75": 23.0,
+      "p95": 23.05,
+      "p99": 23.5
+    },
+    "no_recorded_event_within6h/map/24h/max_gap_hours": {
+      "n": 1003772,
+      "mean": 1.947540307128445,
+      "min": 0.5166666666666657,
+      "max": 23.816666666666663,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0,
+      "p25": 1.1,
+      "median": 1.5833333333333333,
+      "p75": 2.05,
+      "p95": 4.266666666666667,
+      "p99": 7.116666666666666
+    },
+    "all/map/48h/n_unique": {
+      "n": 1154543,
+      "mean": 43.8866166093424,
+      "min": 1,
+      "max": 317,
+      "quantile_bin_width": 1,
+      "p05": 24,
+      "p25": 35,
+      "median": 46,
+      "p75": 49,
+      "p95": 63,
+      "p99": 82
+    },
+    "all/map/48h/span_hours": {
+      "n": 1154543,
+      "mean": 40.883139418207044,
+      "min": 0.0,
+      "max": 48.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 23.916666666666668,
+      "p25": 35.11666666666667,
+      "median": 46.0,
+      "p75": 47.0,
+      "p95": 47.016666666666666,
+      "p99": 47.43333333333333
+    },
+    "all/map/48h/max_gap_hours": {
+      "n": 1154543,
+      "mean": 7.240389220377064,
+      "min": 0.9666666666666686,
+      "max": 47.80250000000001,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0166666666666666,
+      "p25": 1.7666666666666666,
+      "median": 3.0,
+      "p75": 12.1,
+      "p95": 23.166666666666668,
+      "p99": 25.8
+    },
+    "no_recorded_event_within6h/map/48h/n_unique": {
+      "n": 1003772,
+      "mean": 44.15902515710739,
+      "min": 1,
+      "max": 208,
+      "quantile_bin_width": 1,
+      "p05": 24,
+      "p25": 36,
+      "median": 47,
+      "p75": 50,
+      "p95": 63,
+      "p99": 82
+    },
+    "no_recorded_event_within6h/map/48h/span_hours": {
+      "n": 1003772,
+      "mean": 41.27334001146979,
+      "min": 0.0,
+      "max": 48.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 24.25,
+      "p25": 36.18333333333333,
+      "median": 46.0,
+      "p75": 47.0,
+      "p95": 47.016666666666666,
+      "p99": 47.45
+    },
+    "no_recorded_event_within6h/map/48h/max_gap_hours": {
+      "n": 1003772,
+      "mean": 6.886278592699387,
+      "min": 0.9666666666666686,
+      "max": 47.77166666666665,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0166666666666666,
+      "p25": 1.7,
+      "median": 2.8666666666666667,
+      "p75": 11.116666666666667,
+      "p95": 22.9,
+      "p99": 25.333333333333332
+    },
+    "all/hr/12h/n_unique": {
+      "n": 1154543,
+      "mean": 11.804491474115732,
+      "min": 0,
+      "max": 206,
+      "quantile_bin_width": 1,
+      "p05": 9,
+      "p25": 11,
+      "median": 12,
+      "p75": 12,
+      "p95": 15,
+      "p99": 22
+    },
+    "all/hr/12h/span_hours": {
+      "n": 1154543,
+      "mean": 10.490899155192617,
+      "min": 0.0,
+      "max": 12.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 10.0,
+      "p25": 10.0,
+      "median": 11.0,
+      "p75": 11.0,
+      "p95": 11.0,
+      "p99": 11.383333333333333
+    },
+    "all/hr/12h/max_gap_hours": {
+      "n": 1154543,
+      "mean": 1.413811024506668,
+      "min": 0.25,
+      "max": 12.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0,
+      "p25": 1.0,
+      "median": 1.1,
+      "p75": 1.65,
+      "p95": 2.4,
+      "p99": 4.333333333333333
+    },
+    "no_recorded_event_within6h/hr/12h/n_unique": {
+      "n": 1003772,
+      "mean": 11.809045281199316,
+      "min": 0,
+      "max": 206,
+      "quantile_bin_width": 1,
+      "p05": 9,
+      "p25": 11,
+      "median": 12,
+      "p75": 12,
+      "p95": 15,
+      "p99": 22
+    },
+    "no_recorded_event_within6h/hr/12h/span_hours": {
+      "n": 1003772,
+      "mean": 10.490329444003843,
+      "min": 0.0,
+      "max": 12.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 10.0,
+      "p25": 10.0,
+      "median": 11.0,
+      "p75": 11.0,
+      "p95": 11.0,
+      "p99": 11.4
+    },
+    "no_recorded_event_within6h/hr/12h/max_gap_hours": {
+      "n": 1003772,
+      "mean": 1.4146495001413977,
+      "min": 0.25,
+      "max": 12.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0,
+      "p25": 1.0,
+      "median": 1.1,
+      "p75": 1.65,
+      "p95": 2.3833333333333333,
+      "p99": 4.316666666666666
+    },
+    "all/hr/24h/n_unique": {
+      "n": 1154543,
+      "mean": 24.372045042930406,
+      "min": 0,
+      "max": 219,
+      "quantile_bin_width": 1,
+      "p05": 19,
+      "p25": 23,
+      "median": 24,
+      "p75": 25,
+      "p95": 32,
+      "p99": 43
+    },
+    "all/hr/24h/span_hours": {
+      "n": 1154543,
+      "mean": 22.461887199812942,
+      "min": 0.0,
+      "max": 24.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 21.833333333333332,
+      "p25": 22.0,
+      "median": 23.0,
+      "p75": 23.0,
+      "p95": 23.0,
+      "p99": 23.5
+    },
+    "all/hr/24h/max_gap_hours": {
+      "n": 1154543,
+      "mean": 1.6506388162533432,
+      "min": 0.5000000000000036,
+      "max": 24.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0,
+      "p25": 1.0,
+      "median": 1.3,
+      "p75": 2.0,
+      "p95": 3.4833333333333334,
+      "p99": 6.116666666666666
+    },
+    "no_recorded_event_within6h/hr/24h/n_unique": {
+      "n": 1003772,
+      "mean": 24.334649701326597,
+      "min": 0,
+      "max": 219,
+      "quantile_bin_width": 1,
+      "p05": 18,
+      "p25": 23,
+      "median": 24,
+      "p75": 25,
+      "p95": 32,
+      "p99": 43
+    },
+    "no_recorded_event_within6h/hr/24h/span_hours": {
+      "n": 1003772,
+      "mean": 22.46907536439226,
+      "min": 0.0,
+      "max": 24.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 21.95,
+      "p25": 22.0,
+      "median": 23.0,
+      "p75": 23.0,
+      "p95": 23.0,
+      "p99": 23.5
+    },
+    "no_recorded_event_within6h/hr/24h/max_gap_hours": {
+      "n": 1003772,
+      "mean": 1.6520497965012162,
+      "min": 0.5000000000000036,
+      "max": 24.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0,
+      "p25": 1.0,
+      "median": 1.3,
+      "p75": 2.0,
+      "p95": 3.4499999999999997,
+      "p99": 6.166666666666667
+    },
+    "all/hr/48h/n_unique": {
+      "n": 1154543,
+      "mean": 44.492760338939306,
+      "min": 0,
+      "max": 317,
+      "quantile_bin_width": 1,
+      "p05": 26,
+      "p25": 38,
+      "median": 47,
+      "p75": 49,
+      "p95": 59,
+      "p99": 77
+    },
+    "all/hr/48h/span_hours": {
+      "n": 1154543,
+      "mean": 40.92420758690308,
+      "min": 0.0,
+      "max": 48.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 23.983333333333334,
+      "p25": 35.15,
+      "median": 46.0,
+      "p75": 47.0,
+      "p95": 47.0,
+      "p99": 47.333333333333336
+    },
+    "all/hr/48h/max_gap_hours": {
+      "n": 1154543,
+      "mean": 6.979514265957505,
+      "min": 1.0,
+      "max": 48.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0,
+      "p25": 1.3833333333333333,
+      "median": 2.3,
+      "p75": 12.05,
+      "p95": 23.133333333333333,
+      "p99": 25.733333333333334
+    },
+    "no_recorded_event_within6h/hr/48h/n_unique": {
+      "n": 1003772,
+      "mean": 44.77185556082457,
+      "min": 0,
+      "max": 245,
+      "quantile_bin_width": 1,
+      "p05": 27,
+      "p25": 39,
+      "median": 47,
+      "p75": 49,
+      "p95": 59,
+      "p99": 77
+    },
+    "no_recorded_event_within6h/hr/48h/span_hours": {
+      "n": 1003772,
+      "mean": 41.314830227054756,
+      "min": 0.0,
+      "max": 48.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 24.266666666666666,
+      "p25": 36.21666666666667,
+      "median": 46.0,
+      "p75": 47.0,
+      "p95": 47.0,
+      "p99": 47.333333333333336
+    },
+    "no_recorded_event_within6h/hr/48h/max_gap_hours": {
+      "n": 1003772,
+      "mean": 6.62614748335464,
+      "min": 1.0,
+      "max": 48.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0,
+      "p25": 1.35,
+      "median": 2.1,
+      "p75": 11.066666666666666,
+      "p95": 22.816666666666666,
+      "p99": 25.25
+    },
+    "competing_or_uncertain_within6h/map/12h/n_unique": {
+      "n": 124832,
+      "mean": 11.45634132273776,
+      "min": 1,
+      "max": 82,
+      "quantile_bin_width": 1,
+      "p05": 6,
+      "p25": 11,
+      "median": 12,
+      "p75": 12,
+      "p95": 16,
+      "p99": 22
+    },
+    "competing_or_uncertain_within6h/map/12h/span_hours": {
+      "n": 124832,
+      "mean": 10.412837253268922,
+      "min": 0.0,
+      "max": 12.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 9.25,
+      "p25": 10.0,
+      "median": 10.616666666666667,
+      "p75": 11.0,
+      "p95": 11.05,
+      "p99": 11.5
+    },
+    "competing_or_uncertain_within6h/map/12h/max_gap_hours": {
+      "n": 124832,
+      "mean": 1.7201310605897286,
+      "min": 0.5,
+      "max": 11.983333333333334,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0,
+      "p25": 1.0166666666666666,
+      "median": 1.3833333333333333,
+      "p75": 2.0,
+      "p95": 4.0,
+      "p99": 5.716666666666667
+    },
+    "competing_or_uncertain_within6h/map/24h/n_unique": {
+      "n": 124832,
+      "mean": 24.026892143040246,
+      "min": 1,
+      "max": 213,
+      "quantile_bin_width": 1,
+      "p05": 13,
+      "p25": 22,
+      "median": 24,
+      "p75": 25,
+      "p95": 34,
+      "p99": 46
+    },
+    "competing_or_uncertain_within6h/map/24h/span_hours": {
+      "n": 124832,
+      "mean": 22.351877990685203,
+      "min": 0.0,
+      "max": 24.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 20.833333333333332,
+      "p25": 22.0,
+      "median": 22.5,
+      "p75": 23.0,
+      "p95": 23.166666666666668,
+      "p99": 23.55
+    },
+    "competing_or_uncertain_within6h/map/24h/max_gap_hours": {
+      "n": 124832,
+      "mean": 2.0471783254470126,
+      "min": 0.9666666666666677,
+      "max": 23.80250000000001,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0,
+      "p25": 1.1666666666666667,
+      "median": 1.7,
+      "p75": 2.2,
+      "p95": 4.533333333333333,
+      "p99": 7.333333333333333
+    },
+    "competing_or_uncertain_within6h/map/48h/n_unique": {
+      "n": 124832,
+      "mean": 41.592243975903614,
+      "min": 1,
+      "max": 317,
+      "quantile_bin_width": 1,
+      "p05": 23,
+      "p25": 32,
+      "median": 43,
+      "p75": 48,
+      "p95": 61,
+      "p99": 79
+    },
+    "competing_or_uncertain_within6h/map/48h/span_hours": {
+      "n": 124832,
+      "mean": 38.321316916600104,
+      "min": 0.0,
+      "max": 48.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 22.45,
+      "p25": 29.683333333333334,
+      "median": 42.516666666666666,
+      "p75": 46.13333333333333,
+      "p95": 47.016666666666666,
+      "p99": 47.416666666666664
+    },
+    "competing_or_uncertain_within6h/map/48h/max_gap_hours": {
+      "n": 124832,
+      "mean": 9.599441338047672,
+      "min": 1.0,
+      "max": 47.80250000000001,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.15,
+      "p25": 2.0166666666666666,
+      "median": 5.616666666666666,
+      "p75": 17.333333333333332,
+      "p95": 24.483333333333334,
+      "p99": 27.466666666666665
+    },
+    "competing_or_uncertain_within6h/hr/12h/n_unique": {
+      "n": 124832,
+      "mean": 11.700629646244552,
+      "min": 0,
+      "max": 80,
+      "quantile_bin_width": 1,
+      "p05": 9,
+      "p25": 11,
+      "median": 12,
+      "p75": 12,
+      "p95": 14,
+      "p99": 20
+    },
+    "competing_or_uncertain_within6h/hr/12h/span_hours": {
+      "n": 124832,
+      "mean": 10.496092214603165,
+      "min": 0.0,
+      "max": 12.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 10.0,
+      "p25": 10.0,
+      "median": 11.0,
+      "p75": 11.0,
+      "p95": 11.0,
+      "p99": 11.3
+    },
+    "competing_or_uncertain_within6h/hr/12h/max_gap_hours": {
+      "n": 124832,
+      "mean": 1.409555604955254,
+      "min": 0.4166666666666714,
+      "max": 12.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0,
+      "p25": 1.0,
+      "median": 1.1,
+      "p75": 1.6166666666666667,
+      "p95": 2.5,
+      "p99": 4.416666666666667
+    },
+    "competing_or_uncertain_within6h/hr/24h/n_unique": {
+      "n": 124832,
+      "mean": 24.462798000512688,
+      "min": 1,
+      "max": 216,
+      "quantile_bin_width": 1,
+      "p05": 20,
+      "p25": 23,
+      "median": 24,
+      "p75": 25,
+      "p95": 32,
+      "p99": 42
+    },
+    "competing_or_uncertain_within6h/hr/24h/span_hours": {
+      "n": 124832,
+      "mean": 22.41129811800397,
+      "min": 0.0,
+      "max": 24.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 21.0,
+      "p25": 22.0,
+      "median": 22.916666666666668,
+      "p75": 23.0,
+      "p95": 23.0,
+      "p99": 23.5
+    },
+    "competing_or_uncertain_within6h/hr/24h/max_gap_hours": {
+      "n": 124832,
+      "mean": 1.6434418146877796,
+      "min": 1.0,
+      "max": 23.80250000000001,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0,
+      "p25": 1.0,
+      "median": 1.2666666666666666,
+      "p75": 2.0,
+      "p95": 3.6666666666666665,
+      "p99": 5.966666666666667
+    },
+    "competing_or_uncertain_within6h/hr/48h/n_unique": {
+      "n": 124832,
+      "mean": 42.36817482696745,
+      "min": 1,
+      "max": 317,
+      "quantile_bin_width": 1,
+      "p05": 25,
+      "p25": 34,
+      "median": 45,
+      "p75": 48,
+      "p95": 57,
+      "p99": 73
+    },
+    "competing_or_uncertain_within6h/hr/48h/span_hours": {
+      "n": 124832,
+      "mean": 38.36188504016088,
+      "min": 0.0,
+      "max": 48.0,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 22.483333333333334,
+      "p25": 29.7,
+      "median": 42.55,
+      "p75": 46.2,
+      "p95": 47.0,
+      "p99": 47.25
+    },
+    "competing_or_uncertain_within6h/hr/48h/max_gap_hours": {
+      "n": 124832,
+      "mean": 9.305249141513501,
+      "min": 1.0,
+      "max": 47.80250000000001,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0,
+      "p25": 1.7666666666666666,
+      "median": 5.15,
+      "p75": 17.266666666666666,
+      "p95": 24.433333333333334,
+      "p99": 27.433333333333334
+    },
+    "target_within6h/map/12h/n_unique": {
+      "n": 25939,
+      "mean": 12.221789583253017,
+      "min": 1,
+      "max": 73,
+      "quantile_bin_width": 1,
+      "p05": 10,
+      "p25": 11,
+      "median": 12,
+      "p75": 12,
+      "p95": 17,
+      "p99": 24
+    },
+    "target_within6h/map/12h/span_hours": {
+      "n": 25939,
+      "mean": 10.471042317231378,
+      "min": 0.0,
+      "max": 11.966666666666669,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 9.966666666666667,
+      "p25": 10.0,
+      "median": 10.633333333333333,
+      "p75": 11.0,
+      "p95": 11.033333333333333,
+      "p99": 11.5
+    },
+    "target_within6h/map/12h/max_gap_hours": {
+      "n": 25939,
+      "mean": 1.5198895485562736,
+      "min": 0.75,
+      "max": 11.027777777777779,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0,
+      "p25": 1.0166666666666666,
+      "median": 1.2666666666666666,
+      "p75": 1.7666666666666666,
+      "p95": 2.9166666666666665,
+      "p99": 4.9
+    },
+    "target_within6h/map/24h/n_unique": {
+      "n": 25939,
+      "mean": 25.65742704036393,
+      "min": 1,
+      "max": 101,
+      "quantile_bin_width": 1,
+      "p05": 21,
+      "p25": 23,
+      "median": 24,
+      "p75": 26,
+      "p95": 37,
+      "p99": 48
+    },
+    "target_within6h/map/24h/span_hours": {
+      "n": 25939,
+      "mean": 22.411043859310954,
+      "min": 0.0,
+      "max": 23.96666666666667,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 21.5,
+      "p25": 22.0,
+      "median": 22.5,
+      "p75": 23.0,
+      "p95": 23.083333333333332,
+      "p99": 23.5
+    },
+    "target_within6h/map/24h/max_gap_hours": {
+      "n": 25939,
+      "mean": 1.801305327456371,
+      "min": 0.9833333333333343,
+      "max": 22.53333333333333,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0,
+      "p25": 1.0666666666666667,
+      "median": 1.5,
+      "p75": 2.0,
+      "p95": 3.9166666666666665,
+      "p99": 6.516666666666667
+    },
+    "target_within6h/map/48h/n_unique": {
+      "n": 25939,
+      "mean": 44.38683064111955,
+      "min": 1,
+      "max": 142,
+      "quantile_bin_width": 1,
+      "p05": 25,
+      "p25": 35,
+      "median": 46,
+      "p75": 50,
+      "p95": 66,
+      "p99": 85
+    },
+    "target_within6h/map/48h/span_hours": {
+      "n": 25939,
+      "mean": 38.11221519719431,
+      "min": 0.0,
+      "max": 47.96666666666667,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 22.683333333333334,
+      "p25": 29.55,
+      "median": 41.75,
+      "p75": 46.03333333333333,
+      "p95": 47.0,
+      "p99": 47.333333333333336
+    },
+    "target_within6h/map/48h/max_gap_hours": {
+      "n": 25939,
+      "mean": 9.590562280735531,
+      "min": 1.0,
+      "max": 46.53333333333333,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0166666666666666,
+      "p25": 1.9833333333333334,
+      "median": 6.033333333333333,
+      "p75": 17.383333333333333,
+      "p95": 24.216666666666665,
+      "p99": 27.25
+    },
+    "target_within6h/hr/12h/n_unique": {
+      "n": 25939,
+      "mean": 12.128108253980493,
+      "min": 1,
+      "max": 74,
+      "quantile_bin_width": 1,
+      "p05": 10,
+      "p25": 11,
+      "median": 12,
+      "p75": 12,
+      "p95": 16,
+      "p99": 23
+    },
+    "target_within6h/hr/12h/span_hours": {
+      "n": 25939,
+      "mean": 10.487953789017826,
+      "min": 0.0,
+      "max": 11.916666666666666,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 10.0,
+      "p25": 10.0,
+      "median": 11.0,
+      "p75": 11.0,
+      "p95": 11.0,
+      "p99": 11.383333333333333
+    },
+    "target_within6h/hr/12h/max_gap_hours": {
+      "n": 25939,
+      "mean": 1.401843491782004,
+      "min": 0.75,
+      "max": 10.961111111111112,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0,
+      "p25": 1.0,
+      "median": 1.1166666666666667,
+      "p75": 1.5833333333333333,
+      "p95": 2.3833333333333333,
+      "p99": 4.6
+    },
+    "target_within6h/hr/24h/n_unique": {
+      "n": 25939,
+      "mean": 25.38239716257373,
+      "min": 2,
+      "max": 100,
+      "quantile_bin_width": 1,
+      "p05": 22,
+      "p25": 23,
+      "median": 24,
+      "p75": 26,
+      "p95": 34,
+      "p99": 46
+    },
+    "target_within6h/hr/24h/span_hours": {
+      "n": 25939,
+      "mean": 22.42718493388329,
+      "min": 1.0,
+      "max": 23.966666666666665,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 21.7,
+      "p25": 22.0,
+      "median": 22.75,
+      "p75": 23.0,
+      "p95": 23.0,
+      "p99": 23.5
+    },
+    "target_within6h/hr/24h/max_gap_hours": {
+      "n": 25939,
+      "mean": 1.6306732676236366,
+      "min": 1.0,
+      "max": 22.43333333333333,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0,
+      "p25": 1.0,
+      "median": 1.2833333333333332,
+      "p75": 1.8833333333333333,
+      "p95": 3.4833333333333334,
+      "p99": 6.333333333333333
+    },
+    "target_within6h/hr/48h/n_unique": {
+      "n": 25939,
+      "mean": 43.91711322718686,
+      "min": 2,
+      "max": 142,
+      "quantile_bin_width": 1,
+      "p05": 26,
+      "p25": 35,
+      "median": 46,
+      "p75": 49,
+      "p95": 62,
+      "p99": 80
+    },
+    "target_within6h/hr/48h/span_hours": {
+      "n": 25939,
+      "mean": 38.13935772389085,
+      "min": 1.0,
+      "max": 47.96666666666667,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 22.75,
+      "p25": 29.599999999999998,
+      "median": 41.78333333333333,
+      "p75": 46.0,
+      "p95": 47.0,
+      "p99": 47.25
+    },
+    "target_within6h/hr/48h/max_gap_hours": {
+      "n": 25939,
+      "mean": 9.461242402045723,
+      "min": 1.0,
+      "max": 46.43333333333333,
+      "quantile_bin_width": 0.016666666666666666,
+      "p05": 1.0,
+      "p25": 1.6666666666666667,
+      "median": 5.916666666666667,
+      "p75": 17.316666666666666,
+      "p95": 24.166666666666668,
+      "p99": 27.2
+    }
+  },
+  "partitions": {
+    "death_clock_clean": {
+      "stays": 65331,
+      "risk_stays": 46383,
+      "discharge": 29214,
+      "hypotension": 10543,
+      "timing_ambiguous": 3884,
+      "pressor": 2240,
+      "death": 502
+    },
+    "development": {
+      "stays": 45742,
+      "risk_stays": 32474,
+      "discharge": 20403,
+      "hypotension": 7386,
+      "pressor": 1584,
+      "timing_ambiguous": 2736,
+      "death": 364,
+      "exit_death_time_uncertain": 1
+    },
+    "reserved": {
+      "stays": 19612,
+      "risk_stays": 13914,
+      "discharge": 8811,
+      "timing_ambiguous": 1150,
+      "hypotension": 3158,
+      "pressor": 657,
+      "death": 138
+    },
+    "death_clock_flagged": {
+      "stays": 23,
+      "risk_stays": 5,
+      "timing_ambiguous": 2,
+      "pressor": 1,
+      "hypotension": 1,
+      "exit_death_time_uncertain": 1
+    }
+  },
+  "source_audit": {
+    "cohort": {
+      "all_stays": 94458,
+      "unique_subjects": 65366,
+      "first_stays": 65366,
+      "adult_first_stays_before_time_qc": 65366,
+      "adult_first_valid_stays": 65354,
+      "adult_first_stays_ge24h": 51838
+    },
+    "observations_qc": [
+      {
+        "variable": "hr",
+        "source": "monitor",
+        "qc": "outside_engineering_bounds",
+        "rows": 2386
+      },
+      {
+        "variable": "hr",
+        "source": "monitor",
+        "qc": "outside_icu",
+        "rows": 24390
+      },
+      {
+        "variable": "hr",
+        "source": "monitor",
+        "qc": "valid",
+        "rows": 5841594
+      },
+      {
+        "variable": "map",
+        "source": "arterial",
+        "qc": "outside_engineering_bounds",
+        "rows": 6990
+      },
+      {
+        "variable": "map",
+        "source": "arterial",
+        "qc": "outside_icu",
+        "rows": 10765
+      },
+      {
+        "variable": "map",
+        "source": "arterial",
+        "qc": "valid",
+        "rows": 2467239
+      },
+      {
+        "variable": "map",
+        "source": "noninvasive",
+        "qc": "outside_engineering_bounds",
+        "rows": 208
+      },
+      {
+        "variable": "map",
+        "source": "noninvasive",
+        "qc": "outside_icu",
+        "rows": 11403
+      },
+      {
+        "variable": "map",
+        "source": "noninvasive",
+        "qc": "valid",
+        "rows": 3479053
+      },
+      {
+        "variable": "rr",
+        "source": "respiratory",
+        "qc": "outside_engineering_bounds",
+        "rows": 21635
+      },
+      {
+        "variable": "rr",
+        "source": "respiratory",
+        "qc": "outside_icu",
+        "rows": 23849
+      },
+      {
+        "variable": "rr",
+        "source": "respiratory",
+        "qc": "valid",
+        "rows": 5738296
+      },
+      {
+        "variable": "rr",
+        "source": "ventilator_total",
+        "qc": "outside_engineering_bounds",
+        "rows": 810
+      },
+      {
+        "variable": "rr",
+        "source": "ventilator_total",
+        "qc": "outside_icu",
+        "rows": 4788
+      },
+      {
+        "variable": "rr",
+        "source": "ventilator_total",
+        "qc": "valid",
+        "rows": 505168
+      },
+      {
+        "variable": "spo2",
+        "source": "pulseoximetry",
+        "qc": "outside_engineering_bounds",
+        "rows": 477
+      },
+      {
+        "variable": "spo2",
+        "source": "pulseoximetry",
+        "qc": "outside_icu",
+        "rows": 23126
+      },
+      {
+        "variable": "spo2",
+        "source": "pulseoximetry",
+        "qc": "valid",
+        "rows": 5725741
+      },
+      {
+        "variable": "temperature_c",
+        "source": "temperature_c",
+        "qc": "outside_engineering_bounds",
+        "rows": 618
+      },
+      {
+        "variable": "temperature_c",
+        "source": "temperature_c",
+        "qc": "outside_icu",
+        "rows": 208
+      },
+      {
+        "variable": "temperature_c",
+        "source": "temperature_c",
+        "qc": "valid",
+        "rows": 282753
+      },
+      {
+        "variable": "temperature_f",
+        "source": "temperature_f",
+        "qc": "outside_engineering_bounds",
+        "rows": 753
+      },
+      {
+        "variable": "temperature_f",
+        "source": "temperature_f",
+        "qc": "outside_icu",
+        "rows": 10726
+      },
+      {
+        "variable": "temperature_f",
+        "source": "temperature_f",
+        "qc": "valid",
+        "rows": 1363518
+      }
+    ],
+    "observation_units": [
+      {
+        "variable": "hr",
+        "valueuom": "bpm",
+        "rows": 5868370
+      },
+      {
+        "variable": "map",
+        "valueuom": "mmHg",
+        "rows": 5975658
+      },
+      {
+        "variable": "rr",
+        "valueuom": "insp/min",
+        "rows": 6294546
+      },
+      {
+        "variable": "spo2",
+        "valueuom": "%",
+        "rows": 5749344
+      },
+      {
+        "variable": "temperature_c",
+        "valueuom": "°C",
+        "rows": 283579
+      },
+      {
+        "variable": "temperature_f",
+        "valueuom": "°F",
+        "rows": 1374997
+      }
+    ],
+    "observation_warnings": [
+      {
+        "variable": "hr",
+        "warning": "0",
+        "rows": 5843002
+      },
+      {
+        "variable": "hr",
+        "warning": "1",
+        "rows": 25368
+      },
+      {
+        "variable": "map",
+        "warning": "0",
+        "rows": 5950903
+      },
+      {
+        "variable": "map",
+        "warning": "1",
+        "rows": 24755
+      },
+      {
+        "variable": "rr",
+        "warning": "0",
+        "rows": 6278572
+      },
+      {
+        "variable": "rr",
+        "warning": "1",
+        "rows": 15974
+      },
+      {
+        "variable": "spo2",
+        "warning": "0",
+        "rows": 5729750
+      },
+      {
+        "variable": "spo2",
+        "warning": "1",
+        "rows": 19594
+      },
+      {
+        "variable": "temperature_c",
+        "warning": "0",
+        "rows": 279128
+      },
+      {
+        "variable": "temperature_c",
+        "warning": "1",
+        "rows": 4451
+      },
+      {
+        "variable": "temperature_f",
+        "warning": "0",
+        "rows": 1353534
+      },
+      {
+        "variable": "temperature_f",
+        "warning": "1",
+        "rows": 21463
+      }
+    ],
+    "pressors_qc": [
+      {
+        "drug": "dopamine",
+        "qc": "outside_icu",
+        "rows": 6
+      },
+      {
+        "drug": "dopamine",
+        "qc": "valid",
+        "rows": 12540
+      },
+      {
+        "drug": "epinephrine",
+        "qc": "not_continuous",
+        "rows": 116
+      },
+      {
+        "drug": "epinephrine",
+        "qc": "outside_icu",
+        "rows": 10
+      },
+      {
+        "drug": "epinephrine",
+        "qc": "valid",
+        "rows": 20585
+      },
+      {
+        "drug": "norepinephrine",
+        "qc": "outside_icu",
+        "rows": 293
+      },
+      {
+        "drug": "norepinephrine",
+        "qc": "valid",
+        "rows": 285005
+      },
+      {
+        "drug": "phenylephrine",
+        "qc": "nonpositive_rate",
+        "rows": 2
+      },
+      {
+        "drug": "phenylephrine",
+        "qc": "outside_icu",
+        "rows": 149
+      },
+      {
+        "drug": "phenylephrine",
+        "qc": "valid",
+        "rows": 201612
+      },
+      {
+        "drug": "vasopressin",
+        "qc": "outside_icu",
+        "rows": 7
+      },
+      {
+        "drug": "vasopressin",
+        "qc": "valid",
+        "rows": 22730
+      }
+    ],
+    "pressor_categories": [
+      {
+        "drug": "dopamine",
+        "ordercategorydescription": "Continuous Med",
+        "statusdescription": "ChangeDose/Rate",
+        "rateuom": "mcg/kg/min",
+        "rows": 8676
+      },
+      {
+        "drug": "dopamine",
+        "ordercategorydescription": "Continuous Med",
+        "statusdescription": "FinishedRunning",
+        "rateuom": "mcg/kg/min",
+        "rows": 1864
+      },
+      {
+        "drug": "dopamine",
+        "ordercategorydescription": "Continuous Med",
+        "statusdescription": "Paused",
+        "rateuom": "mcg/kg/min",
+        "rows": 722
+      },
+      {
+        "drug": "dopamine",
+        "ordercategorydescription": "Continuous Med",
+        "statusdescription": "Stopped",
+        "rateuom": "mcg/kg/min",
+        "rows": 1284
+      },
+      {
+        "drug": "epinephrine",
+        "ordercategorydescription": "Continuous Med",
+        "statusdescription": "ChangeDose/Rate",
+        "rateuom": "mcg/kg/min",
+        "rows": 12831
+      },
+      {
+        "drug": "epinephrine",
+        "ordercategorydescription": "Continuous Med",
+        "statusdescription": "FinishedRunning",
+        "rateuom": "mcg/kg/min",
+        "rows": 4173
+      },
+      {
+        "drug": "epinephrine",
+        "ordercategorydescription": "Continuous Med",
+        "statusdescription": "Paused",
+        "rateuom": "mcg/kg/min",
+        "rows": 1411
+      },
+      {
+        "drug": "epinephrine",
+        "ordercategorydescription": "Continuous Med",
+        "statusdescription": "Stopped",
+        "rateuom": "mcg/kg/min",
+        "rows": 2179
+      },
+      {
+        "drug": "epinephrine",
+        "ordercategorydescription": "Drug Push",
+        "statusdescription": "FinishedRunning",
+        "rateuom": null,
+        "rows": 117
+      },
+      {
+        "drug": "norepinephrine",
+        "ordercategorydescription": "Continuous Med",
+        "statusdescription": "Bolus",
+        "rateuom": "mcg/kg/min",
+        "rows": 21
+      },
+      {
+        "drug": "norepinephrine",
+        "ordercategorydescription": "Continuous Med",
+        "statusdescription": "ChangeDose/Rate",
+        "rateuom": "mcg/kg/min",
+        "rows": 227681
+      },
+      {
+        "drug": "norepinephrine",
+        "ordercategorydescription": "Continuous Med",
+        "statusdescription": "FinishedRunning",
+        "rateuom": "mcg/kg/min",
+        "rows": 29867
+      },
+      {
+        "drug": "norepinephrine",
+        "ordercategorydescription": "Continuous Med",
+        "statusdescription": "Paused",
+        "rateuom": "mcg/kg/min",
+        "rows": 15696
+      },
+      {
+        "drug": "norepinephrine",
+        "ordercategorydescription": "Continuous Med",
+        "statusdescription": "Stopped",
+        "rateuom": "mcg/kg/min",
+        "rows": 12033
+      },
+      {
+        "drug": "phenylephrine",
+        "ordercategorydescription": "Continuous Med",
+        "statusdescription": "Bolus",
+        "rateuom": "mcg/kg/min",
+        "rows": 10
+      },
+      {
+        "drug": "phenylephrine",
+        "ordercategorydescription": "Continuous Med",
+        "statusdescription": "ChangeDose/Rate",
+        "rateuom": "mcg/kg/min",
+        "rows": 150499
+      },
+      {
+        "drug": "phenylephrine",
+        "ordercategorydescription": "Continuous Med",
+        "statusdescription": "FinishedRunning",
+        "rateuom": "mcg/kg/min",
+        "rows": 17937
+      },
+      {
+        "drug": "phenylephrine",
+        "ordercategorydescription": "Continuous Med",
+        "statusdescription": "Paused",
+        "rateuom": "mcg/kg/min",
+        "rows": 18694
+      },
+      {
+        "drug": "phenylephrine",
+        "ordercategorydescription": "Continuous Med",
+        "statusdescription": "Stopped",
+        "rateuom": "mcg/kg/min",
+        "rows": 14622
+      },
+      {
+        "drug": "phenylephrine",
+        "ordercategorydescription": "Continuous Med",
+        "statusdescription": "Stopped",
+        "rateuom": "mcg/min",
+        "rows": 1
+      },
+      {
+        "drug": "vasopressin",
+        "ordercategorydescription": "Continuous Med",
+        "statusdescription": "ChangeDose/Rate",
+        "rateuom": "units/hour",
+        "rows": 8495
+      },
+      {
+        "drug": "vasopressin",
+        "ordercategorydescription": "Continuous Med",
+        "statusdescription": "FinishedRunning",
+        "rateuom": "units/hour",
+        "rows": 7742
+      },
+      {
+        "drug": "vasopressin",
+        "ordercategorydescription": "Continuous Med",
+        "statusdescription": "Paused",
+        "rateuom": "units/hour",
+        "rows": 3190
+      },
+      {
+        "drug": "vasopressin",
+        "ordercategorydescription": "Continuous Med",
+        "statusdescription": "Stopped",
+        "rateuom": "units/hour",
+        "rows": 3310
+      }
+    ],
+    "eras": [
+      {
+        "era_min": 2008,
+        "era_max": 2010,
+        "stays": 9057
+      },
+      {
+        "era_min": 2009,
+        "era_max": 2011,
+        "stays": 1795
+      },
+      {
+        "era_min": 2010,
+        "era_max": 2012,
+        "stays": 1211
+      },
+      {
+        "era_min": 2011,
+        "era_max": 2013,
+        "stays": 10390
+      },
+      {
+        "era_min": 2012,
+        "era_max": 2014,
+        "stays": 1668
+      },
+      {
+        "era_min": 2013,
+        "era_max": 2015,
+        "stays": 1180
+      },
+      {
+        "era_min": 2014,
+        "era_max": 2016,
+        "stays": 11366
+      },
+      {
+        "era_min": 2015,
+        "era_max": 2017,
+        "stays": 1871
+      },
+      {
+        "era_min": 2016,
+        "era_max": 2018,
+        "stays": 1407
+      },
+      {
+        "era_min": 2017,
+        "era_max": 2019,
+        "stays": 11738
+      },
+      {
+        "era_min": 2018,
+        "era_max": 2020,
+        "stays": 1813
+      },
+      {
+        "era_min": 2019,
+        "era_max": 2021,
+        "stays": 1302
+      },
+      {
+        "era_min": 2020,
+        "era_max": 2022,
+        "stays": 9248
+      },
+      {
+        "era_min": 2021,
+        "era_max": 2023,
+        "stays": 965
+      },
+      {
+        "era_min": 2022,
+        "era_max": 2024,
+        "stays": 314
+      },
+      {
+        "era_min": 2023,
+        "era_max": 2025,
+        "stays": 29
+      }
+    ],
+    "mapping_sha256": "5932b20dff64b0ec0012967f72c898be8ca370b49e4683a1cefd0c679362f4c7",
+    "code_sha256": "0bcadb5615557de0a72895adf54bff4b09c21b0288bc0f693abb7117879d24f2",
+    "duckdb_version": "2.0.1",
+    "elapsed_seconds": 2.1,
+    "elapsed_seconds_scope": "recovery_only; original build elapsed time unavailable",
+    "complete": true,
+    "limitations": [
+      "Earliest recorded ICU stay per subject selected before adult and timing filters.",
+      "Age is anchor_age plus ICU admission year offset; ages above 89 retain deidentified age convention.",
+      "Nonempty warning is audited, not treated as proof of invalid sensor.",
+      "Missing storetime excluded from main online replay and counted, never silently replaced.",
+      "Infusion end availability uses max(end,storetime), not a verified per-revision audit trail.",
+      "Recovered from completed cached scans; original process source hash is unknown unless an original-code snapshot was supplied.",
+      "Unknown infusion rate units are reported by category; doses are not used by this audit."
+    ],
+    "recovery": {
+      "stage": "finish_pressor_qc_and_aggregate",
+      "started_utc": "2026-11-26T11:45:51.665811+00:00",
+      "source_csv_rescanned": false,
+      "observations_rebuilt": false,
+      "existing_tables_deleted": false,
+      "pressors_raw_retained": true,
+      "created_pressors": true,
+      "prepare_current_sha256": "c50d2f6f6640d6849b595fb7a3efee9290c55b6c8f1ad4adb7416df7905b5d39",
+      "finish_extraction_sha256": "0bcadb5615557de0a72895adf54bff4b09c21b0288bc0f693abb7117879d24f2",
+      "original_process_source_sha256": null,
+      "original_process_source_evidence": "unavailable",
+      "mapping_checked_against_cached_tables": true
+    }
+  },
+  "elapsed_seconds": 796.2,
+  "limit_stays": null,
+  "source_hashes": {
+    "audit_stage_a.py": "bd4c6424dce8a89a66b90c640b76e2a0fd29d894e7356badedbf0ada6801997a",
+    "endpoints.py": "af77bffb3bf228336d5cfd52200fd28c9699a082fef68ca04813ef0a5d24b96b",
+    "observation.py": "44755c71714b66e29d42d7a96b5b65efb67eb1a97fe006136f8f8bd70b36520a"
+  },
+  "assumptions": [
+    "This is a record-confirmation endpoint audit, not adjudicated shock or physiological stability.",
+    "No interpolation. All main observations require measured and stored timestamps. Earlier storetime is retained for delay audit; availability=max(t,store).",
+    "48h windows at t<48h retain missing pre-ICU history; full_window_within_icu is separately reported.",
+    "Delayed infusion knowledge may mark endpoint ordering ambiguous; original online termination time is retained.",
+    "Death and ICU exit use recorded event times as availability proxies; there is no full revision log.",
+    "Uncertain death clocks never delete prior risk times. An otherwise discharge terminal is labeled exit_death_time_uncertain; clean-clock sensitivity counts are separate.",
+    "Future MAP support is retrospective observation support through first terminal/6h, not a feature or risk eligibility filter.",
+    "Global distribution quantiles use minute bins (point counts integer bins); moments are unbinned.",
+    "Audit partition is deterministic by subject hash (70% development, 30% reserved). It is not the final temporal train/validation/test split.",
+    "Clock review sample export is automated; clinician adjudication has not been performed.",
+    "No recovery parameters fitted and no prediction models trained."
+  ]
+}

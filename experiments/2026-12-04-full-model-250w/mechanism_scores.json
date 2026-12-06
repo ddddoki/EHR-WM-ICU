@@ -1,0 +1,105 @@
+{
+  "test": {
+    "equivalent_native": {
+      "templates": 52,
+      "AUROC": 0.49986131656804733,
+      "statistic_AUROC": 0.5,
+      "Brier": 0.27998480632318345,
+      "high_confidence": 0.08653846153846154
+    },
+    "feedback_native": {
+      "templates": 52,
+      "AUROC": 0.6615199704142012,
+      "statistic_AUROC": 0.6347078402366864,
+      "Brier": 0.23421599641375476,
+      "high_confidence": 0.1346153846153846
+    },
+    "lag_shift_native": {
+      "templates": 52,
+      "AUROC": 0.6696560650887573,
+      "statistic_AUROC": 0.624167899408284,
+      "Brier": 0.23194315466464446,
+      "high_confidence": 0.17307692307692307
+    },
+    "ordinary_30": {
+      "templates": 52,
+      "AUROC": 0.7574889053254438,
+      "statistic_AUROC": 0.7377958579881657,
+      "Brier": 0.20007483215167915,
+      "high_confidence": 0.16826923076923078
+    },
+    "ordinary_60": {
+      "templates": 52,
+      "AUROC": 0.7319711538461539,
+      "statistic_AUROC": 0.653753698224852,
+      "Brier": 0.2117497708514265,
+      "high_confidence": 0.1346153846153846
+    },
+    "ordinary_native": {
+      "templates": 52,
+      "AUROC": 0.6762204142011834,
+      "statistic_AUROC": 0.632396449704142,
+      "Brier": 0.23035880453554247,
+      "high_confidence": 0.16826923076923078,
+      "delta_AUC_ci": [
+        0.009980584319526612,
+        0.07979613535502962
+      ]
+    }
+  },
+  "fresh": {
+    "equivalent_native": {
+      "templates": 213,
+      "AUROC": 0.4999972448147414,
+      "statistic_AUROC": 0.49999999999999994,
+      "Brier": 0.2832254763297838,
+      "high_confidence": 0.08450704225352113
+    },
+    "feedback_native": {
+      "templates": 213,
+      "AUROC": 0.6934084947871895,
+      "statistic_AUROC": 0.6010326434349444,
+      "Brier": 0.2221782687652188,
+      "high_confidence": 0.10446009389671361
+    },
+    "lag_shift_native": {
+      "templates": 213,
+      "AUROC": 0.6873250457360753,
+      "statistic_AUROC": 0.5876699949304592,
+      "Brier": 0.22338506771034772,
+      "high_confidence": 0.07746478873239436
+    },
+    "ordinary_30": {
+      "templates": 213,
+      "AUROC": 0.7891842447486169,
+      "statistic_AUROC": 0.7324164076792523,
+      "Brier": 0.19074330669728784,
+      "high_confidence": 0.11502347417840375
+    },
+    "ordinary_60": {
+      "templates": 213,
+      "AUROC": 0.7247625030307039,
+      "statistic_AUROC": 0.638398465912848,
+      "Brier": 0.2137795326580876,
+      "high_confidence": 0.12910798122065728
+    },
+    "ordinary_late_record": {
+      "templates": 213,
+      "AUROC": 0.6975467830456921,
+      "statistic_AUROC": 0.6043168242632635,
+      "Brier": 0.22080949075535308,
+      "high_confidence": 0.06572769953051644
+    },
+    "ordinary_native": {
+      "templates": 213,
+      "AUROC": 0.6989409067865723,
+      "statistic_AUROC": 0.5958418744076351,
+      "Brier": 0.22040530712177878,
+      "high_confidence": 0.0903755868544601,
+      "delta_AUC_ci": [
+        0.0871105545636889,
+        0.11956622363287701
+      ]
+    }
+  }
+}

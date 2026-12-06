@@ -1,0 +1,24 @@
+{
+  "cpu_replay_max_abs_error": {
+    "A": 1.2212453270876722e-15,
+    "B": 7.216449660063518e-16,
+    "C": 7.771561172376096e-16,
+    "D": 8.881784197001252e-16
+  },
+  "all_origins": 2934,
+  "held_out_targets_masked_in_gpu_input": 847,
+  "probabilities_recomputed": 11736,
+  "original_checkpoint_sha256": "72713af2f9428d5729f03535a1e5f583a8ae37cf864fa3d705e252034f9eeb9f",
+  "file_sha256": {
+    "protocol.json": "89345ccda55ae0d9269d67472afdc834cfb2d9f4183dde994ee1e760e3f13fa0",
+    "prepare.py": "de26eb4e7a457cbeae0eb3d5be443e8f396c14bf83fbad6ec4956ee4b7c1cb30",
+    "features.py": "c14d7ca5e7e410d8ca4cb33208706849c62ba7a9f52ac16f37d1ea224bbf0c15",
+    "fit_arms.py": "148713c732865cebb77ca673b06ac3fc28d87093b83d02af2188a5120244ca53",
+    "evaluate.py": "b168dd799c25fa71db66556c2f9fe3a11942ec5eed1c1987588b36c220b83889",
+    "evaluation.json": "c47c4186c49fcb0c1ac35ee35f78aa74b012d8846bcdeb2f43a9af8da500d711",
+    "audit.json": "7a63168d2d1e04db88ae564ef09f54f270420e91aa8deba803e4f48371e0a96d",
+    "audit_supplement.json": "d38f406f04915d9424788a36d467a71d6f201ce9cb01247515b19ff54a09e58d",
+    "fit_receipt.json": "2c14e978f4aa79144ad58766ea047d1dc025159dfa3d35555856f19f292c3d58",
+    "smoke_receipt.json": "8e6b254eb5276240d3ceee56542aa76ce22d5bbb8a0e7c1b38115887680f5fd5"
+  }
+}

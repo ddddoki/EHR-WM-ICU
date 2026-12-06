@@ -1,0 +1,33 @@
+{
+  "first_states": {
+    "discharge": 50,
+    "hypotension": 19,
+    "timing_ambiguous": 9,
+    "pressor": 4
+  },
+  "first_24h": {
+    "hypotension_by_onset": 69,
+    "hypotension_by_confirmation": 64,
+    "hypotension_by_availability": 62,
+    "pressor_by_start": 374,
+    "pressor_by_availability": 366,
+    "pressor_episodes_by_start": 51,
+    "stays_with_hypotension": 36,
+    "hypotension_events": 62,
+    "stays_with_pressor": 32,
+    "pressor_events": 366,
+    "stays_with_discharge": 12,
+    "discharge_events": 12
+  },
+  "risk_horizon_outcomes": {
+    "no_recorded_event": 1082,
+    "discharge": 176,
+    "timing_ambiguous": 15,
+    "hypotension": 44,
+    "pressor": 3
+  },
+  "ambiguities": {
+    "late_support_precedes_low_confirmation": 1,
+    "late_support_started_before_risk_entry": 8
+  }
+}

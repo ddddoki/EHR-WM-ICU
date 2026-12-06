@@ -1,0 +1,65 @@
+[
+  {
+    "fold": 0,
+    "seed": 1203,
+    "pairs": 2652,
+    "correct": 1732,
+    "correctly_ranked_but_both_below": 1452
+  },
+  {
+    "fold": 0,
+    "seed": 1204,
+    "pairs": 2652,
+    "correct": 1733,
+    "correctly_ranked_but_both_below": 1461
+  },
+  {
+    "fold": 0,
+    "seed": 1205,
+    "pairs": 2652,
+    "correct": 1711,
+    "correctly_ranked_but_both_below": 1398
+  },
+  {
+    "fold": 1,
+    "seed": 1203,
+    "pairs": 2579,
+    "correct": 1678,
+    "correctly_ranked_but_both_below": 1432
+  },
+  {
+    "fold": 1,
+    "seed": 1204,
+    "pairs": 2579,
+    "correct": 1692,
+    "correctly_ranked_but_both_below": 1458
+  },
+  {
+    "fold": 1,
+    "seed": 1205,
+    "pairs": 2579,
+    "correct": 1681,
+    "correctly_ranked_but_both_below": 1435
+  },
+  {
+    "fold": 2,
+    "seed": 1203,
+    "pairs": 2621,
+    "correct": 1674,
+    "correctly_ranked_but_both_below": 1423
+  },
+  {
+    "fold": 2,
+    "seed": 1204,
+    "pairs": 2621,
+    "correct": 1690,
+    "correctly_ranked_but_both_below": 1452
+  },
+  {
+    "fold": 2,
+    "seed": 1205,
+    "pairs": 2621,
+    "correct": 1692,
+    "correctly_ranked_but_both_below": 1469
+  }
+]

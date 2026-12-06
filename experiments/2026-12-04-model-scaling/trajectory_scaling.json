@@ -1,0 +1,1414 @@
+{
+  "chosen_larger": {
+    "width": 192,
+    "budget": 35
+  },
+  "validation_table": [
+    {
+      "width": 96,
+      "budget": 35,
+      "arm": "M1",
+      "validation_MAP": 7.95647416047597,
+      "seed_reports": [
+        {
+          "selected_epoch": 12,
+          "validation": 8.033322891515777,
+          "report": {
+            "all": {
+              "map_mae": 8.736489446444752,
+              "hr_mae": 8.329836861700581,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.593072260350826,
+              "hr_mae": 8.044577041338181,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.910104871129155,
+              "hr_mae": 7.499626027385952,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.206014759316403,
+              "hr_mae": 7.723900730385742,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        },
+        {
+          "selected_epoch": 3,
+          "validation": 7.91264695524572,
+          "report": {
+            "all": {
+              "map_mae": 8.735213777231124,
+              "hr_mae": 8.470616941565842,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.58193729292486,
+              "hr_mae": 8.274490543915036,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.933013126567491,
+              "hr_mae": 7.63451354695772,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.45653714099501,
+              "hr_mae": 7.712033640523244,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        },
+        {
+          "selected_epoch": 4,
+          "validation": 7.923452634666415,
+          "report": {
+            "all": {
+              "map_mae": 8.768877451823135,
+              "hr_mae": 8.54888198617386,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.740933795785768,
+              "hr_mae": 8.273076341814102,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.832281672593501,
+              "hr_mae": 7.7314516182176085,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.400617822699056,
+              "hr_mae": 7.820257704889675,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        }
+      ]
+    },
+    {
+      "width": 96,
+      "budget": 35,
+      "arm": "M2",
+      "validation_MAP": 7.949294296636061,
+      "seed_reports": [
+        {
+          "selected_epoch": 12,
+          "validation": 8.030966987274343,
+          "report": {
+            "all": {
+              "map_mae": 8.732017862893745,
+              "hr_mae": 8.32831953623826,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.590965321949515,
+              "hr_mae": 8.031723192814736,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.912228473335317,
+              "hr_mae": 7.504267106025389,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.192291588966661,
+              "hr_mae": 7.739387688269983,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        },
+        {
+          "selected_epoch": 3,
+          "validation": 7.9076711390727015,
+          "report": {
+            "all": {
+              "map_mae": 8.73943121197745,
+              "hr_mae": 8.470927523979823,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.575386222312135,
+              "hr_mae": 8.292089001073283,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.943656594748452,
+              "hr_mae": 7.630390635205643,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.465130418640934,
+              "hr_mae": 7.703358275666196,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        },
+        {
+          "selected_epoch": 4,
+          "validation": 7.909244763561137,
+          "report": {
+            "all": {
+              "map_mae": 8.751453592706358,
+              "hr_mae": 8.543740037022822,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.701700331257861,
+              "hr_mae": 8.276416881252477,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.829282670609775,
+              "hr_mae": 7.727774531662204,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.39536672260007,
+              "hr_mae": 7.813984843197034,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        }
+      ]
+    },
+    {
+      "width": 96,
+      "budget": 70,
+      "arm": "M1",
+      "validation_MAP": 7.968344747438084,
+      "seed_reports": [
+        {
+          "selected_epoch": 12,
+          "validation": 8.005181886926998,
+          "report": {
+            "all": {
+              "map_mae": 8.721899830869422,
+              "hr_mae": 8.29472142599724,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.546109470858541,
+              "hr_mae": 8.109450524423726,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.897665018705347,
+              "hr_mae": 7.514783738582353,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.273845303160511,
+              "hr_mae": 7.742116734105299,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        },
+        {
+          "selected_epoch": 13,
+          "validation": 7.963938785543676,
+          "report": {
+            "all": {
+              "map_mae": 8.742750809728863,
+              "hr_mae": 8.39195549460707,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.576846855485082,
+              "hr_mae": 8.043809160574819,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.884951866953125,
+              "hr_mae": 7.682411436903975,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.485433049487252,
+              "hr_mae": 7.572720181330659,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        },
+        {
+          "selected_epoch": 4,
+          "validation": 7.935913569843578,
+          "report": {
+            "all": {
+              "map_mae": 8.77676126265503,
+              "hr_mae": 8.574203033998332,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.784348786130677,
+              "hr_mae": 8.330715776973076,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.844477299911178,
+              "hr_mae": 7.797038621183426,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.332115355070329,
+              "hr_mae": 7.847457889817721,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        }
+      ]
+    },
+    {
+      "width": 96,
+      "budget": 70,
+      "arm": "M2",
+      "validation_MAP": 7.957554148051493,
+      "seed_reports": [
+        {
+          "selected_epoch": 12,
+          "validation": 7.999354045686121,
+          "report": {
+            "all": {
+              "map_mae": 8.712991346835297,
+              "hr_mae": 8.298908232170923,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.548771947928236,
+              "hr_mae": 8.112686032765765,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.896168632778634,
+              "hr_mae": 7.520058477787071,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.25799149519358,
+              "hr_mae": 7.756509057273215,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        },
+        {
+          "selected_epoch": 13,
+          "validation": 7.9551572390124035,
+          "report": {
+            "all": {
+              "map_mae": 8.733728332688303,
+              "hr_mae": 8.396065106723466,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.556521694362456,
+              "hr_mae": 8.04550577729289,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.877517617739834,
+              "hr_mae": 7.682529735672116,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.484608376535592,
+              "hr_mae": 7.5711308026925135,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        },
+        {
+          "selected_epoch": 4,
+          "validation": 7.918151159455952,
+          "report": {
+            "all": {
+              "map_mae": 8.76345658658136,
+              "hr_mae": 8.562456152400303,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.746283250468565,
+              "hr_mae": 8.330711291130132,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.847885392006408,
+              "hr_mae": 7.78293135013658,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.325442466419986,
+              "hr_mae": 7.8371995890242445,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        }
+      ]
+    },
+    {
+      "width": 192,
+      "budget": 35,
+      "arm": "M1",
+      "validation_MAP": 7.873327597913927,
+      "seed_reports": [
+        {
+          "selected_epoch": 2,
+          "validation": 7.928122380337537,
+          "report": {
+            "all": {
+              "map_mae": 8.719947406334589,
+              "hr_mae": 8.493231454874385,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.5810704595755,
+              "hr_mae": 8.466471539341097,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.885374649616999,
+              "hr_mae": 7.66658246526424,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.315282231212679,
+              "hr_mae": 7.694814909319595,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        },
+        {
+          "selected_epoch": 3,
+          "validation": 7.780642303983659,
+          "report": {
+            "all": {
+              "map_mae": 8.69805180075253,
+              "hr_mae": 8.415999655747772,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.47244272647569,
+              "hr_mae": 8.316013743704966,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.832084044774765,
+              "hr_mae": 7.626096360307135,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.305321205222706,
+              "hr_mae": 7.678959491008367,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        },
+        {
+          "selected_epoch": 3,
+          "validation": 7.9112181094205845,
+          "report": {
+            "all": {
+              "map_mae": 8.651921901500291,
+              "hr_mae": 8.42961115016032,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.523061206121405,
+              "hr_mae": 8.242847916204001,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.742302965436394,
+              "hr_mae": 7.718885438483399,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.307376452236094,
+              "hr_mae": 7.529265194265254,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        }
+      ]
+    },
+    {
+      "width": 192,
+      "budget": 35,
+      "arm": "M2",
+      "validation_MAP": 7.866647373212221,
+      "seed_reports": [
+        {
+          "selected_epoch": 2,
+          "validation": 7.917120002407625,
+          "report": {
+            "all": {
+              "map_mae": 8.731099426889118,
+              "hr_mae": 8.499208201870053,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.586980153449137,
+              "hr_mae": 8.492809778669125,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.903538696115424,
+              "hr_mae": 7.663832697227001,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.322518339116348,
+              "hr_mae": 7.695643717814716,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        },
+        {
+          "selected_epoch": 3,
+          "validation": 7.7761389411803465,
+          "report": {
+            "all": {
+              "map_mae": 8.701802910789565,
+              "hr_mae": 8.414338917614108,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.472190534921054,
+              "hr_mae": 8.322106173024467,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.837972342418869,
+              "hr_mae": 7.619067480169778,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.305947022713147,
+              "hr_mae": 7.671218090689083,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        },
+        {
+          "selected_epoch": 3,
+          "validation": 7.90668317604869,
+          "report": {
+            "all": {
+              "map_mae": 8.650932336253717,
+              "hr_mae": 8.434203342824114,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.517456734922726,
+              "hr_mae": 8.25903052198056,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.743559012963232,
+              "hr_mae": 7.716871924691503,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.306963480894384,
+              "hr_mae": 7.530726179200363,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        }
+      ]
+    },
+    {
+      "width": 192,
+      "budget": 70,
+      "arm": "M1",
+      "validation_MAP": 7.873327597913927,
+      "seed_reports": [
+        {
+          "selected_epoch": 2,
+          "validation": 7.928122380337537,
+          "report": {
+            "all": {
+              "map_mae": 8.719947406334589,
+              "hr_mae": 8.493231454874385,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.5810704595755,
+              "hr_mae": 8.466471539341097,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.885374649616999,
+              "hr_mae": 7.66658246526424,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.315282231212679,
+              "hr_mae": 7.694814909319595,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        },
+        {
+          "selected_epoch": 3,
+          "validation": 7.780642303983659,
+          "report": {
+            "all": {
+              "map_mae": 8.69805180075253,
+              "hr_mae": 8.415999655747772,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.47244272647569,
+              "hr_mae": 8.316013743704966,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.832084044774765,
+              "hr_mae": 7.626096360307135,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.305321205222706,
+              "hr_mae": 7.678959491008367,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        },
+        {
+          "selected_epoch": 3,
+          "validation": 7.9112181094205845,
+          "report": {
+            "all": {
+              "map_mae": 8.651921901500291,
+              "hr_mae": 8.42961115016032,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.523061206121405,
+              "hr_mae": 8.242847916204001,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.742302965436394,
+              "hr_mae": 7.718885438483399,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.307376452236094,
+              "hr_mae": 7.529265194265254,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        }
+      ]
+    },
+    {
+      "width": 192,
+      "budget": 70,
+      "arm": "M2",
+      "validation_MAP": 7.866647373212221,
+      "seed_reports": [
+        {
+          "selected_epoch": 2,
+          "validation": 7.917120002407625,
+          "report": {
+            "all": {
+              "map_mae": 8.731099426889118,
+              "hr_mae": 8.499208201870053,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.586980153449137,
+              "hr_mae": 8.492809778669125,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.903538696115424,
+              "hr_mae": 7.663832697227001,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.322518339116348,
+              "hr_mae": 7.695643717814716,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        },
+        {
+          "selected_epoch": 3,
+          "validation": 7.7761389411803465,
+          "report": {
+            "all": {
+              "map_mae": 8.701802910789565,
+              "hr_mae": 8.414338917614108,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.472190534921054,
+              "hr_mae": 8.322106173024467,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.837972342418869,
+              "hr_mae": 7.619067480169778,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.305947022713147,
+              "hr_mae": 7.671218090689083,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        },
+        {
+          "selected_epoch": 3,
+          "validation": 7.90668317604869,
+          "report": {
+            "all": {
+              "map_mae": 8.650932336253717,
+              "hr_mae": 8.434203342824114,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.517456734922726,
+              "hr_mae": 8.25903052198056,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.743559012963232,
+              "hr_mae": 7.716871924691503,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.306963480894384,
+              "hr_mae": 7.530726179200363,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        }
+      ]
+    },
+    {
+      "width": 256,
+      "budget": 35,
+      "arm": "M1",
+      "validation_MAP": 7.90376340996928,
+      "seed_reports": [
+        {
+          "selected_epoch": 2,
+          "validation": 7.953465932426116,
+          "report": {
+            "all": {
+              "map_mae": 8.787319240994112,
+              "hr_mae": 8.373031104816622,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.713491495308254,
+              "hr_mae": 8.184863754414184,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.923450120442586,
+              "hr_mae": 7.670335516451152,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.372164263429806,
+              "hr_mae": 7.633593156704537,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        },
+        {
+          "selected_epoch": 3,
+          "validation": 7.848037164900093,
+          "report": {
+            "all": {
+              "map_mae": 8.68294817933072,
+              "hr_mae": 8.408757046057739,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.480734998627815,
+              "hr_mae": 8.168026134642282,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.82611980161785,
+              "hr_mae": 7.689312122448962,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.367879229223627,
+              "hr_mae": 7.633678588704168,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        },
+        {
+          "selected_epoch": 3,
+          "validation": 7.909787132581632,
+          "report": {
+            "all": {
+              "map_mae": 8.673212115513897,
+              "hr_mae": 8.409167977094949,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.451428815565388,
+              "hr_mae": 8.158796527830752,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.85569119287969,
+              "hr_mae": 7.64544008027326,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.27128972207379,
+              "hr_mae": 7.563859390397359,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        }
+      ]
+    },
+    {
+      "width": 256,
+      "budget": 35,
+      "arm": "M2",
+      "validation_MAP": 7.8990780376127505,
+      "seed_reports": [
+        {
+          "selected_epoch": 2,
+          "validation": 7.9465520968672685,
+          "report": {
+            "all": {
+              "map_mae": 8.79009020592038,
+              "hr_mae": 8.375077834011208,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.717842522043103,
+              "hr_mae": 8.196125953459624,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.927482884977849,
+              "hr_mae": 7.667906228284274,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.376331506172816,
+              "hr_mae": 7.635484329248088,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        },
+        {
+          "selected_epoch": 3,
+          "validation": 7.8459476153801635,
+          "report": {
+            "all": {
+              "map_mae": 8.680238412585982,
+              "hr_mae": 8.40950556305961,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.476245274429594,
+              "hr_mae": 8.18934191831724,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.824049731153128,
+              "hr_mae": 7.673409577069485,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.36113144429321,
+              "hr_mae": 7.617552499689609,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        },
+        {
+          "selected_epoch": 3,
+          "validation": 7.904734400590821,
+          "report": {
+            "all": {
+              "map_mae": 8.677287794443334,
+              "hr_mae": 8.413875748732197,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.454942593335032,
+              "hr_mae": 8.169009509054408,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.859983635503426,
+              "hr_mae": 7.650527054518241,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.272236806459913,
+              "hr_mae": 7.560798772074221,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        }
+      ]
+    },
+    {
+      "width": 256,
+      "budget": 70,
+      "arm": "M1",
+      "validation_MAP": 7.90376340996928,
+      "seed_reports": [
+        {
+          "selected_epoch": 2,
+          "validation": 7.953465932426116,
+          "report": {
+            "all": {
+              "map_mae": 8.787319240994112,
+              "hr_mae": 8.373031104816622,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.713491495308254,
+              "hr_mae": 8.184863754414184,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.923450120442586,
+              "hr_mae": 7.670335516451152,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.372164263429806,
+              "hr_mae": 7.633593156704537,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        },
+        {
+          "selected_epoch": 3,
+          "validation": 7.848037164900093,
+          "report": {
+            "all": {
+              "map_mae": 8.68294817933072,
+              "hr_mae": 8.408757046057739,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.480734998627815,
+              "hr_mae": 8.168026134642282,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.82611980161785,
+              "hr_mae": 7.689312122448962,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.367879229223627,
+              "hr_mae": 7.633678588704168,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        },
+        {
+          "selected_epoch": 3,
+          "validation": 7.909787132581632,
+          "report": {
+            "all": {
+              "map_mae": 8.673212115513897,
+              "hr_mae": 8.409167977094949,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.451428815565388,
+              "hr_mae": 8.158796527830752,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.85569119287969,
+              "hr_mae": 7.64544008027326,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.27128972207379,
+              "hr_mae": 7.563859390397359,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        }
+      ]
+    },
+    {
+      "width": 256,
+      "budget": 70,
+      "arm": "M2",
+      "validation_MAP": 7.8990780376127505,
+      "seed_reports": [
+        {
+          "selected_epoch": 2,
+          "validation": 7.9465520968672685,
+          "report": {
+            "all": {
+              "map_mae": 8.79009020592038,
+              "hr_mae": 8.375077834011208,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.717842522043103,
+              "hr_mae": 8.196125953459624,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.927482884977849,
+              "hr_mae": 7.667906228284274,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.376331506172816,
+              "hr_mae": 7.635484329248088,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        },
+        {
+          "selected_epoch": 3,
+          "validation": 7.8459476153801635,
+          "report": {
+            "all": {
+              "map_mae": 8.680238412585982,
+              "hr_mae": 8.40950556305961,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.476245274429594,
+              "hr_mae": 8.18934191831724,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.824049731153128,
+              "hr_mae": 7.673409577069485,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.36113144429321,
+              "hr_mae": 7.617552499689609,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        },
+        {
+          "selected_epoch": 3,
+          "validation": 7.904734400590821,
+          "report": {
+            "all": {
+              "map_mae": 8.677287794443334,
+              "hr_mae": 8.413875748732197,
+              "patients": 66,
+              "events": 827
+            },
+            "increase": {
+              "map_mae": 8.454942593335032,
+              "hr_mae": 8.169009509054408,
+              "patients": 47,
+              "events": 354
+            },
+            "decrease": {
+              "map_mae": 8.859983635503426,
+              "hr_mae": 7.650527054518241,
+              "patients": 60,
+              "events": 406
+            },
+            "stop": {
+              "map_mae": 10.272236806459913,
+              "hr_mae": 7.560798772074221,
+              "patients": 39,
+              "events": 67
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "paired_MAP_differences_vs_96_35": {
+    "w96_b35": {
+      "all": {
+        "patients": 66,
+        "origins": 827,
+        "delta": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "increase": {
+        "patients": 47,
+        "origins": 354,
+        "delta": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "decrease": {
+        "patients": 60,
+        "origins": 406,
+        "delta": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "stop": {
+        "patients": 39,
+        "origins": 67,
+        "delta": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "w96_b70": {
+      "all": {
+        "patients": 66,
+        "origins": 827,
+        "delta": -0.0042420923709869385,
+        "ci": [
+          -0.05009163776412606,
+          0.04145609689876428
+        ]
+      },
+      "increase": {
+        "patients": 47,
+        "origins": 354,
+        "delta": -0.005491693504154682,
+        "ci": [
+          -0.08624272085726262,
+          0.07676525861024856
+        ]
+      },
+      "decrease": {
+        "patients": 60,
+        "origins": 406,
+        "delta": -0.021198701113462448,
+        "ci": [
+          -0.08516301400959492,
+          0.03872010689228773
+        ]
+      },
+      "stop": {
+        "patients": 39,
+        "origins": 67,
+        "delta": 0.005084714852273464,
+        "ci": [
+          -0.08100224118679762,
+          0.09092459026724098
+        ]
+      }
+    },
+    "w192_b35": {
+      "all": {
+        "patients": 66,
+        "origins": 827,
+        "delta": -0.046355877071619034,
+        "ci": [
+          -0.1396298412233591,
+          0.04299409892410029
+        ]
+      },
+      "increase": {
+        "patients": 47,
+        "origins": 354,
+        "delta": -0.09714145213365555,
+        "ci": [
+          -0.21460810527205468,
+          0.011519439495168534
+        ]
+      },
+      "decrease": {
+        "patients": 60,
+        "origins": 406,
+        "delta": -0.06669917702674866,
+        "ci": [
+          -0.17815851643681527,
+          0.040808966103941184
+        ]
+      },
+      "stop": {
+        "patients": 39,
+        "origins": 67,
+        "delta": -0.039119720458984375,
+        "ci": [
+          -0.18735890574753283,
+          0.10735078472644086
+        ]
+      }
+    },
+    "w192_b70": {
+      "all": {
+        "patients": 66,
+        "origins": 827,
+        "delta": -0.046355877071619034,
+        "ci": [
+          -0.1396298412233591,
+          0.04299409892410029
+        ]
+      },
+      "increase": {
+        "patients": 47,
+        "origins": 354,
+        "delta": -0.09714145213365555,
+        "ci": [
+          -0.21460810527205468,
+          0.011519439495168534
+        ]
+      },
+      "decrease": {
+        "patients": 60,
+        "origins": 406,
+        "delta": -0.06669917702674866,
+        "ci": [
+          -0.17815851643681527,
+          0.040808966103941184
+        ]
+      },
+      "stop": {
+        "patients": 39,
+        "origins": 67,
+        "delta": -0.039119720458984375,
+        "ci": [
+          -0.18735890574753283,
+          0.10735078472644086
+        ]
+      }
+    },
+    "w256_b35": {
+      "all": {
+        "patients": 66,
+        "origins": 827,
+        "delta": -0.025095341727137566,
+        "ci": [
+          -0.12227929774671793,
+          0.07061478048563
+        ]
+      },
+      "increase": {
+        "patients": 47,
+        "origins": 354,
+        "delta": -0.07300705462694168,
+        "ci": [
+          -0.23234438374638558,
+          0.07950181551277616
+        ]
+      },
+      "decrease": {
+        "patients": 60,
+        "origins": 406,
+        "delta": -0.024550525471568108,
+        "ci": [
+          -0.13747335337102412,
+          0.08432770185172556
+        ]
+      },
+      "stop": {
+        "patients": 39,
+        "origins": 67,
+        "delta": -0.014362865127623081,
+        "ci": [
+          -0.15426679886877537,
+          0.11273432020097969
+        ]
+      }
+    },
+    "w256_b70": {
+      "all": {
+        "patients": 66,
+        "origins": 827,
+        "delta": -0.025095341727137566,
+        "ci": [
+          -0.12227929774671793,
+          0.07061478048563
+        ]
+      },
+      "increase": {
+        "patients": 47,
+        "origins": 354,
+        "delta": -0.07300705462694168,
+        "ci": [
+          -0.23234438374638558,
+          0.07950181551277616
+        ]
+      },
+      "decrease": {
+        "patients": 60,
+        "origins": 406,
+        "delta": -0.024550525471568108,
+        "ci": [
+          -0.13747335337102412,
+          0.08432770185172556
+        ]
+      },
+      "stop": {
+        "patients": 39,
+        "origins": 67,
+        "delta": -0.014362865127623081,
+        "ci": [
+          -0.15426679886877537,
+          0.11273432020097969
+        ]
+      }
+    }
+  }
+}

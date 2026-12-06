@@ -1,0 +1,26 @@
+[
+  {
+    "workers": 1,
+    "batch": 65536,
+    "median_seconds": 2.3679227959364653,
+    "evaluations_per_second": 27676.578017013366
+  },
+  {
+    "workers": 8,
+    "batch": 65536,
+    "median_seconds": 0.3917677388526499,
+    "evaluations_per_second": 167282.78901149932
+  },
+  {
+    "workers": 24,
+    "batch": 65536,
+    "median_seconds": 0.1549458708614111,
+    "evaluations_per_second": 422960.60963520384
+  },
+  {
+    "workers": 48,
+    "batch": 65536,
+    "median_seconds": 0.10439967922866344,
+    "evaluations_per_second": 627741.3923510099
+  }
+]

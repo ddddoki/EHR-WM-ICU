@@ -1,0 +1,47 @@
+{
+  "train_patients": 1274,
+  "parameters": 11324,
+  "selected_epochs": [
+    43,
+    48,
+    45
+  ],
+  "results": {
+    "equivalent_native": {
+      "AUROC": 0.5,
+      "statistics_AUROC": 0.5,
+      "high_conf80": 0.009615384615384616,
+      "paired_order": 0.5
+    },
+    "feedback_native": {
+      "AUROC": 0.6391457100591716,
+      "statistics_AUROC": 0.6267566568047338,
+      "high_conf80": 0.02403846153846154,
+      "paired_order": 0.9134615384615385
+    },
+    "lag_shift_native": {
+      "AUROC": 0.6314718934911243,
+      "statistics_AUROC": 0.6177884615384617,
+      "high_conf80": 0.019230769230769232,
+      "paired_order": 0.9134615384615385
+    },
+    "ordinary_30": {
+      "AUROC": 0.7184726331360948,
+      "statistics_AUROC": 0.7351146449704142,
+      "high_conf80": 0.06730769230769232,
+      "paired_order": 1.0
+    },
+    "ordinary_60": {
+      "AUROC": 0.6630917159763315,
+      "statistics_AUROC": 0.6527366863905326,
+      "high_conf80": 0.03365384615384616,
+      "paired_order": 0.9326923076923077
+    },
+    "ordinary_native": {
+      "AUROC": 0.6412721893491125,
+      "statistics_AUROC": 0.6241678994082841,
+      "high_conf80": 0.019230769230769232,
+      "paired_order": 0.9230769230769231
+    }
+  }
+}

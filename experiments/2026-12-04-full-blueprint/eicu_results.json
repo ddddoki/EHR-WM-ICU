@@ -1,0 +1,2431 @@
+{
+  "calibration": {
+    "thresholds": {
+      "M1": 0.34231658776601154,
+      "M2": 0.3393797775109609
+    },
+    "offsets": {
+      "clinical": -0.20593121310444976,
+      "M1": -0.11079100070091838,
+      "M2": -0.08152276942138982
+    }
+  },
+  "manifest": {
+    "shards": 3,
+    "source": "eICU explicitly charted subset",
+    "clock": "observationoffset proxy",
+    "centres": {
+      "56": {
+        "adult_representatives_over24": 125
+      },
+      "58": {
+        "adult_representatives_over24": 95
+      },
+      "59": {
+        "adult_representatives_over24": 157
+      },
+      "60": {
+        "adult_representatives_over24": 114
+      },
+      "61": {
+        "adult_representatives_over24": 58
+      },
+      "63": {
+        "adult_representatives_over24": 436
+      },
+      "66": {
+        "adult_representatives_over24": 403
+      },
+      "67": {
+        "adult_representatives_over24": 152
+      },
+      "68": {
+        "adult_representatives_over24": 173
+      },
+      "69": {
+        "adult_representatives_over24": 191
+      },
+      "71": {
+        "adult_representatives_over24": 406
+      },
+      "73": {
+        "adult_representatives_over24": 3351
+      },
+      "79": {
+        "adult_representatives_over24": 696,
+        "charted_pressor_stays": 166
+      },
+      "83": {
+        "adult_representatives_over24": 30,
+        "charted_pressor_stays": 4
+      },
+      "84": {
+        "adult_representatives_over24": 26,
+        "charted_pressor_stays": 2
+      },
+      "85": {
+        "adult_representatives_over24": 30,
+        "charted_pressor_stays": 11
+      },
+      "86": {
+        "adult_representatives_over24": 5
+      },
+      "90": {
+        "adult_representatives_over24": 5,
+        "charted_pressor_stays": 2
+      },
+      "91": {
+        "adult_representatives_over24": 7,
+        "charted_pressor_stays": 3
+      },
+      "92": {
+        "adult_representatives_over24": 234,
+        "charted_pressor_stays": 21
+      },
+      "93": {
+        "adult_representatives_over24": 43,
+        "charted_pressor_stays": 15
+      },
+      "94": {
+        "adult_representatives_over24": 5
+      },
+      "95": {
+        "adult_representatives_over24": 151,
+        "charted_pressor_stays": 9
+      },
+      "96": {
+        "adult_representatives_over24": 9,
+        "charted_pressor_stays": 2
+      },
+      "102": {
+        "adult_representatives_over24": 24,
+        "charted_pressor_stays": 8
+      },
+      "108": {
+        "adult_representatives_over24": 166,
+        "charted_pressor_stays": 18
+      },
+      "110": {
+        "adult_representatives_over24": 981
+      },
+      "112": {
+        "adult_representatives_over24": 195
+      },
+      "115": {
+        "adult_representatives_over24": 25
+      },
+      "120": {
+        "adult_representatives_over24": 56
+      },
+      "122": {
+        "adult_representatives_over24": 1775
+      },
+      "123": {
+        "adult_representatives_over24": 84
+      },
+      "125": {
+        "adult_representatives_over24": 93
+      },
+      "131": {
+        "adult_representatives_over24": 76
+      },
+      "133": {
+        "adult_representatives_over24": 83
+      },
+      "135": {
+        "adult_representatives_over24": 8
+      },
+      "136": {
+        "adult_representatives_over24": 2
+      },
+      "138": {
+        "adult_representatives_over24": 79
+      },
+      "140": {
+        "adult_representatives_over24": 261,
+        "charted_pressor_stays": 64
+      },
+      "141": {
+        "adult_representatives_over24": 797,
+        "charted_pressor_stays": 133,
+        "explicit_complete_dose_series": 3,
+        "R24_patients": 0,
+        "D6_patients": 1,
+        "D6_events": 0
+      },
+      "142": {
+        "adult_representatives_over24": 981,
+        "charted_pressor_stays": 390,
+        "explicit_complete_dose_series": 1,
+        "R24_patients": 0
+      },
+      "143": {
+        "adult_representatives_over24": 351,
+        "charted_pressor_stays": 36
+      },
+      "144": {
+        "adult_representatives_over24": 393,
+        "charted_pressor_stays": 94
+      },
+      "146": {
+        "adult_representatives_over24": 430,
+        "charted_pressor_stays": 120
+      },
+      "148": {
+        "adult_representatives_over24": 935,
+        "charted_pressor_stays": 330,
+        "explicit_complete_dose_series": 7,
+        "D6_patients": 5,
+        "D6_events": 1,
+        "R24_patients": 0
+      },
+      "151": {
+        "adult_representatives_over24": 4,
+        "charted_pressor_stays": 1
+      },
+      "152": {
+        "adult_representatives_over24": 547,
+        "charted_pressor_stays": 285
+      },
+      "154": {
+        "adult_representatives_over24": 502,
+        "charted_pressor_stays": 187
+      },
+      "155": {
+        "adult_representatives_over24": 212,
+        "charted_pressor_stays": 56
+      },
+      "156": {
+        "adult_representatives_over24": 4
+      },
+      "157": {
+        "adult_representatives_over24": 575,
+        "charted_pressor_stays": 227
+      },
+      "158": {
+        "adult_representatives_over24": 138,
+        "charted_pressor_stays": 26
+      },
+      "164": {
+        "adult_representatives_over24": 66,
+        "charted_pressor_stays": 3
+      },
+      "165": {
+        "adult_representatives_over24": 890,
+        "charted_pressor_stays": 293
+      },
+      "167": {
+        "adult_representatives_over24": 1698,
+        "charted_pressor_stays": 524,
+        "explicit_complete_dose_series": 2,
+        "D6_patients": 1,
+        "D6_events": 0,
+        "R24_patients": 0
+      },
+      "171": {
+        "adult_representatives_over24": 524,
+        "charted_pressor_stays": 119
+      },
+      "174": {
+        "adult_representatives_over24": 41,
+        "charted_pressor_stays": 1
+      },
+      "175": {
+        "adult_representatives_over24": 238,
+        "charted_pressor_stays": 38
+      },
+      "176": {
+        "adult_representatives_over24": 1235,
+        "charted_pressor_stays": 362
+      },
+      "179": {
+        "adult_representatives_over24": 29
+      },
+      "180": {
+        "adult_representatives_over24": 254,
+        "charted_pressor_stays": 60
+      },
+      "181": {
+        "adult_representatives_over24": 515,
+        "charted_pressor_stays": 137
+      },
+      "182": {
+        "adult_representatives_over24": 217,
+        "charted_pressor_stays": 24
+      },
+      "183": {
+        "adult_representatives_over24": 969,
+        "charted_pressor_stays": 237,
+        "explicit_complete_dose_series": 22,
+        "D6_patients": 13,
+        "D6_events": 1,
+        "R24_patients": 0,
+        "trajectory_patients": 6,
+        "trajectory_events": 29
+      },
+      "184": {
+        "adult_representatives_over24": 530,
+        "charted_pressor_stays": 119
+      },
+      "188": {
+        "adult_representatives_over24": 2068,
+        "charted_pressor_stays": 689,
+        "explicit_complete_dose_series": 2,
+        "R24_patients": 0
+      },
+      "194": {
+        "adult_representatives_over24": 256,
+        "charted_pressor_stays": 49
+      },
+      "195": {
+        "adult_representatives_over24": 793
+      },
+      "196": {
+        "adult_representatives_over24": 210
+      },
+      "197": {
+        "adult_representatives_over24": 1099,
+        "charted_pressor_stays": 1
+      },
+      "198": {
+        "adult_representatives_over24": 455
+      },
+      "199": {
+        "adult_representatives_over24": 1879,
+        "charted_pressor_stays": 623,
+        "explicit_complete_dose_series": 1,
+        "D6_patients": 1,
+        "D6_events": 0,
+        "R24_patients": 0
+      },
+      "200": {
+        "adult_representatives_over24": 247,
+        "charted_pressor_stays": 18
+      },
+      "201": {
+        "adult_representatives_over24": 82
+      },
+      "202": {
+        "adult_representatives_over24": 447,
+        "charted_pressor_stays": 167
+      },
+      "203": {
+        "adult_representatives_over24": 85
+      },
+      "204": {
+        "adult_representatives_over24": 115
+      },
+      "205": {
+        "adult_representatives_over24": 167,
+        "charted_pressor_stays": 1
+      },
+      "206": {
+        "adult_representatives_over24": 553,
+        "charted_pressor_stays": 247
+      },
+      "207": {
+        "adult_representatives_over24": 269,
+        "charted_pressor_stays": 4
+      },
+      "208": {
+        "adult_representatives_over24": 1690,
+        "charted_pressor_stays": 68,
+        "explicit_complete_dose_series": 9,
+        "trajectory_patients": 5,
+        "trajectory_events": 90,
+        "R24_patients": 1,
+        "D6_patients": 1,
+        "D6_events": 0,
+        "R24_positive": 0
+      },
+      "209": {
+        "adult_representatives_over24": 48,
+        "charted_pressor_stays": 10
+      },
+      "210": {
+        "adult_representatives_over24": 305,
+        "charted_pressor_stays": 9
+      },
+      "212": {
+        "adult_representatives_over24": 11
+      },
+      "215": {
+        "adult_representatives_over24": 344
+      },
+      "217": {
+        "adult_representatives_over24": 758
+      },
+      "220": {
+        "adult_representatives_over24": 427
+      },
+      "224": {
+        "adult_representatives_over24": 299
+      },
+      "226": {
+        "adult_representatives_over24": 682
+      },
+      "227": {
+        "adult_representatives_over24": 748
+      },
+      "243": {
+        "adult_representatives_over24": 2144,
+        "charted_pressor_stays": 467
+      },
+      "244": {
+        "adult_representatives_over24": 610,
+        "charted_pressor_stays": 61
+      },
+      "245": {
+        "adult_representatives_over24": 282,
+        "charted_pressor_stays": 17
+      },
+      "246": {
+        "adult_representatives_over24": 154,
+        "charted_pressor_stays": 1
+      },
+      "248": {
+        "adult_representatives_over24": 1057,
+        "charted_pressor_stays": 255
+      },
+      "249": {
+        "adult_representatives_over24": 162,
+        "charted_pressor_stays": 11
+      },
+      "250": {
+        "adult_representatives_over24": 118,
+        "charted_pressor_stays": 5
+      },
+      "251": {
+        "adult_representatives_over24": 141,
+        "charted_pressor_stays": 9
+      },
+      "252": {
+        "adult_representatives_over24": 1903,
+        "charted_pressor_stays": 416
+      },
+      "253": {
+        "adult_representatives_over24": 251,
+        "charted_pressor_stays": 49
+      },
+      "254": {
+        "adult_representatives_over24": 287,
+        "charted_pressor_stays": 50
+      },
+      "256": {
+        "adult_representatives_over24": 391,
+        "charted_pressor_stays": 84
+      },
+      "258": {
+        "adult_representatives_over24": 152,
+        "charted_pressor_stays": 22
+      },
+      "259": {
+        "adult_representatives_over24": 387,
+        "charted_pressor_stays": 148
+      },
+      "262": {
+        "adult_representatives_over24": 61,
+        "charted_pressor_stays": 14
+      },
+      "263": {
+        "adult_representatives_over24": 30,
+        "charted_pressor_stays": 5
+      },
+      "264": {
+        "adult_representatives_over24": 3211,
+        "charted_pressor_stays": 468
+      },
+      "265": {
+        "adult_representatives_over24": 7,
+        "charted_pressor_stays": 2
+      },
+      "266": {
+        "adult_representatives_over24": 124,
+        "charted_pressor_stays": 20
+      },
+      "267": {
+        "adult_representatives_over24": 98,
+        "charted_pressor_stays": 1
+      },
+      "268": {
+        "adult_representatives_over24": 331,
+        "charted_pressor_stays": 77
+      },
+      "269": {
+        "adult_representatives_over24": 390,
+        "charted_pressor_stays": 78
+      },
+      "271": {
+        "adult_representatives_over24": 482,
+        "charted_pressor_stays": 123
+      },
+      "272": {
+        "adult_representatives_over24": 551,
+        "charted_pressor_stays": 39
+      },
+      "273": {
+        "adult_representatives_over24": 102,
+        "charted_pressor_stays": 35
+      },
+      "275": {
+        "adult_representatives_over24": 299,
+        "charted_pressor_stays": 81
+      },
+      "277": {
+        "adult_representatives_over24": 744,
+        "charted_pressor_stays": 117
+      },
+      "279": {
+        "adult_representatives_over24": 321,
+        "charted_pressor_stays": 30
+      },
+      "280": {
+        "adult_representatives_over24": 625,
+        "charted_pressor_stays": 97,
+        "explicit_complete_dose_series": 2,
+        "D6_patients": 1,
+        "D6_events": 0,
+        "R24_patients": 0
+      },
+      "281": {
+        "adult_representatives_over24": 1386,
+        "charted_pressor_stays": 306,
+        "explicit_complete_dose_series": 1,
+        "R24_patients": 0
+      },
+      "282": {
+        "adult_representatives_over24": 445,
+        "charted_pressor_stays": 90,
+        "explicit_complete_dose_series": 3,
+        "D6_patients": 2,
+        "D6_events": 0,
+        "R24_patients": 0
+      },
+      "283": {
+        "adult_representatives_over24": 1078,
+        "charted_pressor_stays": 175
+      },
+      "300": {
+        "adult_representatives_over24": 2057,
+        "charted_pressor_stays": 486
+      },
+      "301": {
+        "adult_representatives_over24": 499,
+        "charted_pressor_stays": 178,
+        "explicit_complete_dose_series": 3,
+        "trajectory_patients": 1,
+        "trajectory_events": 1,
+        "R24_patients": 0
+      },
+      "303": {
+        "adult_representatives_over24": 93,
+        "charted_pressor_stays": 36
+      },
+      "307": {
+        "adult_representatives_over24": 1007,
+        "charted_pressor_stays": 236
+      },
+      "310": {
+        "adult_representatives_over24": 483,
+        "charted_pressor_stays": 60
+      },
+      "312": {
+        "adult_representatives_over24": 251,
+        "charted_pressor_stays": 90
+      },
+      "318": {
+        "adult_representatives_over24": 578,
+        "charted_pressor_stays": 105
+      },
+      "323": {
+        "adult_representatives_over24": 10,
+        "charted_pressor_stays": 2
+      },
+      "328": {
+        "adult_representatives_over24": 166,
+        "charted_pressor_stays": 4
+      },
+      "331": {
+        "adult_representatives_over24": 843,
+        "charted_pressor_stays": 134
+      },
+      "336": {
+        "adult_representatives_over24": 552,
+        "charted_pressor_stays": 166
+      },
+      "337": {
+        "adult_representatives_over24": 288,
+        "charted_pressor_stays": 71
+      },
+      "338": {
+        "adult_representatives_over24": 2361,
+        "charted_pressor_stays": 713
+      },
+      "342": {
+        "adult_representatives_over24": 106,
+        "charted_pressor_stays": 1
+      },
+      "345": {
+        "adult_representatives_over24": 965,
+        "charted_pressor_stays": 271
+      },
+      "350": {
+        "adult_representatives_over24": 41
+      },
+      "351": {
+        "adult_representatives_over24": 7,
+        "charted_pressor_stays": 1
+      },
+      "352": {
+        "adult_representatives_over24": 46,
+        "charted_pressor_stays": 16
+      },
+      "353": {
+        "adult_representatives_over24": 389
+      },
+      "355": {
+        "adult_representatives_over24": 38
+      },
+      "356": {
+        "adult_representatives_over24": 32
+      },
+      "357": {
+        "adult_representatives_over24": 329
+      },
+      "358": {
+        "adult_representatives_over24": 211
+      },
+      "360": {
+        "adult_representatives_over24": 168
+      },
+      "361": {
+        "adult_representatives_over24": 9
+      },
+      "363": {
+        "adult_representatives_over24": 34
+      },
+      "364": {
+        "adult_representatives_over24": 172
+      },
+      "365": {
+        "adult_representatives_over24": 968,
+        "charted_pressor_stays": 1
+      },
+      "381": {
+        "adult_representatives_over24": 127,
+        "charted_pressor_stays": 20
+      },
+      "382": {
+        "adult_representatives_over24": 692,
+        "charted_pressor_stays": 2
+      },
+      "383": {
+        "adult_representatives_over24": 260,
+        "charted_pressor_stays": 70
+      },
+      "384": {
+        "adult_representatives_over24": 533,
+        "charted_pressor_stays": 145
+      },
+      "385": {
+        "adult_representatives_over24": 2
+      },
+      "386": {
+        "adult_representatives_over24": 258,
+        "charted_pressor_stays": 40
+      },
+      "387": {
+        "adult_representatives_over24": 339,
+        "charted_pressor_stays": 94
+      },
+      "388": {
+        "adult_representatives_over24": 630,
+        "charted_pressor_stays": 136
+      },
+      "389": {
+        "adult_representatives_over24": 197,
+        "charted_pressor_stays": 36
+      },
+      "390": {
+        "adult_representatives_over24": 704,
+        "charted_pressor_stays": 168
+      },
+      "391": {
+        "adult_representatives_over24": 533
+      },
+      "392": {
+        "adult_representatives_over24": 435,
+        "charted_pressor_stays": 61
+      },
+      "393": {
+        "adult_representatives_over24": 68,
+        "charted_pressor_stays": 2
+      },
+      "394": {
+        "adult_representatives_over24": 1148,
+        "charted_pressor_stays": 217
+      },
+      "396": {
+        "adult_representatives_over24": 338,
+        "charted_pressor_stays": 43
+      },
+      "397": {
+        "adult_representatives_over24": 278
+      },
+      "398": {
+        "adult_representatives_over24": 165
+      },
+      "399": {
+        "adult_representatives_over24": 135,
+        "charted_pressor_stays": 13
+      },
+      "400": {
+        "adult_representatives_over24": 927,
+        "charted_pressor_stays": 249
+      },
+      "401": {
+        "adult_representatives_over24": 27,
+        "charted_pressor_stays": 9
+      },
+      "402": {
+        "adult_representatives_over24": 188,
+        "charted_pressor_stays": 13
+      },
+      "403": {
+        "adult_representatives_over24": 633
+      },
+      "404": {
+        "adult_representatives_over24": 188,
+        "charted_pressor_stays": 10
+      },
+      "405": {
+        "adult_representatives_over24": 162,
+        "charted_pressor_stays": 31
+      },
+      "407": {
+        "adult_representatives_over24": 390,
+        "charted_pressor_stays": 70
+      },
+      "408": {
+        "adult_representatives_over24": 120,
+        "charted_pressor_stays": 6
+      },
+      "409": {
+        "adult_representatives_over24": 5
+      },
+      "411": {
+        "adult_representatives_over24": 1044
+      },
+      "412": {
+        "adult_representatives_over24": 98
+      },
+      "413": {
+        "adult_representatives_over24": 1061
+      },
+      "414": {
+        "adult_representatives_over24": 22
+      },
+      "416": {
+        "adult_representatives_over24": 1203,
+        "charted_pressor_stays": 383
+      },
+      "417": {
+        "adult_representatives_over24": 1037,
+        "charted_pressor_stays": 234,
+        "explicit_complete_dose_series": 1,
+        "R24_patients": 0
+      },
+      "419": {
+        "adult_representatives_over24": 242,
+        "charted_pressor_stays": 83
+      },
+      "420": {
+        "adult_representatives_over24": 2497,
+        "charted_pressor_stays": 785,
+        "explicit_complete_dose_series": 252,
+        "R24_patients": 19,
+        "trajectory_patients": 138,
+        "trajectory_events": 1815,
+        "D6_patients": 101,
+        "D6_events": 33,
+        "R24_positive": 1
+      },
+      "421": {
+        "adult_representatives_over24": 315
+      },
+      "422": {
+        "adult_representatives_over24": 188,
+        "charted_pressor_stays": 9
+      },
+      "423": {
+        "adult_representatives_over24": 140,
+        "charted_pressor_stays": 9,
+        "explicit_complete_dose_series": 2,
+        "R24_patients": 0,
+        "trajectory_patients": 1,
+        "trajectory_events": 10
+      },
+      "424": {
+        "adult_representatives_over24": 221,
+        "charted_pressor_stays": 13,
+        "explicit_complete_dose_series": 3,
+        "trajectory_patients": 1,
+        "trajectory_events": 9,
+        "D6_patients": 1,
+        "D6_events": 1,
+        "R24_patients": 0
+      },
+      "425": {
+        "adult_representatives_over24": 129,
+        "charted_pressor_stays": 16
+      },
+      "428": {
+        "adult_representatives_over24": 146,
+        "charted_pressor_stays": 46
+      },
+      "429": {
+        "adult_representatives_over24": 167,
+        "charted_pressor_stays": 9
+      },
+      "433": {
+        "adult_representatives_over24": 97
+      },
+      "434": {
+        "adult_representatives_over24": 181,
+        "charted_pressor_stays": 2
+      },
+      "435": {
+        "adult_representatives_over24": 765,
+        "charted_pressor_stays": 19
+      },
+      "436": {
+        "adult_representatives_over24": 185,
+        "charted_pressor_stays": 18
+      },
+      "437": {
+        "adult_representatives_over24": 33
+      },
+      "438": {
+        "adult_representatives_over24": 105
+      },
+      "439": {
+        "adult_representatives_over24": 185,
+        "charted_pressor_stays": 1
+      },
+      "440": {
+        "adult_representatives_over24": 612,
+        "charted_pressor_stays": 117
+      },
+      "443": {
+        "adult_representatives_over24": 2165
+      },
+      "444": {
+        "adult_representatives_over24": 681,
+        "charted_pressor_stays": 171
+      },
+      "445": {
+        "adult_representatives_over24": 181,
+        "charted_pressor_stays": 35
+      },
+      "447": {
+        "adult_representatives_over24": 19,
+        "charted_pressor_stays": 5
+      },
+      "449": {
+        "adult_representatives_over24": 1364,
+        "charted_pressor_stays": 312,
+        "explicit_complete_dose_series": 29,
+        "R24_patients": 0,
+        "D6_patients": 12,
+        "D6_events": 2,
+        "trajectory_patients": 7,
+        "trajectory_events": 16
+      },
+      "452": {
+        "adult_representatives_over24": 454,
+        "charted_pressor_stays": 104
+      },
+      "458": {
+        "adult_representatives_over24": 2270,
+        "charted_pressor_stays": 335
+      },
+      "459": {
+        "adult_representatives_over24": 291,
+        "charted_pressor_stays": 38
+      }
+    },
+    "caveats": [
+      "Retrospective selection requires an explicit final zero for each active recorded drug and no active chart gap over 6 hours. This changes the eligible population.",
+      "R24 fast exits and unconfirmed off-state follow-up are not evaluable in this selected complete-follow-up sensitivity cohort.",
+      "Native timestamps do not identify independent arrival times."
+    ]
+  },
+  "trajectory": {
+    "M1": {
+      "all": {
+        "HR": {
+          "0.5": [
+            5.21888669263202,
+            0.9250739940093701,
+            23.324209353352607,
+            159,
+            1954
+          ],
+          "1.0": [
+            5.747392272085786,
+            0.9319688695115346,
+            28.362230845354304,
+            159,
+            1952
+          ],
+          "1.5": [
+            6.215765331185631,
+            0.9428618750490491,
+            31.71250747435855,
+            159,
+            1952
+          ],
+          "2.0": [
+            6.814542121295038,
+            0.9316768974175523,
+            34.00649465674915,
+            159,
+            1948
+          ],
+          "2.5": [
+            6.9950734221665325,
+            0.9354965243368363,
+            35.491522813783156,
+            159,
+            1948
+          ],
+          "3.0": [
+            7.290398742053766,
+            0.935428870448449,
+            36.44189491117206,
+            159,
+            1954
+          ],
+          "3.5": [
+            7.580980814426129,
+            0.9357579038415971,
+            37.0326749607261,
+            159,
+            1952
+          ],
+          "4.0": [
+            8.015624808438679,
+            0.9274317930392205,
+            37.413610051025636,
+            159,
+            1954
+          ]
+        },
+        "MAP": {
+          "0.5": [
+            7.920129352139932,
+            0.8372515636084444,
+            23.972303345335728,
+            121,
+            1494
+          ],
+          "1.0": [
+            7.703959544621843,
+            0.8818698222543937,
+            28.607873346518844,
+            121,
+            1490
+          ],
+          "1.5": [
+            8.206430998312918,
+            0.8997623255636542,
+            31.74749405857217,
+            121,
+            1489
+          ],
+          "2.0": [
+            7.918138565793615,
+            0.8999261393685473,
+            33.12051743460107,
+            120,
+            1487
+          ],
+          "2.5": [
+            7.7857561229757115,
+            0.9174909083188163,
+            34.45126577031462,
+            118,
+            1483
+          ],
+          "3.0": [
+            7.611488567494717,
+            0.9366830683218038,
+            35.26971211721722,
+            116,
+            1484
+          ],
+          "3.5": [
+            8.066162871317532,
+            0.9190451010583037,
+            35.86323157924713,
+            116,
+            1484
+          ],
+          "4.0": [
+            9.175529222819744,
+            0.9101078181590732,
+            36.1800391072971,
+            116,
+            1491
+          ]
+        }
+      },
+      "increase": {
+        "HR": {
+          "0.5": [
+            6.344739806421885,
+            0.8822808051801263,
+            24.30122557451782,
+            127,
+            721
+          ],
+          "1.0": [
+            7.000561327358561,
+            0.8926694445899362,
+            29.042300187188598,
+            127,
+            722
+          ],
+          "1.5": [
+            6.949762567631263,
+            0.9254740167391688,
+            32.225733993137744,
+            127,
+            720
+          ],
+          "2.0": [
+            7.412444029275913,
+            0.9111391161302241,
+            34.43174279665517,
+            127,
+            720
+          ],
+          "2.5": [
+            7.742741983319108,
+            0.9149870645978826,
+            35.87288009613371,
+            127,
+            721
+          ],
+          "3.0": [
+            7.806315470556984,
+            0.9365238352715618,
+            36.81410203580423,
+            127,
+            724
+          ],
+          "3.5": [
+            8.22066978203426,
+            0.9093444705609891,
+            37.3799514093216,
+            127,
+            721
+          ],
+          "4.0": [
+            8.616106731519714,
+            0.9107201213113505,
+            37.74027422712419,
+            127,
+            725
+          ]
+        },
+        "MAP": {
+          "0.5": [
+            9.790691119008727,
+            0.8170413625166026,
+            25.02762323010986,
+            101,
+            543
+          ],
+          "1.0": [
+            8.273549956531639,
+            0.8515504798950305,
+            29.456538500305204,
+            101,
+            544
+          ],
+          "1.5": [
+            8.753593593474118,
+            0.8976132132719948,
+            32.58931930755815,
+            101,
+            544
+          ],
+          "2.0": [
+            7.864796074628539,
+            0.8861359978055873,
+            33.923008719797274,
+            100,
+            544
+          ],
+          "2.5": [
+            7.508188091202845,
+            0.9154250209158148,
+            35.21982797901105,
+            99,
+            544
+          ],
+          "3.0": [
+            7.894358679663631,
+            0.9218684876229317,
+            35.954886950416615,
+            98,
+            546
+          ],
+          "3.5": [
+            7.739342026101516,
+            0.9296496642431252,
+            36.56880481718247,
+            98,
+            547
+          ],
+          "4.0": [
+            7.894115622172292,
+            0.9388503168134533,
+            36.90942199794977,
+            98,
+            551
+          ]
+        }
+      },
+      "decrease": {
+        "HR": {
+          "0.5": [
+            4.404525213949921,
+            0.932549549982161,
+            22.97185746863554,
+            132,
+            996
+          ],
+          "1.0": [
+            5.060191235287002,
+            0.9440084691168199,
+            28.19944069224182,
+            132,
+            994
+          ],
+          "1.5": [
+            5.543754198483366,
+            0.9539742265310445,
+            31.673824439424166,
+            132,
+            995
+          ],
+          "2.0": [
+            6.11424156736131,
+            0.9477441140509323,
+            34.03899015257166,
+            132,
+            992
+          ],
+          "2.5": [
+            6.623314282954163,
+            0.9363027447065502,
+            35.565085775437986,
+            132,
+            990
+          ],
+          "3.0": [
+            7.066940458016318,
+            0.9390811440243259,
+            36.5364299780646,
+            132,
+            995
+          ],
+          "3.5": [
+            7.480950094306256,
+            0.9339092741446304,
+            37.15551665227305,
+            132,
+            995
+          ],
+          "4.0": [
+            7.830011715154344,
+            0.9247701288610379,
+            37.56723624721557,
+            132,
+            993
+          ]
+        },
+        "MAP": {
+          "0.5": [
+            6.524705641267203,
+            0.8625369143700197,
+            22.968713100629582,
+            99,
+            778
+          ],
+          "1.0": [
+            6.847331250036446,
+            0.9034195854190257,
+            27.808764543328707,
+            99,
+            774
+          ],
+          "1.5": [
+            6.856516013405223,
+            0.9249824396958249,
+            30.24582066085704,
+            98,
+            773
+          ],
+          "2.0": [
+            6.952514170193528,
+            0.9332971013294413,
+            32.013536642528805,
+            96,
+            770
+          ],
+          "2.5": [
+            6.850663536746429,
+            0.9135318482686903,
+            33.44531644021853,
+            95,
+            767
+          ],
+          "3.0": [
+            7.029057991874315,
+            0.9478012117905734,
+            34.373308725462,
+            94,
+            768
+          ],
+          "3.5": [
+            8.002006466350561,
+            0.9205967981852082,
+            34.971734576923524,
+            94,
+            766
+          ],
+          "4.0": [
+            7.996833389298606,
+            0.9093183589460184,
+            35.28704481808731,
+            94,
+            771
+          ]
+        }
+      },
+      "stop": {
+        "HR": {
+          "0.5": [
+            6.1521615418386775,
+            0.9307742144476838,
+            23.61374759656046,
+            147,
+            237
+          ],
+          "1.0": [
+            5.7629236733485705,
+            0.9450702358865624,
+            28.48770105110795,
+            147,
+            236
+          ],
+          "1.5": [
+            6.373201796519508,
+            0.929705215419501,
+            31.753723611662988,
+            147,
+            237
+          ],
+          "2.0": [
+            7.071270903835611,
+            0.9353047067088163,
+            34.0528336284661,
+            146,
+            236
+          ],
+          "2.5": [
+            6.930207125868601,
+            0.9385010537407799,
+            35.50676064045327,
+            146,
+            237
+          ],
+          "3.0": [
+            7.060521886698884,
+            0.9298384264137688,
+            36.42868036018671,
+            146,
+            235
+          ],
+          "3.5": [
+            7.2325477464450945,
+            0.956827989362236,
+            37.00606309396509,
+            146,
+            236
+          ],
+          "4.0": [
+            7.56751059002542,
+            0.9384920634920636,
+            37.29522177560192,
+            147,
+            236
+          ]
+        },
+        "MAP": {
+          "0.5": [
+            7.0536739751611055,
+            0.8148185941043083,
+            23.135657576410743,
+            105,
+            173
+          ],
+          "1.0": [
+            6.88537073444757,
+            0.9126108018965162,
+            27.686468428697776,
+            105,
+            172
+          ],
+          "1.5": [
+            7.277990587443418,
+            0.9232426303854875,
+            30.797758617315154,
+            105,
+            172
+          ],
+          "2.0": [
+            7.431521291385172,
+            0.920666317809175,
+            32.9288557839635,
+            105,
+            173
+          ],
+          "2.5": [
+            9.19061254807185,
+            0.9158354466046774,
+            34.358227246121125,
+            104,
+            172
+          ],
+          "3.0": [
+            8.15905091390362,
+            0.9298578825021134,
+            35.25653870488633,
+            104,
+            170
+          ],
+          "3.5": [
+            7.946158536338728,
+            0.920155325443787,
+            35.81178858024357,
+            104,
+            171
+          ],
+          "4.0": [
+            9.756529224737148,
+            0.8959134615384616,
+            36.08627317322209,
+            104,
+            169
+          ]
+        }
+      }
+    },
+    "M2": {
+      "all": {
+        "HR": {
+          "0.5": [
+            5.199444308022216,
+            0.9266430814545253,
+            23.427314383893993,
+            159,
+            1954
+          ],
+          "1.0": [
+            5.73009443486463,
+            0.9369116525511183,
+            28.41743699869249,
+            159,
+            1952
+          ],
+          "1.5": [
+            6.195483227385982,
+            0.9450387985312235,
+            31.736833866560243,
+            159,
+            1952
+          ],
+          "2.0": [
+            6.794151605037274,
+            0.9323264174855311,
+            34.012166829758314,
+            159,
+            1948
+          ],
+          "2.5": [
+            6.9741155473084016,
+            0.9366286778752835,
+            35.486905582641874,
+            159,
+            1948
+          ],
+          "3.0": [
+            7.265613740664012,
+            0.9375543610167963,
+            36.43102821101616,
+            159,
+            1954
+          ],
+          "3.5": [
+            7.5599420852250905,
+            0.9365323495450184,
+            37.01800823673267,
+            159,
+            1952
+          ],
+          "4.0": [
+            7.996163541013829,
+            0.9293755185725644,
+            37.39611539193059,
+            159,
+            1954
+          ]
+        },
+        "MAP": {
+          "0.5": [
+            7.8957073929827315,
+            0.8372019927362102,
+            24.00636062736889,
+            121,
+            1494
+          ],
+          "1.0": [
+            7.688848807343482,
+            0.8834578751851735,
+            28.626698756643187,
+            121,
+            1490
+          ],
+          "1.5": [
+            8.18293723708672,
+            0.9019448421507801,
+            31.742198886604367,
+            121,
+            1489
+          ],
+          "2.0": [
+            7.8969988678210825,
+            0.9020990658161215,
+            33.09342870860037,
+            120,
+            1487
+          ],
+          "2.5": [
+            7.752705000505026,
+            0.9187946254478833,
+            34.41140184839354,
+            118,
+            1483
+          ],
+          "3.0": [
+            7.566932916762839,
+            0.9368709321363751,
+            35.223824998119646,
+            116,
+            1484
+          ],
+          "3.5": [
+            8.03046568558422,
+            0.9198799876690523,
+            35.8138312292287,
+            116,
+            1484
+          ],
+          "4.0": [
+            9.13970752804539,
+            0.9090158641360847,
+            36.12786137893925,
+            116,
+            1491
+          ]
+        }
+      },
+      "increase": {
+        "HR": {
+          "0.5": [
+            6.287390468450167,
+            0.8843187857266755,
+            24.381888741623797,
+            127,
+            721
+          ],
+          "1.0": [
+            6.9732504786491765,
+            0.9013308619127708,
+            29.10206819129578,
+            127,
+            722
+          ],
+          "1.5": [
+            6.918724215696333,
+            0.9271919838114666,
+            32.25300626029199,
+            127,
+            720
+          ],
+          "2.0": [
+            7.381452031379339,
+            0.9162691566933355,
+            34.44006191780886,
+            127,
+            720
+          ],
+          "2.5": [
+            7.712274876125652,
+            0.9159176300953773,
+            35.86934504646902,
+            127,
+            721
+          ],
+          "3.0": [
+            7.779528136331027,
+            0.9376438934350231,
+            36.80380037910161,
+            127,
+            724
+          ],
+          "3.5": [
+            8.203537242916179,
+            0.9101318721357922,
+            37.36551933211589,
+            127,
+            721
+          ],
+          "4.0": [
+            8.60515947871005,
+            0.9112825510076384,
+            37.72270470668577,
+            127,
+            725
+          ]
+        },
+        "MAP": {
+          "0.5": [
+            9.734443747084438,
+            0.8167418367657081,
+            25.027362252097934,
+            101,
+            543
+          ],
+          "1.0": [
+            8.25100555195389,
+            0.8520740143913373,
+            29.48405679855085,
+            101,
+            544
+          ],
+          "1.5": [
+            8.718238074997627,
+            0.9000963187253973,
+            32.59442486823386,
+            101,
+            544
+          ],
+          "2.0": [
+            7.833399266652467,
+            0.8875328232024128,
+            33.90383973368035,
+            100,
+            544
+          ],
+          "2.5": [
+            7.4643094354859425,
+            0.9175574563815834,
+            35.18833513117932,
+            99,
+            544
+          ],
+          "3.0": [
+            7.842460220358903,
+            0.9251726664373147,
+            35.917373365376996,
+            98,
+            546
+          ],
+          "3.5": [
+            7.708818683467482,
+            0.9307834510911979,
+            36.52678930847199,
+            98,
+            547
+          ],
+          "4.0": [
+            7.856352001099766,
+            0.93804046906483,
+            36.86418523981814,
+            98,
+            551
+          ]
+        }
+      },
+      "decrease": {
+        "HR": {
+          "0.5": [
+            4.404732586304225,
+            0.9340105889432,
+            23.08641600064948,
+            132,
+            996
+          ],
+          "1.0": [
+            5.052841235938634,
+            0.9479420355503864,
+            28.2560438668312,
+            132,
+            994
+          ],
+          "1.5": [
+            5.5399477370212935,
+            0.9539742265310445,
+            31.697897682667666,
+            132,
+            995
+          ],
+          "2.0": [
+            6.105429544550475,
+            0.9469865382933566,
+            34.04310946695402,
+            132,
+            992
+          ],
+          "2.5": [
+            6.607195713840432,
+            0.9373589801377856,
+            35.558632806515895,
+            132,
+            990
+          ],
+          "3.0": [
+            7.0437998975620495,
+            0.9422522784454603,
+            36.523454916411524,
+            132,
+            995
+          ],
+          "3.5": [
+            7.457908972927964,
+            0.934761546871903,
+            37.13884484522546,
+            132,
+            995
+          ],
+          "4.0": [
+            7.809000603433157,
+            0.9256224015883107,
+            37.54806388448458,
+            132,
+            993
+          ]
+        },
+        "MAP": {
+          "0.5": [
+            6.525777314326167,
+            0.8616186407244733,
+            23.034298288525342,
+            99,
+            778
+          ],
+          "1.0": [
+            6.8476115393668895,
+            0.9034195854190257,
+            27.825415792157404,
+            99,
+            774
+          ],
+          "1.5": [
+            6.8470645746835785,
+            0.9283838002400426,
+            30.226928303582135,
+            98,
+            773
+          ],
+          "2.0": [
+            6.926806933523537,
+            0.9353514994775897,
+            31.977764410277967,
+            96,
+            770
+          ],
+          "2.5": [
+            6.821751487404206,
+            0.914058164058164,
+            33.39957233698142,
+            95,
+            767
+          ],
+          "3.0": [
+            6.990808377659439,
+            0.9455848997338359,
+            34.322968970363625,
+            94,
+            768
+          ],
+          "3.5": [
+            7.966314410665987,
+            0.9208385776823068,
+            34.91858980274883,
+            94,
+            766
+          ],
+          "4.0": [
+            7.964810007079803,
+            0.9093183589460184,
+            35.23142367871514,
+            94,
+            771
+          ]
+        }
+      },
+      "stop": {
+        "HR": {
+          "0.5": [
+            6.132174934658478,
+            0.9307742144476838,
+            23.717356837512106,
+            147,
+            237
+          ],
+          "1.0": [
+            5.752168304196692,
+            0.94847159643078,
+            28.548035220025273,
+            147,
+            236
+          ],
+          "1.5": [
+            6.356094686747692,
+            0.9365079365079364,
+            31.783564233868248,
+            147,
+            237
+          ],
+          "2.0": [
+            7.05780680652411,
+            0.9353047067088163,
+            34.06374832053689,
+            146,
+            236
+          ],
+          "2.5": [
+            6.919244568631823,
+            0.9407841587636109,
+            35.50650599371342,
+            146,
+            237
+          ],
+          "3.0": [
+            7.054030273332726,
+            0.9298384264137688,
+            36.42162488923044,
+            146,
+            235
+          ],
+          "3.5": [
+            7.22349672648191,
+            0.956827989362236,
+            36.994927232879554,
+            146,
+            236
+          ],
+          "4.0": [
+            7.554742192734572,
+            0.945294784580499,
+            37.28181936089931,
+            147,
+            236
+          ]
+        },
+        "MAP": {
+          "0.5": [
+            7.057433920217754,
+            0.8195804988662131,
+            23.177734000097683,
+            105,
+            173
+          ],
+          "1.0": [
+            6.87978092564115,
+            0.9221346114203258,
+            27.696770447379887,
+            105,
+            172
+          ],
+          "1.5": [
+            7.267337327676218,
+            0.9232426303854875,
+            30.783179749383077,
+            105,
+            172
+          ],
+          "2.0": [
+            7.423735383620279,
+            0.920666317809175,
+            32.89724645230486,
+            105,
+            173
+          ],
+          "2.5": [
+            9.182539997911393,
+            0.9158354466046774,
+            34.315807706296376,
+            104,
+            172
+          ],
+          "3.0": [
+            8.155416539700598,
+            0.9298578825021134,
+            35.20736539574255,
+            104,
+            170
+          ],
+          "3.5": [
+            7.942389358653012,
+            0.920155325443787,
+            35.758318564799964,
+            104,
+            171
+          ],
+          "4.0": [
+            9.758123137074097,
+            0.8959134615384616,
+            36.03010549956094,
+            104,
+            169
+          ]
+        }
+      }
+    },
+    "last": {
+      "all": {
+        "HR": {
+          "0.5": [
+            4.383925119336832,
+            null,
+            null,
+            159,
+            1954
+          ],
+          "1.0": [
+            5.165140083095833,
+            null,
+            null,
+            159,
+            1952
+          ],
+          "1.5": [
+            5.827930716845781,
+            null,
+            null,
+            159,
+            1952
+          ],
+          "2.0": [
+            6.533406934894863,
+            null,
+            null,
+            159,
+            1948
+          ],
+          "2.5": [
+            6.673432961610099,
+            null,
+            null,
+            159,
+            1948
+          ],
+          "3.0": [
+            6.9100532945886535,
+            null,
+            null,
+            159,
+            1954
+          ],
+          "3.5": [
+            7.188406562882928,
+            null,
+            null,
+            159,
+            1952
+          ],
+          "4.0": [
+            7.757744041418708,
+            null,
+            null,
+            159,
+            1954
+          ]
+        },
+        "MAP": {
+          "0.5": [
+            8.999505845765073,
+            null,
+            null,
+            120,
+            1476
+          ],
+          "1.0": [
+            9.340784024922698,
+            null,
+            null,
+            120,
+            1471
+          ],
+          "1.5": [
+            9.77413086219169,
+            null,
+            null,
+            120,
+            1468
+          ],
+          "2.0": [
+            9.997191337376972,
+            null,
+            null,
+            118,
+            1463
+          ],
+          "2.5": [
+            9.846643315997456,
+            null,
+            null,
+            116,
+            1458
+          ],
+          "3.0": [
+            9.373498410492962,
+            null,
+            null,
+            115,
+            1458
+          ],
+          "3.5": [
+            9.7597303422025,
+            null,
+            null,
+            115,
+            1455
+          ],
+          "4.0": [
+            10.64128407264551,
+            null,
+            null,
+            115,
+            1456
+          ]
+        }
+      },
+      "increase": {
+        "HR": {
+          "0.5": [
+            5.490543053810444,
+            null,
+            null,
+            127,
+            721
+          ],
+          "1.0": [
+            6.4202236521219245,
+            null,
+            null,
+            127,
+            722
+          ],
+          "1.5": [
+            6.565185141738142,
+            null,
+            null,
+            127,
+            720
+          ],
+          "2.0": [
+            7.304891969119692,
+            null,
+            null,
+            127,
+            720
+          ],
+          "2.5": [
+            7.607223331742942,
+            null,
+            null,
+            127,
+            721
+          ],
+          "3.0": [
+            7.877406013708257,
+            null,
+            null,
+            127,
+            724
+          ],
+          "3.5": [
+            8.078299729458243,
+            null,
+            null,
+            127,
+            721
+          ],
+          "4.0": [
+            8.695242263016683,
+            null,
+            null,
+            127,
+            725
+          ]
+        },
+        "MAP": {
+          "0.5": [
+            10.386273093146084,
+            null,
+            null,
+            91,
+            526
+          ],
+          "1.0": [
+            9.766278925131543,
+            null,
+            null,
+            91,
+            527
+          ],
+          "1.5": [
+            9.860031048548755,
+            null,
+            null,
+            91,
+            526
+          ],
+          "2.0": [
+            10.403236218922919,
+            null,
+            null,
+            90,
+            525
+          ],
+          "2.5": [
+            9.85358167487242,
+            null,
+            null,
+            89,
+            524
+          ],
+          "3.0": [
+            9.570536620437002,
+            null,
+            null,
+            89,
+            525
+          ],
+          "3.5": [
+            9.202539319614159,
+            null,
+            null,
+            89,
+            524
+          ],
+          "4.0": [
+            9.901428888984801,
+            null,
+            null,
+            89,
+            526
+          ]
+        }
+      },
+      "decrease": {
+        "HR": {
+          "0.5": [
+            3.6411659091141915,
+            null,
+            null,
+            132,
+            996
+          ],
+          "1.0": [
+            4.718154953146397,
+            null,
+            null,
+            132,
+            994
+          ],
+          "1.5": [
+            5.222659208330135,
+            null,
+            null,
+            132,
+            995
+          ],
+          "2.0": [
+            5.896738465604867,
+            null,
+            null,
+            132,
+            992
+          ],
+          "2.5": [
+            6.453992205313956,
+            null,
+            null,
+            132,
+            990
+          ],
+          "3.0": [
+            6.669631011358045,
+            null,
+            null,
+            132,
+            995
+          ],
+          "3.5": [
+            7.169994071058575,
+            null,
+            null,
+            132,
+            995
+          ],
+          "4.0": [
+            7.715495449560149,
+            null,
+            null,
+            132,
+            993
+          ]
+        },
+        "MAP": {
+          "0.5": [
+            7.429331126712417,
+            null,
+            null,
+            99,
+            778
+          ],
+          "1.0": [
+            8.03831009436353,
+            null,
+            null,
+            99,
+            773
+          ],
+          "1.5": [
+            8.878407138335211,
+            null,
+            null,
+            98,
+            771
+          ],
+          "2.0": [
+            8.67323517647479,
+            null,
+            null,
+            96,
+            766
+          ],
+          "2.5": [
+            8.7956737434047,
+            null,
+            null,
+            95,
+            763
+          ],
+          "3.0": [
+            8.746029940151866,
+            null,
+            null,
+            94,
+            764
+          ],
+          "3.5": [
+            9.40283749851423,
+            null,
+            null,
+            94,
+            761
+          ],
+          "4.0": [
+            8.992082666477875,
+            null,
+            null,
+            93,
+            762
+          ]
+        }
+      },
+      "stop": {
+        "HR": {
+          "0.5": [
+            4.943302558386257,
+            null,
+            null,
+            147,
+            237
+          ],
+          "1.0": [
+            5.136415885224315,
+            null,
+            null,
+            147,
+            236
+          ],
+          "1.5": [
+            6.180652755563932,
+            null,
+            null,
+            147,
+            237
+          ],
+          "2.0": [
+            6.997596494289768,
+            null,
+            null,
+            146,
+            236
+          ],
+          "2.5": [
+            7.030204766581887,
+            null,
+            null,
+            146,
+            237
+          ],
+          "3.0": [
+            7.200152423773624,
+            null,
+            null,
+            146,
+            235
+          ],
+          "3.5": [
+            7.150609709286935,
+            null,
+            null,
+            146,
+            236
+          ],
+          "4.0": [
+            7.4047457550492135,
+            null,
+            null,
+            147,
+            236
+          ]
+        },
+        "MAP": {
+          "0.5": [
+            8.428411228401883,
+            null,
+            null,
+            104,
+            172
+          ],
+          "1.0": [
+            8.52293760256798,
+            null,
+            null,
+            104,
+            171
+          ],
+          "1.5": [
+            9.36750237049361,
+            null,
+            null,
+            104,
+            171
+          ],
+          "2.0": [
+            9.792748050087656,
+            null,
+            null,
+            104,
+            172
+          ],
+          "2.5": [
+            11.31824219507297,
+            null,
+            null,
+            103,
+            171
+          ],
+          "3.0": [
+            9.91602029746175,
+            null,
+            null,
+            103,
+            169
+          ],
+          "3.5": [
+            9.793165782966621,
+            null,
+            null,
+            103,
+            170
+          ],
+          "4.0": [
+            11.804484621708212,
+            null,
+            null,
+            103,
+            168
+          ]
+        }
+      }
+    },
+    "patients": 159,
+    "episodes": 1970,
+    "late_HR_MAP_delta": [
+      -0.02140493488950187,
+      -0.027636044467040533
+    ],
+    "late_HR_MAP_ci": [
+      [
+        -0.03951228088142889,
+        -0.007053514207631811
+      ],
+      [
+        -0.06547244789408328,
+        0.0023244970046721477
+      ]
+    ]
+  },
+  "R24": {
+    "patients": 20,
+    "episodes": 33,
+    "positives": 1,
+    "metrics": {
+      "clinical": {
+        "Brier": 0.44278158620953906,
+        "AUPRC": 0.06666666666666667,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": -17.16492913405685,
+          "joint_intercept": -2.942468471889586,
+          "slope": -0.03582586691743853
+        }
+      },
+      "M1": {
+        "Brier": 0.10807029823367884,
+        "AUPRC": 0.08,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": -1.796482861042904,
+          "joint_intercept": -2.845978262451701,
+          "slope": 0.05278363504159135
+        }
+      },
+      "M2": {
+        "Brier": 0.11363671940079637,
+        "AUPRC": 0.08,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": -1.872955381870729,
+          "joint_intercept": -2.7413270554255313,
+          "slope": 0.1058798400801353
+        }
+      },
+      "M2_minus_clinical": {
+        "delta": -0.3291448668087427,
+        "ci": [
+          -0.5074890481579327,
+          -0.15719637872315548
+        ]
+      },
+      "M2_minus_M1": {
+        "delta": 0.0055664211669864015,
+        "ci": [
+          0.0003384976809059026,
+          0.010380964253290582
+        ]
+      }
+    }
+  },
+  "D6": {
+    "patients": 139,
+    "events": 38,
+    "days": 85.5340277777778,
+    "metrics": {
+      "M1": {
+        "early": 4,
+        "detected": 6,
+        "false": 18,
+        "false_per_100_days": 21.044256265781158,
+        "ambiguous": 0
+      },
+      "M2": {
+        "early": 4,
+        "detected": 4,
+        "false": 16,
+        "false_per_100_days": 18.70600556958325,
+        "ambiguous": 0
+      },
+      "delta": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "D6_external_same_patients": {
+    "transfer": {
+      "patients": 92,
+      "events": 22,
+      "days": 61.66180555555555,
+      "metrics": {
+        "M1": {
+          "early": 2,
+          "detected": 2,
+          "false": 14,
+          "false_per_100_days": 22.704492471253367,
+          "ambiguous": 0
+        },
+        "M2": {
+          "early": 2,
+          "detected": 2,
+          "false": 12,
+          "false_per_100_days": 19.4609935467886,
+          "ambiguous": 0
+        },
+        "delta": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "local_threshold": {
+      "patients": 92,
+      "events": 22,
+      "days": 61.66180555555555,
+      "metrics": {
+        "M1": {
+          "early": 2,
+          "detected": 2,
+          "false": 7,
+          "false_per_100_days": 11.352246235626684,
+          "ambiguous": 0
+        },
+        "M2": {
+          "early": 0,
+          "detected": 0,
+          "false": 6,
+          "false_per_100_days": 9.7304967733943,
+          "ambiguous": 0
+        },
+        "delta": -0.09090909090909091,
+        "ci": [
+          -0.23529411764705882,
+          0.0
+        ]
+      }
+    }
+  }
+}

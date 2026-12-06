@@ -1,0 +1,71 @@
+{
+  "seed": 241130,
+  "cohort": "stage A development only; alive and still in ICU at hour 24",
+  "strata": "at hour 24: on recorded continuous pressors, or eligible D; no selection by subsequent outcomes",
+  "per_stratum": {
+    "train": 100,
+    "evaluation": 60
+  },
+  "origins": [
+    24,
+    30
+  ],
+  "arms": {
+    "M1": [
+      "M1",
+      "frozen",
+      "tau"
+    ],
+    "M2": [
+      "M2",
+      "frozen",
+      "tau"
+    ],
+    "M3": [
+      "M3",
+      "frozen",
+      "tau"
+    ],
+    "M4": [
+      "M4",
+      "frozen",
+      "tau"
+    ],
+    "M4_state": [
+      "M4",
+      "frozen",
+      "state"
+    ],
+    "M4_rollout": [
+      "M4",
+      "frozen",
+      "rollout"
+    ],
+    "M2_shared": [
+      "M2",
+      "shared",
+      "tau"
+    ],
+    "M2_separate": [
+      "M2",
+      "separate",
+      "tau"
+    ]
+  },
+  "endpoint": "R-records only: all recorded continuous pressors off and no restart for 24h, observed alive in ICU; R clinically verified unavailable",
+  "D": "existing stage A first-confirmed repeated low MAP, timing ambiguity censored",
+  "V": "nearest 30±10,60±15 minutes; dual clock and source priority",
+  "optimization": {
+    "pre_epochs": 2,
+    "head_epochs": 3,
+    "learning_rate": 0.003,
+    "minibatch": "full patient-balanced gradient per epoch"
+  },
+  "primary": "frozen M4 vs matched baseline. Complete known horizon patient-averaged Brier; MAP patient-averaged MAE and 90% coverage/width. Paired 2000 patient bootstraps. Other arms exploratory.",
+  "note": "Cases sampled by treatment state. Not population calibration. No confirmatory test, tuning, or risk alert threshold selection.",
+  "hashes": {
+    "csd/clinical_windows.py": "f8ff7b0c7bc44621e38c39941f330c7520c7d6c0edf83549f902e1a0bf0195cb",
+    "csd/clinical_world.py": "3b2173caeea32a9cab26005421de1bc36b9e540d48efeca4c9fb62aea01f5399",
+    "run_clinical_v22.py": "50ba696b09bc0449cd2b1452ba922b83b9978b8dfdf6d3976785f44940610656"
+  }
+}

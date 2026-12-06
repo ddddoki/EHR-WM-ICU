@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "checks": 96194,
+  "unique_seeds": 4410,
+  "counts": {
+    "interval_calibration": 606,
+    "rule_calibration": 1212,
+    "validation": 2592
+  },
+  "optimizer_repairs": 40,
+  "incomplete_profiles": 0,
+  "summary_sha256": "48d019d3326cafde7381dd10c325d4576b384409e2a63ee82c472fd38a1eb2e3",
+  "script_sha256": "3f902568490879dc1735bce6ccfd498b3eda91a791d50ebf3b7ffec12295818e",
+  "code_hashes": {
+    "analyze_stage_b8.py": "65f917a27f36558e603008c66ab12ef9876f55a378be2209a35b0533c8f3d3b3",
+    "config/protocol_stage_b7.json": "5340c2c8d66ee711e73f0acbf864d8dc89f5a70e563f223a138108c8dc42908d",
+    "config/protocol_stage_b8.json": "e5ede03eba2be9060402963cb0fc48a6cb72a8a90c20116ff58f1470f5016df7",
+    "csd/b4_kalman.dll": "3a082b02d8fa0858767807f7d6cabbe4b525685401313d6bee27afb02550f3f5",
+    "csd/b4_kernels.py": "19915e9a965000b64133524bb848940c19173eed4419540f85fe6f4971fa6c38",
+    "csd/b4_median_moments.npz": "7821ed249c393d04c46a91c34b42cb0cb6bbb7f8ce78482832f1c6edbfde41b9",
+    "csd/b4_models.py": "3ee7d1d93dd017559becf0d369a1eb0496a03e40602f587996542e97c140e137",
+    "csd/b6_kalman.c": "f6b460c14f6d432aef15dea2ca887a55bb4c0bd9e74662a124a75eb600ac6831",
+    "csd/b6_kalman.dll": "98657d0b67c904037d1621d33d92088517673b4934eac4fa46b517743da45992",
+    "csd/b6_models.py": "3b2f0f9732531d10ad86300b5cc51f4fe4908a8ab400649260ccc17b5bb3304c",
+    "csd/b7_models.py": "46ea981f5ac4daab0b8802d7f24dbc132ca47a79ff6afec8351f576efd111960",
+    "csd/b7_native.c": "ceb772930fb0cc652fd9a858aea917aa31f279d52953a273a64e6fb029600363",
+    "csd/b7_native.dll": "7452202695575338c3867cbd7f103e9087453c0fbd007ce5dd78d9839c2e1def",
+    "csd/b7_simulation.py": "f5fe2a6458cc4c89adcf6a03c384ceeed71c931aaec39dd8b606b7d09ac0bb28",
+    "csd/b8_models.py": "153430abc93f185e51db55e2ef985753ebf1232397c942eac41eea35bcf715cd",
+    "csd/b8_policy.py": "fe579c8f581aea9a8b12ece4c5a85db5992a88c73c0319ef61b53b7cef0d2b17",
+    "csd/eicu_b2_simulation.py": "0ff51f624ebd66b32b16348707b5c24ca1d45beda889fe93f7043d0efe005d8b",
+    "prepare_stage_b8.py": "1155315cb410b80a54edf8465eb835e6f03f7a17ca340d48857afbf4bf0bf750",
+    "run_stage_b7.py": "967764760294eb17f6d47a0778a9f27456d4210a000d311515eac77ce5b39dc1",
+    "run_stage_b8.py": "7e94758e3354f830c7aec9ec59eb8406b72282acc1fdd0f2299186216d6e4383"
+  }
+}

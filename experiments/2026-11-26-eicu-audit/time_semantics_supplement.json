@@ -1,0 +1,441 @@
+{
+  "schema_version": "1.0",
+  "generated_utc": "2026-11-26T16:22:59.307893+00:00",
+  "scope": "Independent metadata-only audit of frozen selections; no database connection or clinical outcomes",
+  "accessed_patient_columns": [
+    "patientunitstayid",
+    "patienthealthsystemstayid",
+    "uniquepid",
+    "hospitalid",
+    "age",
+    "hospitaladmitoffset",
+    "unitvisitnumber",
+    "unitdischargeoffset",
+    "unittype",
+    "unitstaytype"
+  ],
+  "input_sha256": {
+    "patient.csv.gz": "2acf25f75144c5fc8a2a5b68c6741edac2dc7ca51021127f73e12f7428dc392b",
+    "protocol.json": "126b25924486f8ba5654a9f4773070de7a8935b5dfdb5a9344a99f20a37394fe",
+    "cohort_audit.json": "bfd7affb95469ac08de43b97b7784abd4a45a0bb8ad048482c17c71ad12de8e8"
+  },
+  "script_sha256": "ddaa20721ca7831267d775f719c3a7a7c2adacf44be0961a01d32e9d101ab176",
+  "cohort_mutated": false,
+  "cohort_replacement_performed": false,
+  "main_cohort_label_zh": "按记录 offset 选出的住院内最早记录 ICU",
+  "true_first_icu_guaranteed": false,
+  "official_sources": [],
+  "selection_order": [
+    "hospitaladmitoffset DESC",
+    "unitvisitnumber ASC",
+    "patientunitstayid ASC"
+  ],
+  "representative_selection": "among first-hospital units, minimal sha256(seed:patientunitstayid) per uniquepid before age/LOS/vital filtering",
+  "source_positive_offsets": {
+    "denominator": {
+      "stays": 200859,
+      "patients": 139367,
+      "hospitalizations": 166355,
+      "hospitals": 208
+    },
+    "positive_offset": {
+      "stays": 1377,
+      "patients": 1280,
+      "hospitalizations": 1300,
+      "hospitals": 127
+    },
+    "stay_fraction": 0.006855555389601661,
+    "offset_minutes": {
+      "minimum": 1,
+      "median": 430,
+      "maximum": 388370,
+      "gt_60": 1001,
+      "gt_1440": 275,
+      "gt_10080": 15
+    },
+    "unit_stay_types": {
+      "stepdown/other": 147,
+      "admit": 1184,
+      "readmit": 11,
+      "transfer": 35
+    },
+    "unit_types": {
+      "Med-Surg ICU": 812,
+      "CCU-CTICU": 99,
+      "CTICU": 44,
+      "SICU": 45,
+      "Neuro ICU": 87,
+      "MICU": 151,
+      "Cardiac ICU": 72,
+      "CSICU": 67
+    },
+    "largest_single_hospital_positive_count": 107,
+    "positive_with_visit_not_one": 122
+  },
+  "raw_pre_qc_selections": {
+    "first_hospital": {
+      "denominator": {
+        "stays": 166355,
+        "patients": 139367,
+        "hospitalizations": 166355,
+        "hospitals": 208
+      },
+      "positive_offset": {
+        "stays": 1300,
+        "patients": 1280,
+        "hospitalizations": 1300,
+        "hospitals": 127
+      },
+      "stay_fraction": 0.007814613326921342,
+      "offset_minutes": {
+        "minimum": 1,
+        "median": 387.0,
+        "maximum": 388370,
+        "gt_60": 932,
+        "gt_1440": 247,
+        "gt_10080": 12
+      },
+      "unit_stay_types": {
+        "admit": 1180,
+        "stepdown/other": 90,
+        "transfer": 28,
+        "readmit": 2
+      },
+      "unit_types": {
+        "Med-Surg ICU": 755,
+        "CCU-CTICU": 98,
+        "CTICU": 44,
+        "SICU": 44,
+        "Neuro ICU": 85,
+        "MICU": 146,
+        "Cardiac ICU": 69,
+        "CSICU": 59
+      },
+      "largest_single_hospital_positive_count": 104,
+      "positive_with_visit_not_one": 45
+    },
+    "patient_representative": {
+      "denominator": {
+        "stays": 139367,
+        "patients": 139367,
+        "hospitalizations": 139367,
+        "hospitals": 208
+      },
+      "positive_offset": {
+        "stays": 1085,
+        "patients": 1085,
+        "hospitalizations": 1085,
+        "hospitals": 124
+      },
+      "stay_fraction": 0.007785200226739472,
+      "offset_minutes": {
+        "minimum": 1,
+        "median": 362,
+        "maximum": 118121,
+        "gt_60": 775,
+        "gt_1440": 201,
+        "gt_10080": 5
+      },
+      "unit_stay_types": {
+        "admit": 983,
+        "stepdown/other": 79,
+        "transfer": 21,
+        "readmit": 2
+      },
+      "unit_types": {
+        "Med-Surg ICU": 630,
+        "CCU-CTICU": 83,
+        "CTICU": 39,
+        "SICU": 35,
+        "Neuro ICU": 72,
+        "MICU": 119,
+        "Cardiac ICU": 63,
+        "CSICU": 44
+      },
+      "largest_single_hospital_positive_count": 84,
+      "positive_with_visit_not_one": 37
+    }
+  },
+  "analysis_cohorts": {
+    "all_adult": {
+      "denominator": {
+        "stays": 199028,
+        "patients": 138811,
+        "hospitalizations": 165726,
+        "hospitals": 208
+      },
+      "positive_offset": {
+        "stays": 1369,
+        "patients": 1278,
+        "hospitalizations": 1298,
+        "hospitals": 127
+      },
+      "stay_fraction": 0.006878429165745523,
+      "offset_minutes": {
+        "minimum": 1,
+        "median": 429,
+        "maximum": 388370,
+        "gt_60": 994,
+        "gt_1440": 273,
+        "gt_10080": 15
+      },
+      "unit_stay_types": {
+        "stepdown/other": 145,
+        "admit": 1178,
+        "readmit": 11,
+        "transfer": 35
+      },
+      "unit_types": {
+        "Med-Surg ICU": 807,
+        "CCU-CTICU": 99,
+        "CTICU": 44,
+        "SICU": 45,
+        "Neuro ICU": 87,
+        "MICU": 150,
+        "Cardiac ICU": 72,
+        "CSICU": 65
+      },
+      "largest_single_hospital_positive_count": 105,
+      "positive_with_visit_not_one": 122
+    },
+    "first_hospital": {
+      "denominator": {
+        "stays": 165290,
+        "patients": 138485,
+        "hospitalizations": 165290,
+        "hospitals": 208
+      },
+      "positive_offset": {
+        "stays": 1292,
+        "patients": 1272,
+        "hospitalizations": 1292,
+        "hospitals": 127
+      },
+      "stay_fraction": 0.007816564825458285,
+      "offset_minutes": {
+        "minimum": 1,
+        "median": 382.0,
+        "maximum": 388370,
+        "gt_60": 925,
+        "gt_1440": 245,
+        "gt_10080": 12
+      },
+      "unit_stay_types": {
+        "admit": 1174,
+        "stepdown/other": 88,
+        "transfer": 28,
+        "readmit": 2
+      },
+      "unit_types": {
+        "Med-Surg ICU": 750,
+        "CCU-CTICU": 98,
+        "CTICU": 44,
+        "SICU": 44,
+        "Neuro ICU": 85,
+        "MICU": 145,
+        "Cardiac ICU": 69,
+        "CSICU": 57
+      },
+      "largest_single_hospital_positive_count": 102,
+      "positive_with_visit_not_one": 45
+    },
+    "patient_representative": {
+      "denominator": {
+        "stays": 138434,
+        "patients": 138434,
+        "hospitalizations": 138434,
+        "hospitals": 208
+      },
+      "positive_offset": {
+        "stays": 1080,
+        "patients": 1080,
+        "hospitalizations": 1080,
+        "hospitals": 124
+      },
+      "stay_fraction": 0.007801551641937674,
+      "offset_minutes": {
+        "minimum": 1,
+        "median": 357.0,
+        "maximum": 118121,
+        "gt_60": 770,
+        "gt_1440": 199,
+        "gt_10080": 5
+      },
+      "unit_stay_types": {
+        "admit": 980,
+        "stepdown/other": 77,
+        "transfer": 21,
+        "readmit": 2
+      },
+      "unit_types": {
+        "Med-Surg ICU": 626,
+        "CCU-CTICU": 83,
+        "CTICU": 39,
+        "SICU": 35,
+        "Neuro ICU": 72,
+        "MICU": 118,
+        "Cardiac ICU": 63,
+        "CSICU": 44
+      },
+      "largest_single_hospital_positive_count": 84,
+      "positive_with_visit_not_one": 37
+    }
+  },
+  "source_visit_below_one": 0,
+  "first_hospital_visit_not_one": {
+    "raw_pre_qc": {
+      "denominator": {
+        "stays": 166355,
+        "patients": 139367,
+        "hospitalizations": 166355,
+        "hospitals": 208
+      },
+      "visit_not_one": {
+        "stays": 7913,
+        "patients": 7006,
+        "hospitalizations": 7913,
+        "hospitals": 47
+      },
+      "stay_fraction": 0.047566950196868144,
+      "mutually_exclusive_record_availability": {
+        "single_recorded_unit_stay": 6805,
+        "multiple_recorded_unit_stays_no_visit_one": 1108,
+        "multiple_recorded_unit_stays_visit_one_present": 0
+      },
+      "additional_flags_nonexclusive": {
+        "selected_is_minimum_recorded_visit_number": 7913,
+        "selected_is_not_minimum_recorded_visit_number": 0,
+        "positive_offset": 45,
+        "selected_offset_tied": 55,
+        "hospital_has_duplicate_visit_numbers": 0
+      },
+      "selected_visit_number_distribution": {
+        "2": 7512,
+        "3": 348,
+        "4": 41,
+        "5": 7,
+        "6": 4,
+        "8": 1
+      },
+      "unit_stay_type_distribution": {
+        "transfer": 5998,
+        "readmit": 296,
+        "stepdown/other": 693,
+        "admit": 926
+      }
+    },
+    "analysis_eligible": {
+      "denominator": {
+        "stays": 165290,
+        "patients": 138485,
+        "hospitalizations": 165290,
+        "hospitals": 208
+      },
+      "visit_not_one": {
+        "stays": 7846,
+        "patients": 6953,
+        "hospitalizations": 7846,
+        "hospitals": 46
+      },
+      "stay_fraction": 0.04746808639361123,
+      "mutually_exclusive_record_availability": {
+        "single_recorded_unit_stay": 6796,
+        "multiple_recorded_unit_stays_no_visit_one": 1050,
+        "multiple_recorded_unit_stays_visit_one_present": 0
+      },
+      "additional_flags_nonexclusive": {
+        "selected_is_minimum_recorded_visit_number": 7846,
+        "selected_is_not_minimum_recorded_visit_number": 0,
+        "positive_offset": 45,
+        "selected_offset_tied": 0,
+        "hospital_has_duplicate_visit_numbers": 0
+      },
+      "selected_visit_number_distribution": {
+        "2": 7454,
+        "3": 341,
+        "4": 39,
+        "5": 7,
+        "6": 4,
+        "8": 1
+      },
+      "unit_stay_type_distribution": {
+        "transfer": 5957,
+        "readmit": 296,
+        "stepdown/other": 670,
+        "admit": 923
+      }
+    },
+    "representative_eligible": {
+      "denominator": {
+        "stays": 138434,
+        "patients": 138434,
+        "hospitalizations": 138434,
+        "hospitals": 208
+      },
+      "visit_not_one": {
+        "stays": 6385,
+        "patients": 6385,
+        "hospitalizations": 6385,
+        "hospitals": 43
+      },
+      "stay_fraction": 0.046123062253492636,
+      "mutually_exclusive_record_availability": {
+        "single_recorded_unit_stay": 5535,
+        "multiple_recorded_unit_stays_no_visit_one": 850,
+        "multiple_recorded_unit_stays_visit_one_present": 0
+      },
+      "additional_flags_nonexclusive": {
+        "selected_is_minimum_recorded_visit_number": 6385,
+        "selected_is_not_minimum_recorded_visit_number": 0,
+        "positive_offset": 37,
+        "selected_offset_tied": 0,
+        "hospital_has_duplicate_visit_numbers": 0
+      },
+      "selected_visit_number_distribution": {
+        "2": 6074,
+        "3": 274,
+        "4": 28,
+        "5": 6,
+        "6": 2,
+        "8": 1
+      },
+      "unit_stay_type_distribution": {
+        "transfer": 4829,
+        "readmit": 257,
+        "stepdown/other": 523,
+        "admit": 776
+      }
+    }
+  },
+  "hospital_admission_chronology": {
+    "hospital_admissions": 166355,
+    "single_recorded_unit_stay": 138720,
+    "multiple_recorded_unit_stays": 27635,
+    "no_recorded_visit_one": 7913,
+    "duplicate_recorded_visit_numbers": 0,
+    "any_positive_hospital_admit_offset": 1300,
+    "strict_offset_visit_order_disagreement": 0
+  },
+  "checks": {
+    "source_counts_match": true,
+    "cohort_counts_match": true,
+    "raw_first_visit_nonone_matches": true,
+    "raw_positive_offset_count_is_1377": true,
+    "source_and_protocol_unchanged": true
+  },
+  "verified": true,
+  "findings_zh": [
+    "三个正式分析队列的 stay、独立患者、住院和医院数与已冻结 cohort_audit.json 完全一致。",
+    "原始 7913 个所选首条 visit number!=1 的住院全部没有 visit1 记录；6805 个仅一条 ICU 记录，1108 个有多条记录但均无 visit1。",
+    "这 7913 个住院的 offset 排序均选中了最小已记录 visit number；全体住院中严格 offset/visit 编号次序冲突为0，重复 visit 编号为0。",
+    "观察结果支持记录范围或编号起点限制这一解释，不能证明更早 visit 确实属于 ICU，也不能从本表恢复未记录的访视。"
+  ],
+  "interpretation_zh": [
+    "正 hospitaladmitoffset 表示记录中的住院入院发生在本 ICU 入科之后；仅凭该字段无法区分流程记录、时间偏差或错误，不能自动视为可删除错误。",
+    "visit number 不等于 1 并不等于主排序程序错误。单条 ICU 记录或没有 visit1 的住院，不能从现有记录恢复更早的 ICU；若 visit1 存在而偏移排序选中其他编号，则两种记录顺序发生冲突。",
+    "当前选择、成年及退出时间 QC、预选代表住院全部保持冻结；本补充不删除、不补选，也不修正时间。",
+    "主队列只称按记录 offset 选出的住院内最早记录 ICU，不保证真实首次；同年多次住院也不能由 ID 恢复时间先后。",
+    "vitalPeriodic 仅提供 observationoffset，无法独立重建测量时间与入库可用时间；本阶段审计记录覆盖，不证明在线可用性。"
+  ],
+  "reproduce": "python supplement_eicu_time_semantics.py --output <audit output directory>"
+}

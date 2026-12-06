@@ -1,0 +1,107 @@
+{
+  "source_rows": 146671642,
+  "invalid_source_offsets": 0,
+  "orphan_rows": 0,
+  "cohort_rows": 146357003,
+  "inside_icu_rows": 145698568,
+  "outside_icu_rows": 658435,
+  "variables": {
+    "hr": [
+      {
+        "reason": "missing",
+        "rows": 659296
+      },
+      {
+        "reason": "zero",
+        "rows": 26793
+      },
+      {
+        "reason": "valid",
+        "rows": 145012479
+      }
+    ],
+    "map": [
+      {
+        "reason": "negative",
+        "rows": 16833
+      },
+      {
+        "reason": "missing",
+        "rows": 117738518
+      },
+      {
+        "reason": "above_upper",
+        "rows": 73561
+      },
+      {
+        "reason": "zero",
+        "rows": 5352
+      },
+      {
+        "reason": "valid",
+        "rows": 27864304
+      }
+    ]
+  },
+  "deduplication": {
+    "unique_stay_offsets": 145698514,
+    "contributing_rows": 145698568,
+    "duplicate_stay_offsets": 54,
+    "hr_unique_valid_offsets": 145012425,
+    "map_unique_valid_offsets": 27864294,
+    "exact_joint_valid_offsets": 27814861,
+    "hr_disagreement_offsets": 21,
+    "map_disagreement_offsets": 5,
+    "map_range_over10_offsets": 0
+  },
+  "any_valid_measurement": [
+    {
+      "cohort_group": "all_adult",
+      "variable": "hr",
+      "stays": 190999,
+      "patients": 136375,
+      "hospitalizations": 162618,
+      "hospitals": 206
+    },
+    {
+      "cohort_group": "all_adult",
+      "variable": "map",
+      "stays": 46592,
+      "patients": 41599,
+      "hospitalizations": 43988,
+      "hospitals": 189
+    },
+    {
+      "cohort_group": "first_hospital",
+      "variable": "hr",
+      "stays": 160921,
+      "patients": 135086,
+      "hospitalizations": 160921,
+      "hospitals": 206
+    },
+    {
+      "cohort_group": "first_hospital",
+      "variable": "map",
+      "stays": 41233,
+      "patients": 39128,
+      "hospitalizations": 41233,
+      "hospitals": 188
+    },
+    {
+      "cohort_group": "patient_representative",
+      "variable": "hr",
+      "stays": 134669,
+      "patients": 134669,
+      "hospitalizations": 134669,
+      "hospitals": 206
+    },
+    {
+      "cohort_group": "patient_representative",
+      "variable": "map",
+      "stays": 36144,
+      "patients": 36144,
+      "hospitalizations": 36144,
+      "hospitals": 187
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "test_patients": 599,
+  "origins": 847,
+  "positive_origins": 270,
+  "censor": {
+    "fit_patients": 1199,
+    "fit_censor_before_24_origins": 0,
+    "fit_censor_survival_at_24_minus": 1.0
+  },
+  "patient_weighted_incidence": 0.32136894824707846,
+  "calibration": {
+    "scratch": {
+      "mean_risk": 0.2817504445236763,
+      "calibration_in_the_large_logit_intercept": 0.20440504673644821,
+      "joint_intercept": -0.11187158076232473,
+      "slope": 0.6244200455008071
+    },
+    "pretrained": {
+      "mean_risk": 0.28447910534383236,
+      "calibration_in_the_large_logit_intercept": 0.19472023337101038,
+      "joint_intercept": -0.1623758822232385,
+      "slope": 0.5777938911838894
+    }
+  },
+  "metrics": {
+    "AUPRC_AP": {
+      "scratch": 0.3938718493138734,
+      "pretrained": 0.3940862936542868,
+      "delta": 0.0002144443404134,
+      "ci95": [
+        -0.04700105456993302,
+        0.045615680016896365
+      ]
+    },
+    "AUROC": {
+      "scratch": 0.6028306257088545,
+      "pretrained": 0.6192105557419211,
+      "delta": 0.016379930033066592,
+      "ci95": [
+        -0.01644247790143612,
+        0.0487050360532471
+      ]
+    },
+    "IPCW_Brier": {
+      "scratch": 0.21150406320224654,
+      "pretrained": 0.2130149389976768,
+      "delta": 0.0015108757954302443,
+      "ci95": [
+        -0.004428877504997897,
+        0.007515858009993323
+      ]
+    }
+  },
+  "per_seed": {
+    "scratch": [
+      {
+        "AUPRC_AP": 0.3865230568606515,
+        "AUROC": 0.6071915784092906,
+        "IPCW_Brier": 0.21239345504832569
+      },
+      {
+        "AUPRC_AP": 0.3793761252806621,
+        "AUROC": 0.5915400712448683,
+        "IPCW_Brier": 0.22252656275025243
+      },
+      {
+        "AUPRC_AP": 0.3806815098251939,
+        "AUROC": 0.605063816871935,
+        "IPCW_Brier": 0.21101198514698655
+      }
+    ],
+    "pretrained": [
+      {
+        "AUPRC_AP": 0.3948180381788463,
+        "AUROC": 0.621488474625006,
+        "IPCW_Brier": 0.21315754509099594
+      },
+      {
+        "AUPRC_AP": 0.39413417595754874,
+        "AUROC": 0.6175140972188943,
+        "IPCW_Brier": 0.21291360853684183
+      },
+      {
+        "AUPRC_AP": 0.3902865781902754,
+        "AUROC": 0.6159262631587354,
+        "IPCW_Brier": 0.21445231473662843
+      }
+    ]
+  }
+}

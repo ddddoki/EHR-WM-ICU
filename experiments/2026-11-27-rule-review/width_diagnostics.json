@@ -1,0 +1,5065 @@
+{
+  "scope": "Post-hoc descriptive replay on already examined validation results; not a new independent confirmation. No model refit, LR cutoff change or alarm-threshold change. Relaxing width does not improve parameter precision or repair interval coverage.",
+  "baseline_cells_reproduced": 108,
+  "source_hashes": {
+    "B8": {
+      "records_sha256": "bd2735227c55c613c6e6302829846c3d273aaef6e5f3210a09593579d128605e",
+      "summary_sha256": "48d019d3326cafde7381dd10c325d4576b384409e2a63ee82c472fd38a1eb2e3"
+    },
+    "B9": {
+      "records_sha256": "9fac5b228c6795b192f2e0ec0d86774867b6dcfbe814802a48376a865caf9bed",
+      "summary_sha256": "3a70e5997254400b838155c2bf37b8c84a5f8d54936d153ca6cd50bc73917bc9"
+    }
+  },
+  "b8_rules_sha256": "4bad34a72ac43badd6d516276ec1686d2002c633534fc2d58c0955bb3ff5b587",
+  "b8_candidate_thresholds_equal": true,
+  "width_caps": [
+    2,
+    3,
+    4,
+    null
+  ],
+  "no_width_cap_definition": "Still requires numerical eligibility and a complete, single, closed interval; only the finite width cap is removed.",
+  "results": [
+    {
+      "batch": "B8",
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "width_cap": 2,
+      "true_detection": 0.9166666666666666,
+      "false_abstention": 0.075,
+      "false_alarm_count": 4,
+      "false_n": 480,
+      "min_false_eligibility": 0.8020833333333334,
+      "max_conditional_false_alarm": 0.021739130434782608,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 96,
+          "patients": 24,
+          "eligible": 92,
+          "alarms": 0,
+          "abstentions": 4,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 96,
+          "patients": 24,
+          "eligible": 91,
+          "alarms": 88,
+          "abstentions": 5,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 96,
+          "patients": 24,
+          "eligible": 77,
+          "alarms": 1,
+          "abstentions": 19,
+          "conditional_false_alarm": 0.012987012987012988
+        },
+        {
+          "event": "feedback",
+          "n": 96,
+          "patients": 24,
+          "eligible": 92,
+          "alarms": 1,
+          "abstentions": 4,
+          "conditional_false_alarm": 0.010869565217391304
+        },
+        {
+          "event": "co",
+          "n": 96,
+          "patients": 24,
+          "eligible": 92,
+          "alarms": 2,
+          "abstentions": 4,
+          "conditional_false_alarm": 0.021739130434782608
+        },
+        {
+          "event": "delay",
+          "n": 96,
+          "patients": 24,
+          "eligible": 91,
+          "alarms": 0,
+          "abstentions": 5,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "width_cap": 3,
+      "true_detection": 0.9479166666666666,
+      "false_abstention": 0.008333333333333333,
+      "false_alarm_count": 4,
+      "false_n": 480,
+      "min_false_eligibility": 0.9791666666666666,
+      "max_conditional_false_alarm": 0.021052631578947368,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 96,
+          "patients": 24,
+          "eligible": 95,
+          "alarms": 0,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 96,
+          "patients": 24,
+          "eligible": 95,
+          "alarms": 91,
+          "abstentions": 1,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 96,
+          "patients": 24,
+          "eligible": 94,
+          "alarms": 1,
+          "abstentions": 2,
+          "conditional_false_alarm": 0.010638297872340425
+        },
+        {
+          "event": "feedback",
+          "n": 96,
+          "patients": 24,
+          "eligible": 96,
+          "alarms": 1,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.010416666666666666
+        },
+        {
+          "event": "co",
+          "n": 96,
+          "patients": 24,
+          "eligible": 95,
+          "alarms": 2,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.021052631578947368
+        },
+        {
+          "event": "delay",
+          "n": 96,
+          "patients": 24,
+          "eligible": 96,
+          "alarms": 0,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "width_cap": 4,
+      "true_detection": 0.9479166666666666,
+      "false_abstention": 0.0020833333333333333,
+      "false_alarm_count": 4,
+      "false_n": 480,
+      "min_false_eligibility": 0.9895833333333334,
+      "max_conditional_false_alarm": 0.020833333333333332,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 96,
+          "patients": 24,
+          "eligible": 95,
+          "alarms": 0,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 96,
+          "patients": 24,
+          "eligible": 96,
+          "alarms": 91,
+          "abstentions": 0,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 96,
+          "patients": 24,
+          "eligible": 96,
+          "alarms": 1,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.010416666666666666
+        },
+        {
+          "event": "feedback",
+          "n": 96,
+          "patients": 24,
+          "eligible": 96,
+          "alarms": 1,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.010416666666666666
+        },
+        {
+          "event": "co",
+          "n": 96,
+          "patients": 24,
+          "eligible": 96,
+          "alarms": 2,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.020833333333333332
+        },
+        {
+          "event": "delay",
+          "n": 96,
+          "patients": 24,
+          "eligible": 96,
+          "alarms": 0,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "width_cap": null,
+      "true_detection": 0.9479166666666666,
+      "false_abstention": 0.0,
+      "false_alarm_count": 4,
+      "false_n": 480,
+      "min_false_eligibility": 1.0,
+      "max_conditional_false_alarm": 0.020833333333333332,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 96,
+          "patients": 24,
+          "eligible": 96,
+          "alarms": 0,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 96,
+          "patients": 24,
+          "eligible": 96,
+          "alarms": 91,
+          "abstentions": 0,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 96,
+          "patients": 24,
+          "eligible": 96,
+          "alarms": 1,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.010416666666666666
+        },
+        {
+          "event": "feedback",
+          "n": 96,
+          "patients": 24,
+          "eligible": 96,
+          "alarms": 1,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.010416666666666666
+        },
+        {
+          "event": "co",
+          "n": 96,
+          "patients": 24,
+          "eligible": 96,
+          "alarms": 2,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.020833333333333332
+        },
+        {
+          "event": "delay",
+          "n": 96,
+          "patients": 24,
+          "eligible": 96,
+          "alarms": 0,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "width_cap": 2,
+      "true_detection": 0.0,
+      "false_abstention": 1.0,
+      "false_alarm_count": 0,
+      "false_n": 120,
+      "min_false_eligibility": 0.0,
+      "max_conditional_false_alarm": null,
+      "conditional_false_defined_events": 0,
+      "cells": [
+        {
+          "event": "null",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "true",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "feedback",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "co",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "delay",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "width_cap": 3,
+      "true_detection": 0.041666666666666664,
+      "false_abstention": 0.9166666666666666,
+      "false_alarm_count": 0,
+      "false_n": 120,
+      "min_false_eligibility": 0.0,
+      "max_conditional_false_alarm": 0.0,
+      "conditional_false_defined_events": 3,
+      "cells": [
+        {
+          "event": "null",
+          "n": 24,
+          "patients": 24,
+          "eligible": 4,
+          "alarms": 0,
+          "abstentions": 20,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 24,
+          "patients": 24,
+          "eligible": 1,
+          "alarms": 1,
+          "abstentions": 23,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "feedback",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "co",
+          "n": 24,
+          "patients": 24,
+          "eligible": 1,
+          "alarms": 0,
+          "abstentions": 23,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 24,
+          "patients": 24,
+          "eligible": 5,
+          "alarms": 0,
+          "abstentions": 19,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "width_cap": 4,
+      "true_detection": 0.125,
+      "false_abstention": 0.6833333333333333,
+      "false_alarm_count": 0,
+      "false_n": 120,
+      "min_false_eligibility": 0.20833333333333334,
+      "max_conditional_false_alarm": 0.0,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 24,
+          "patients": 24,
+          "eligible": 9,
+          "alarms": 0,
+          "abstentions": 15,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 24,
+          "patients": 24,
+          "eligible": 13,
+          "alarms": 3,
+          "abstentions": 11,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 24,
+          "patients": 24,
+          "eligible": 5,
+          "alarms": 0,
+          "abstentions": 19,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "feedback",
+          "n": 24,
+          "patients": 24,
+          "eligible": 5,
+          "alarms": 0,
+          "abstentions": 19,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 24,
+          "patients": 24,
+          "eligible": 10,
+          "alarms": 0,
+          "abstentions": 14,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 24,
+          "patients": 24,
+          "eligible": 9,
+          "alarms": 0,
+          "abstentions": 15,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "width_cap": null,
+      "true_detection": 0.16666666666666666,
+      "false_abstention": 0.1,
+      "false_alarm_count": 2,
+      "false_n": 120,
+      "min_false_eligibility": 0.8333333333333334,
+      "max_conditional_false_alarm": 0.09090909090909091,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 24,
+          "patients": 24,
+          "eligible": 20,
+          "alarms": 0,
+          "abstentions": 4,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 24,
+          "patients": 24,
+          "eligible": 23,
+          "alarms": 4,
+          "abstentions": 1,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 24,
+          "patients": 24,
+          "eligible": 22,
+          "alarms": 2,
+          "abstentions": 2,
+          "conditional_false_alarm": 0.09090909090909091
+        },
+        {
+          "event": "feedback",
+          "n": 24,
+          "patients": 24,
+          "eligible": 20,
+          "alarms": 0,
+          "abstentions": 4,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 24,
+          "patients": 24,
+          "eligible": 24,
+          "alarms": 0,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 24,
+          "patients": 24,
+          "eligible": 22,
+          "alarms": 0,
+          "abstentions": 2,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "width_cap": 2,
+      "true_detection": 0.125,
+      "false_abstention": 0.8333333333333334,
+      "false_alarm_count": 0,
+      "false_n": 120,
+      "min_false_eligibility": 0.0,
+      "max_conditional_false_alarm": 0.0,
+      "conditional_false_defined_events": 4,
+      "cells": [
+        {
+          "event": "null",
+          "n": 24,
+          "patients": 24,
+          "eligible": 8,
+          "alarms": 0,
+          "abstentions": 16,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 24,
+          "patients": 24,
+          "eligible": 3,
+          "alarms": 3,
+          "abstentions": 21,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 24,
+          "patients": 24,
+          "eligible": 6,
+          "alarms": 0,
+          "abstentions": 18,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "feedback",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "co",
+          "n": 24,
+          "patients": 24,
+          "eligible": 3,
+          "alarms": 0,
+          "abstentions": 21,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 24,
+          "patients": 24,
+          "eligible": 3,
+          "alarms": 0,
+          "abstentions": 21,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "width_cap": 3,
+      "true_detection": 0.25,
+      "false_abstention": 0.65,
+      "false_alarm_count": 0,
+      "false_n": 120,
+      "min_false_eligibility": 0.20833333333333334,
+      "max_conditional_false_alarm": 0.0,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 24,
+          "patients": 24,
+          "eligible": 11,
+          "alarms": 0,
+          "abstentions": 13,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 24,
+          "patients": 24,
+          "eligible": 9,
+          "alarms": 6,
+          "abstentions": 15,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 24,
+          "patients": 24,
+          "eligible": 11,
+          "alarms": 0,
+          "abstentions": 13,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "feedback",
+          "n": 24,
+          "patients": 24,
+          "eligible": 5,
+          "alarms": 0,
+          "abstentions": 19,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 24,
+          "patients": 24,
+          "eligible": 7,
+          "alarms": 0,
+          "abstentions": 17,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 24,
+          "patients": 24,
+          "eligible": 8,
+          "alarms": 0,
+          "abstentions": 16,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "width_cap": 4,
+      "true_detection": 0.2916666666666667,
+      "false_abstention": 0.48333333333333334,
+      "false_alarm_count": 1,
+      "false_n": 120,
+      "min_false_eligibility": 0.375,
+      "max_conditional_false_alarm": 0.06666666666666667,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 24,
+          "patients": 24,
+          "eligible": 17,
+          "alarms": 0,
+          "abstentions": 7,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 24,
+          "patients": 24,
+          "eligible": 12,
+          "alarms": 7,
+          "abstentions": 12,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 24,
+          "patients": 24,
+          "eligible": 15,
+          "alarms": 1,
+          "abstentions": 9,
+          "conditional_false_alarm": 0.06666666666666667
+        },
+        {
+          "event": "feedback",
+          "n": 24,
+          "patients": 24,
+          "eligible": 11,
+          "alarms": 0,
+          "abstentions": 13,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 24,
+          "patients": 24,
+          "eligible": 9,
+          "alarms": 0,
+          "abstentions": 15,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 24,
+          "patients": 24,
+          "eligible": 10,
+          "alarms": 0,
+          "abstentions": 14,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "width_cap": null,
+      "true_detection": 0.4583333333333333,
+      "false_abstention": 0.058333333333333334,
+      "false_alarm_count": 1,
+      "false_n": 120,
+      "min_false_eligibility": 0.9166666666666666,
+      "max_conditional_false_alarm": 0.045454545454545456,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 24,
+          "patients": 24,
+          "eligible": 24,
+          "alarms": 0,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 24,
+          "patients": 24,
+          "eligible": 22,
+          "alarms": 11,
+          "abstentions": 2,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 24,
+          "patients": 24,
+          "eligible": 22,
+          "alarms": 1,
+          "abstentions": 2,
+          "conditional_false_alarm": 0.045454545454545456
+        },
+        {
+          "event": "feedback",
+          "n": 24,
+          "patients": 24,
+          "eligible": 22,
+          "alarms": 0,
+          "abstentions": 2,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 24,
+          "patients": 24,
+          "eligible": 23,
+          "alarms": 0,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 24,
+          "patients": 24,
+          "eligible": 22,
+          "alarms": 0,
+          "abstentions": 2,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "strong_input",
+      "width_cap": 2,
+      "true_detection": 0.5520833333333334,
+      "false_abstention": 0.13541666666666666,
+      "false_alarm_count": 5,
+      "false_n": 480,
+      "min_false_eligibility": 0.7708333333333334,
+      "max_conditional_false_alarm": 0.02702702702702703,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 96,
+          "patients": 24,
+          "eligible": 83,
+          "alarms": 0,
+          "abstentions": 13,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 96,
+          "patients": 24,
+          "eligible": 58,
+          "alarms": 53,
+          "abstentions": 38,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 96,
+          "patients": 24,
+          "eligible": 74,
+          "alarms": 2,
+          "abstentions": 22,
+          "conditional_false_alarm": 0.02702702702702703
+        },
+        {
+          "event": "feedback",
+          "n": 96,
+          "patients": 24,
+          "eligible": 86,
+          "alarms": 0,
+          "abstentions": 10,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 96,
+          "patients": 24,
+          "eligible": 90,
+          "alarms": 2,
+          "abstentions": 6,
+          "conditional_false_alarm": 0.022222222222222223
+        },
+        {
+          "event": "delay",
+          "n": 96,
+          "patients": 24,
+          "eligible": 82,
+          "alarms": 1,
+          "abstentions": 14,
+          "conditional_false_alarm": 0.012195121951219513
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "strong_input",
+      "width_cap": 3,
+      "true_detection": 0.8854166666666666,
+      "false_abstention": 0.016666666666666666,
+      "false_alarm_count": 5,
+      "false_n": 480,
+      "min_false_eligibility": 0.9583333333333334,
+      "max_conditional_false_alarm": 0.021739130434782608,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 96,
+          "patients": 24,
+          "eligible": 94,
+          "alarms": 0,
+          "abstentions": 2,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 96,
+          "patients": 24,
+          "eligible": 92,
+          "alarms": 85,
+          "abstentions": 4,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 96,
+          "patients": 24,
+          "eligible": 92,
+          "alarms": 2,
+          "abstentions": 4,
+          "conditional_false_alarm": 0.021739130434782608
+        },
+        {
+          "event": "feedback",
+          "n": 96,
+          "patients": 24,
+          "eligible": 95,
+          "alarms": 0,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 96,
+          "patients": 24,
+          "eligible": 96,
+          "alarms": 2,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.020833333333333332
+        },
+        {
+          "event": "delay",
+          "n": 96,
+          "patients": 24,
+          "eligible": 95,
+          "alarms": 1,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.010526315789473684
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "strong_input",
+      "width_cap": 4,
+      "true_detection": 0.8958333333333334,
+      "false_abstention": 0.004166666666666667,
+      "false_alarm_count": 5,
+      "false_n": 480,
+      "min_false_eligibility": 0.9895833333333334,
+      "max_conditional_false_alarm": 0.021052631578947368,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 96,
+          "patients": 24,
+          "eligible": 96,
+          "alarms": 0,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 96,
+          "patients": 24,
+          "eligible": 93,
+          "alarms": 86,
+          "abstentions": 3,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 96,
+          "patients": 24,
+          "eligible": 95,
+          "alarms": 2,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.021052631578947368
+        },
+        {
+          "event": "feedback",
+          "n": 96,
+          "patients": 24,
+          "eligible": 96,
+          "alarms": 0,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 96,
+          "patients": 24,
+          "eligible": 96,
+          "alarms": 2,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.020833333333333332
+        },
+        {
+          "event": "delay",
+          "n": 96,
+          "patients": 24,
+          "eligible": 95,
+          "alarms": 1,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.010526315789473684
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "strong_input",
+      "width_cap": null,
+      "true_detection": 0.90625,
+      "false_abstention": 0.0,
+      "false_alarm_count": 5,
+      "false_n": 480,
+      "min_false_eligibility": 1.0,
+      "max_conditional_false_alarm": 0.020833333333333332,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 96,
+          "patients": 24,
+          "eligible": 96,
+          "alarms": 0,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 96,
+          "patients": 24,
+          "eligible": 96,
+          "alarms": 87,
+          "abstentions": 0,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 96,
+          "patients": 24,
+          "eligible": 96,
+          "alarms": 2,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.020833333333333332
+        },
+        {
+          "event": "feedback",
+          "n": 96,
+          "patients": 24,
+          "eligible": 96,
+          "alarms": 0,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 96,
+          "patients": 24,
+          "eligible": 96,
+          "alarms": 2,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.020833333333333332
+        },
+        {
+          "event": "delay",
+          "n": 96,
+          "patients": 24,
+          "eligible": 96,
+          "alarms": 1,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.010416666666666666
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "closed",
+      "width_cap": 2,
+      "true_detection": 0.0,
+      "false_abstention": 1.0,
+      "false_alarm_count": 0,
+      "false_n": 120,
+      "min_false_eligibility": 0.0,
+      "max_conditional_false_alarm": null,
+      "conditional_false_defined_events": 0,
+      "cells": [
+        {
+          "event": "null",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "true",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "feedback",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "co",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "delay",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "closed",
+      "width_cap": 3,
+      "true_detection": 0.0,
+      "false_abstention": 1.0,
+      "false_alarm_count": 0,
+      "false_n": 120,
+      "min_false_eligibility": 0.0,
+      "max_conditional_false_alarm": null,
+      "conditional_false_defined_events": 0,
+      "cells": [
+        {
+          "event": "null",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "true",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "feedback",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "co",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "delay",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "closed",
+      "width_cap": 4,
+      "true_detection": 0.0,
+      "false_abstention": 0.9083333333333333,
+      "false_alarm_count": 0,
+      "false_n": 120,
+      "min_false_eligibility": 0.0,
+      "max_conditional_false_alarm": 0.0,
+      "conditional_false_defined_events": 4,
+      "cells": [
+        {
+          "event": "null",
+          "n": 24,
+          "patients": 24,
+          "eligible": 1,
+          "alarms": 0,
+          "abstentions": 23,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "feedback",
+          "n": 24,
+          "patients": 24,
+          "eligible": 4,
+          "alarms": 0,
+          "abstentions": 20,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 24,
+          "patients": 24,
+          "eligible": 3,
+          "alarms": 0,
+          "abstentions": 21,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 24,
+          "patients": 24,
+          "eligible": 3,
+          "alarms": 0,
+          "abstentions": 21,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "closed",
+      "width_cap": null,
+      "true_detection": 0.041666666666666664,
+      "false_abstention": 0.13333333333333333,
+      "false_alarm_count": 2,
+      "false_n": 120,
+      "min_false_eligibility": 0.75,
+      "max_conditional_false_alarm": 0.05263157894736842,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 24,
+          "patients": 24,
+          "eligible": 18,
+          "alarms": 0,
+          "abstentions": 6,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 24,
+          "patients": 24,
+          "eligible": 10,
+          "alarms": 1,
+          "abstentions": 14,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 24,
+          "patients": 24,
+          "eligible": 19,
+          "alarms": 1,
+          "abstentions": 5,
+          "conditional_false_alarm": 0.05263157894736842
+        },
+        {
+          "event": "feedback",
+          "n": 24,
+          "patients": 24,
+          "eligible": 23,
+          "alarms": 0,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 24,
+          "patients": 24,
+          "eligible": 21,
+          "alarms": 1,
+          "abstentions": 3,
+          "conditional_false_alarm": 0.047619047619047616
+        },
+        {
+          "event": "delay",
+          "n": 24,
+          "patients": 24,
+          "eligible": 23,
+          "alarms": 0,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "combined",
+      "width_cap": 2,
+      "true_detection": 0.0,
+      "false_abstention": 1.0,
+      "false_alarm_count": 0,
+      "false_n": 120,
+      "min_false_eligibility": 0.0,
+      "max_conditional_false_alarm": null,
+      "conditional_false_defined_events": 0,
+      "cells": [
+        {
+          "event": "null",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "true",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "feedback",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "co",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "delay",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "combined",
+      "width_cap": 3,
+      "true_detection": 0.0,
+      "false_abstention": 1.0,
+      "false_alarm_count": 0,
+      "false_n": 120,
+      "min_false_eligibility": 0.0,
+      "max_conditional_false_alarm": null,
+      "conditional_false_defined_events": 0,
+      "cells": [
+        {
+          "event": "null",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "true",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "feedback",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "co",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "delay",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "combined",
+      "width_cap": 4,
+      "true_detection": 0.0,
+      "false_abstention": 0.9833333333333333,
+      "false_alarm_count": 0,
+      "false_n": 120,
+      "min_false_eligibility": 0.0,
+      "max_conditional_false_alarm": 0.0,
+      "conditional_false_defined_events": 1,
+      "cells": [
+        {
+          "event": "null",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "true",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "feedback",
+          "n": 24,
+          "patients": 24,
+          "eligible": 2,
+          "alarms": 0,
+          "abstentions": 22,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "delay",
+          "n": 24,
+          "patients": 24,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "combined",
+      "width_cap": null,
+      "true_detection": 0.0,
+      "false_abstention": 0.45,
+      "false_alarm_count": 0,
+      "false_n": 120,
+      "min_false_eligibility": 0.25,
+      "max_conditional_false_alarm": 0.0,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 24,
+          "patients": 24,
+          "eligible": 15,
+          "alarms": 0,
+          "abstentions": 9,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 24,
+          "patients": 24,
+          "eligible": 5,
+          "alarms": 0,
+          "abstentions": 19,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 24,
+          "patients": 24,
+          "eligible": 9,
+          "alarms": 0,
+          "abstentions": 15,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "feedback",
+          "n": 24,
+          "patients": 24,
+          "eligible": 18,
+          "alarms": 0,
+          "abstentions": 6,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 24,
+          "patients": 24,
+          "eligible": 6,
+          "alarms": 0,
+          "abstentions": 18,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 24,
+          "patients": 24,
+          "eligible": 18,
+          "alarms": 0,
+          "abstentions": 6,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "width_cap": 2,
+      "true_detection": 0.8645833333333334,
+      "false_abstention": 0.15833333333333333,
+      "false_alarm_count": 11,
+      "false_n": 480,
+      "min_false_eligibility": 0.71875,
+      "max_conditional_false_alarm": 0.047619047619047616,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 96,
+          "patients": 8,
+          "eligible": 85,
+          "alarms": 2,
+          "abstentions": 11,
+          "conditional_false_alarm": 0.023529411764705882
+        },
+        {
+          "event": "true",
+          "n": 96,
+          "patients": 8,
+          "eligible": 83,
+          "alarms": 83,
+          "abstentions": 13,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 96,
+          "patients": 8,
+          "eligible": 69,
+          "alarms": 2,
+          "abstentions": 27,
+          "conditional_false_alarm": 0.028985507246376812
+        },
+        {
+          "event": "feedback",
+          "n": 96,
+          "patients": 8,
+          "eligible": 83,
+          "alarms": 3,
+          "abstentions": 13,
+          "conditional_false_alarm": 0.03614457831325301
+        },
+        {
+          "event": "co",
+          "n": 96,
+          "patients": 8,
+          "eligible": 83,
+          "alarms": 0,
+          "abstentions": 13,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 96,
+          "patients": 8,
+          "eligible": 84,
+          "alarms": 4,
+          "abstentions": 12,
+          "conditional_false_alarm": 0.047619047619047616
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "width_cap": 3,
+      "true_detection": 0.9791666666666666,
+      "false_abstention": 0.027083333333333334,
+      "false_alarm_count": 13,
+      "false_n": 480,
+      "min_false_eligibility": 0.9166666666666666,
+      "max_conditional_false_alarm": 0.042105263157894736,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 96,
+          "patients": 8,
+          "eligible": 94,
+          "alarms": 2,
+          "abstentions": 2,
+          "conditional_false_alarm": 0.02127659574468085
+        },
+        {
+          "event": "true",
+          "n": 96,
+          "patients": 8,
+          "eligible": 94,
+          "alarms": 94,
+          "abstentions": 2,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 96,
+          "patients": 8,
+          "eligible": 88,
+          "alarms": 2,
+          "abstentions": 8,
+          "conditional_false_alarm": 0.022727272727272728
+        },
+        {
+          "event": "feedback",
+          "n": 96,
+          "patients": 8,
+          "eligible": 95,
+          "alarms": 4,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.042105263157894736
+        },
+        {
+          "event": "co",
+          "n": 96,
+          "patients": 8,
+          "eligible": 95,
+          "alarms": 1,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.010526315789473684
+        },
+        {
+          "event": "delay",
+          "n": 96,
+          "patients": 8,
+          "eligible": 95,
+          "alarms": 4,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.042105263157894736
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "width_cap": 4,
+      "true_detection": 1.0,
+      "false_abstention": 0.010416666666666666,
+      "false_alarm_count": 13,
+      "false_n": 480,
+      "min_false_eligibility": 0.96875,
+      "max_conditional_false_alarm": 0.041666666666666664,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 96,
+          "patients": 8,
+          "eligible": 95,
+          "alarms": 2,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.021052631578947368
+        },
+        {
+          "event": "true",
+          "n": 96,
+          "patients": 8,
+          "eligible": 96,
+          "alarms": 96,
+          "abstentions": 0,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 96,
+          "patients": 8,
+          "eligible": 93,
+          "alarms": 2,
+          "abstentions": 3,
+          "conditional_false_alarm": 0.021505376344086023
+        },
+        {
+          "event": "feedback",
+          "n": 96,
+          "patients": 8,
+          "eligible": 96,
+          "alarms": 4,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.041666666666666664
+        },
+        {
+          "event": "co",
+          "n": 96,
+          "patients": 8,
+          "eligible": 95,
+          "alarms": 1,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.010526315789473684
+        },
+        {
+          "event": "delay",
+          "n": 96,
+          "patients": 8,
+          "eligible": 96,
+          "alarms": 4,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.041666666666666664
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "width_cap": null,
+      "true_detection": 1.0,
+      "false_abstention": 0.0,
+      "false_alarm_count": 13,
+      "false_n": 480,
+      "min_false_eligibility": 1.0,
+      "max_conditional_false_alarm": 0.041666666666666664,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 96,
+          "patients": 8,
+          "eligible": 96,
+          "alarms": 2,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.020833333333333332
+        },
+        {
+          "event": "true",
+          "n": 96,
+          "patients": 8,
+          "eligible": 96,
+          "alarms": 96,
+          "abstentions": 0,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 96,
+          "patients": 8,
+          "eligible": 96,
+          "alarms": 2,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.020833333333333332
+        },
+        {
+          "event": "feedback",
+          "n": 96,
+          "patients": 8,
+          "eligible": 96,
+          "alarms": 4,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.041666666666666664
+        },
+        {
+          "event": "co",
+          "n": 96,
+          "patients": 8,
+          "eligible": 96,
+          "alarms": 1,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.010416666666666666
+        },
+        {
+          "event": "delay",
+          "n": 96,
+          "patients": 8,
+          "eligible": 96,
+          "alarms": 4,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.041666666666666664
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "width_cap": 2,
+      "true_detection": 0.0,
+      "false_abstention": 1.0,
+      "false_alarm_count": 0,
+      "false_n": 120,
+      "min_false_eligibility": 0.0,
+      "max_conditional_false_alarm": null,
+      "conditional_false_defined_events": 0,
+      "cells": [
+        {
+          "event": "null",
+          "n": 24,
+          "patients": 8,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "true",
+          "n": 24,
+          "patients": 8,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 24,
+          "patients": 8,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "feedback",
+          "n": 24,
+          "patients": 8,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "co",
+          "n": 24,
+          "patients": 8,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "delay",
+          "n": 24,
+          "patients": 8,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "width_cap": 3,
+      "true_detection": 0.0,
+      "false_abstention": 0.9,
+      "false_alarm_count": 0,
+      "false_n": 120,
+      "min_false_eligibility": 0.0,
+      "max_conditional_false_alarm": 0.0,
+      "conditional_false_defined_events": 4,
+      "cells": [
+        {
+          "event": "null",
+          "n": 24,
+          "patients": 8,
+          "eligible": 3,
+          "alarms": 0,
+          "abstentions": 21,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 24,
+          "patients": 8,
+          "eligible": 2,
+          "alarms": 0,
+          "abstentions": 22,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 24,
+          "patients": 8,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "feedback",
+          "n": 24,
+          "patients": 8,
+          "eligible": 1,
+          "alarms": 0,
+          "abstentions": 23,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 24,
+          "patients": 8,
+          "eligible": 6,
+          "alarms": 0,
+          "abstentions": 18,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 24,
+          "patients": 8,
+          "eligible": 2,
+          "alarms": 0,
+          "abstentions": 22,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "width_cap": 4,
+      "true_detection": 0.08333333333333333,
+      "false_abstention": 0.6666666666666666,
+      "false_alarm_count": 2,
+      "false_n": 120,
+      "min_false_eligibility": 0.16666666666666666,
+      "max_conditional_false_alarm": 0.2222222222222222,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 24,
+          "patients": 8,
+          "eligible": 9,
+          "alarms": 2,
+          "abstentions": 15,
+          "conditional_false_alarm": 0.2222222222222222
+        },
+        {
+          "event": "true",
+          "n": 24,
+          "patients": 8,
+          "eligible": 5,
+          "alarms": 2,
+          "abstentions": 19,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 24,
+          "patients": 8,
+          "eligible": 4,
+          "alarms": 0,
+          "abstentions": 20,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "feedback",
+          "n": 24,
+          "patients": 8,
+          "eligible": 6,
+          "alarms": 0,
+          "abstentions": 18,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 24,
+          "patients": 8,
+          "eligible": 14,
+          "alarms": 0,
+          "abstentions": 10,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 24,
+          "patients": 8,
+          "eligible": 7,
+          "alarms": 0,
+          "abstentions": 17,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "width_cap": null,
+      "true_detection": 0.3333333333333333,
+      "false_abstention": 0.10833333333333334,
+      "false_alarm_count": 4,
+      "false_n": 120,
+      "min_false_eligibility": 0.875,
+      "max_conditional_false_alarm": 0.09523809523809523,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 24,
+          "patients": 8,
+          "eligible": 21,
+          "alarms": 2,
+          "abstentions": 3,
+          "conditional_false_alarm": 0.09523809523809523
+        },
+        {
+          "event": "true",
+          "n": 24,
+          "patients": 8,
+          "eligible": 22,
+          "alarms": 8,
+          "abstentions": 2,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 24,
+          "patients": 8,
+          "eligible": 22,
+          "alarms": 1,
+          "abstentions": 2,
+          "conditional_false_alarm": 0.045454545454545456
+        },
+        {
+          "event": "feedback",
+          "n": 24,
+          "patients": 8,
+          "eligible": 22,
+          "alarms": 1,
+          "abstentions": 2,
+          "conditional_false_alarm": 0.045454545454545456
+        },
+        {
+          "event": "co",
+          "n": 24,
+          "patients": 8,
+          "eligible": 21,
+          "alarms": 0,
+          "abstentions": 3,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 24,
+          "patients": 8,
+          "eligible": 21,
+          "alarms": 0,
+          "abstentions": 3,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "width_cap": 2,
+      "true_detection": 0.25,
+      "false_abstention": 0.8416666666666667,
+      "false_alarm_count": 1,
+      "false_n": 120,
+      "min_false_eligibility": 0.0,
+      "max_conditional_false_alarm": 0.14285714285714285,
+      "conditional_false_defined_events": 4,
+      "cells": [
+        {
+          "event": "null",
+          "n": 24,
+          "patients": 8,
+          "eligible": 5,
+          "alarms": 0,
+          "abstentions": 19,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 24,
+          "patients": 8,
+          "eligible": 6,
+          "alarms": 6,
+          "abstentions": 18,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 24,
+          "patients": 8,
+          "eligible": 7,
+          "alarms": 1,
+          "abstentions": 17,
+          "conditional_false_alarm": 0.14285714285714285
+        },
+        {
+          "event": "feedback",
+          "n": 24,
+          "patients": 8,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "co",
+          "n": 24,
+          "patients": 8,
+          "eligible": 5,
+          "alarms": 0,
+          "abstentions": 19,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 24,
+          "patients": 8,
+          "eligible": 2,
+          "alarms": 0,
+          "abstentions": 22,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "width_cap": 3,
+      "true_detection": 0.4583333333333333,
+      "false_abstention": 0.4666666666666667,
+      "false_alarm_count": 2,
+      "false_n": 120,
+      "min_false_eligibility": 0.125,
+      "max_conditional_false_alarm": 0.07142857142857142,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 24,
+          "patients": 8,
+          "eligible": 19,
+          "alarms": 1,
+          "abstentions": 5,
+          "conditional_false_alarm": 0.05263157894736842
+        },
+        {
+          "event": "true",
+          "n": 24,
+          "patients": 8,
+          "eligible": 16,
+          "alarms": 11,
+          "abstentions": 8,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 24,
+          "patients": 8,
+          "eligible": 14,
+          "alarms": 1,
+          "abstentions": 10,
+          "conditional_false_alarm": 0.07142857142857142
+        },
+        {
+          "event": "feedback",
+          "n": 24,
+          "patients": 8,
+          "eligible": 3,
+          "alarms": 0,
+          "abstentions": 21,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 24,
+          "patients": 8,
+          "eligible": 16,
+          "alarms": 0,
+          "abstentions": 8,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 24,
+          "patients": 8,
+          "eligible": 12,
+          "alarms": 0,
+          "abstentions": 12,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "width_cap": 4,
+      "true_detection": 0.5,
+      "false_abstention": 0.3416666666666667,
+      "false_alarm_count": 3,
+      "false_n": 120,
+      "min_false_eligibility": 0.375,
+      "max_conditional_false_alarm": 0.1111111111111111,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 24,
+          "patients": 8,
+          "eligible": 19,
+          "alarms": 1,
+          "abstentions": 5,
+          "conditional_false_alarm": 0.05263157894736842
+        },
+        {
+          "event": "true",
+          "n": 24,
+          "patients": 8,
+          "eligible": 20,
+          "alarms": 12,
+          "abstentions": 4,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 24,
+          "patients": 8,
+          "eligible": 19,
+          "alarms": 1,
+          "abstentions": 5,
+          "conditional_false_alarm": 0.05263157894736842
+        },
+        {
+          "event": "feedback",
+          "n": 24,
+          "patients": 8,
+          "eligible": 9,
+          "alarms": 1,
+          "abstentions": 15,
+          "conditional_false_alarm": 0.1111111111111111
+        },
+        {
+          "event": "co",
+          "n": 24,
+          "patients": 8,
+          "eligible": 17,
+          "alarms": 0,
+          "abstentions": 7,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 24,
+          "patients": 8,
+          "eligible": 15,
+          "alarms": 0,
+          "abstentions": 9,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B8",
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "width_cap": null,
+      "true_detection": 0.5416666666666666,
+      "false_abstention": 0.025,
+      "false_alarm_count": 4,
+      "false_n": 120,
+      "min_false_eligibility": 0.875,
+      "max_conditional_false_alarm": 0.08333333333333333,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 24,
+          "patients": 8,
+          "eligible": 24,
+          "alarms": 1,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.041666666666666664
+        },
+        {
+          "event": "true",
+          "n": 24,
+          "patients": 8,
+          "eligible": 24,
+          "alarms": 13,
+          "abstentions": 0,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 24,
+          "patients": 8,
+          "eligible": 24,
+          "alarms": 2,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.08333333333333333
+        },
+        {
+          "event": "feedback",
+          "n": 24,
+          "patients": 8,
+          "eligible": 21,
+          "alarms": 1,
+          "abstentions": 3,
+          "conditional_false_alarm": 0.047619047619047616
+        },
+        {
+          "event": "co",
+          "n": 24,
+          "patients": 8,
+          "eligible": 24,
+          "alarms": 0,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 24,
+          "patients": 8,
+          "eligible": 24,
+          "alarms": 0,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "width_cap": 2,
+      "true_detection": 0.9066666666666666,
+      "false_abstention": 0.05466666666666667,
+      "false_alarm_count": 4,
+      "false_n": 750,
+      "min_false_eligibility": 0.8666666666666667,
+      "max_conditional_false_alarm": 0.013986013986013986,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 150,
+          "patients": 50,
+          "eligible": 145,
+          "alarms": 0,
+          "abstentions": 5,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 150,
+          "patients": 50,
+          "eligible": 139,
+          "alarms": 136,
+          "abstentions": 11,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 150,
+          "patients": 50,
+          "eligible": 130,
+          "alarms": 1,
+          "abstentions": 20,
+          "conditional_false_alarm": 0.007692307692307693
+        },
+        {
+          "event": "feedback",
+          "n": 150,
+          "patients": 50,
+          "eligible": 143,
+          "alarms": 2,
+          "abstentions": 7,
+          "conditional_false_alarm": 0.013986013986013986
+        },
+        {
+          "event": "co",
+          "n": 150,
+          "patients": 50,
+          "eligible": 145,
+          "alarms": 0,
+          "abstentions": 5,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 150,
+          "patients": 50,
+          "eligible": 146,
+          "alarms": 1,
+          "abstentions": 4,
+          "conditional_false_alarm": 0.00684931506849315
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "width_cap": 3,
+      "true_detection": 0.9533333333333334,
+      "false_abstention": 0.004,
+      "false_alarm_count": 5,
+      "false_n": 750,
+      "min_false_eligibility": 0.9933333333333333,
+      "max_conditional_false_alarm": 0.013333333333333334,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 150,
+          "patients": 50,
+          "eligible": 149,
+          "alarms": 1,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.006711409395973154
+        },
+        {
+          "event": "true",
+          "n": 150,
+          "patients": 50,
+          "eligible": 147,
+          "alarms": 143,
+          "abstentions": 3,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 150,
+          "patients": 50,
+          "eligible": 149,
+          "alarms": 1,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.006711409395973154
+        },
+        {
+          "event": "feedback",
+          "n": 150,
+          "patients": 50,
+          "eligible": 150,
+          "alarms": 2,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.013333333333333334
+        },
+        {
+          "event": "co",
+          "n": 150,
+          "patients": 50,
+          "eligible": 150,
+          "alarms": 0,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 150,
+          "patients": 50,
+          "eligible": 149,
+          "alarms": 1,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.006711409395973154
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "width_cap": 4,
+      "true_detection": 0.96,
+      "false_abstention": 0.0,
+      "false_alarm_count": 5,
+      "false_n": 750,
+      "min_false_eligibility": 1.0,
+      "max_conditional_false_alarm": 0.013333333333333334,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 150,
+          "patients": 50,
+          "eligible": 150,
+          "alarms": 1,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.006666666666666667
+        },
+        {
+          "event": "true",
+          "n": 150,
+          "patients": 50,
+          "eligible": 149,
+          "alarms": 144,
+          "abstentions": 1,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 150,
+          "patients": 50,
+          "eligible": 150,
+          "alarms": 1,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.006666666666666667
+        },
+        {
+          "event": "feedback",
+          "n": 150,
+          "patients": 50,
+          "eligible": 150,
+          "alarms": 2,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.013333333333333334
+        },
+        {
+          "event": "co",
+          "n": 150,
+          "patients": 50,
+          "eligible": 150,
+          "alarms": 0,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 150,
+          "patients": 50,
+          "eligible": 150,
+          "alarms": 1,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.006666666666666667
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "width_cap": null,
+      "true_detection": 0.96,
+      "false_abstention": 0.0,
+      "false_alarm_count": 5,
+      "false_n": 750,
+      "min_false_eligibility": 1.0,
+      "max_conditional_false_alarm": 0.013333333333333334,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 150,
+          "patients": 50,
+          "eligible": 150,
+          "alarms": 1,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.006666666666666667
+        },
+        {
+          "event": "true",
+          "n": 150,
+          "patients": 50,
+          "eligible": 150,
+          "alarms": 144,
+          "abstentions": 0,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 150,
+          "patients": 50,
+          "eligible": 150,
+          "alarms": 1,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.006666666666666667
+        },
+        {
+          "event": "feedback",
+          "n": 150,
+          "patients": 50,
+          "eligible": 150,
+          "alarms": 2,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.013333333333333334
+        },
+        {
+          "event": "co",
+          "n": 150,
+          "patients": 50,
+          "eligible": 150,
+          "alarms": 0,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 150,
+          "patients": 50,
+          "eligible": 150,
+          "alarms": 1,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.006666666666666667
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "width_cap": 2,
+      "true_detection": 0.0,
+      "false_abstention": 1.0,
+      "false_alarm_count": 0,
+      "false_n": 250,
+      "min_false_eligibility": 0.0,
+      "max_conditional_false_alarm": null,
+      "conditional_false_defined_events": 0,
+      "cells": [
+        {
+          "event": "null",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "true",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "feedback",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "co",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "delay",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "width_cap": 3,
+      "true_detection": 0.06,
+      "false_abstention": 0.892,
+      "false_alarm_count": 0,
+      "false_n": 250,
+      "min_false_eligibility": 0.06,
+      "max_conditional_false_alarm": 0.0,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 50,
+          "patients": 50,
+          "eligible": 5,
+          "alarms": 0,
+          "abstentions": 45,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 50,
+          "patients": 50,
+          "eligible": 5,
+          "alarms": 3,
+          "abstentions": 45,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 50,
+          "patients": 50,
+          "eligible": 3,
+          "alarms": 0,
+          "abstentions": 47,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "feedback",
+          "n": 50,
+          "patients": 50,
+          "eligible": 6,
+          "alarms": 0,
+          "abstentions": 44,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 50,
+          "patients": 50,
+          "eligible": 7,
+          "alarms": 0,
+          "abstentions": 43,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 50,
+          "patients": 50,
+          "eligible": 6,
+          "alarms": 0,
+          "abstentions": 44,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "width_cap": 4,
+      "true_detection": 0.14,
+      "false_abstention": 0.656,
+      "false_alarm_count": 0,
+      "false_n": 250,
+      "min_false_eligibility": 0.26,
+      "max_conditional_false_alarm": 0.0,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 50,
+          "patients": 50,
+          "eligible": 15,
+          "alarms": 0,
+          "abstentions": 35,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 50,
+          "patients": 50,
+          "eligible": 16,
+          "alarms": 7,
+          "abstentions": 34,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 50,
+          "patients": 50,
+          "eligible": 13,
+          "alarms": 0,
+          "abstentions": 37,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "feedback",
+          "n": 50,
+          "patients": 50,
+          "eligible": 20,
+          "alarms": 0,
+          "abstentions": 30,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 50,
+          "patients": 50,
+          "eligible": 19,
+          "alarms": 0,
+          "abstentions": 31,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 50,
+          "patients": 50,
+          "eligible": 19,
+          "alarms": 0,
+          "abstentions": 31,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "width_cap": null,
+      "true_detection": 0.24,
+      "false_abstention": 0.056,
+      "false_alarm_count": 3,
+      "false_n": 250,
+      "min_false_eligibility": 0.9,
+      "max_conditional_false_alarm": 0.020833333333333332,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 50,
+          "patients": 50,
+          "eligible": 45,
+          "alarms": 0,
+          "abstentions": 5,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 50,
+          "patients": 50,
+          "eligible": 48,
+          "alarms": 12,
+          "abstentions": 2,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 50,
+          "patients": 50,
+          "eligible": 46,
+          "alarms": 0,
+          "abstentions": 4,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "feedback",
+          "n": 50,
+          "patients": 50,
+          "eligible": 48,
+          "alarms": 1,
+          "abstentions": 2,
+          "conditional_false_alarm": 0.020833333333333332
+        },
+        {
+          "event": "co",
+          "n": 50,
+          "patients": 50,
+          "eligible": 48,
+          "alarms": 1,
+          "abstentions": 2,
+          "conditional_false_alarm": 0.020833333333333332
+        },
+        {
+          "event": "delay",
+          "n": 50,
+          "patients": 50,
+          "eligible": 49,
+          "alarms": 1,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.02040816326530612
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "width_cap": 2,
+      "true_detection": 0.32,
+      "false_abstention": 0.74,
+      "false_alarm_count": 0,
+      "false_n": 250,
+      "min_false_eligibility": 0.0,
+      "max_conditional_false_alarm": 0.0,
+      "conditional_false_defined_events": 4,
+      "cells": [
+        {
+          "event": "null",
+          "n": 50,
+          "patients": 50,
+          "eligible": 23,
+          "alarms": 0,
+          "abstentions": 27,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 50,
+          "patients": 50,
+          "eligible": 17,
+          "alarms": 16,
+          "abstentions": 33,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 50,
+          "patients": 50,
+          "eligible": 22,
+          "alarms": 0,
+          "abstentions": 28,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "feedback",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "co",
+          "n": 50,
+          "patients": 50,
+          "eligible": 15,
+          "alarms": 0,
+          "abstentions": 35,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 50,
+          "patients": 50,
+          "eligible": 5,
+          "alarms": 0,
+          "abstentions": 45,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "width_cap": 3,
+      "true_detection": 0.54,
+      "false_abstention": 0.54,
+      "false_alarm_count": 0,
+      "false_n": 250,
+      "min_false_eligibility": 0.16,
+      "max_conditional_false_alarm": 0.0,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 50,
+          "patients": 50,
+          "eligible": 31,
+          "alarms": 0,
+          "abstentions": 19,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 50,
+          "patients": 50,
+          "eligible": 32,
+          "alarms": 27,
+          "abstentions": 18,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 50,
+          "patients": 50,
+          "eligible": 29,
+          "alarms": 0,
+          "abstentions": 21,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "feedback",
+          "n": 50,
+          "patients": 50,
+          "eligible": 8,
+          "alarms": 0,
+          "abstentions": 42,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 50,
+          "patients": 50,
+          "eligible": 29,
+          "alarms": 0,
+          "abstentions": 21,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 50,
+          "patients": 50,
+          "eligible": 18,
+          "alarms": 0,
+          "abstentions": 32,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "width_cap": 4,
+      "true_detection": 0.62,
+      "false_abstention": 0.392,
+      "false_alarm_count": 0,
+      "false_n": 250,
+      "min_false_eligibility": 0.48,
+      "max_conditional_false_alarm": 0.0,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 50,
+          "patients": 50,
+          "eligible": 36,
+          "alarms": 0,
+          "abstentions": 14,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 50,
+          "patients": 50,
+          "eligible": 41,
+          "alarms": 31,
+          "abstentions": 9,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 50,
+          "patients": 50,
+          "eligible": 32,
+          "alarms": 0,
+          "abstentions": 18,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "feedback",
+          "n": 50,
+          "patients": 50,
+          "eligible": 24,
+          "alarms": 0,
+          "abstentions": 26,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 50,
+          "patients": 50,
+          "eligible": 36,
+          "alarms": 0,
+          "abstentions": 14,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 50,
+          "patients": 50,
+          "eligible": 24,
+          "alarms": 0,
+          "abstentions": 26,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "width_cap": null,
+      "true_detection": 0.64,
+      "false_abstention": 0.048,
+      "false_alarm_count": 0,
+      "false_n": 250,
+      "min_false_eligibility": 0.86,
+      "max_conditional_false_alarm": 0.0,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 50,
+          "patients": 50,
+          "eligible": 50,
+          "alarms": 0,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 50,
+          "patients": 50,
+          "eligible": 50,
+          "alarms": 32,
+          "abstentions": 0,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 50,
+          "patients": 50,
+          "eligible": 49,
+          "alarms": 0,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "feedback",
+          "n": 50,
+          "patients": 50,
+          "eligible": 43,
+          "alarms": 0,
+          "abstentions": 7,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 50,
+          "patients": 50,
+          "eligible": 47,
+          "alarms": 0,
+          "abstentions": 3,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 50,
+          "patients": 50,
+          "eligible": 49,
+          "alarms": 0,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "strong_input",
+      "width_cap": 2,
+      "true_detection": 0.56,
+      "false_abstention": 0.15866666666666668,
+      "false_alarm_count": 7,
+      "false_n": 750,
+      "min_false_eligibility": 0.76,
+      "max_conditional_false_alarm": 0.0234375,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 150,
+          "patients": 50,
+          "eligible": 127,
+          "alarms": 0,
+          "abstentions": 23,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 150,
+          "patients": 50,
+          "eligible": 89,
+          "alarms": 84,
+          "abstentions": 61,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 150,
+          "patients": 50,
+          "eligible": 114,
+          "alarms": 2,
+          "abstentions": 36,
+          "conditional_false_alarm": 0.017543859649122806
+        },
+        {
+          "event": "feedback",
+          "n": 150,
+          "patients": 50,
+          "eligible": 132,
+          "alarms": 1,
+          "abstentions": 18,
+          "conditional_false_alarm": 0.007575757575757576
+        },
+        {
+          "event": "co",
+          "n": 150,
+          "patients": 50,
+          "eligible": 130,
+          "alarms": 1,
+          "abstentions": 20,
+          "conditional_false_alarm": 0.007692307692307693
+        },
+        {
+          "event": "delay",
+          "n": 150,
+          "patients": 50,
+          "eligible": 128,
+          "alarms": 3,
+          "abstentions": 22,
+          "conditional_false_alarm": 0.0234375
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "strong_input",
+      "width_cap": 3,
+      "true_detection": 0.8066666666666666,
+      "false_abstention": 0.016,
+      "false_alarm_count": 8,
+      "false_n": 750,
+      "min_false_eligibility": 0.98,
+      "max_conditional_false_alarm": 0.02040816326530612,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 150,
+          "patients": 50,
+          "eligible": 149,
+          "alarms": 0,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 150,
+          "patients": 50,
+          "eligible": 141,
+          "alarms": 121,
+          "abstentions": 9,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 150,
+          "patients": 50,
+          "eligible": 147,
+          "alarms": 3,
+          "abstentions": 3,
+          "conditional_false_alarm": 0.02040816326530612
+        },
+        {
+          "event": "feedback",
+          "n": 150,
+          "patients": 50,
+          "eligible": 148,
+          "alarms": 1,
+          "abstentions": 2,
+          "conditional_false_alarm": 0.006756756756756757
+        },
+        {
+          "event": "co",
+          "n": 150,
+          "patients": 50,
+          "eligible": 147,
+          "alarms": 1,
+          "abstentions": 3,
+          "conditional_false_alarm": 0.006802721088435374
+        },
+        {
+          "event": "delay",
+          "n": 150,
+          "patients": 50,
+          "eligible": 147,
+          "alarms": 3,
+          "abstentions": 3,
+          "conditional_false_alarm": 0.02040816326530612
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "strong_input",
+      "width_cap": 4,
+      "true_detection": 0.82,
+      "false_abstention": 0.008,
+      "false_alarm_count": 8,
+      "false_n": 750,
+      "min_false_eligibility": 0.9866666666666667,
+      "max_conditional_false_alarm": 0.020134228187919462,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 150,
+          "patients": 50,
+          "eligible": 149,
+          "alarms": 0,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 150,
+          "patients": 50,
+          "eligible": 147,
+          "alarms": 123,
+          "abstentions": 3,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 150,
+          "patients": 50,
+          "eligible": 150,
+          "alarms": 3,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.02
+        },
+        {
+          "event": "feedback",
+          "n": 150,
+          "patients": 50,
+          "eligible": 148,
+          "alarms": 1,
+          "abstentions": 2,
+          "conditional_false_alarm": 0.006756756756756757
+        },
+        {
+          "event": "co",
+          "n": 150,
+          "patients": 50,
+          "eligible": 148,
+          "alarms": 1,
+          "abstentions": 2,
+          "conditional_false_alarm": 0.006756756756756757
+        },
+        {
+          "event": "delay",
+          "n": 150,
+          "patients": 50,
+          "eligible": 149,
+          "alarms": 3,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.020134228187919462
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "strong_input",
+      "width_cap": null,
+      "true_detection": 0.8333333333333334,
+      "false_abstention": 0.0013333333333333333,
+      "false_alarm_count": 8,
+      "false_n": 750,
+      "min_false_eligibility": 0.9933333333333333,
+      "max_conditional_false_alarm": 0.02,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 150,
+          "patients": 50,
+          "eligible": 150,
+          "alarms": 0,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 150,
+          "patients": 50,
+          "eligible": 150,
+          "alarms": 125,
+          "abstentions": 0,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 150,
+          "patients": 50,
+          "eligible": 150,
+          "alarms": 3,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.02
+        },
+        {
+          "event": "feedback",
+          "n": 150,
+          "patients": 50,
+          "eligible": 150,
+          "alarms": 1,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.006666666666666667
+        },
+        {
+          "event": "co",
+          "n": 150,
+          "patients": 50,
+          "eligible": 149,
+          "alarms": 1,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.006711409395973154
+        },
+        {
+          "event": "delay",
+          "n": 150,
+          "patients": 50,
+          "eligible": 150,
+          "alarms": 3,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.02
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "closed",
+      "width_cap": 2,
+      "true_detection": 0.0,
+      "false_abstention": 1.0,
+      "false_alarm_count": 0,
+      "false_n": 250,
+      "min_false_eligibility": 0.0,
+      "max_conditional_false_alarm": null,
+      "conditional_false_defined_events": 0,
+      "cells": [
+        {
+          "event": "null",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "true",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "feedback",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "co",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "delay",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "closed",
+      "width_cap": 3,
+      "true_detection": 0.0,
+      "false_abstention": 0.988,
+      "false_alarm_count": 0,
+      "false_n": 250,
+      "min_false_eligibility": 0.0,
+      "max_conditional_false_alarm": 0.0,
+      "conditional_false_defined_events": 2,
+      "cells": [
+        {
+          "event": "null",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "true",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "feedback",
+          "n": 50,
+          "patients": 50,
+          "eligible": 2,
+          "alarms": 0,
+          "abstentions": 48,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 50,
+          "patients": 50,
+          "eligible": 1,
+          "alarms": 0,
+          "abstentions": 49,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "closed",
+      "width_cap": 4,
+      "true_detection": 0.0,
+      "false_abstention": 0.896,
+      "false_alarm_count": 1,
+      "false_n": 250,
+      "min_false_eligibility": 0.06,
+      "max_conditional_false_alarm": 0.2,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 50,
+          "patients": 50,
+          "eligible": 5,
+          "alarms": 1,
+          "abstentions": 45,
+          "conditional_false_alarm": 0.2
+        },
+        {
+          "event": "true",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 50,
+          "patients": 50,
+          "eligible": 3,
+          "alarms": 0,
+          "abstentions": 47,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "feedback",
+          "n": 50,
+          "patients": 50,
+          "eligible": 5,
+          "alarms": 0,
+          "abstentions": 45,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 50,
+          "patients": 50,
+          "eligible": 8,
+          "alarms": 0,
+          "abstentions": 42,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 50,
+          "patients": 50,
+          "eligible": 5,
+          "alarms": 0,
+          "abstentions": 45,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "closed",
+      "width_cap": null,
+      "true_detection": 0.02,
+      "false_abstention": 0.124,
+      "false_alarm_count": 2,
+      "false_n": 250,
+      "min_false_eligibility": 0.76,
+      "max_conditional_false_alarm": 0.022222222222222223,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 50,
+          "patients": 50,
+          "eligible": 45,
+          "alarms": 1,
+          "abstentions": 5,
+          "conditional_false_alarm": 0.022222222222222223
+        },
+        {
+          "event": "true",
+          "n": 50,
+          "patients": 50,
+          "eligible": 29,
+          "alarms": 1,
+          "abstentions": 21,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 50,
+          "patients": 50,
+          "eligible": 38,
+          "alarms": 0,
+          "abstentions": 12,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "feedback",
+          "n": 50,
+          "patients": 50,
+          "eligible": 46,
+          "alarms": 0,
+          "abstentions": 4,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 50,
+          "patients": 50,
+          "eligible": 45,
+          "alarms": 0,
+          "abstentions": 5,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 50,
+          "patients": 50,
+          "eligible": 45,
+          "alarms": 1,
+          "abstentions": 5,
+          "conditional_false_alarm": 0.022222222222222223
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "combined",
+      "width_cap": 2,
+      "true_detection": 0.0,
+      "false_abstention": 1.0,
+      "false_alarm_count": 0,
+      "false_n": 250,
+      "min_false_eligibility": 0.0,
+      "max_conditional_false_alarm": null,
+      "conditional_false_defined_events": 0,
+      "cells": [
+        {
+          "event": "null",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "true",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "feedback",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "co",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "delay",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "combined",
+      "width_cap": 3,
+      "true_detection": 0.0,
+      "false_abstention": 1.0,
+      "false_alarm_count": 0,
+      "false_n": 250,
+      "min_false_eligibility": 0.0,
+      "max_conditional_false_alarm": null,
+      "conditional_false_defined_events": 0,
+      "cells": [
+        {
+          "event": "null",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "true",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "feedback",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "co",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "delay",
+          "n": 50,
+          "patients": 50,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 50,
+          "conditional_false_alarm": null
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "combined",
+      "width_cap": 4,
+      "true_detection": 0.02,
+      "false_abstention": 0.964,
+      "false_alarm_count": 0,
+      "false_n": 250,
+      "min_false_eligibility": 0.02,
+      "max_conditional_false_alarm": 0.0,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 50,
+          "patients": 50,
+          "eligible": 2,
+          "alarms": 0,
+          "abstentions": 48,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 50,
+          "patients": 50,
+          "eligible": 1,
+          "alarms": 1,
+          "abstentions": 49,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 50,
+          "patients": 50,
+          "eligible": 2,
+          "alarms": 0,
+          "abstentions": 48,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "feedback",
+          "n": 50,
+          "patients": 50,
+          "eligible": 2,
+          "alarms": 0,
+          "abstentions": 48,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 50,
+          "patients": 50,
+          "eligible": 2,
+          "alarms": 0,
+          "abstentions": 48,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 50,
+          "patients": 50,
+          "eligible": 1,
+          "alarms": 0,
+          "abstentions": 49,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "combined",
+      "width_cap": null,
+      "true_detection": 0.02,
+      "false_abstention": 0.384,
+      "false_alarm_count": 0,
+      "false_n": 250,
+      "min_false_eligibility": 0.54,
+      "max_conditional_false_alarm": 0.0,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 50,
+          "patients": 50,
+          "eligible": 29,
+          "alarms": 0,
+          "abstentions": 21,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 50,
+          "patients": 50,
+          "eligible": 8,
+          "alarms": 1,
+          "abstentions": 42,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 50,
+          "patients": 50,
+          "eligible": 28,
+          "alarms": 0,
+          "abstentions": 22,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "feedback",
+          "n": 50,
+          "patients": 50,
+          "eligible": 38,
+          "alarms": 0,
+          "abstentions": 12,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 50,
+          "patients": 50,
+          "eligible": 27,
+          "alarms": 0,
+          "abstentions": 23,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 50,
+          "patients": 50,
+          "eligible": 32,
+          "alarms": 0,
+          "abstentions": 18,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "width_cap": 2,
+      "true_detection": 0.88,
+      "false_abstention": 0.08266666666666667,
+      "false_alarm_count": 22,
+      "false_n": 750,
+      "min_false_eligibility": 0.8866666666666667,
+      "max_conditional_false_alarm": 0.05,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 150,
+          "patients": 15,
+          "eligible": 140,
+          "alarms": 7,
+          "abstentions": 10,
+          "conditional_false_alarm": 0.05
+        },
+        {
+          "event": "true",
+          "n": 150,
+          "patients": 15,
+          "eligible": 132,
+          "alarms": 132,
+          "abstentions": 18,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 150,
+          "patients": 15,
+          "eligible": 133,
+          "alarms": 6,
+          "abstentions": 17,
+          "conditional_false_alarm": 0.045112781954887216
+        },
+        {
+          "event": "feedback",
+          "n": 150,
+          "patients": 15,
+          "eligible": 139,
+          "alarms": 4,
+          "abstentions": 11,
+          "conditional_false_alarm": 0.02877697841726619
+        },
+        {
+          "event": "co",
+          "n": 150,
+          "patients": 15,
+          "eligible": 139,
+          "alarms": 2,
+          "abstentions": 11,
+          "conditional_false_alarm": 0.014388489208633094
+        },
+        {
+          "event": "delay",
+          "n": 150,
+          "patients": 15,
+          "eligible": 137,
+          "alarms": 3,
+          "abstentions": 13,
+          "conditional_false_alarm": 0.021897810218978103
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "width_cap": 3,
+      "true_detection": 0.9533333333333334,
+      "false_abstention": 0.005333333333333333,
+      "false_alarm_count": 24,
+      "false_n": 750,
+      "min_false_eligibility": 0.9866666666666667,
+      "max_conditional_false_alarm": 0.0472972972972973,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 150,
+          "patients": 15,
+          "eligible": 149,
+          "alarms": 7,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.04697986577181208
+        },
+        {
+          "event": "true",
+          "n": 150,
+          "patients": 15,
+          "eligible": 148,
+          "alarms": 143,
+          "abstentions": 2,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 150,
+          "patients": 15,
+          "eligible": 148,
+          "alarms": 7,
+          "abstentions": 2,
+          "conditional_false_alarm": 0.0472972972972973
+        },
+        {
+          "event": "feedback",
+          "n": 150,
+          "patients": 15,
+          "eligible": 149,
+          "alarms": 4,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.026845637583892617
+        },
+        {
+          "event": "co",
+          "n": 150,
+          "patients": 15,
+          "eligible": 150,
+          "alarms": 2,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.013333333333333334
+        },
+        {
+          "event": "delay",
+          "n": 150,
+          "patients": 15,
+          "eligible": 150,
+          "alarms": 4,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.02666666666666667
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "width_cap": 4,
+      "true_detection": 0.96,
+      "false_abstention": 0.0,
+      "false_alarm_count": 24,
+      "false_n": 750,
+      "min_false_eligibility": 1.0,
+      "max_conditional_false_alarm": 0.04666666666666667,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 150,
+          "patients": 15,
+          "eligible": 150,
+          "alarms": 7,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.04666666666666667
+        },
+        {
+          "event": "true",
+          "n": 150,
+          "patients": 15,
+          "eligible": 150,
+          "alarms": 144,
+          "abstentions": 0,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 150,
+          "patients": 15,
+          "eligible": 150,
+          "alarms": 7,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.04666666666666667
+        },
+        {
+          "event": "feedback",
+          "n": 150,
+          "patients": 15,
+          "eligible": 150,
+          "alarms": 4,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.02666666666666667
+        },
+        {
+          "event": "co",
+          "n": 150,
+          "patients": 15,
+          "eligible": 150,
+          "alarms": 2,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.013333333333333334
+        },
+        {
+          "event": "delay",
+          "n": 150,
+          "patients": 15,
+          "eligible": 150,
+          "alarms": 4,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.02666666666666667
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "width_cap": null,
+      "true_detection": 0.96,
+      "false_abstention": 0.0,
+      "false_alarm_count": 24,
+      "false_n": 750,
+      "min_false_eligibility": 1.0,
+      "max_conditional_false_alarm": 0.04666666666666667,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 150,
+          "patients": 15,
+          "eligible": 150,
+          "alarms": 7,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.04666666666666667
+        },
+        {
+          "event": "true",
+          "n": 150,
+          "patients": 15,
+          "eligible": 150,
+          "alarms": 144,
+          "abstentions": 0,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 150,
+          "patients": 15,
+          "eligible": 150,
+          "alarms": 7,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.04666666666666667
+        },
+        {
+          "event": "feedback",
+          "n": 150,
+          "patients": 15,
+          "eligible": 150,
+          "alarms": 4,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.02666666666666667
+        },
+        {
+          "event": "co",
+          "n": 150,
+          "patients": 15,
+          "eligible": 150,
+          "alarms": 2,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.013333333333333334
+        },
+        {
+          "event": "delay",
+          "n": 150,
+          "patients": 15,
+          "eligible": 150,
+          "alarms": 4,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.02666666666666667
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "width_cap": 2,
+      "true_detection": 0.0,
+      "false_abstention": 1.0,
+      "false_alarm_count": 0,
+      "false_n": 150,
+      "min_false_eligibility": 0.0,
+      "max_conditional_false_alarm": null,
+      "conditional_false_defined_events": 0,
+      "cells": [
+        {
+          "event": "null",
+          "n": 30,
+          "patients": 15,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 30,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "true",
+          "n": 30,
+          "patients": 15,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 30,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 30,
+          "patients": 15,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 30,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "feedback",
+          "n": 30,
+          "patients": 15,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 30,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "co",
+          "n": 30,
+          "patients": 15,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 30,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "delay",
+          "n": 30,
+          "patients": 15,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 30,
+          "conditional_false_alarm": null
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "width_cap": 3,
+      "true_detection": 0.1,
+      "false_abstention": 0.8333333333333334,
+      "false_alarm_count": 1,
+      "false_n": 150,
+      "min_false_eligibility": 0.0,
+      "max_conditional_false_alarm": 0.125,
+      "conditional_false_defined_events": 4,
+      "cells": [
+        {
+          "event": "null",
+          "n": 30,
+          "patients": 15,
+          "eligible": 8,
+          "alarms": 1,
+          "abstentions": 22,
+          "conditional_false_alarm": 0.125
+        },
+        {
+          "event": "true",
+          "n": 30,
+          "patients": 15,
+          "eligible": 6,
+          "alarms": 3,
+          "abstentions": 24,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 30,
+          "patients": 15,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 30,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "feedback",
+          "n": 30,
+          "patients": 15,
+          "eligible": 3,
+          "alarms": 0,
+          "abstentions": 27,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 30,
+          "patients": 15,
+          "eligible": 11,
+          "alarms": 0,
+          "abstentions": 19,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 30,
+          "patients": 15,
+          "eligible": 3,
+          "alarms": 0,
+          "abstentions": 27,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "width_cap": 4,
+      "true_detection": 0.16666666666666666,
+      "false_abstention": 0.5533333333333333,
+      "false_alarm_count": 2,
+      "false_n": 150,
+      "min_false_eligibility": 0.36666666666666664,
+      "max_conditional_false_alarm": 0.07692307692307693,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 30,
+          "patients": 15,
+          "eligible": 14,
+          "alarms": 1,
+          "abstentions": 16,
+          "conditional_false_alarm": 0.07142857142857142
+        },
+        {
+          "event": "true",
+          "n": 30,
+          "patients": 15,
+          "eligible": 16,
+          "alarms": 5,
+          "abstentions": 14,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 30,
+          "patients": 15,
+          "eligible": 11,
+          "alarms": 0,
+          "abstentions": 19,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "feedback",
+          "n": 30,
+          "patients": 15,
+          "eligible": 13,
+          "alarms": 1,
+          "abstentions": 17,
+          "conditional_false_alarm": 0.07692307692307693
+        },
+        {
+          "event": "co",
+          "n": 30,
+          "patients": 15,
+          "eligible": 17,
+          "alarms": 0,
+          "abstentions": 13,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 30,
+          "patients": 15,
+          "eligible": 12,
+          "alarms": 0,
+          "abstentions": 18,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "width_cap": null,
+      "true_detection": 0.3333333333333333,
+      "false_abstention": 0.04666666666666667,
+      "false_alarm_count": 5,
+      "false_n": 150,
+      "min_false_eligibility": 0.9,
+      "max_conditional_false_alarm": 0.06896551724137931,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 30,
+          "patients": 15,
+          "eligible": 30,
+          "alarms": 1,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.03333333333333333
+        },
+        {
+          "event": "true",
+          "n": 30,
+          "patients": 15,
+          "eligible": 29,
+          "alarms": 10,
+          "abstentions": 1,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 30,
+          "patients": 15,
+          "eligible": 28,
+          "alarms": 1,
+          "abstentions": 2,
+          "conditional_false_alarm": 0.03571428571428571
+        },
+        {
+          "event": "feedback",
+          "n": 30,
+          "patients": 15,
+          "eligible": 29,
+          "alarms": 2,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.06896551724137931
+        },
+        {
+          "event": "co",
+          "n": 30,
+          "patients": 15,
+          "eligible": 29,
+          "alarms": 0,
+          "abstentions": 1,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 30,
+          "patients": 15,
+          "eligible": 27,
+          "alarms": 1,
+          "abstentions": 3,
+          "conditional_false_alarm": 0.037037037037037035
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "width_cap": 2,
+      "true_detection": 0.3,
+      "false_abstention": 0.76,
+      "false_alarm_count": 1,
+      "false_n": 150,
+      "min_false_eligibility": 0.0,
+      "max_conditional_false_alarm": 0.1111111111111111,
+      "conditional_false_defined_events": 4,
+      "cells": [
+        {
+          "event": "null",
+          "n": 30,
+          "patients": 15,
+          "eligible": 13,
+          "alarms": 0,
+          "abstentions": 17,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 30,
+          "patients": 15,
+          "eligible": 10,
+          "alarms": 9,
+          "abstentions": 20,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 30,
+          "patients": 15,
+          "eligible": 9,
+          "alarms": 1,
+          "abstentions": 21,
+          "conditional_false_alarm": 0.1111111111111111
+        },
+        {
+          "event": "feedback",
+          "n": 30,
+          "patients": 15,
+          "eligible": 0,
+          "alarms": 0,
+          "abstentions": 30,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "co",
+          "n": 30,
+          "patients": 15,
+          "eligible": 11,
+          "alarms": 0,
+          "abstentions": 19,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 30,
+          "patients": 15,
+          "eligible": 3,
+          "alarms": 0,
+          "abstentions": 27,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "width_cap": 3,
+      "true_detection": 0.5333333333333333,
+      "false_abstention": 0.4866666666666667,
+      "false_alarm_count": 1,
+      "false_n": 150,
+      "min_false_eligibility": 0.23333333333333334,
+      "max_conditional_false_alarm": 0.045454545454545456,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 30,
+          "patients": 15,
+          "eligible": 21,
+          "alarms": 0,
+          "abstentions": 9,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 30,
+          "patients": 15,
+          "eligible": 18,
+          "alarms": 16,
+          "abstentions": 12,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 30,
+          "patients": 15,
+          "eligible": 22,
+          "alarms": 1,
+          "abstentions": 8,
+          "conditional_false_alarm": 0.045454545454545456
+        },
+        {
+          "event": "feedback",
+          "n": 30,
+          "patients": 15,
+          "eligible": 7,
+          "alarms": 0,
+          "abstentions": 23,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 30,
+          "patients": 15,
+          "eligible": 18,
+          "alarms": 0,
+          "abstentions": 12,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 30,
+          "patients": 15,
+          "eligible": 9,
+          "alarms": 0,
+          "abstentions": 21,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "width_cap": 4,
+      "true_detection": 0.6666666666666666,
+      "false_abstention": 0.32666666666666666,
+      "false_alarm_count": 1,
+      "false_n": 150,
+      "min_false_eligibility": 0.5,
+      "max_conditional_false_alarm": 0.043478260869565216,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 30,
+          "patients": 15,
+          "eligible": 27,
+          "alarms": 0,
+          "abstentions": 3,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 30,
+          "patients": 15,
+          "eligible": 25,
+          "alarms": 20,
+          "abstentions": 5,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 30,
+          "patients": 15,
+          "eligible": 23,
+          "alarms": 1,
+          "abstentions": 7,
+          "conditional_false_alarm": 0.043478260869565216
+        },
+        {
+          "event": "feedback",
+          "n": 30,
+          "patients": 15,
+          "eligible": 16,
+          "alarms": 0,
+          "abstentions": 14,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 30,
+          "patients": 15,
+          "eligible": 20,
+          "alarms": 0,
+          "abstentions": 10,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 30,
+          "patients": 15,
+          "eligible": 15,
+          "alarms": 0,
+          "abstentions": 15,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    },
+    {
+      "batch": "B9",
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "width_cap": null,
+      "true_detection": 0.7,
+      "false_abstention": 0.013333333333333334,
+      "false_alarm_count": 1,
+      "false_n": 150,
+      "min_false_eligibility": 0.9333333333333333,
+      "max_conditional_false_alarm": 0.03333333333333333,
+      "conditional_false_defined_events": 5,
+      "cells": [
+        {
+          "event": "null",
+          "n": 30,
+          "patients": 15,
+          "eligible": 30,
+          "alarms": 0,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "true",
+          "n": 30,
+          "patients": 15,
+          "eligible": 29,
+          "alarms": 21,
+          "abstentions": 1,
+          "conditional_false_alarm": null
+        },
+        {
+          "event": "driver",
+          "n": 30,
+          "patients": 15,
+          "eligible": 30,
+          "alarms": 1,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.03333333333333333
+        },
+        {
+          "event": "feedback",
+          "n": 30,
+          "patients": 15,
+          "eligible": 28,
+          "alarms": 0,
+          "abstentions": 2,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "co",
+          "n": 30,
+          "patients": 15,
+          "eligible": 30,
+          "alarms": 0,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.0
+        },
+        {
+          "event": "delay",
+          "n": 30,
+          "patients": 15,
+          "eligible": 30,
+          "alarms": 0,
+          "abstentions": 0,
+          "conditional_false_alarm": 0.0
+        }
+      ]
+    }
+  ]
+}

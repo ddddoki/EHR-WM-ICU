@@ -1,0 +1,42 @@
+{
+  "named_drug_rows": 0,
+  "drug_mentions_in_value": 0,
+  "explicit_unit_rows": 0,
+  "numeric_rows": 0,
+  "matched_same_entry_dose_rows": 0,
+  "matched_patients": 0,
+  "matched_entry_minus_chart_minutes": {
+    "n": 0,
+    "p10": null,
+    "median": null,
+    "p90": null,
+    "max": null
+  },
+  "nursing_vital_clock_only": [
+    {
+      "label": "Non-Invasive BP",
+      "name": "Non-Invasive BP Mean",
+      "rows": 982867,
+      "median_lag": 0.0,
+      "p90_lag": 63.0,
+      "negative_lag": 5898
+    },
+    {
+      "label": "Invasive BP",
+      "name": "Invasive BP Mean",
+      "rows": 303218,
+      "median_lag": 0.0,
+      "p90_lag": 64.0,
+      "negative_lag": 3144
+    },
+    {
+      "label": "Heart Rate",
+      "name": "Heart Rate",
+      "rows": 1421503,
+      "median_lag": 0.0,
+      "p90_lag": 52.0,
+      "negative_lag": 9917
+    }
+  ],
+  "independent_administration_clock_verified": false
+}

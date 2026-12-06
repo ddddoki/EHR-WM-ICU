@@ -1,0 +1,47 @@
+{
+  "passed": false,
+  "gpu_hybrid_seconds": 162.5480685099028,
+  "reference_cpu_seconds": 711.0402318588458,
+  "speedup_vs_one_cpu_path": 4.374338239617579,
+  "observation_equal": true,
+  "features_exactly_equal": true,
+  "checks": [
+    {
+      "bundle": "D30",
+      "same_errors": true,
+      "supports_exactly_equal": true,
+      "branch_statuses_equal": true,
+      "shared_points": 77,
+      "gpu_points": 77,
+      "cpu_points": 77,
+      "max_shared_nll_error": 0.0014538643381456495,
+      "projection_repairs": 0,
+      "error": null
+    },
+    {
+      "bundle": "D60",
+      "same_errors": true,
+      "supports_exactly_equal": true,
+      "branch_statuses_equal": true,
+      "shared_points": 131,
+      "gpu_points": 131,
+      "cpu_points": 131,
+      "max_shared_nll_error": 0.0014538643381456495,
+      "projection_repairs": 0,
+      "error": null
+    },
+    {
+      "bundle": "C60",
+      "same_errors": true,
+      "supports_exactly_equal": true,
+      "branch_statuses_equal": true,
+      "shared_points": 137,
+      "gpu_points": 137,
+      "cpu_points": 137,
+      "max_shared_nll_error": 0.5880472393231457,
+      "projection_repairs": 0,
+      "error": null
+    }
+  ],
+  "scope": "One engineering path; original 48-worker experiment unchanged"
+}

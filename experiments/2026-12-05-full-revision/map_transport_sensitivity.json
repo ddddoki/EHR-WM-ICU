@@ -1,0 +1,343 @@
+{
+  "reserved": {
+    "concomitant": {
+      "no_concomitant": {
+        "patients": 1626,
+        "mean": -0.050515995393417494,
+        "ci": [
+          -0.10620854231530741,
+          0.002379588329194082
+        ],
+        "positive_fraction": 0.46924969249692494,
+        "origins": 19379
+      },
+      "concomitant": {
+        "patients": 629,
+        "mean": -0.04616434887594767,
+        "ci": [
+          -0.1314067410180166,
+          0.03882377355398452
+        ],
+        "positive_fraction": 0.492845786963434,
+        "origins": 3410
+      },
+      "within_patient_concomitant_minus_no": {
+        "patients": 548,
+        "mean": -0.03062076552047817,
+        "ci": [
+          -0.1514716368128277,
+          0.10856754122716798
+        ],
+        "positive_fraction": 0.5072992700729927
+      },
+      "between_strata_difference": {
+        "delta": 0.004351646517469825,
+        "ci": [
+          -0.09409151566829717,
+          0.10442119501915959
+        ]
+      }
+    },
+    "targets": {
+      "all": {
+        "M2": 8.050489144316938,
+        "GRU": 8.099203795105456,
+        "patients": 1706,
+        "mean": -0.04871465078851894,
+        "ci": [
+          -0.09375042561563479,
+          -0.0027438328126751796
+        ],
+        "positive_fraction": 0.4730363423212192
+      },
+      "whole_hours": {
+        "M2": 8.040104334429422,
+        "GRU": 8.091440867098617,
+        "patients": 1706,
+        "mean": -0.05133653266919518,
+        "ci": [
+          -0.09566984911272158,
+          -0.005595884280461791
+        ],
+        "positive_fraction": 0.4654161781946073
+      },
+      "paired_change_in_gap": {
+        "patients": 1706,
+        "mean": -0.0026218818806762333,
+        "ci": [
+          -0.010329455598724372,
+          0.0048893079491675005
+        ],
+        "positive_fraction": 0.2620164126611958
+      },
+      "origins": 22710
+    },
+    "confirmed_NE_already_active": {
+      "no_concomitant": {
+        "patients": 1527,
+        "mean": -0.06370336367101331,
+        "ci": [
+          -0.1179099874791548,
+          -0.008729695108296673
+        ],
+        "positive_fraction": 0.45841519318926,
+        "origins": 13162
+      },
+      "concomitant": {
+        "patients": 544,
+        "mean": -0.07611610871437818,
+        "ci": [
+          -0.16737795178663722,
+          0.01449999230248713
+        ],
+        "positive_fraction": 0.4834558823529412,
+        "origins": 2453
+      },
+      "within_patient_concomitant_minus_no": {
+        "patients": 455,
+        "mean": -0.018214720481093006,
+        "ci": [
+          -0.1454995598663357,
+          0.1267007166083632
+        ],
+        "positive_fraction": 0.5076923076923077
+      },
+      "between_strata_difference": {
+        "delta": -0.01241274504336487,
+        "ci": [
+          -0.11928018563631618,
+          0.08901566370216123
+        ]
+      }
+    }
+  },
+  "eicu": {
+    "concomitant": {
+      "no_concomitant": {
+        "patients": 111,
+        "mean": 0.06883956131814263,
+        "ci": [
+          -0.2249909877391046,
+          0.4221394348001714
+        ],
+        "positive_fraction": 0.5585585585585585,
+        "origins": 1096
+      },
+      "concomitant": {
+        "patients": 27,
+        "mean": 0.7585595606261865,
+        "ci": [
+          0.2733527576744806,
+          1.3321782615473963
+        ],
+        "positive_fraction": 0.6666666666666666,
+        "origins": 423
+      },
+      "within_patient_concomitant_minus_no": {
+        "patients": 18,
+        "mean": -0.35652822656787064,
+        "ci": [
+          -2.1461374184388444,
+          0.9992425561709766
+        ],
+        "positive_fraction": 0.4444444444444444
+      },
+      "between_strata_difference": {
+        "delta": 0.6897199993080438,
+        "ci": [
+          0.056778904981076614,
+          1.3778584528769773
+        ]
+      }
+    },
+    "targets": {
+      "all": {
+        "M2": 8.183866339440069,
+        "GRU": 8.1116577953311,
+        "patients": 120,
+        "mean": 0.0722085441089685,
+        "ci": [
+          -0.1519474619097688,
+          0.29873176704822757
+        ],
+        "positive_fraction": 0.5916666666666667
+      },
+      "whole_hours": {
+        "M2": 8.279423009130474,
+        "GRU": 8.193286485932523,
+        "patients": 120,
+        "mean": 0.08613652319794952,
+        "ci": [
+          -0.15230059247280567,
+          0.3195295240259989
+        ],
+        "positive_fraction": 0.5916666666666667
+      },
+      "paired_change_in_gap": {
+        "patients": 120,
+        "mean": 0.013927979088981017,
+        "ci": [
+          -0.026456058431706984,
+          0.05508811837806307
+        ],
+        "positive_fraction": 0.5833333333333334
+      },
+      "origins": 1519
+    },
+    "confirmed_NE_already_active": {
+      "no_concomitant": {
+        "patients": 109,
+        "mean": 0.06252283387994059,
+        "ci": [
+          -0.21538948762142085,
+          0.4233363408545171
+        ],
+        "positive_fraction": 0.5412844036697247,
+        "origins": 984
+      },
+      "concomitant": {
+        "patients": 24,
+        "mean": 0.916410500009941,
+        "ci": [
+          0.40481799488025183,
+          1.5171221281366172
+        ],
+        "positive_fraction": 0.7083333333333334,
+        "origins": 409
+      },
+      "within_patient_concomitant_minus_no": {
+        "patients": 14,
+        "mean": -0.11100450330431892,
+        "ci": [
+          -2.3184501160619035,
+          1.5901060651793644
+        ],
+        "positive_fraction": 0.6428571428571429
+      },
+      "between_strata_difference": {
+        "delta": 0.8538876661300003,
+        "ci": [
+          0.1450976799645947,
+          1.5652869442506214
+        ]
+      }
+    },
+    "dominant": {
+      "overall": {
+        "patients": 105,
+        "origins": 1388,
+        "mass_share": 0.875,
+        "M2": 8.206594234361908,
+        "GRU": 8.062431305840839,
+        "delta": 0.144162928521068,
+        "ci": [
+          -0.05983525309364337,
+          0.3586638562438266
+        ],
+        "contribution_to_gap": 0.1261425624559345,
+        "M2_signed": 0.07537594439648818,
+        "GRU_signed": -0.6305927377937746
+      },
+      "concomitant": {
+        "no_concomitant": {
+          "patients": 96,
+          "mean": 0.14090075232010266,
+          "ci": [
+            -0.1382128789257552,
+            0.5037719847785807
+          ],
+          "positive_fraction": 0.5416666666666666,
+          "origins": 972
+        },
+        "concomitant": {
+          "patients": 25,
+          "mean": 0.6751618822609063,
+          "ci": [
+            0.15113853507306388,
+            1.2946700792558126
+          ],
+          "positive_fraction": 0.68,
+          "origins": 416
+        },
+        "within_patient_concomitant_minus_no": {
+          "patients": 16,
+          "mean": -0.4411132368660441,
+          "ci": [
+            -2.4544235777208896,
+            1.084128893715159
+          ],
+          "positive_fraction": 0.4375
+        },
+        "between_strata_difference": {
+          "delta": 0.5342611299408037,
+          "ci": [
+            -0.10129574996568207,
+            1.214423377104221
+          ]
+        }
+      }
+    },
+    "remaining": {
+      "overall": {
+        "patients": 15,
+        "origins": 131,
+        "mass_share": 0.125,
+        "M2": 8.024771074987198,
+        "GRU": 8.456243221762927,
+        "delta": -0.4314721467757279,
+        "ci": [
+          -1.5174303658633839,
+          0.4887668367479827
+        ],
+        "contribution_to_gap": -0.05393401834696599,
+        "M2_signed": -1.8402743855666408,
+        "GRU_signed": -4.0153877951569195
+      },
+      "concomitant": {
+        "no_concomitant": {
+          "patients": 15,
+          "mean": -0.39235206109440135,
+          "ci": [
+            -1.5686266732357093,
+            0.5356990774619306
+          ],
+          "positive_fraction": 0.6666666666666666,
+          "origins": 124
+        }
+      }
+    },
+    "dense_recording_by_concomitant": {
+      "False": {
+        "patients": 107,
+        "origins": 1036,
+        "mass_share": 0.7652227933463553,
+        "M2": 8.001889127816309,
+        "GRU": 8.048959580686743,
+        "delta": -0.04707045287043434,
+        "ci": [
+          -0.24768384196536058,
+          0.15304714836341388
+        ],
+        "contribution_to_gap": -0.03601938342959168,
+        "M2_signed": -0.6339572564435696,
+        "GRU_signed": -1.4149136656445171
+      },
+      "True": {
+        "patients": 25,
+        "origins": 412,
+        "mass_share": 0.1347434110501883,
+        "M2": 7.45951871263957,
+        "GRU": 6.555079211557713,
+        "delta": 0.9044395010818583,
+        "ci": [
+          0.20318820035828003,
+          1.7202410731518265
+        ],
+        "contribution_to_gap": 0.12186726346430007,
+        "M2_signed": -1.171820373880355,
+        "GRU_signed": -1.8045194534364237
+      }
+    }
+  },
+  "method": "Subgroup means give patients equal weight within their eligible subgroup; within-patient contrast gives each patient with both exposure states one vote. Conditional on evaluated hospitals. Concomitant is the pre-origin non-NE indicator, not a specific drug or diagnosis. Integer-hour sensitivity uses identical origins for the two schedules."
+}

@@ -1,0 +1,1659 @@
+{
+  "data": {
+    "patients": {
+      "train": 3000,
+      "dev": 86,
+      "cal": 87,
+      "blind": 81
+    },
+    "test_overlap": 0,
+    "simulator_fixed_onset_parity": true,
+    "rows": {
+      "train": 36000,
+      "dev": 2064,
+      "cal": 2088,
+      "blind": 1944
+    }
+  },
+  "clock": {
+    "ordinary_AUROC": 0.5,
+    "pairwise_clock_inputs_identical": true
+  },
+  "fits": {
+    "A": {
+      "1203": {
+        "arm": "A",
+        "seed": 1203,
+        "best_epoch": 50,
+        "temp": 0.95665692275075,
+        "cal_feasible": true,
+        "parity_max": 0.0,
+        "trainable": 1476064
+      },
+      "1204": {
+        "arm": "A",
+        "seed": 1204,
+        "best_epoch": 24,
+        "temp": 0.8218759147586129,
+        "cal_feasible": true,
+        "parity_max": 0.0,
+        "trainable": 1476064
+      },
+      "1205": {
+        "arm": "A",
+        "seed": 1205,
+        "best_epoch": 41,
+        "temp": 0.8928509432038972,
+        "cal_feasible": true,
+        "parity_max": 0.0,
+        "trainable": 1476064
+      }
+    },
+    "B": {
+      "1203": {
+        "arm": "B",
+        "seed": 1203,
+        "best_epoch": 17,
+        "temp": 1.1290199991987537,
+        "cal_feasible": true,
+        "parity_max": 0.0,
+        "trainable": 1574625
+      },
+      "1204": {
+        "arm": "B",
+        "seed": 1204,
+        "best_epoch": 6,
+        "temp": 0.95665692275075,
+        "cal_feasible": true,
+        "parity_max": 0.0,
+        "trainable": 1574625
+      },
+      "1205": {
+        "arm": "B",
+        "seed": 1205,
+        "best_epoch": 25,
+        "temp": 1.176760247917295,
+        "cal_feasible": true,
+        "parity_max": 0.0,
+        "trainable": 1574625
+      }
+    },
+    "C": {
+      "1203": {
+        "arm": "C",
+        "seed": 1203,
+        "best_epoch": 20,
+        "temp": 1.1931181173207726,
+        "cal_feasible": true,
+        "parity_max": 0.0,
+        "trainable": 1574625
+      },
+      "1204": {
+        "arm": "C",
+        "seed": 1204,
+        "best_epoch": 9,
+        "temp": 1.0832165352685683,
+        "cal_feasible": true,
+        "parity_max": 0.0,
+        "trainable": 1574625
+      },
+      "1205": {
+        "arm": "C",
+        "seed": 1205,
+        "best_epoch": 8,
+        "temp": 0.969955187230695,
+        "cal_feasible": true,
+        "parity_max": 0.0,
+        "trainable": 1574625
+      }
+    },
+    "D": {
+      "1203": {
+        "arm": "D",
+        "seed": 1203,
+        "best_epoch": 9,
+        "temp": 1.0982740753673024,
+        "cal_feasible": true,
+        "parity_max": 0.0,
+        "trainable": 1574625
+      },
+      "1204": {
+        "arm": "D",
+        "seed": 1204,
+        "best_epoch": 39,
+        "temp": 1.2783821479747266,
+        "cal_feasible": true,
+        "parity_max": 0.0,
+        "trainable": 1574625
+      },
+      "1205": {
+        "arm": "D",
+        "seed": 1205,
+        "best_epoch": 8,
+        "temp": 0.969955187230695,
+        "cal_feasible": true,
+        "parity_max": 0.0,
+        "trainable": 1574625
+      }
+    },
+    "E": {
+      "1203": {
+        "arm": "E",
+        "seed": 1203,
+        "best_epoch": 9,
+        "temp": 1.0982740753673024,
+        "cal_feasible": true,
+        "parity_max": 0.0,
+        "trainable": 1574625
+      },
+      "1204": {
+        "arm": "E",
+        "seed": 1204,
+        "best_epoch": 41,
+        "temp": 1.3141701548399283,
+        "cal_feasible": true,
+        "parity_max": 0.0,
+        "trainable": 1574625
+      },
+      "1205": {
+        "arm": "E",
+        "seed": 1205,
+        "best_epoch": 8,
+        "temp": 0.95665692275075,
+        "cal_feasible": true,
+        "parity_max": 0.0,
+        "trainable": 1574625
+      }
+    }
+  },
+  "cal": {
+    "patients": 87,
+    "ordinary_rows": 1044,
+    "equivalent_rows": 1044,
+    "metrics": {
+      "A": {
+        "AUROC": {
+          "value": 0.6587432656596339,
+          "ci": [
+            0.6445177515010058,
+            0.674309408992822
+          ]
+        },
+        "Brier": {
+          "value": 0.2312898032895354,
+          "ci": [
+            0.2274186405058124,
+            0.2352348176764651
+          ]
+        },
+        "within_pair_accuracy": {
+          "value": 0.9540229885057471,
+          "ci": [
+            0.9329501915708811,
+            0.9731800766283526
+          ]
+        },
+        "ordinary_high": {
+          "value": 0.04310344827586207,
+          "ci": [
+            0.027777777777777776,
+            0.06130268199233716
+          ]
+        },
+        "equivalent_high": {
+          "value": 0.021072796934865898,
+          "ci": [
+            0.009578544061302681,
+            0.034482758620689655
+          ]
+        },
+        "ordinary_high_count": 45,
+        "equivalent_high_count": 22,
+        "joint_point": false,
+        "joint_intervals": false,
+        "equivalent_twin_probability_max_difference": 0.0006751418113708496,
+        "equivalent_twin_discordant_high_pairs": 0
+      },
+      "B": {
+        "AUROC": {
+          "value": 0.6655363250686267,
+          "ci": [
+            0.6511745643780924,
+            0.6813330323982328
+          ]
+        },
+        "Brier": {
+          "value": 0.22989576262798042,
+          "ci": [
+            0.22574923483501752,
+            0.23402665450266075
+          ]
+        },
+        "within_pair_accuracy": {
+          "value": 0.9731800766283526,
+          "ci": [
+            0.9521072796934867,
+            0.9923371647509578
+          ]
+        },
+        "ordinary_high": {
+          "value": 0.041187739463601526,
+          "ci": [
+            0.026819923371647507,
+            0.05747126436781609
+          ]
+        },
+        "equivalent_high": {
+          "value": 0.0210727969348659,
+          "ci": [
+            0.007662835249042145,
+            0.03831417624521072
+          ]
+        },
+        "ordinary_high_count": 43,
+        "equivalent_high_count": 22,
+        "joint_point": false,
+        "joint_intervals": false,
+        "equivalent_twin_probability_max_difference": 0.00016796588897705078,
+        "equivalent_twin_discordant_high_pairs": 0
+      },
+      "C": {
+        "AUROC": {
+          "value": 0.6705237738729601,
+          "ci": [
+            0.6557294189750593,
+            0.6866324261241031
+          ]
+        },
+        "Brier": {
+          "value": 0.2291105079516012,
+          "ci": [
+            0.22454767097013195,
+            0.23376033811986444
+          ]
+        },
+        "within_pair_accuracy": {
+          "value": 0.9750957854406129,
+          "ci": [
+            0.955890804597701,
+            0.992337164750958
+          ]
+        },
+        "ordinary_high": {
+          "value": 0.04118773946360153,
+          "ci": [
+            0.027777777777777776,
+            0.05555555555555556
+          ]
+        },
+        "equivalent_high": {
+          "value": 0.017241379310344827,
+          "ci": [
+            0.007662835249042145,
+            0.028735632183908046
+          ]
+        },
+        "ordinary_high_count": 43,
+        "equivalent_high_count": 18,
+        "joint_point": false,
+        "joint_intervals": false,
+        "equivalent_twin_probability_max_difference": 0.00015857815742492676,
+        "equivalent_twin_discordant_high_pairs": 0
+      },
+      "D": {
+        "AUROC": {
+          "value": 0.6780361415716141,
+          "ci": [
+            0.662890389894453,
+            0.6942114949868621
+          ]
+        },
+        "Brier": {
+          "value": 0.22666879751766913,
+          "ci": [
+            0.22203688104799094,
+            0.23127948127490094
+          ]
+        },
+        "within_pair_accuracy": {
+          "value": 0.9712643678160919,
+          "ci": [
+            0.950191570881226,
+            0.9904214559386973
+          ]
+        },
+        "ordinary_high": {
+          "value": 0.04501915708812261,
+          "ci": [
+            0.03160919540229885,
+            0.0603448275862069
+          ]
+        },
+        "equivalent_high": {
+          "value": 0.019157088122605363,
+          "ci": [
+            0.009578544061302681,
+            0.03065134099616858
+          ]
+        },
+        "ordinary_high_count": 47,
+        "equivalent_high_count": 20,
+        "joint_point": false,
+        "joint_intervals": false,
+        "equivalent_twin_probability_max_difference": 6.031990051269531e-05,
+        "equivalent_twin_discordant_high_pairs": 0
+      },
+      "E": {
+        "AUROC": {
+          "value": 0.6773792222662602,
+          "ci": [
+            0.6619800612146037,
+            0.6939089084129716
+          ]
+        },
+        "Brier": {
+          "value": 0.22697642816091126,
+          "ci": [
+            0.2222316213408,
+            0.23173977197038648
+          ]
+        },
+        "within_pair_accuracy": {
+          "value": 0.9731800766283526,
+          "ci": [
+            0.9540229885057471,
+            0.9904214559386973
+          ]
+        },
+        "ordinary_high": {
+          "value": 0.047892720306513405,
+          "ci": [
+            0.032567049808429116,
+            0.06417624521072796
+          ]
+        },
+        "equivalent_high": {
+          "value": 0.028735632183908046,
+          "ci": [
+            0.01532567049808429,
+            0.044061302681992334
+          ]
+        },
+        "ordinary_high_count": 50,
+        "equivalent_high_count": 30,
+        "joint_point": false,
+        "joint_intervals": false,
+        "equivalent_twin_probability_max_difference": 0.0001233816146850586,
+        "equivalent_twin_discordant_high_pairs": 0
+      }
+    },
+    "paired_AUROC": {
+      "E-D": {
+        "value": -0.0006569193053538314,
+        "ci": [
+          -0.003550575446631585,
+          0.0024742737188235874
+        ]
+      },
+      "E-C": {
+        "value": 0.006855448393300101,
+        "ci": [
+          0.0007644485547774667,
+          0.013072418931019828
+        ]
+      },
+      "D-C": {
+        "value": 0.007512367698653932,
+        "ci": [
+          0.0022419665007853973,
+          0.01255550784633231
+        ]
+      },
+      "C-B": {
+        "value": 0.004987448804333439,
+        "ci": [
+          -0.0006902240131532817,
+          0.01027234626620285
+        ]
+      },
+      "B-A": {
+        "value": 0.006793059408992774,
+        "ci": [
+          -0.0036591139296252295,
+          0.01677997607198962
+        ]
+      },
+      "C-A": {
+        "value": 0.011780508213326213,
+        "ci": [
+          -1.853319827946064e-05,
+          0.023205674461619925
+        ]
+      },
+      "D-A": {
+        "value": 0.019292875911980145,
+        "ci": [
+          0.007941658959792163,
+          0.02964339190557988
+        ]
+      },
+      "E-A": {
+        "value": 0.018635956606626314,
+        "ci": [
+          0.007510899722552364,
+          0.028799947886848618
+        ]
+      }
+    },
+    "E_exceeds_both": false
+  },
+  "blind": {
+    "patients": 81,
+    "ordinary_rows": 972,
+    "equivalent_rows": 972,
+    "metrics": {
+      "A": {
+        "AUROC": {
+          "value": 0.6708496333553475,
+          "ci": [
+            0.6542024420396624,
+            0.6905591119239955
+          ]
+        },
+        "Brier": {
+          "value": 0.22863057851819946,
+          "ci": [
+            0.2233630162823413,
+            0.23400924421124175
+          ]
+        },
+        "within_pair_accuracy": {
+          "value": 0.9670781893004115,
+          "ci": [
+            0.948559670781893,
+            0.9835390946502058
+          ]
+        },
+        "ordinary_high": {
+          "value": 0.06069958847736625,
+          "ci": [
+            0.040097736625514406,
+            0.08436213991769546
+          ]
+        },
+        "equivalent_high": {
+          "value": 0.05555555555555555,
+          "ci": [
+            0.03292181069958847,
+            0.08024691358024691
+          ]
+        },
+        "ordinary_high_count": 59,
+        "equivalent_high_count": 54,
+        "joint_point": false,
+        "joint_intervals": false,
+        "equivalent_twin_probability_max_difference": 0.0005015730857849121,
+        "equivalent_twin_discordant_high_pairs": 0
+      },
+      "B": {
+        "AUROC": {
+          "value": 0.6824628698199787,
+          "ci": [
+            0.6664291520601539,
+            0.7003519322935192
+          ]
+        },
+        "Brier": {
+          "value": 0.2254799500558391,
+          "ci": [
+            0.22049817878171676,
+            0.23071931180459238
+          ]
+        },
+        "within_pair_accuracy": {
+          "value": 0.9753086419753086,
+          "ci": [
+            0.9609053497942386,
+            0.9897119341563785
+          ]
+        },
+        "ordinary_high": {
+          "value": 0.04938271604938271,
+          "ci": [
+            0.03189300411522634,
+            0.07098765432098765
+          ]
+        },
+        "equivalent_high": {
+          "value": 0.03292181069958847,
+          "ci": [
+            0.016460905349794237,
+            0.05555555555555555
+          ]
+        },
+        "ordinary_high_count": 48,
+        "equivalent_high_count": 32,
+        "joint_point": false,
+        "joint_intervals": false,
+        "equivalent_twin_probability_max_difference": 0.00011119246482849121,
+        "equivalent_twin_discordant_high_pairs": 0
+      },
+      "C": {
+        "AUROC": {
+          "value": 0.687670409321071,
+          "ci": [
+            0.6727283696590972,
+            0.7039397364900343
+          ]
+        },
+        "Brier": {
+          "value": 0.22511654165108222,
+          "ci": [
+            0.22014535290395695,
+            0.23035777338218688
+          ]
+        },
+        "within_pair_accuracy": {
+          "value": 0.9670781893004117,
+          "ci": [
+            0.948559670781893,
+            0.9835390946502058
+          ]
+        },
+        "ordinary_high": {
+          "value": 0.046296296296296294,
+          "ci": [
+            0.029835390946502057,
+            0.06584362139917695
+          ]
+        },
+        "equivalent_high": {
+          "value": 0.04115226337448559,
+          "ci": [
+            0.022633744855967076,
+            0.06378600823045266
+          ]
+        },
+        "ordinary_high_count": 45,
+        "equivalent_high_count": 40,
+        "joint_point": false,
+        "joint_intervals": false,
+        "equivalent_twin_probability_max_difference": 0.0001570582389831543,
+        "equivalent_twin_discordant_high_pairs": 0
+      },
+      "D": {
+        "AUROC": {
+          "value": 0.6926958966282226,
+          "ci": [
+            0.6783637318159501,
+            0.7093943165845319
+          ]
+        },
+        "Brier": {
+          "value": 0.2231904722217299,
+          "ci": [
+            0.21844371365373724,
+            0.22817480357230238
+          ]
+        },
+        "within_pair_accuracy": {
+          "value": 0.9650205761316873,
+          "ci": [
+            0.9444444444444444,
+            0.9835390946502058
+          ]
+        },
+        "ordinary_high": {
+          "value": 0.046296296296296294,
+          "ci": [
+            0.02983539094650206,
+            0.06584362139917695
+          ]
+        },
+        "equivalent_high": {
+          "value": 0.03909465020576131,
+          "ci": [
+            0.020576131687242795,
+            0.06378600823045266
+          ]
+        },
+        "ordinary_high_count": 45,
+        "equivalent_high_count": 38,
+        "joint_point": false,
+        "joint_intervals": false,
+        "equivalent_twin_probability_max_difference": 0.00012701749801635742,
+        "equivalent_twin_discordant_high_pairs": 0
+      },
+      "E": {
+        "AUROC": {
+          "value": 0.6944529119883471,
+          "ci": [
+            0.679532464563329,
+            0.7119156336263108
+          ]
+        },
+        "Brier": {
+          "value": 0.22261935659453028,
+          "ci": [
+            0.21748095772633638,
+            0.22774766558844134
+          ]
+        },
+        "within_pair_accuracy": {
+          "value": 0.9732510288065844,
+          "ci": [
+            0.9547325102880659,
+            0.9876543209876543
+          ]
+        },
+        "ordinary_high": {
+          "value": 0.050411522633744855,
+          "ci": [
+            0.03189300411522633,
+            0.07098765432098765
+          ]
+        },
+        "equivalent_high": {
+          "value": 0.03497942386831276,
+          "ci": [
+            0.018518518518518517,
+            0.05761316872427983
+          ]
+        },
+        "ordinary_high_count": 49,
+        "equivalent_high_count": 34,
+        "joint_point": true,
+        "joint_intervals": false,
+        "equivalent_twin_probability_max_difference": 0.00017011165618896484,
+        "equivalent_twin_discordant_high_pairs": 0
+      }
+    },
+    "paired_AUROC": {
+      "E-D": {
+        "value": 0.0017570153601245142,
+        "ci": [
+          -0.001257853646971302,
+          0.004911281308743662
+        ]
+      },
+      "E-C": {
+        "value": 0.006782502667276091,
+        "ci": [
+          0.00013473979237577376,
+          0.013891111619163817
+        ]
+      },
+      "D-C": {
+        "value": 0.005025487307151577,
+        "ci": [
+          -0.002202090636589882,
+          0.012189135294416377
+        ]
+      },
+      "C-B": {
+        "value": 0.0052075395010923176,
+        "ci": [
+          -0.0016950964453251059,
+          0.012181408660603833
+        ]
+      },
+      "B-A": {
+        "value": 0.011613236464631194,
+        "ci": [
+          -0.0017660121255227894,
+          0.024867906315094394
+        ]
+      },
+      "C-A": {
+        "value": 0.01682077596572351,
+        "ci": [
+          0.004377720198479262,
+          0.028451900116852124
+        ]
+      },
+      "D-A": {
+        "value": 0.02184626327287509,
+        "ci": [
+          0.009759161882504483,
+          0.033427746447865364
+        ]
+      },
+      "E-A": {
+        "value": 0.023603278632999602,
+        "ci": [
+          0.011516494775525516,
+          0.03514242408846878
+        ]
+      }
+    },
+    "E_exceeds_both": false
+  },
+  "onset_hours": {
+    "12-20": {
+      "patients": 81,
+      "ordinary_rows": 324,
+      "equivalent_rows": 324,
+      "metrics": {
+        "A": {
+          "AUROC": {
+            "value": 0.6885002286236854,
+            "ci": [
+              0.6636164456637708,
+              0.7174620865721689
+            ]
+          },
+          "Brier": {
+            "value": 0.2226002955863938,
+            "ci": [
+              0.21533813614335467,
+              0.2302225307503222
+            ]
+          },
+          "within_pair_accuracy": {
+            "value": 0.9691358024691358,
+            "ci": [
+              0.9444444444444444,
+              0.9938271604938271
+            ]
+          },
+          "ordinary_high": {
+            "value": 0.040123456790123455,
+            "ci": [
+              0.015432098765432098,
+              0.07407407407407407
+            ]
+          },
+          "equivalent_high": {
+            "value": 0.037037037037037035,
+            "ci": [
+              0.012345679012345678,
+              0.06790123456790123
+            ]
+          },
+          "ordinary_high_count": 13,
+          "equivalent_high_count": 12,
+          "joint_point": false,
+          "joint_intervals": false,
+          "equivalent_twin_probability_max_difference": 0.0005015730857849121,
+          "equivalent_twin_discordant_high_pairs": 0
+        },
+        "B": {
+          "AUROC": {
+            "value": 0.709152568206066,
+            "ci": [
+              0.6811433089468069,
+              0.742118198445359
+            ]
+          },
+          "Brier": {
+            "value": 0.21714614119606152,
+            "ci": [
+              0.20870779204246873,
+              0.22582392933718295
+            ]
+          },
+          "within_pair_accuracy": {
+            "value": 0.9876543209876543,
+            "ci": [
+              0.9691358024691358,
+              1.0
+            ]
+          },
+          "ordinary_high": {
+            "value": 0.033950617283950615,
+            "ci": [
+              0.012345679012345678,
+              0.06172839506172839
+            ]
+          },
+          "equivalent_high": {
+            "value": 0.04938271604938271,
+            "ci": [
+              0.018518518518518517,
+              0.09259259259259259
+            ]
+          },
+          "ordinary_high_count": 11,
+          "equivalent_high_count": 16,
+          "joint_point": false,
+          "joint_intervals": false,
+          "equivalent_twin_probability_max_difference": 0.00011119246482849121,
+          "equivalent_twin_discordant_high_pairs": 0
+        },
+        "C": {
+          "AUROC": {
+            "value": 0.7107148300563938,
+            "ci": [
+              0.6840020576131688,
+              0.7420762841030331
+            ]
+          },
+          "Brier": {
+            "value": 0.2171261423339874,
+            "ci": [
+              0.207992113457205,
+              0.2266539734217448
+            ]
+          },
+          "within_pair_accuracy": {
+            "value": 0.9876543209876543,
+            "ci": [
+              0.9691358024691358,
+              1.0
+            ]
+          },
+          "ordinary_high": {
+            "value": 0.037037037037037035,
+            "ci": [
+              0.012345679012345678,
+              0.06790123456790123
+            ]
+          },
+          "equivalent_high": {
+            "value": 0.04938271604938271,
+            "ci": [
+              0.018518518518518517,
+              0.08024691358024691
+            ]
+          },
+          "ordinary_high_count": 12,
+          "equivalent_high_count": 16,
+          "joint_point": false,
+          "joint_intervals": false,
+          "equivalent_twin_probability_max_difference": 0.0001385509967803955,
+          "equivalent_twin_discordant_high_pairs": 0
+        },
+        "D": {
+          "AUROC": {
+            "value": 0.7168495656149977,
+            "ci": [
+              0.6906340496875476,
+              0.7480957552202409
+            ]
+          },
+          "Brier": {
+            "value": 0.214987587097961,
+            "ci": [
+              0.20645690918506712,
+              0.2235978440574293
+            ]
+          },
+          "within_pair_accuracy": {
+            "value": 0.9876543209876543,
+            "ci": [
+              0.9691358024691358,
+              1.0
+            ]
+          },
+          "ordinary_high": {
+            "value": 0.033950617283950615,
+            "ci": [
+              0.015432098765432098,
+              0.05864197530864197
+            ]
+          },
+          "equivalent_high": {
+            "value": 0.04938271604938271,
+            "ci": [
+              0.018518518518518517,
+              0.08641975308641975
+            ]
+          },
+          "ordinary_high_count": 11,
+          "equivalent_high_count": 16,
+          "joint_point": false,
+          "joint_intervals": false,
+          "equivalent_twin_probability_max_difference": 0.00012701749801635742,
+          "equivalent_twin_discordant_high_pairs": 0
+        },
+        "E": {
+          "AUROC": {
+            "value": 0.7185261393080323,
+            "ci": [
+              0.691128448407255,
+              0.749124561804603
+            ]
+          },
+          "Brier": {
+            "value": 0.2144561996692717,
+            "ci": [
+              0.2056984149194476,
+              0.22356943986016953
+            ]
+          },
+          "within_pair_accuracy": {
+            "value": 0.9876543209876543,
+            "ci": [
+              0.9691358024691358,
+              1.0
+            ]
+          },
+          "ordinary_high": {
+            "value": 0.040123456790123455,
+            "ci": [
+              0.015432098765432098,
+              0.07098765432098765
+            ]
+          },
+          "equivalent_high": {
+            "value": 0.037037037037037035,
+            "ci": [
+              0.012345679012345678,
+              0.06790123456790123
+            ]
+          },
+          "ordinary_high_count": 13,
+          "equivalent_high_count": 12,
+          "joint_point": false,
+          "joint_intervals": false,
+          "equivalent_twin_probability_max_difference": 1.7583370208740234e-05,
+          "equivalent_twin_discordant_high_pairs": 0
+        }
+      },
+      "paired_AUROC": {
+        "E-D": {
+          "value": 0.0016765736930346442,
+          "ci": [
+            -0.004231443377533925,
+            0.007163542142965995
+          ]
+        },
+        "E-C": {
+          "value": 0.007811309251638532,
+          "ci": [
+            -0.0046124828532236066,
+            0.020005525072397456
+          ]
+        },
+        "D-C": {
+          "value": 0.006134735558603888,
+          "ci": [
+            -0.005640336838896492,
+            0.018328951379362923
+          ]
+        },
+        "C-B": {
+          "value": 0.0015622618503278174,
+          "ci": [
+            -0.00933641975308648,
+            0.013794581618655613
+          ]
+        },
+        "B-A": {
+          "value": 0.020652339582380552,
+          "ci": [
+            0.0006782502667276124,
+            0.04138279225727783
+          ]
+        },
+        "C-A": {
+          "value": 0.02221460143270837,
+          "ci": [
+            0.0035751028806584846,
+            0.0415428288370675
+          ]
+        },
+        "D-A": {
+          "value": 0.028349336991312257,
+          "ci": [
+            0.009600289590001554,
+            0.048935947264136484
+          ]
+        },
+        "E-A": {
+          "value": 0.0300259106843469,
+          "ci": [
+            0.010893918609967959,
+            0.05170991464715744
+          ]
+        }
+      },
+      "E_exceeds_both": false
+    },
+    "20-28": {
+      "patients": 81,
+      "ordinary_rows": 324,
+      "equivalent_rows": 324,
+      "metrics": {
+        "A": {
+          "AUROC": {
+            "value": 0.6885383325712543,
+            "ci": [
+              0.6650986892242036,
+              0.7181460524310319
+            ]
+          },
+          "Brier": {
+            "value": 0.22409938610198868,
+            "ci": [
+              0.21694277566216644,
+              0.23146100529227032
+            ]
+          },
+          "within_pair_accuracy": {
+            "value": 0.9938271604938271,
+            "ci": [
+              0.9814814814814815,
+              1.0
+            ]
+          },
+          "ordinary_high": {
+            "value": 0.08333333333333333,
+            "ci": [
+              0.04938271604938271,
+              0.12037037037037036
+            ]
+          },
+          "equivalent_high": {
+            "value": 0.043209876543209874,
+            "ci": [
+              0.018518518518518517,
+              0.07407407407407407
+            ]
+          },
+          "ordinary_high_count": 27,
+          "equivalent_high_count": 14,
+          "joint_point": true,
+          "joint_intervals": false,
+          "equivalent_twin_probability_max_difference": 0.0,
+          "equivalent_twin_discordant_high_pairs": 0
+        },
+        "B": {
+          "AUROC": {
+            "value": 0.70347508001829,
+            "ci": [
+              0.6785131839658588,
+              0.7339668114616673
+            ]
+          },
+          "Brier": {
+            "value": 0.2207983596669715,
+            "ci": [
+              0.21313757446289078,
+              0.22831818063997736
+            ]
+          },
+          "within_pair_accuracy": {
+            "value": 0.9876543209876543,
+            "ci": [
+              0.9691358024691358,
+              1.0
+            ]
+          },
+          "ordinary_high": {
+            "value": 0.07098765432098765,
+            "ci": [
+              0.043209876543209874,
+              0.10185185185185185
+            ]
+          },
+          "equivalent_high": {
+            "value": 0.012345679012345678,
+            "ci": [
+              0.0,
+              0.030864197530864196
+            ]
+          },
+          "ordinary_high_count": 23,
+          "equivalent_high_count": 4,
+          "joint_point": true,
+          "joint_intervals": false,
+          "equivalent_twin_probability_max_difference": 4.094839096069336e-05,
+          "equivalent_twin_discordant_high_pairs": 0
+        },
+        "C": {
+          "AUROC": {
+            "value": 0.7146776406035664,
+            "ci": [
+              0.6897157445511355,
+              0.7451760402377686
+            ]
+          },
+          "Brier": {
+            "value": 0.21975029392878814,
+            "ci": [
+              0.21168384096462614,
+              0.22749173156413507
+            ]
+          },
+          "within_pair_accuracy": {
+            "value": 0.9814814814814815,
+            "ci": [
+              0.9567901234567902,
+              1.0
+            ]
+          },
+          "ordinary_high": {
+            "value": 0.05864197530864197,
+            "ci": [
+              0.030864197530864196,
+              0.09259259259259259
+            ]
+          },
+          "equivalent_high": {
+            "value": 0.024691358024691357,
+            "ci": [
+              0.006172839506172839,
+              0.04938271604938271
+            ]
+          },
+          "ordinary_high_count": 19,
+          "equivalent_high_count": 8,
+          "joint_point": true,
+          "joint_intervals": false,
+          "equivalent_twin_probability_max_difference": 4.094839096069336e-05,
+          "equivalent_twin_discordant_high_pairs": 0
+        },
+        "D": {
+          "AUROC": {
+            "value": 0.7198978814205151,
+            "ci": [
+              0.6955094497789971,
+              0.7478309327846365
+            ]
+          },
+          "Brier": {
+            "value": 0.21633789553197177,
+            "ci": [
+              0.2089492342831789,
+              0.22381856709740305
+            ]
+          },
+          "within_pair_accuracy": {
+            "value": 0.9753086419753086,
+            "ci": [
+              0.9506172839506173,
+              0.9938271604938271
+            ]
+          },
+          "ordinary_high": {
+            "value": 0.06481481481481481,
+            "ci": [
+              0.037037037037037035,
+              0.09876543209876543
+            ]
+          },
+          "equivalent_high": {
+            "value": 0.024691358024691357,
+            "ci": [
+              0.006172839506172839,
+              0.04938271604938271
+            ]
+          },
+          "ordinary_high_count": 21,
+          "equivalent_high_count": 8,
+          "joint_point": true,
+          "joint_intervals": false,
+          "equivalent_twin_probability_max_difference": 1.6361474990844727e-05,
+          "equivalent_twin_discordant_high_pairs": 0
+        },
+        "E": {
+          "AUROC": {
+            "value": 0.7204694406340497,
+            "ci": [
+              0.6953960905349794,
+              0.7493950998323426
+            ]
+          },
+          "Brier": {
+            "value": 0.21617355352612405,
+            "ci": [
+              0.2083357881069241,
+              0.2243721500714114
+            ]
+          },
+          "within_pair_accuracy": {
+            "value": 0.9753086419753086,
+            "ci": [
+              0.9506172839506173,
+              0.9938271604938271
+            ]
+          },
+          "ordinary_high": {
+            "value": 0.06481481481481481,
+            "ci": [
+              0.037037037037037035,
+              0.09876543209876543
+            ]
+          },
+          "equivalent_high": {
+            "value": 0.024691358024691357,
+            "ci": [
+              0.006172839506172839,
+              0.04938271604938271
+            ]
+          },
+          "ordinary_high_count": 21,
+          "equivalent_high_count": 8,
+          "joint_point": true,
+          "joint_intervals": false,
+          "equivalent_twin_probability_max_difference": 4.4971704483032227e-05,
+          "equivalent_twin_discordant_high_pairs": 0
+        }
+      },
+      "paired_AUROC": {
+        "E-D": {
+          "value": 0.0005715592135345782,
+          "ci": [
+            -0.005029721079103822,
+            0.006363359244017655
+          ]
+        },
+        "E-C": {
+          "value": 0.005791800030483296,
+          "ci": [
+            -0.006515775034293569,
+            0.017262993446120947
+          ]
+        },
+        "D-C": {
+          "value": 0.005220240816948718,
+          "ci": [
+            -0.007890374942844053,
+            0.01707247370827616
+          ]
+        },
+        "C-B": {
+          "value": 0.011202560585276466,
+          "ci": [
+            -0.002592021033379038,
+            0.026180269775948763
+          ]
+        },
+        "B-A": {
+          "value": 0.014936747447035659,
+          "ci": [
+            -0.009376428898033801,
+            0.0384478356957781
+          ]
+        },
+        "C-A": {
+          "value": 0.026139308032312125,
+          "ci": [
+            0.002128105471726938,
+            0.050984034445968614
+          ]
+        },
+        "D-A": {
+          "value": 0.03135954884926084,
+          "ci": [
+            0.010018480414570883,
+            0.05182327389117516
+          ]
+        },
+        "E-A": {
+          "value": 0.03193110806279542,
+          "ci": [
+            0.009369760707209232,
+            0.05304164761469295
+          ]
+        }
+      },
+      "E_exceeds_both": false
+    },
+    "28-36": {
+      "patients": 81,
+      "ordinary_rows": 324,
+      "equivalent_rows": 324,
+      "metrics": {
+        "A": {
+          "AUROC": {
+            "value": 0.6368693796677336,
+            "ci": [
+              0.6154130467916475,
+              0.6649538942234415
+            ]
+          },
+          "Brier": {
+            "value": 0.23919205386621595,
+            "ci": [
+              0.23225001453536792,
+              0.24653801715921717
+            ]
+          },
+          "within_pair_accuracy": {
+            "value": 0.9382716049382716,
+            "ci": [
+              0.9012345679012346,
+              0.9753086419753086
+            ]
+          },
+          "ordinary_high": {
+            "value": 0.05864197530864197,
+            "ci": [
+              0.027777777777777776,
+              0.09259259259259259
+            ]
+          },
+          "equivalent_high": {
+            "value": 0.08641975308641975,
+            "ci": [
+              0.043209876543209874,
+              0.13580246913580246
+            ]
+          },
+          "ordinary_high_count": 19,
+          "equivalent_high_count": 28,
+          "joint_point": false,
+          "joint_intervals": false,
+          "equivalent_twin_probability_max_difference": 0.00031438469886779785,
+          "equivalent_twin_discordant_high_pairs": 0
+        },
+        "B": {
+          "AUROC": {
+            "value": 0.640032007315958,
+            "ci": [
+              0.6166685718640451,
+              0.669685451912818
+            ]
+          },
+          "Brier": {
+            "value": 0.23849534930448418,
+            "ci": [
+              0.23043480592729215,
+              0.24704224656252682
+            ]
+          },
+          "within_pair_accuracy": {
+            "value": 0.9506172839506173,
+            "ci": [
+              0.9135802469135802,
+              0.9814814814814815
+            ]
+          },
+          "ordinary_high": {
+            "value": 0.043209876543209874,
+            "ci": [
+              0.018518518518518517,
+              0.07407407407407407
+            ]
+          },
+          "equivalent_high": {
+            "value": 0.037037037037037035,
+            "ci": [
+              0.012345679012345678,
+              0.07407407407407407
+            ]
+          },
+          "ordinary_high_count": 14,
+          "equivalent_high_count": 12,
+          "joint_point": false,
+          "joint_intervals": false,
+          "equivalent_twin_probability_max_difference": 8.404254913330078e-05,
+          "equivalent_twin_discordant_high_pairs": 0
+        },
+        "C": {
+          "AUROC": {
+            "value": 0.6439948178631305,
+            "ci": [
+              0.6207114007011126,
+              0.6731081390032007
+            ]
+          },
+          "Brier": {
+            "value": 0.23847318869047107,
+            "ci": [
+              0.23018145065766063,
+              0.24703584569677775
+            ]
+          },
+          "within_pair_accuracy": {
+            "value": 0.9320987654320988,
+            "ci": [
+              0.8827160493827161,
+              0.9753086419753086
+            ]
+          },
+          "ordinary_high": {
+            "value": 0.043209876543209874,
+            "ci": [
+              0.018518518518518517,
+              0.07098765432098765
+            ]
+          },
+          "equivalent_high": {
+            "value": 0.04938271604938271,
+            "ci": [
+              0.018518518518518517,
+              0.08641975308641975
+            ]
+          },
+          "ordinary_high_count": 14,
+          "equivalent_high_count": 16,
+          "joint_point": false,
+          "joint_intervals": false,
+          "equivalent_twin_probability_max_difference": 0.0001570582389831543,
+          "equivalent_twin_discordant_high_pairs": 0
+        },
+        "D": {
+          "AUROC": {
+            "value": 0.6420134125895443,
+            "ci": [
+              0.6201026901386983,
+              0.671124828532236
+            ]
+          },
+          "Brier": {
+            "value": 0.23824593403525676,
+            "ci": [
+              0.2301848133440639,
+              0.2462780389343381
+            ]
+          },
+          "within_pair_accuracy": {
+            "value": 0.9320987654320988,
+            "ci": [
+              0.8827160493827161,
+              0.9753086419753086
+            ]
+          },
+          "ordinary_high": {
+            "value": 0.040123456790123455,
+            "ci": [
+              0.018518518518518517,
+              0.06790123456790123
+            ]
+          },
+          "equivalent_high": {
+            "value": 0.043209876543209874,
+            "ci": [
+              0.012345679012345678,
+              0.08641975308641975
+            ]
+          },
+          "ordinary_high_count": 13,
+          "equivalent_high_count": 14,
+          "joint_point": false,
+          "joint_intervals": false,
+          "equivalent_twin_probability_max_difference": 5.996227264404297e-05,
+          "equivalent_twin_discordant_high_pairs": 0
+        },
+        "E": {
+          "AUROC": {
+            "value": 0.6469669257735101,
+            "ci": [
+              0.6241016994360615,
+              0.6769556851089773
+            ]
+          },
+          "Brier": {
+            "value": 0.2372283165881951,
+            "ci": [
+              0.22917327975421123,
+              0.24535383912490008
+            ]
+          },
+          "within_pair_accuracy": {
+            "value": 0.9567901234567902,
+            "ci": [
+              0.9259259259259259,
+              0.9876543209876543
+            ]
+          },
+          "ordinary_high": {
+            "value": 0.046296296296296294,
+            "ci": [
+              0.021604938271604937,
+              0.07716049382716049
+            ]
+          },
+          "equivalent_high": {
+            "value": 0.043209876543209874,
+            "ci": [
+              0.012345679012345678,
+              0.08641975308641975
+            ]
+          },
+          "ordinary_high_count": 15,
+          "equivalent_high_count": 14,
+          "joint_point": false,
+          "joint_intervals": false,
+          "equivalent_twin_probability_max_difference": 0.00017011165618896484,
+          "equivalent_twin_discordant_high_pairs": 0
+        }
+      },
+      "paired_AUROC": {
+        "E-D": {
+          "value": 0.004953513183965863,
+          "ci": [
+            -0.0007239750038103843,
+            0.010898681603414182
+          ]
+        },
+        "E-C": {
+          "value": 0.0029721079103796066,
+          "ci": [
+            -0.008039932937052297,
+            0.014250876390794143
+          ]
+        },
+        "D-C": {
+          "value": -0.0019814052735862564,
+          "ci": [
+            -0.011663618350861115,
+            0.008878219783569511
+          ]
+        },
+        "C-B": {
+          "value": 0.003962810547172513,
+          "ci": [
+            -0.007130201188843246,
+            0.015928402682517894
+          ]
+        },
+        "B-A": {
+          "value": 0.003162627648224392,
+          "ci": [
+            -0.01729919219631149,
+            0.023206256668190827
+          ]
+        },
+        "C-A": {
+          "value": 0.007125438195396905,
+          "ci": [
+            -0.01261240664532837,
+            0.02747675659198294
+          ]
+        },
+        "D-A": {
+          "value": 0.005144032921810648,
+          "ci": [
+            -0.015357796067672656,
+            0.025224813290656848
+          ]
+        },
+        "E-A": {
+          "value": 0.010097546105776511,
+          "ci": [
+            -0.01006134735558609,
+            0.031130925163846968
+          ]
+        }
+      },
+      "E_exceeds_both": false
+    }
+  },
+  "per_seed": {
+    "1203": {
+      "A": {
+        "AUROC": 0.6745795864451558,
+        "ordinary_high": 0.06275720164609054,
+        "equivalent_high": 0.051440329218107
+      },
+      "B": {
+        "AUROC": 0.6857567443987198,
+        "ordinary_high": 0.05452674897119342,
+        "equivalent_high": 0.051440329218107
+      },
+      "C": {
+        "AUROC": 0.6923190909244864,
+        "ordinary_high": 0.0668724279835391,
+        "equivalent_high": 0.04938271604938271
+      },
+      "D": {
+        "AUROC": 0.6891289437585733,
+        "ordinary_high": 0.050411522633744855,
+        "equivalent_high": 0.047325102880658436
+      },
+      "E": {
+        "AUROC": 0.6909304137241952,
+        "ordinary_high": 0.05761316872427984,
+        "equivalent_high": 0.04526748971193416
+      }
+    },
+    "1204": {
+      "A": {
+        "AUROC": 0.6636310521770056,
+        "ordinary_high": 0.06275720164609054,
+        "equivalent_high": 0.06790123456790123
+      },
+      "B": {
+        "AUROC": 0.6730892987180139,
+        "ordinary_high": 0.05555555555555555,
+        "equivalent_high": 0.037037037037037035
+      },
+      "C": {
+        "AUROC": 0.6843892360581889,
+        "ordinary_high": 0.060699588477366256,
+        "equivalent_high": 0.051440329218107
+      },
+      "D": {
+        "AUROC": 0.6967095124388221,
+        "ordinary_high": 0.06275720164609054,
+        "equivalent_high": 0.03909465020576132
+      },
+      "E": {
+        "AUROC": 0.7001431014919812,
+        "ordinary_high": 0.05761316872427984,
+        "equivalent_high": 0.0411522633744856
+      }
+    },
+    "1205": {
+      "A": {
+        "AUROC": 0.6627123236633983,
+        "ordinary_high": 0.06584362139917696,
+        "equivalent_high": 0.06378600823045268
+      },
+      "B": {
+        "AUROC": 0.6765313553150774,
+        "ordinary_high": 0.053497942386831275,
+        "equivalent_high": 0.03292181069958848
+      },
+      "C": {
+        "AUROC": 0.6697276837880404,
+        "ordinary_high": 0.044238683127572016,
+        "equivalent_high": 0.05555555555555555
+      },
+      "D": {
+        "AUROC": 0.6748547816220427,
+        "ordinary_high": 0.04938271604938271,
+        "equivalent_high": 0.059670781893004114
+      },
+      "E": {
+        "AUROC": 0.6771410184761807,
+        "ordinary_high": 0.05555555555555555,
+        "equivalent_high": 0.059670781893004114
+      }
+    }
+  }
+}

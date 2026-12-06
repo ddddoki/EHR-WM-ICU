@@ -1,0 +1,50 @@
+{
+  "packet": {
+    "verified_cases": 60,
+    "verified_anchor_counts": {
+      "restart": 15,
+      "switch_or_overlap": 15,
+      "exit": 15,
+      "sustained_stop": 15
+    },
+    "all_event_times_match": true,
+    "all_corroboration_grades_match": true,
+    "grades": {
+      "positive_with_explicit_end": 14,
+      "positive_with_nonpressor_activity_in_four_bins": 19,
+      "positive_in_proxy_unknown_in_strict_sensitivity": 8,
+      "known_negative": 39,
+      "positive_corroborated_proxy": 13
+    },
+    "grades_by_stratum": {
+      "restart": {
+        "positive_in_proxy_unknown_in_strict_sensitivity": 2,
+        "known_negative": 11,
+        "positive_corroborated_proxy": 2
+      },
+      "switch_or_overlap": {
+        "known_negative": 13,
+        "positive_in_proxy_unknown_in_strict_sensitivity": 1,
+        "positive_corroborated_proxy": 1
+      },
+      "exit": {
+        "known_negative": 15
+      },
+      "sustained_stop": {
+        "positive_corroborated_proxy": 10,
+        "positive_in_proxy_unknown_in_strict_sensitivity": 5
+      }
+    },
+    "terminal_status_in_R24_proxy_positives": {
+      "Stopped": 13,
+      "Paused": 7,
+      "FinishedRunning": 1
+    },
+    "union_ends_plus_24h_tied_with_icu_exit": 0,
+    "human_completed_forms": {
+      "1": 0,
+      "2": 0
+    },
+    "scope": "Outcome-enriched convenience strata; these proportions describe only the review packet. Both reconstructions originate from the same ICU recording system."
+  }
+}

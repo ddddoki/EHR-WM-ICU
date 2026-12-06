@@ -1,0 +1,210 @@
+{
+  "errors_by_backend": [
+    {
+      "phase": "interval_calibration",
+      "backend": "original_cpu_completed",
+      "bundle": "C60",
+      "error": "ValueError('`x0` violates bound constraints.')",
+      "count": 17
+    },
+    {
+      "phase": "interval_calibration",
+      "backend": "original_cpu_completed",
+      "bundle": "C60",
+      "error": "ValueError('An upper bound is less than the corresponding lower bound.')",
+      "count": 1
+    },
+    {
+      "phase": "rule_calibration",
+      "backend": "reference_cpu_fp64",
+      "bundle": "C60",
+      "error": "ValueError('`x0` violates bound constraints.')",
+      "count": 6
+    },
+    {
+      "phase": "rule_calibration",
+      "backend": "original_cpu_checkpoint",
+      "bundle": "C60",
+      "error": "ValueError('An upper bound is less than the corresponding lower bound.')",
+      "count": 7
+    },
+    {
+      "phase": "rule_calibration",
+      "backend": "original_cpu_checkpoint",
+      "bundle": "C60",
+      "error": "ValueError('`x0` violates bound constraints.')",
+      "count": 11
+    },
+    {
+      "phase": "rule_calibration",
+      "backend": "split_cpu_cuda_fp64",
+      "bundle": "C60",
+      "error": "ValueError('`x0` violates bound constraints.')",
+      "count": 1
+    },
+    {
+      "phase": "rule_calibration",
+      "backend": "original_cpu_continuation",
+      "bundle": "C60",
+      "error": "ValueError('`x0` violates bound constraints.')",
+      "count": 1
+    },
+    {
+      "phase": "diagnostic",
+      "backend": "reference_cpu_fp64",
+      "bundle": "C60",
+      "error": "ValueError('`x0` violates bound constraints.')",
+      "count": 12
+    },
+    {
+      "phase": "diagnostic",
+      "backend": "reference_cpu_fp64",
+      "bundle": "C60",
+      "error": "ValueError('An upper bound is less than the corresponding lower bound.')",
+      "count": 4
+    },
+    {
+      "phase": "diagnostic",
+      "backend": "split_cpu_cuda_fp64",
+      "bundle": "C60",
+      "error": "ValueError('`x0` violates bound constraints.')",
+      "count": 4
+    },
+    {
+      "phase": "diagnostic",
+      "backend": "reference_cpu_fp64",
+      "bundle": "D30",
+      "error": "ValueError('An upper bound is less than the corresponding lower bound.')",
+      "count": 1
+    },
+    {
+      "phase": "diagnostic",
+      "backend": "reference_cpu_fp64",
+      "bundle": "D60",
+      "error": "ValueError('An upper bound is less than the corresponding lower bound.')",
+      "count": 3
+    }
+  ],
+  "numeric_flags_by_backend": [
+    {
+      "phase": "interval_calibration",
+      "backend": "original_cpu_completed",
+      "bundle": "C60",
+      "side": "joint",
+      "reason": "incomplete_clock_branch",
+      "count": 1
+    },
+    {
+      "phase": "rule_calibration",
+      "backend": "original_cpu_checkpoint",
+      "bundle": "C60",
+      "side": "joint",
+      "reason": "incomplete_clock_branch",
+      "count": 88
+    },
+    {
+      "phase": "rule_calibration",
+      "backend": "original_cpu_checkpoint",
+      "bundle": "D60",
+      "side": "joint",
+      "reason": "incomplete_clock_branch",
+      "count": 10
+    },
+    {
+      "phase": "rule_calibration",
+      "backend": "reference_cpu_fp64",
+      "bundle": "C60",
+      "side": "joint",
+      "reason": "incomplete_clock_branch",
+      "count": 25
+    },
+    {
+      "phase": "rule_calibration",
+      "backend": "original_cpu_continuation",
+      "bundle": "C60",
+      "side": "joint",
+      "reason": "incomplete_clock_branch",
+      "count": 1
+    },
+    {
+      "phase": "rule_calibration",
+      "backend": "full_cuda_fp64",
+      "bundle": "C60",
+      "side": "joint",
+      "reason": "incomplete_clock_branch",
+      "count": 5
+    },
+    {
+      "phase": "rule_calibration",
+      "backend": "split_cpu_cuda_fp64",
+      "bundle": "C60",
+      "side": "joint",
+      "reason": "incomplete_clock_branch",
+      "count": 4
+    },
+    {
+      "phase": "rule_calibration",
+      "backend": "reference_cpu_fp64",
+      "bundle": "D60",
+      "side": "joint",
+      "reason": "incomplete_clock_branch",
+      "count": 1
+    },
+    {
+      "phase": "rule_calibration",
+      "backend": "original_cpu_checkpoint",
+      "bundle": "D30",
+      "side": "joint",
+      "reason": "incomplete_clock_branch",
+      "count": 1
+    },
+    {
+      "phase": "diagnostic",
+      "backend": "reference_cpu_fp64",
+      "bundle": "D60",
+      "side": "joint",
+      "reason": "incomplete_clock_branch",
+      "count": 2
+    },
+    {
+      "phase": "diagnostic",
+      "backend": "reference_cpu_fp64",
+      "bundle": "C60",
+      "side": "joint",
+      "reason": "incomplete_clock_branch",
+      "count": 33
+    },
+    {
+      "phase": "diagnostic",
+      "backend": "split_cpu_cuda_fp64",
+      "bundle": "C60",
+      "side": "joint",
+      "reason": "incomplete_clock_branch",
+      "count": 19
+    },
+    {
+      "phase": "diagnostic",
+      "backend": "split_cpu_cuda_fp64",
+      "bundle": "D60",
+      "side": "joint",
+      "reason": "incomplete_clock_branch",
+      "count": 2
+    },
+    {
+      "phase": "diagnostic",
+      "backend": "reference_cpu_fp64",
+      "bundle": "D30",
+      "side": "joint",
+      "reason": "profile_better_than_point",
+      "count": 1
+    },
+    {
+      "phase": "diagnostic",
+      "backend": "reference_cpu_fp64",
+      "bundle": "D60",
+      "side": "joint",
+      "reason": "profile_better_than_point",
+      "count": 1
+    }
+  ]
+}

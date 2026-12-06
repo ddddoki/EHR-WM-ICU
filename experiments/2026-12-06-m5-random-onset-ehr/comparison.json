@@ -1,0 +1,308 @@
+{
+  "seeds": [
+    1203,
+    1204,
+    1205
+  ],
+  "confidence_cutoff": 0.8,
+  "ordinary_high_min": 0.05,
+  "equivalent_high_max": 0.05,
+  "bootstrap_replicates": 2000,
+  "bootstrap_unit": "patient",
+  "EHR_WM_fits": {
+    "1203": {
+      "seed": 1203,
+      "world_epoch": 18,
+      "head_epoch": 20,
+      "temperature": 1.2783821479747266,
+      "calibration_feasible": false,
+      "replay_max_difference": 0.0,
+      "world_weights_sha256": "3a6b89ab33dea265d2dbe76212c513201567192f72a2a4937024548aa07ec2a4",
+      "head_weights_sha256": "a07f40bd3da9930c16e2d0a66b677bcaa2a015c693251cb02085e612390b5105"
+    },
+    "1204": {
+      "seed": 1204,
+      "world_epoch": 18,
+      "head_epoch": 40,
+      "temperature": 1.2265191777480624,
+      "calibration_feasible": false,
+      "replay_max_difference": 0.0,
+      "world_weights_sha256": "11a9b6a0dd29695256846653e8a4630f0aa1e7b8116f78de18fc3f26909b1b27",
+      "head_weights_sha256": "d8e17a6c71c984f1ddec25d46be77a9cade2e08d1ebe5f1797dceea12f5769d7"
+    },
+    "1205": {
+      "seed": 1205,
+      "world_epoch": 18,
+      "head_epoch": 20,
+      "temperature": 1.2097033736468583,
+      "calibration_feasible": true,
+      "replay_max_difference": 0.0,
+      "world_weights_sha256": "79ed24628c5653da3aafc5c18dc557b9145eb06baf2e474567254baac8f01bd6",
+      "head_weights_sha256": "f330f5a2ac82b5ceaffa1143406c5c79567fea72fcc40504da44c86044176de3"
+    }
+  },
+  "cal": {
+    "patients": 87,
+    "ordinary_rows": 1044,
+    "equivalent_rows": 1044,
+    "estimates": {
+      "E": {
+        "AUROC": {
+          "value": 0.6773792222662602,
+          "ci": [
+            0.6619800612146037,
+            0.6939089084129716
+          ]
+        },
+        "ordinary_high": {
+          "value": 0.047892720306513405,
+          "ci": [
+            0.032567049808429116,
+            0.06417624521072796
+          ]
+        },
+        "equivalent_high": {
+          "value": 0.028735632183908046,
+          "ci": [
+            0.01532567049808429,
+            0.044061302681992334
+          ]
+        }
+      },
+      "EHR-WM": {
+        "AUROC": {
+          "value": 0.6800435988902089,
+          "ci": [
+            0.6639324694293981,
+            0.6966515465128232
+          ]
+        },
+        "ordinary_high": {
+          "value": 0.011494252873563218,
+          "ci": [
+            0.004789272030651341,
+            0.019157088122605366
+          ]
+        },
+        "equivalent_high": {
+          "value": 0.017241379310344827,
+          "ci": [
+            0.005747126436781609,
+            0.03065134099616858
+          ]
+        }
+      }
+    },
+    "high_counts": {
+      "E": {
+        "ordinary_high": 50,
+        "equivalent_high": 30
+      },
+      "EHR-WM": {
+        "ordinary_high": 12,
+        "equivalent_high": 18
+      }
+    },
+    "E_minus_EHR_WM": {
+      "AUROC": {
+        "value": -0.0026643766239486943,
+        "ci": [
+          -0.013663554557331762,
+          0.008412420545793903
+        ]
+      },
+      "ordinary_high": {
+        "value": 0.036398467432950186,
+        "ci": [
+          0.022030651340996167,
+          0.05268199233716474
+        ]
+      },
+      "equivalent_high": {
+        "value": 0.011494252873563218,
+        "ci": [
+          -0.007662835249042144,
+          0.028735632183908053
+        ]
+      }
+    },
+    "per_seed": {
+      "E": {
+        "1203": {
+          "AUROC": 0.6682630906768825,
+          "ordinary_high": 0.05268199233716475,
+          "equivalent_high": 0.038314176245210725
+        },
+        "1204": {
+          "AUROC": 0.6936150379471809,
+          "ordinary_high": 0.05555555555555555,
+          "equivalent_high": 0.019157088122605363
+        },
+        "1205": {
+          "AUROC": 0.6591909983705453,
+          "ordinary_high": 0.05555555555555555,
+          "equivalent_high": 0.044061302681992334
+        }
+      },
+      "EHR-WM": {
+        "1203": {
+          "AUROC": 0.6650885923577152,
+          "ordinary_high": 0.008620689655172414,
+          "equivalent_high": 0.01532567049808429
+        },
+        "1204": {
+          "AUROC": 0.6823923606523674,
+          "ordinary_high": 0.02681992337164751,
+          "equivalent_high": 0.022988505747126436
+        },
+        "1205": {
+          "AUROC": 0.6654409066220391,
+          "ordinary_high": 0.05363984674329502,
+          "equivalent_high": 0.034482758620689655
+        }
+      }
+    },
+    "equivalent_twins": {
+      "E": {
+        "max_probability_gap": 0.0001233816146850586,
+        "discordant_high_pairs": 0
+      },
+      "EHR-WM": {
+        "max_probability_gap": 0.0,
+        "discordant_high_pairs": 0
+      }
+    }
+  },
+  "blind": {
+    "patients": 81,
+    "ordinary_rows": 972,
+    "equivalent_rows": 972,
+    "estimates": {
+      "E": {
+        "AUROC": {
+          "value": 0.6944529119883471,
+          "ci": [
+            0.679532464563329,
+            0.7119156336263108
+          ]
+        },
+        "ordinary_high": {
+          "value": 0.050411522633744855,
+          "ci": [
+            0.03189300411522633,
+            0.07098765432098765
+          ]
+        },
+        "equivalent_high": {
+          "value": 0.03497942386831276,
+          "ci": [
+            0.018518518518518517,
+            0.05761316872427983
+          ]
+        }
+      },
+      "EHR-WM": {
+        "AUROC": {
+          "value": 0.6926874290843186,
+          "ci": [
+            0.6774664896949993,
+            0.7092588358820643
+          ]
+        },
+        "ordinary_high": {
+          "value": 0.023662551440329214,
+          "ci": [
+            0.014403292181069957,
+            0.03292181069958848
+          ]
+        },
+        "equivalent_high": {
+          "value": 0.006172839506172839,
+          "ci": [
+            0.0,
+            0.014403292181069957
+          ]
+        }
+      }
+    },
+    "high_counts": {
+      "E": {
+        "ordinary_high": 49,
+        "equivalent_high": 34
+      },
+      "EHR-WM": {
+        "ordinary_high": 23,
+        "equivalent_high": 6
+      }
+    },
+    "E_minus_EHR_WM": {
+      "AUROC": {
+        "value": 0.0017654829040285591,
+        "ci": [
+          -0.009665807210960444,
+          0.01347683703365021
+        ]
+      },
+      "ordinary_high": {
+        "value": 0.02674897119341564,
+        "ci": [
+          0.007201646090534978,
+          0.04938271604938271
+        ]
+      },
+      "equivalent_high": {
+        "value": 0.02880658436213992,
+        "ci": [
+          0.010288065843621397,
+          0.051440329218107
+        ]
+      }
+    },
+    "per_seed": {
+      "E": {
+        "1203": {
+          "AUROC": 0.6909304137241936,
+          "ordinary_high": 0.05761316872427984,
+          "equivalent_high": 0.04526748971193416
+        },
+        "1204": {
+          "AUROC": 0.7001431014919797,
+          "ordinary_high": 0.05761316872427984,
+          "equivalent_high": 0.0411522633744856
+        },
+        "1205": {
+          "AUROC": 0.6771410184761796,
+          "ordinary_high": 0.05555555555555555,
+          "equivalent_high": 0.059670781893004114
+        }
+      },
+      "EHR-WM": {
+        "1203": {
+          "AUROC": 0.6855323544852567,
+          "ordinary_high": 0.009259259259259259,
+          "equivalent_high": 0.01440329218106996
+        },
+        "1204": {
+          "AUROC": 0.6901810360886709,
+          "ordinary_high": 0.044238683127572016,
+          "equivalent_high": 0.02263374485596708
+        },
+        "1205": {
+          "AUROC": 0.6838219106166055,
+          "ordinary_high": 0.04835390946502058,
+          "equivalent_high": 0.024691358024691357
+        }
+      }
+    },
+    "equivalent_twins": {
+      "E": {
+        "max_probability_gap": 0.00017011165618896484,
+        "discordant_high_pairs": 0
+      },
+      "EHR-WM": {
+        "max_probability_gap": 0.0,
+        "discordant_high_pairs": 0
+      }
+    }
+  }
+}

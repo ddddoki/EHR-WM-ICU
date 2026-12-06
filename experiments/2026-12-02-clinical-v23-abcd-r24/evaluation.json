@@ -1,0 +1,538 @@
+{
+  "methods": {
+    "replicates": 2000,
+    "seed": 20261202,
+    "bootstrap_unit": "patient (paired, percentile); trained models and calibration fixed",
+    "primary": "Raw patient-equal Brier (lower is better), with development-fit reverse-KM IPCW if administrative censoring occurs before 24h. Death/discharge before successful withdrawal are observed competing outcomes. AUROC and logistic calibration use weighted known cases and controls.",
+    "strict": "Complete-case descriptive subset. Uncorroborated proxy positives and administrative censored before 24h designated unknown. Bounds use original whole-patient weights and unrestricted binary assignments to unknown origins. They are identification bounds, not confidence intervals.",
+    "map": "Paired on a measured future MAP and a visible previous MAP. Coverage and interval width describe frozen v2.3. Replicated identical MAP readout for B, C and D.",
+    "calibration": "Mean risk minus observed risk, offset intercept with slope 1, joint logistic intercept and slope; latter are null if unidentifiable."
+  },
+  "censor": {
+    "fit_patients": 1199,
+    "fit_censor_before_24_origins": 0,
+    "fit_censor_survival_at_24_minus": 1.0
+  },
+  "primary": {
+    "patients": 599,
+    "origins": 847,
+    "known_origins": 847,
+    "known_patients": 599,
+    "positive_origins": 270,
+    "event_patients": 200,
+    "observed_rate": 0.32136894824707846,
+    "observed_rate_ci95": [
+      0.2838063439065108,
+      0.3580968280467446
+    ],
+    "arms": {
+      "A": {
+        "brier": {
+          "mean": 0.20741086108877213,
+          "ci95": [
+            0.19241157796693154,
+            0.22258203700793747
+          ]
+        },
+        "mean_predicted_risk": 0.28750155752979245,
+        "predicted_minus_observed": -0.033867390717286006,
+        "risk_sd_across_origins": 0.11954591958031235,
+        "auc": 0.6321560358460727,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.17273701387756588,
+          "joint_intercept": 0.010531855803773249,
+          "slope": 0.8014478053892283
+        }
+      },
+      "B": {
+        "brier": {
+          "mean": 0.2063919050048047,
+          "ci95": [
+            0.19125103554681916,
+            0.22121045513776882
+          ]
+        },
+        "mean_predicted_risk": 0.28763664971477254,
+        "predicted_minus_observed": -0.033732298532305915,
+        "risk_sd_across_origins": 0.12492761673086786,
+        "auc": 0.6432708742671842,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.17325633440765634,
+          "joint_intercept": 0.014946454748706595,
+          "slope": 0.805077975768505
+        }
+      },
+      "C": {
+        "brier": {
+          "mean": 0.20639649546841884,
+          "ci95": [
+            0.19130070241992522,
+            0.22121638550349992
+          ]
+        },
+        "mean_predicted_risk": 0.2872635123504149,
+        "predicted_minus_observed": -0.03410543589666354,
+        "risk_sd_across_origins": 0.12483981921138894,
+        "auc": 0.6437085669557995,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.17523662669306048,
+          "joint_intercept": 0.016544038043487252,
+          "slope": 0.8050527366954303
+        }
+      },
+      "D": {
+        "brier": {
+          "mean": 0.2070515049714154,
+          "ci95": [
+            0.1918458916135044,
+            0.22195051258555756
+          ]
+        },
+        "mean_predicted_risk": 0.2870828211606636,
+        "predicted_minus_observed": -0.034286127086414875,
+        "risk_sd_across_origins": 0.12571491337067295,
+        "auc": 0.6405584575326273,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.17642134211082336,
+          "joint_intercept": -0.0017126529720732364,
+          "slope": 0.7817208228341429
+        }
+      },
+      "frozen_v23_reference": {
+        "brier": {
+          "mean": 0.21083477860430938,
+          "ci95": [
+            0.1999504145380391,
+            0.2216930070667025
+          ]
+        },
+        "mean_predicted_risk": 0.3621136473423342,
+        "predicted_minus_observed": 0.04074469909525574,
+        "risk_sd_across_origins": 0.093347891789594,
+        "auc": 0.6245587131195988,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": -0.18815350160190938,
+          "joint_intercept": -0.10984760762420864,
+          "slope": 1.1506006066902863
+        }
+      }
+    },
+    "paired_brier": {
+      "D-A": {
+        "mean": -0.00035935611735673974,
+        "ci95": [
+          -0.0035935530695838333,
+          0.0031714501603708847
+        ]
+      },
+      "C-B": {
+        "mean": 4.590463614152322e-06,
+        "ci95": [
+          -0.0003136617291276671,
+          0.00033200593692910317
+        ]
+      },
+      "D-C": {
+        "mean": 0.000655009502996556,
+        "ci95": [
+          -0.0007151665157959786,
+          0.0021187184877187186
+        ]
+      }
+    }
+  },
+  "bedside_subgroup": {
+    "patients": 79,
+    "origins": 85,
+    "known_origins": 85,
+    "known_patients": 79,
+    "positive_origins": 27,
+    "event_patients": 23,
+    "observed_rate": 0.2911392405063291,
+    "observed_rate_ci95": [
+      0.189873417721519,
+      0.3924050632911392
+    ],
+    "arms": {
+      "A": {
+        "brier": {
+          "mean": 0.20948135439855978,
+          "ci95": [
+            0.16466765213793358,
+            0.2590904019850925
+          ]
+        },
+        "mean_predicted_risk": 0.28676540344410656,
+        "predicted_minus_observed": -0.004373837062222552,
+        "risk_sd_across_origins": 0.10998457433029579,
+        "auc": 0.5632763975155279,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.02263470752805221,
+          "joint_intercept": -0.6343215057989211,
+          "slope": 0.26256883017379906
+        }
+      },
+      "B": {
+        "brier": {
+          "mean": 0.21252146922084078,
+          "ci95": [
+            0.1685796726862919,
+            0.26089875763064974
+          ]
+        },
+        "mean_predicted_risk": 0.298459437813519,
+        "predicted_minus_observed": 0.007320197307189913,
+        "risk_sd_across_origins": 0.12054964697439435,
+        "auc": 0.5559006211180124,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": -0.03781418536562122,
+          "joint_intercept": -0.6981011422928391,
+          "slope": 0.20696002558801557
+        }
+      },
+      "C": {
+        "brier": {
+          "mean": 0.2131427892406931,
+          "ci95": [
+            0.16912485309674508,
+            0.26113368710448137
+          ]
+        },
+        "mean_predicted_risk": 0.29837966276098965,
+        "predicted_minus_observed": 0.007240422254660539,
+        "risk_sd_across_origins": 0.12026377968204643,
+        "auc": 0.5526009316770186,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": -0.037392509904523315,
+          "joint_intercept": -0.709987201194974,
+          "slope": 0.19378496432885203
+        }
+      },
+      "D": {
+        "brier": {
+          "mean": 0.2143125968845873,
+          "ci95": [
+            0.17131099387101342,
+            0.26147058171771664
+          ]
+        },
+        "mean_predicted_risk": 0.3024067103180571,
+        "predicted_minus_observed": 0.011267469811727993,
+        "risk_sd_across_origins": 0.12213944794099021,
+        "auc": 0.5446428571428571,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": -0.058041289854001164,
+          "joint_intercept": -0.7226612400190491,
+          "slope": 0.18308411652010279
+        }
+      },
+      "frozen_v23_reference": {
+        "brier": {
+          "mean": 0.21195614131617563,
+          "ci95": [
+            0.17858432642103791,
+            0.24685661039067466
+          ]
+        },
+        "mean_predicted_risk": 0.33030416255294026,
+        "predicted_minus_observed": 0.03916492204661115,
+        "risk_sd_across_origins": 0.05343925871786075,
+        "auc": 0.48524844720496896,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": -0.18535869162060242,
+          "joint_intercept": -1.0004282023566302,
+          "slope": -0.15371577485682975
+        }
+      }
+    },
+    "paired_brier": {
+      "D-A": {
+        "mean": 0.004831242486027476,
+        "ci95": [
+          -0.0038396156347427616,
+          0.013082419055532268
+        ]
+      },
+      "C-B": {
+        "mean": 0.0006213200198523486,
+        "ci95": [
+          -6.947596659702702e-05,
+          0.0013340775058558088
+        ]
+      },
+      "D-C": {
+        "mean": 0.0011698076438941682,
+        "ci95": [
+          -0.0018430742151009053,
+          0.00418222232476932
+        ]
+      }
+    }
+  },
+  "strict": {
+    "unknown_origins": 153,
+    "uncorroborated_positive_origins": 153,
+    "known_subset": {
+      "patients": 494,
+      "origins": 694,
+      "known_origins": 694,
+      "known_patients": 494,
+      "positive_origins": 117,
+      "event_patients": 83,
+      "observed_rate": 0.16497975708502025,
+      "observed_rate_ci95": [
+        0.13459008097165992,
+        0.19736842105263158
+      ],
+      "arms": {
+        "A": {
+          "brier": {
+            "mean": 0.14695019574289242,
+            "ci95": [
+              0.13423752750922197,
+              0.16078672085644474
+            ]
+          },
+          "mean_predicted_risk": 0.27990189695931916,
+          "predicted_minus_observed": 0.11492213987429892,
+          "risk_sd_across_origins": 0.12271624627999991,
+          "auc": 0.6593939393939394,
+          "calibration": {
+            "calibration_in_the_large_logit_intercept": -0.7196302889860355,
+            "joint_intercept": -0.7366692702585926,
+            "slope": 0.9772662876724357
+          }
+        },
+        "B": {
+          "brier": {
+            "mean": 0.14593460301766367,
+            "ci95": [
+              0.13305715824983297,
+              0.15999029640114656
+            ]
+          },
+          "mean_predicted_risk": 0.2794788266705112,
+          "predicted_minus_observed": 0.11449906958549097,
+          "risk_sd_across_origins": 0.12841401096691085,
+          "auc": 0.6752258784160625,
+          "calibration": {
+            "calibration_in_the_large_logit_intercept": -0.7222061331494747,
+            "joint_intercept": -0.729380687719229,
+            "slope": 0.9902219242616355
+          }
+        },
+        "C": {
+          "brier": {
+            "mean": 0.14575463604648226,
+            "ci95": [
+              0.13295111366809656,
+              0.1597452937719394
+            ]
+          },
+          "mean_predicted_risk": 0.27917986033625697,
+          "predicted_minus_observed": 0.11420010325123672,
+          "risk_sd_across_origins": 0.1283062677041007,
+          "auc": 0.675932329429262,
+          "calibration": {
+            "calibration_in_the_large_logit_intercept": -0.7205666321223718,
+            "joint_intercept": -0.7229585293701506,
+            "slope": 0.996744033843392
+          }
+        },
+        "D": {
+          "brier": {
+            "mean": 0.14602326718220116,
+            "ci95": [
+              0.13314048823565017,
+              0.15976787407810694
+            ]
+          },
+          "mean_predicted_risk": 0.2794171041768031,
+          "predicted_minus_observed": 0.11443734709178285,
+          "risk_sd_across_origins": 0.1295224873146932,
+          "auc": 0.6756125673917085,
+          "calibration": {
+            "calibration_in_the_large_logit_intercept": -0.7228028057708011,
+            "joint_intercept": -0.7363267968198015,
+            "slope": 0.9815091142935416
+          }
+        },
+        "frozen_v23_reference": {
+          "brier": {
+            "mean": 0.1719859938202557,
+            "ci95": [
+              0.16235134090615572,
+              0.18226805899827406
+            ]
+          },
+          "mean_predicted_risk": 0.3564595457111871,
+          "predicted_minus_observed": 0.19147978862616685,
+          "risk_sd_across_origins": 0.09582301897520058,
+          "auc": 0.6366387804424615,
+          "calibration": {
+            "calibration_in_the_large_logit_intercept": -1.0647752383181714,
+            "joint_intercept": -0.9951358563804649,
+            "slope": 1.1422734748434908
+          }
+        }
+      },
+      "paired_brier": {
+        "D-A": {
+          "mean": -0.0009269285606912951,
+          "ci95": [
+            -0.004032484749792667,
+            0.002017307718680942
+          ]
+        },
+        "C-B": {
+          "mean": -0.00017996697118141233,
+          "ci95": [
+            -0.00047102175942538864,
+            0.00012570229777767944
+          ]
+        },
+        "D-C": {
+          "mean": 0.00026863113571890695,
+          "ci95": [
+            -0.0009419340114265582,
+            0.0015689728861199047
+          ]
+        }
+      }
+    },
+    "all_origin_bounds": {
+      "risk_bounds": [
+        0.13606010016694492,
+        0.32136894824707846
+      ],
+      "paired_brier_bounds": {
+        "D-A": [
+          -0.007414169958896086,
+          0.006370547974992119
+        ],
+        "C-B": [
+          -0.0007644215340488812,
+          0.0005447002720751962
+        ],
+        "D-C": [
+          -0.002598227007577006,
+          0.0032223561427662303
+        ]
+      }
+    }
+  },
+  "primary_unknown_bounds": null,
+  "competing_outcomes_by_24h": {
+    "death_origins": 42,
+    "discharge_origins": 60,
+    "censored_before_24h_origins": 0
+  },
+  "fallback_to_A": {
+    "A": {
+      "patients": 0,
+      "origins": 0
+    },
+    "B": {
+      "origins": 0,
+      "patients": 0
+    },
+    "C": {
+      "origins": 0,
+      "patients": 0
+    },
+    "D": {
+      "origins": 0,
+      "patients": 0
+    }
+  },
+  "MAP": {
+    "30": {
+      "risk_patients": 599,
+      "risk_origins": 847,
+      "matched_origins": 326,
+      "matched_patients": 243,
+      "paired_origins": 326,
+      "paired_patients": 243,
+      "missing_last_given_match": 0,
+      "mae_m4": {
+        "mean": 7.887728567147783,
+        "ci95": [
+          7.050689380409642,
+          8.711894837154318
+        ]
+      },
+      "mae_last": {
+        "mean": 9.25514403292181,
+        "ci95": [
+          8.223225308641975,
+          10.292181069958847
+        ]
+      },
+      "mae_m4_minus_last": {
+        "mean": -1.3674154657740278,
+        "ci95": [
+          -2.059017922624186,
+          -0.7192237485189426
+        ]
+      },
+      "coverage90_m4": {
+        "mean": 0.9526748971193416,
+        "ci95": [
+          0.9279835390946503,
+          0.9753086419753086
+        ]
+      },
+      "width90_m4": {
+        "mean": 40.675468573912624,
+        "ci95": [
+          40.532740160006924,
+          40.81915359866898
+        ]
+      }
+    },
+    "60": {
+      "risk_patients": 599,
+      "risk_origins": 847,
+      "matched_origins": 470,
+      "matched_patients": 343,
+      "paired_origins": 470,
+      "paired_patients": 343,
+      "missing_last_given_match": 0,
+      "mae_m4": {
+        "mean": 7.43559248306765,
+        "ci95": [
+          6.766204628340054,
+          8.090979638629108
+        ]
+      },
+      "mae_last": {
+        "mean": 7.959912536443149,
+        "ci95": [
+          7.226931486880466,
+          8.663556851311952
+        ]
+      },
+      "mae_m4_minus_last": {
+        "mean": -0.5243200533754984,
+        "ci95": [
+          -0.7342290154604013,
+          -0.29691432770172027
+        ]
+      },
+      "coverage90_m4": {
+        "mean": 0.9664723032069971,
+        "ci95": [
+          0.9475218658892128,
+          0.9825072886297376
+        ]
+      },
+      "width90_m4": {
+        "mean": 46.775769021230346,
+        "ci95": [
+          46.69455154991003,
+          46.85210154616913
+        ]
+      }
+    }
+  }
+}

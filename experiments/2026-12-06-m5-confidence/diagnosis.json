@@ -1,0 +1,488 @@
+{
+  "blind": {
+    "E_only_error": {
+      "n": 8,
+      "patients": 5,
+      "medians": {
+        "onset_hour": 26.825000000000003,
+        "dose_changes_grid": 26.5,
+        "dose_grid_range_in_scaled_units": 2.978515625,
+        "HR_updates": 48.0171042364978,
+        "MAP_updates": 49.517734346124016,
+        "MAP_before_sd": 5.444439341008799,
+        "MAP_after_sd": 4.795650910591801,
+        "HR_before_sd": 2.6988428703366676,
+        "HR_after_sd": 2.783152352864648,
+        "P_E_recovery": 0.18844358623027802,
+        "P_EHR_recovery": 0.37350523471832275,
+        "stat": -0.9913875460624695,
+        "event_net": -0.0030627392698079348,
+        "dose_branch": -0.4790462255477905,
+        "MAP_paired_rms_gap_after_onset": 0.5392262035153759,
+        "HR_paired_rms_gap_after_onset": 0.4355556089414382,
+        "paired_probability_margin": 0.03172861039638519
+      },
+      "negative_components": [
+        8,
+        4,
+        8
+      ],
+      "still_wrong_high_if_removed": [
+        0,
+        7,
+        2
+      ],
+      "case_bins": [
+        2,
+        2,
+        4
+      ],
+      "same_direction_as_twin": 8,
+      "wrong_pair_order": 1
+    },
+    "other_recovery": {
+      "n": 478,
+      "patients": 81,
+      "medians": {
+        "onset_hour": 24.0,
+        "dose_changes_grid": 13.5,
+        "dose_grid_range_in_scaled_units": 1.5,
+        "HR_updates": 52.01462222044188,
+        "MAP_updates": 55.01830592503122,
+        "MAP_before_sd": 2.8875519998567514,
+        "MAP_after_sd": 2.1834957789587817,
+        "HR_before_sd": 2.5748300641341606,
+        "HR_after_sd": 2.2063816626884036,
+        "P_E_recovery": 0.6148087978363037,
+        "P_EHR_recovery": 0.6005793809890747,
+        "stat": 0.07493367791175842,
+        "event_net": 0.039434462785720825,
+        "dose_branch": 0.37076207995414734,
+        "MAP_paired_rms_gap_after_onset": 0.5990456482891806,
+        "HR_paired_rms_gap_after_onset": 0.0,
+        "paired_probability_margin": 0.09783905744552612
+      },
+      "negative_components": [
+        178,
+        136,
+        138
+      ],
+      "still_wrong_high_if_removed": [
+        0,
+        0,
+        1
+      ],
+      "case_bins": [
+        160,
+        160,
+        158
+      ],
+      "same_direction_as_twin": 279,
+      "wrong_pair_order": 12
+    },
+    "E_only_correct_recovery": {
+      "n": 6,
+      "patients": 6,
+      "medians": {
+        "onset_hour": 23.725,
+        "dose_changes_grid": 12.0,
+        "dose_grid_range_in_scaled_units": 1.70166015625,
+        "HR_updates": 50.018340210924926,
+        "MAP_updates": 53.51785078206311,
+        "MAP_before_sd": 2.706031594295828,
+        "MAP_after_sd": 1.524224996490767,
+        "HR_before_sd": 2.79902173600931,
+        "HR_after_sd": 1.7599076436841337,
+        "P_E_recovery": 0.8069688081741333,
+        "P_EHR_recovery": 0.7644113898277283,
+        "stat": 0.3399130702018738,
+        "event_net": 0.15964920818805695,
+        "dose_branch": 1.0153824090957642,
+        "MAP_paired_rms_gap_after_onset": 0.42742249805267296,
+        "HR_paired_rms_gap_after_onset": 0.5368545157970723,
+        "paired_probability_margin": 0.08118239045143127
+      },
+      "negative_components": [
+        0,
+        0,
+        0
+      ],
+      "still_wrong_high_if_removed": [
+        0,
+        0,
+        0
+      ],
+      "case_bins": [
+        1,
+        4,
+        1
+      ],
+      "same_direction_as_twin": 1,
+      "wrong_pair_order": 0
+    },
+    "all_E_confident_recovery_errors": {
+      "n": 8,
+      "patients": 5,
+      "medians": {
+        "onset_hour": 26.825000000000003,
+        "dose_changes_grid": 26.5,
+        "dose_grid_range_in_scaled_units": 2.978515625,
+        "HR_updates": 48.0171042364978,
+        "MAP_updates": 49.517734346124016,
+        "MAP_before_sd": 5.444439341008799,
+        "MAP_after_sd": 4.795650910591801,
+        "HR_before_sd": 2.6988428703366676,
+        "HR_after_sd": 2.783152352864648,
+        "P_E_recovery": 0.18844358623027802,
+        "P_EHR_recovery": 0.37350523471832275,
+        "stat": -0.9913875460624695,
+        "event_net": -0.0030627392698079348,
+        "dose_branch": -0.4790462255477905,
+        "MAP_paired_rms_gap_after_onset": 0.5392262035153759,
+        "HR_paired_rms_gap_after_onset": 0.4355556089414382,
+        "paired_probability_margin": 0.03172861039638519
+      },
+      "negative_components": [
+        8,
+        4,
+        8
+      ],
+      "still_wrong_high_if_removed": [
+        0,
+        7,
+        2
+      ],
+      "case_bins": [
+        2,
+        2,
+        4
+      ],
+      "same_direction_as_twin": 8,
+      "wrong_pair_order": 1
+    }
+  },
+  "dev": {
+    "E_only_error": {
+      "n": 7,
+      "patients": 6,
+      "medians": {
+        "onset_hour": 27.933333333333334,
+        "dose_changes_grid": 21.0,
+        "dose_grid_range_in_scaled_units": 1.7998046875,
+        "HR_updates": 58.01995499087555,
+        "MAP_updates": 62.00258319910888,
+        "MAP_before_sd": 3.4311954311401474,
+        "MAP_after_sd": 3.5188514218001394,
+        "HR_before_sd": 2.975825363392647,
+        "HR_after_sd": 3.3070254179830676,
+        "P_E_recovery": 0.16761283576488495,
+        "P_EHR_recovery": 0.38529109954833984,
+        "stat": -1.1119250059127808,
+        "event_net": -0.009452530182898045,
+        "dose_branch": -0.5173740983009338,
+        "MAP_paired_rms_gap_after_onset": 0.715240818105722,
+        "HR_paired_rms_gap_after_onset": 0.6155481063090508,
+        "paired_probability_margin": 0.05863793194293976
+      },
+      "negative_components": [
+        7,
+        4,
+        6
+      ],
+      "still_wrong_high_if_removed": [
+        0,
+        6,
+        2
+      ],
+      "case_bins": [
+        2,
+        2,
+        3
+      ],
+      "same_direction_as_twin": 7,
+      "wrong_pair_order": 0
+    },
+    "other_recovery": {
+      "n": 509,
+      "patients": 86,
+      "medians": {
+        "onset_hour": 23.916666666666668,
+        "dose_changes_grid": 15.0,
+        "dose_grid_range_in_scaled_units": 1.603515625,
+        "HR_updates": 53.01339704807489,
+        "MAP_updates": 54.014683792569386,
+        "MAP_before_sd": 2.832391177352734,
+        "MAP_after_sd": 2.398323395542107,
+        "HR_before_sd": 2.5537977770327016,
+        "HR_after_sd": 2.3033129786398465,
+        "P_E_recovery": 0.5826906561851501,
+        "P_EHR_recovery": 0.5727424621582031,
+        "stat": 0.060926228761672974,
+        "event_net": 0.04034342244267464,
+        "dose_branch": 0.28054535388946533,
+        "MAP_paired_rms_gap_after_onset": 0.606254713441552,
+        "HR_paired_rms_gap_after_onset": 0.3151896898798036,
+        "paired_probability_margin": 0.0904245376586914
+      },
+      "negative_components": [
+        209,
+        138,
+        152
+      ],
+      "still_wrong_high_if_removed": [
+        0,
+        0,
+        2
+      ],
+      "case_bins": [
+        170,
+        170,
+        169
+      ],
+      "same_direction_as_twin": 315,
+      "wrong_pair_order": 15
+    },
+    "E_only_correct_recovery": {
+      "n": 13,
+      "patients": 13,
+      "medians": {
+        "onset_hour": 18.7,
+        "dose_changes_grid": 17.0,
+        "dose_grid_range_in_scaled_units": 1.5009765625,
+        "HR_updates": 64.02141388357484,
+        "MAP_updates": 64.02141388357484,
+        "MAP_before_sd": 2.6683197550690596,
+        "MAP_after_sd": 1.2621055537376096,
+        "HR_before_sd": 2.2184876623793173,
+        "HR_after_sd": 1.6829617770039798,
+        "P_E_recovery": 0.8052591681480408,
+        "P_EHR_recovery": 0.7511641979217529,
+        "stat": 0.3573221266269684,
+        "event_net": 0.1575440615415573,
+        "dose_branch": 0.9242793917655945,
+        "MAP_paired_rms_gap_after_onset": 0.4727735093647785,
+        "HR_paired_rms_gap_after_onset": 0.5673029693783508,
+        "paired_probability_margin": 0.07116901874542236
+      },
+      "negative_components": [
+        0,
+        0,
+        0
+      ],
+      "still_wrong_high_if_removed": [
+        0,
+        0,
+        0
+      ],
+      "case_bins": [
+        7,
+        6,
+        0
+      ],
+      "same_direction_as_twin": 0,
+      "wrong_pair_order": 0
+    },
+    "all_E_confident_recovery_errors": {
+      "n": 7,
+      "patients": 6,
+      "medians": {
+        "onset_hour": 27.933333333333334,
+        "dose_changes_grid": 21.0,
+        "dose_grid_range_in_scaled_units": 1.7998046875,
+        "HR_updates": 58.01995499087555,
+        "MAP_updates": 62.00258319910888,
+        "MAP_before_sd": 3.4311954311401474,
+        "MAP_after_sd": 3.5188514218001394,
+        "HR_before_sd": 2.975825363392647,
+        "HR_after_sd": 3.3070254179830676,
+        "P_E_recovery": 0.16761283576488495,
+        "P_EHR_recovery": 0.38529109954833984,
+        "stat": -1.1119250059127808,
+        "event_net": -0.009452530182898045,
+        "dose_branch": -0.5173740983009338,
+        "MAP_paired_rms_gap_after_onset": 0.715240818105722,
+        "HR_paired_rms_gap_after_onset": 0.6155481063090508,
+        "paired_probability_margin": 0.05863793194293976
+      },
+      "negative_components": [
+        7,
+        4,
+        6
+      ],
+      "still_wrong_high_if_removed": [
+        0,
+        6,
+        2
+      ],
+      "case_bins": [
+        2,
+        2,
+        3
+      ],
+      "same_direction_as_twin": 7,
+      "wrong_pair_order": 0
+    }
+  },
+  "cal": {
+    "E_only_error": {
+      "n": 4,
+      "patients": 4,
+      "medians": {
+        "onset_hour": 32.49166666666667,
+        "dose_changes_grid": 10.5,
+        "dose_grid_range_in_scaled_units": 1.90625,
+        "HR_updates": 49.01230526730877,
+        "MAP_updates": 52.51704561570671,
+        "MAP_before_sd": 2.5649948182309474,
+        "MAP_after_sd": 3.1360257134371823,
+        "HR_before_sd": 2.1006385257959757,
+        "HR_after_sd": 2.4998245855537573,
+        "P_E_recovery": 0.17410728335380554,
+        "P_EHR_recovery": 0.3113378882408142,
+        "stat": -0.7906564474105835,
+        "event_net": -0.07074043899774551,
+        "dose_branch": -0.7954750061035156,
+        "MAP_paired_rms_gap_after_onset": 0.6137842002705344,
+        "HR_paired_rms_gap_after_onset": 0.44499956512130995,
+        "paired_probability_margin": 0.004522047936916351
+      },
+      "negative_components": [
+        4,
+        3,
+        4
+      ],
+      "still_wrong_high_if_removed": [
+        0,
+        2,
+        0
+      ],
+      "case_bins": [
+        0,
+        1,
+        3
+      ],
+      "same_direction_as_twin": 4,
+      "wrong_pair_order": 0
+    },
+    "other_recovery": {
+      "n": 518,
+      "patients": 87,
+      "medians": {
+        "onset_hour": 24.15833333333333,
+        "dose_changes_grid": 13.0,
+        "dose_grid_range_in_scaled_units": 2.001953125,
+        "HR_updates": 51.01569736302348,
+        "MAP_updates": 52.016258410086756,
+        "MAP_before_sd": 2.9700490362099163,
+        "MAP_after_sd": 2.347730740882181,
+        "HR_before_sd": 2.536967249632079,
+        "HR_after_sd": 2.2109289965803267,
+        "P_E_recovery": 0.6017826199531555,
+        "P_EHR_recovery": 0.5741159915924072,
+        "stat": 0.11597131192684174,
+        "event_net": 0.030058087781071663,
+        "dose_branch": 0.28023263812065125,
+        "MAP_paired_rms_gap_after_onset": 0.5911010997106412,
+        "HR_paired_rms_gap_after_onset": 0.0,
+        "paired_probability_margin": 0.08723703026771545
+      },
+      "negative_components": [
+        167,
+        177,
+        180
+      ],
+      "still_wrong_high_if_removed": [
+        0,
+        0,
+        0
+      ],
+      "case_bins": [
+        174,
+        173,
+        171
+      ],
+      "same_direction_as_twin": 294,
+      "wrong_pair_order": 14
+    },
+    "E_only_correct_recovery": {
+      "n": 13,
+      "patients": 11,
+      "medians": {
+        "onset_hour": 19.716666666666665,
+        "dose_changes_grid": 9.0,
+        "dose_grid_range_in_scaled_units": 1.6015625,
+        "HR_updates": 54.02268079454193,
+        "MAP_updates": 59.02086597125505,
+        "MAP_before_sd": 3.1897993706932444,
+        "MAP_after_sd": 1.7095651210862206,
+        "HR_before_sd": 2.1286932545814863,
+        "HR_after_sd": 1.9682366781518925,
+        "P_E_recovery": 0.8144750595092773,
+        "P_EHR_recovery": 0.7421448230743408,
+        "stat": 0.365963339805603,
+        "event_net": 0.08800575137138367,
+        "dose_branch": 1.028895616531372,
+        "MAP_paired_rms_gap_after_onset": 0.5835362300591224,
+        "HR_paired_rms_gap_after_onset": 0.5727446487049337,
+        "paired_probability_margin": 0.0932496190071106
+      },
+      "negative_components": [
+        0,
+        2,
+        0
+      ],
+      "still_wrong_high_if_removed": [
+        0,
+        0,
+        0
+      ],
+      "case_bins": [
+        8,
+        5,
+        0
+      ],
+      "same_direction_as_twin": 0,
+      "wrong_pair_order": 1
+    },
+    "all_E_confident_recovery_errors": {
+      "n": 4,
+      "patients": 4,
+      "medians": {
+        "onset_hour": 32.49166666666667,
+        "dose_changes_grid": 10.5,
+        "dose_grid_range_in_scaled_units": 1.90625,
+        "HR_updates": 49.01230526730877,
+        "MAP_updates": 52.51704561570671,
+        "MAP_before_sd": 2.5649948182309474,
+        "MAP_after_sd": 3.1360257134371823,
+        "HR_before_sd": 2.1006385257959757,
+        "HR_after_sd": 2.4998245855537573,
+        "P_E_recovery": 0.17410728335380554,
+        "P_EHR_recovery": 0.3113378882408142,
+        "stat": -0.7906564474105835,
+        "event_net": -0.07074043899774551,
+        "dose_branch": -0.7954750061035156,
+        "MAP_paired_rms_gap_after_onset": 0.6137842002705344,
+        "HR_paired_rms_gap_after_onset": 0.44499956512130995,
+        "paired_probability_margin": 0.004522047936916351
+      },
+      "negative_components": [
+        4,
+        3,
+        4
+      ],
+      "still_wrong_high_if_removed": [
+        0,
+        2,
+        0
+      ],
+      "case_bins": [
+        0,
+        1,
+        3
+      ],
+      "same_direction_as_twin": 4,
+      "wrong_pair_order": 0
+    }
+  }
+}

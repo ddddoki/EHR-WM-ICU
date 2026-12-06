@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "mechanism": "direct",
+      "bitwise_objective_equal": true,
+      "profile_branch_equal": true,
+      "cache_hits": 370,
+      "requests": 1064,
+      "max_error": 0.0
+    },
+    {
+      "mechanism": "cascade",
+      "bitwise_objective_equal": true,
+      "profile_branch_equal": true,
+      "cache_hits": 262,
+      "requests": 740,
+      "max_error": 0.0
+    }
+  ],
+  "created": "2026-11-29T13:50:14.207592+00:00"
+}

@@ -1,0 +1,22 @@
+{
+  "training_opportunities": 5626,
+  "training_patients": 426,
+  "huber_delta": 1.0,
+  "target_opportunities": 1613,
+  "target_mae_full": 0.9413478303167866,
+  "target_mae_base": 0.9459226666830605,
+  "training_target_patient_overlap": 0,
+  "features": [
+    "previous_rate",
+    "log_gap",
+    "window_fraction",
+    "hr_mean",
+    "hr_trend",
+    "map_mean",
+    "map_trend",
+    "hr_mean_missing",
+    "hr_trend_missing",
+    "map_mean_missing",
+    "map_trend_missing"
+  ]
+}

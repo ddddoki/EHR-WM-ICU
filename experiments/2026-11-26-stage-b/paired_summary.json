@@ -1,0 +1,3897 @@
+{
+  "schema_version": 1,
+  "kind": "paired_analysis",
+  "n_records": 22500,
+  "phase_counts": {
+    "paired_test": 22500
+  },
+  "cells": [
+    {
+      "scenario": "S0",
+      "tau_true": 0.5,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 15,
+        "denominator": 500,
+        "rate": 0.03,
+        "wilson95": [
+          0.018263213197913384,
+          0.04890366683594573
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 15,
+        "denominator": 497,
+        "rate": 0.030181086519114688,
+        "wilson95": [
+          0.018373957968262408,
+          0.04919524626730325
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 0.0,
+        "p90": 2.7219913313695083,
+        "p95": 3.1020209176425304
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 919,
+        "mle_search_boundary": 230,
+        "R_sensitivity_too_large": 106,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S0",
+      "tau_true": 2.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 12,
+        "denominator": 500,
+        "rate": 0.024,
+        "wilson95": [
+          0.013781314655496986,
+          0.041477057463900756
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 12,
+        "denominator": 497,
+        "rate": 0.02414486921529175,
+        "wilson95": [
+          0.013864819187535564,
+          0.04172454613028575
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": -0.0019135776016731742,
+        "p90": 1.9332458833336845,
+        "p95": 2.8041697449141694
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 763,
+        "R_sensitivity_too_large": 189,
+        "mle_search_boundary": 62,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S0",
+      "tau_true": 8.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 39,
+        "denominator": 500,
+        "rate": 0.078,
+        "wilson95": [
+          0.05758139347616159,
+          0.10485354987338852
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 39,
+        "denominator": 497,
+        "rate": 0.07847082494969819,
+        "wilson95": [
+          0.05793221529503101,
+          0.10547570028248937
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": -0.00021065851647296828,
+        "p90": 2.650073181552506,
+        "p95": 3.8206795010204635
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 886,
+        "R_sensitivity_too_large": 328,
+        "mle_search_boundary": 118,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S1",
+      "tau_true": 0.5,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "power_for_effective_slowing",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 39,
+        "denominator": 500,
+        "rate": 0.078,
+        "wilson95": [
+          0.05758139347616159,
+          0.10485354987338852
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 39,
+        "denominator": 497,
+        "rate": 0.07847082494969819,
+        "wilson95": [
+          0.05793221529503101,
+          0.10547570028248937
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 0.708211369794407,
+        "p90": 3.173066904664768,
+        "p95": 3.5113061473359006
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "mle_search_boundary": 176,
+        "calibrated_interval_not_finitely_bounded": 859,
+        "R_sensitivity_too_large": 95,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S1",
+      "tau_true": 2.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "power_for_effective_slowing",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 30,
+        "denominator": 500,
+        "rate": 0.06,
+        "wilson95": [
+          0.0423483564809462,
+          0.08436106312521979
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 30,
+        "denominator": 497,
+        "rate": 0.060362173038229376,
+        "wilson95": [
+          0.04260595703157867,
+          0.0848624417927087
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 0.37554701806542123,
+        "p90": 2.3192562710034417,
+        "p95": 3.7095812392320644
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 706,
+        "R_sensitivity_too_large": 164,
+        "mle_search_boundary": 59,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6,
+        "disconnected_calibrated_confidence_set": 1
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S1",
+      "tau_true": 8.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "power_for_effective_slowing",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 38,
+        "denominator": 500,
+        "rate": 0.076,
+        "wilson95": [
+          0.055869027037427826,
+          0.10259641367396849
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 38,
+        "denominator": 497,
+        "rate": 0.07645875251509054,
+        "wilson95": [
+          0.0562093579666729,
+          0.10320527797159937
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": -0.07930849027752482,
+        "p90": 2.8312452354546402,
+        "p95": 3.7628635297870296
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 880,
+        "R_sensitivity_too_large": 317,
+        "mle_search_boundary": 121,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6,
+        "disconnected_calibrated_confidence_set": 1
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S2curved",
+      "tau_true": 0.5,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 20,
+        "denominator": 500,
+        "rate": 0.04,
+        "wilson95": [
+          0.026040797389777257,
+          0.060973595834850805
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 20,
+        "denominator": 497,
+        "rate": 0.04024144869215292,
+        "wilson95": [
+          0.026198884171515006,
+          0.06133671826029123
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 0.04214906349109183,
+        "p90": 2.749323523792137,
+        "p95": 3.2428415864615863
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 934,
+        "mle_search_boundary": 229,
+        "R_sensitivity_too_large": 129,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S2curved",
+      "tau_true": 2.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 33,
+        "denominator": 500,
+        "rate": 0.066,
+        "wilson95": [
+          0.04737852635977387,
+          0.09123940116085351
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 33,
+        "denominator": 497,
+        "rate": 0.06639839034205232,
+        "wilson95": [
+          0.04766688335712137,
+          0.09178135438491032
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 0.1481465285391934,
+        "p90": 2.2941926225052316,
+        "p95": 3.747539695305733
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 779,
+        "R_sensitivity_too_large": 191,
+        "mle_search_boundary": 81,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6,
+        "disconnected_calibrated_confidence_set": 2
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S2curved",
+      "tau_true": 8.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 50,
+        "denominator": 500,
+        "rate": 0.1,
+        "wilson95": [
+          0.07667756273730172,
+          0.1294219096319401
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 50,
+        "denominator": 497,
+        "rate": 0.1006036217303823,
+        "wilson95": [
+          0.07714556745145668,
+          0.13018842415779294
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 0.0,
+        "p90": 3.308522425246759,
+        "p95": 4.118326120897426
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 895,
+        "mle_search_boundary": 120,
+        "R_sensitivity_too_large": 311,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6,
+        "disconnected_calibrated_confidence_set": 1
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S2linear",
+      "tau_true": 0.5,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 16,
+        "denominator": 500,
+        "rate": 0.032,
+        "wilson95": [
+          0.019791513626571118,
+          0.051344869045441784
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 16,
+        "denominator": 497,
+        "rate": 0.03219315895372234,
+        "wilson95": [
+          0.019911554316050725,
+          0.05165092955876306
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 0.0,
+        "p90": 2.669043551227209,
+        "p95": 3.121559064995885
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "mle_search_boundary": 242,
+        "calibrated_interval_not_finitely_bounded": 923,
+        "R_sensitivity_too_large": 128,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S2linear",
+      "tau_true": 2.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 27,
+        "denominator": 500,
+        "rate": 0.054,
+        "wilson95": [
+          0.03737435018105752,
+          0.07742656151064709
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 27,
+        "denominator": 497,
+        "rate": 0.05432595573440644,
+        "wilson95": [
+          0.0376015648199125,
+          0.07788699508663052
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": -0.0033122418411091325,
+        "p90": 1.997816146755142,
+        "p95": 3.38969195438383
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "mle_search_boundary": 85,
+        "calibrated_interval_not_finitely_bounded": 754,
+        "R_sensitivity_too_large": 215,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S2linear",
+      "tau_true": 8.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 40,
+        "denominator": 500,
+        "rate": 0.08,
+        "wilson95": [
+          0.059298129409852594,
+          0.1071063165778513
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 40,
+        "denominator": 497,
+        "rate": 0.08048289738430583,
+        "wilson95": [
+          0.05965947177468453,
+          0.10774172344208394
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 0.06485509100258131,
+        "p90": 2.697541239292077,
+        "p95": 3.871947308125395
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 885,
+        "R_sensitivity_too_large": 329,
+        "mle_search_boundary": 103,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6,
+        "disconnected_calibrated_confidence_set": 3
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S2step",
+      "tau_true": 0.5,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 29,
+        "denominator": 500,
+        "rate": 0.058,
+        "wilson95": [
+          0.0406837291117572,
+          0.08205618785625499
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 29,
+        "denominator": 497,
+        "rate": 0.05835010060362173,
+        "wilson95": [
+          0.04093115748988914,
+          0.08254396169515012
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 0.29626927326366465,
+        "p90": 2.8965871922226407,
+        "p95": 3.3993957132670136
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 893,
+        "mle_search_boundary": 206,
+        "R_sensitivity_too_large": 94,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S2step",
+      "tau_true": 2.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 38,
+        "denominator": 500,
+        "rate": 0.076,
+        "wilson95": [
+          0.055869027037427826,
+          0.10259641367396849
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 38,
+        "denominator": 497,
+        "rate": 0.07645875251509054,
+        "wilson95": [
+          0.0562093579666729,
+          0.10320527797159937
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 0.19205594992794672,
+        "p90": 2.338292421144385,
+        "p95": 3.7921426565369463
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 711,
+        "R_sensitivity_too_large": 193,
+        "mle_search_boundary": 62,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6,
+        "disconnected_calibrated_confidence_set": 1
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S2step",
+      "tau_true": 8.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 48,
+        "denominator": 500,
+        "rate": 0.096,
+        "wilson95": [
+          0.07317350466541904,
+          0.12498696242751521
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 48,
+        "denominator": 497,
+        "rate": 0.096579476861167,
+        "wilson95": [
+          0.07361998150483913,
+          0.12572745082591424
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 0.2919624762283864,
+        "p90": 3.249174393720351,
+        "p95": 4.075195805790703
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 832,
+        "R_sensitivity_too_large": 273,
+        "mle_search_boundary": 84,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6,
+        "disconnected_calibrated_confidence_set": 4
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S3",
+      "tau_true": 0.5,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 7,
+        "denominator": 500,
+        "rate": 0.014,
+        "wilson95": [
+          0.00679778979084349,
+          0.02861306913778529
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 7,
+        "denominator": 497,
+        "rate": 0.014084507042253521,
+        "wilson95": [
+          0.006838920804809714,
+          0.028784046316771044
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 0.0,
+        "p90": 2.14222010532432,
+        "p95": 2.793240612856031
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "mle_search_boundary": 205,
+        "calibrated_interval_not_finitely_bounded": 908,
+        "R_sensitivity_too_large": 78,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S3",
+      "tau_true": 2.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 20,
+        "denominator": 500,
+        "rate": 0.04,
+        "wilson95": [
+          0.026040797389777257,
+          0.060973595834850805
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 20,
+        "denominator": 497,
+        "rate": 0.04024144869215292,
+        "wilson95": [
+          0.026198884171515006,
+          0.06133671826029123
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 0.010034344328443493,
+        "p90": 1.8079488337470502,
+        "p95": 3.026985407816868
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 662,
+        "mle_search_boundary": 52,
+        "R_sensitivity_too_large": 120,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S3",
+      "tau_true": 8.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 57,
+        "denominator": 500,
+        "rate": 0.114,
+        "wilson95": [
+          0.08903690099400285,
+          0.1448490898423155
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 57,
+        "denominator": 497,
+        "rate": 0.11468812877263582,
+        "wilson95": [
+          0.0895809252669811,
+          0.1457060238170053
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 0.2521023885506291,
+        "p90": 3.6487173159435273,
+        "p95": 4.097107473140915
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "mle_search_boundary": 74,
+        "calibrated_interval_not_finitely_bounded": 773,
+        "R_sensitivity_too_large": 225,
+        "disconnected_calibrated_confidence_set": 3,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S4",
+      "tau_true": 0.5,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 85,
+        "denominator": 500,
+        "rate": 0.17,
+        "wilson95": [
+          0.13962036610396117,
+          0.20541169860066333
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 85,
+        "denominator": 497,
+        "rate": 0.1710261569416499,
+        "wilson95": [
+          0.14047686909509743,
+          0.20662190988783619
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 1.1862733917315755,
+        "p90": 3.6834518104681337,
+        "p95": 4.015312616345992
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 699,
+        "R_sensitivity_too_large": 58,
+        "mle_search_boundary": 111,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S4",
+      "tau_true": 2.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 15,
+        "denominator": 500,
+        "rate": 0.03,
+        "wilson95": [
+          0.018263213197913384,
+          0.04890366683594573
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 15,
+        "denominator": 497,
+        "rate": 0.030181086519114688,
+        "wilson95": [
+          0.018373957968262408,
+          0.04919524626730325
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 0.7338499638909212,
+        "p90": 1.8911494317697979,
+        "p95": 2.7392631573683213
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 710,
+        "R_sensitivity_too_large": 109,
+        "mle_search_boundary": 22,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6,
+        "disconnected_calibrated_confidence_set": 2
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S4",
+      "tau_true": 8.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 45,
+        "denominator": 500,
+        "rate": 0.09,
+        "wilson95": [
+          0.0679425478891394,
+          0.11830941128933344
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 45,
+        "denominator": 497,
+        "rate": 0.09054325955734406,
+        "wilson95": [
+          0.06835690820906101,
+          0.11901068520394803
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": -0.15199181083837277,
+        "p90": 2.8388402697144164,
+        "p95": 4.246210587131695
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 974,
+        "mle_search_boundary": 231,
+        "R_sensitivity_too_large": 348,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6,
+        "disconnected_calibrated_confidence_set": 1
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S5noise",
+      "tau_true": 0.5,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 7,
+        "denominator": 500,
+        "rate": 0.014,
+        "wilson95": [
+          0.00679778979084349,
+          0.02861306913778529
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 7,
+        "denominator": 497,
+        "rate": 0.014084507042253521,
+        "wilson95": [
+          0.006838920804809714,
+          0.028784046316771044
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": -0.4473200422899881,
+        "p90": 2.225102906071512,
+        "p95": 2.83552613194406
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "mle_search_boundary": 289,
+        "calibrated_interval_not_finitely_bounded": 951,
+        "R_sensitivity_too_large": 92,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S5noise",
+      "tau_true": 2.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 12,
+        "denominator": 500,
+        "rate": 0.024,
+        "wilson95": [
+          0.013781314655496986,
+          0.041477057463900756
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 12,
+        "denominator": 497,
+        "rate": 0.02414486921529175,
+        "wilson95": [
+          0.013864819187535564,
+          0.04172454613028575
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": -1.0733010401231518,
+        "p90": 0.9800616687491176,
+        "p95": 2.842938262902664
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 852,
+        "R_sensitivity_too_large": 161,
+        "mle_search_boundary": 180,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S5noise",
+      "tau_true": 8.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 6,
+        "denominator": 500,
+        "rate": 0.012,
+        "wilson95": [
+          0.005510995174027703,
+          0.025930361116447292
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 6,
+        "denominator": 497,
+        "rate": 0.012072434607645875,
+        "wilson95": [
+          0.005544329605403306,
+          0.02608535787692933
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": -1.6559657662692806,
+        "p90": 0.44402708200893237,
+        "p95": 1.5921764838628845
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 913,
+        "mle_search_boundary": 217,
+        "R_sensitivity_too_large": 250,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6,
+        "disconnected_calibrated_confidence_set": 2
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S5noise_decrease",
+      "tau_true": 0.5,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 13,
+        "denominator": 500,
+        "rate": 0.026,
+        "wilson95": [
+          0.015256383923327248,
+          0.04397149083422428
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 13,
+        "denominator": 497,
+        "rate": 0.026156941649899398,
+        "wilson95": [
+          0.015348850090850867,
+          0.04423379486621857
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 0.17334683330315556,
+        "p90": 2.6216463688479092,
+        "p95": 3.084014541060428
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 919,
+        "mle_search_boundary": 204,
+        "R_sensitivity_too_large": 105,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S5noise_decrease",
+      "tau_true": 2.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 38,
+        "denominator": 500,
+        "rate": 0.076,
+        "wilson95": [
+          0.055869027037427826,
+          0.10259641367396849
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 38,
+        "denominator": 497,
+        "rate": 0.07645875251509054,
+        "wilson95": [
+          0.0562093579666729,
+          0.10320527797159937
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 0.45117509562069447,
+        "p90": 2.6755600650594626,
+        "p95": 3.590178089685758
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 728,
+        "mle_search_boundary": 66,
+        "R_sensitivity_too_large": 137,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6,
+        "disconnected_calibrated_confidence_set": 3
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S5noise_decrease",
+      "tau_true": 8.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 54,
+        "denominator": 500,
+        "rate": 0.108,
+        "wilson95": [
+          0.08372280963705037,
+          0.13825467328480662
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 54,
+        "denominator": 497,
+        "rate": 0.10865191146881288,
+        "wilson95": [
+          0.08423413158103098,
+          0.13907297858521112
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 0.6136883308288321,
+        "p90": 3.6302984792537885,
+        "p95": 4.217578324481516
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 895,
+        "mle_search_boundary": 127,
+        "R_sensitivity_too_large": 180,
+        "disconnected_calibrated_confidence_set": 3,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S5offset",
+      "tau_true": 0.5,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 28,
+        "denominator": 500,
+        "rate": 0.056,
+        "wilson95": [
+          0.03902562068315149,
+          0.0797447936467069
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 28,
+        "denominator": 497,
+        "rate": 0.056338028169014086,
+        "wilson95": [
+          0.03926291977109863,
+          0.0802189197746925
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 0.20697661002080933,
+        "p90": 2.9768391745809484,
+        "p95": 3.3142376077835345
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 905,
+        "mle_search_boundary": 175,
+        "R_sensitivity_too_large": 122,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S5offset",
+      "tau_true": 2.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 29,
+        "denominator": 500,
+        "rate": 0.058,
+        "wilson95": [
+          0.0406837291117572,
+          0.08205618785625499
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 29,
+        "denominator": 497,
+        "rate": 0.05835010060362173,
+        "wilson95": [
+          0.04093115748988914,
+          0.08254396169515012
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 0.18348158197753678,
+        "p90": 2.2633497948243315,
+        "p95": 3.4714137020926166
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 719,
+        "R_sensitivity_too_large": 191,
+        "mle_search_boundary": 65,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S5offset",
+      "tau_true": 8.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 36,
+        "denominator": 500,
+        "rate": 0.072,
+        "wilson95": [
+          0.0524580314181262,
+          0.09806840401696253
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 36,
+        "denominator": 497,
+        "rate": 0.07243460764587525,
+        "wilson95": [
+          0.05277747341239954,
+          0.09865060324737648
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 0.1284653961453015,
+        "p90": 2.664622438855104,
+        "p95": 3.966220868466623
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 823,
+        "R_sensitivity_too_large": 308,
+        "mle_search_boundary": 77,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6,
+        "disconnected_calibrated_confidence_set": 2
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S6informative",
+      "tau_true": 0.5,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 495,
+        "denominator": 500,
+        "rate": 0.99,
+        "wilson95": [
+          0.9768069002442693,
+          0.9957212461034096
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 11,
+        "denominator": 500,
+        "rate": 0.022,
+        "wilson95": [
+          0.012328008269927582,
+          0.03896086121131637
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 11,
+        "denominator": 495,
+        "rate": 0.022222222222222223,
+        "wilson95": [
+          0.012452977560186856,
+          0.03934997178124448
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 495,
+        "median": 0.5892505165417808,
+        "p90": 2.8462495445422737,
+        "p95": 3.1468635833716396
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 406,
+        "R_sensitivity_too_large": 138,
+        "mle_search_boundary": 72,
+        "fit_or_point_estimate_unavailable": 5,
+        "R_sensitivity_unavailable": 5
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S6informative",
+      "tau_true": 2.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 494,
+        "denominator": 500,
+        "rate": 0.988,
+        "wilson95": [
+          0.9740696388835527,
+          0.9944890048259724
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 29,
+        "denominator": 500,
+        "rate": 0.058,
+        "wilson95": [
+          0.0406837291117572,
+          0.08205618785625499
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 29,
+        "denominator": 494,
+        "rate": 0.058704453441295545,
+        "wilson95": [
+          0.04118161422094474,
+          0.08303756786000638
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 494,
+        "median": 0.5239333248518275,
+        "p90": 2.2851718416159295,
+        "p95": 3.6744990996059137
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 377,
+        "R_sensitivity_too_large": 474,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6,
+        "mle_search_boundary": 26
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S6informative",
+      "tau_true": 8.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 498,
+        "denominator": 500,
+        "rate": 0.996,
+        "wilson95": [
+          0.9855342847848231,
+          0.9989023694773173
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 56,
+        "denominator": 500,
+        "rate": 0.112,
+        "wilson95": [
+          0.08726280019410226,
+          0.1426536880040623
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 56,
+        "denominator": 498,
+        "rate": 0.11244979919678715,
+        "wilson95": [
+          0.08761748026755428,
+          0.14321529925790893
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 498,
+        "median": 0.4037582820969376,
+        "p90": 3.484126179487982,
+        "p95": 4.617906326136393
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 668,
+        "R_sensitivity_too_large": 634,
+        "mle_search_boundary": 88,
+        "disconnected_calibrated_confidence_set": 2,
+        "fit_or_point_estimate_unavailable": 2,
+        "R_sensitivity_unavailable": 2
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S6randommissing",
+      "tau_true": 0.5,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 485,
+        "denominator": 500,
+        "rate": 0.97,
+        "wilson95": [
+          0.9510963331640543,
+          0.9817367868020865
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 27,
+        "denominator": 500,
+        "rate": 0.054,
+        "wilson95": [
+          0.03737435018105752,
+          0.07742656151064709
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 27,
+        "denominator": 485,
+        "rate": 0.05567010309278351,
+        "wilson95": [
+          0.038538741541092436,
+          0.07978481260309529
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 485,
+        "median": -0.033094832970967485,
+        "p90": 2.454273244256633,
+        "p95": 3.328832985331295
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 961,
+        "mle_search_boundary": 307,
+        "fit_or_point_estimate_unavailable": 18,
+        "R_sensitivity_unavailable": 18,
+        "R_sensitivity_too_large": 88
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S6randommissing",
+      "tau_true": 2.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 482,
+        "denominator": 500,
+        "rate": 0.964,
+        "wilson95": [
+          0.9438156730319722,
+          0.9771089390197072
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 16,
+        "denominator": 500,
+        "rate": 0.032,
+        "wilson95": [
+          0.019791513626571118,
+          0.051344869045441784
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 16,
+        "denominator": 482,
+        "rate": 0.03319502074688797,
+        "wilson95": [
+          0.020534284113741044,
+          0.05323763915458972
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 482,
+        "median": -0.273052468109646,
+        "p90": 1.6516730536812199,
+        "p95": 2.6984455539390604
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 885,
+        "mle_search_boundary": 151,
+        "R_sensitivity_too_large": 152,
+        "fit_or_point_estimate_unavailable": 21,
+        "R_sensitivity_unavailable": 21
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S6randommissing",
+      "tau_true": 8.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 479,
+        "denominator": 500,
+        "rate": 0.958,
+        "wilson95": [
+          0.9366484142456699,
+          0.9723676898915483
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 16,
+        "denominator": 500,
+        "rate": 0.032,
+        "wilson95": [
+          0.019791513626571118,
+          0.051344869045441784
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 16,
+        "denominator": 479,
+        "rate": 0.033402922755741124,
+        "wilson95": [
+          0.020663533862643798,
+          0.05356675056287827
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 479,
+        "median": -0.6850261283727938,
+        "p90": 1.2891259072790562,
+        "p95": 2.4513162067566125
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 949,
+        "R_sensitivity_too_large": 240,
+        "mle_search_boundary": 200,
+        "fit_or_point_estimate_unavailable": 24,
+        "R_sensitivity_unavailable": 24
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S7",
+      "tau_true": 0.5,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "feedback_interpretation_control_alarm_rate_not_false_positive",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 42,
+        "denominator": 500,
+        "rate": 0.084,
+        "wilson95": [
+          0.06274413680383038,
+          0.1115993144601811
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 42,
+        "denominator": 497,
+        "rate": 0.08450704225352113,
+        "wilson95": [
+          0.06312660569710343,
+          0.11226114879816126
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 0.743251895965733,
+        "p90": 3.197788070551184,
+        "p95": 3.5599859706443726
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 862,
+        "mle_search_boundary": 148,
+        "R_sensitivity_too_large": 88,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S7",
+      "tau_true": 2.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "feedback_interpretation_control_alarm_rate_not_false_positive",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 29,
+        "denominator": 500,
+        "rate": 0.058,
+        "wilson95": [
+          0.0406837291117572,
+          0.08205618785625499
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 29,
+        "denominator": 497,
+        "rate": 0.05835010060362173,
+        "wilson95": [
+          0.04093115748988914,
+          0.08254396169515012
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 0.2546564251927749,
+        "p90": 2.1430906409809563,
+        "p95": 3.517729929320407
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 694,
+        "R_sensitivity_too_large": 181,
+        "mle_search_boundary": 53,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6,
+        "disconnected_calibrated_confidence_set": 1
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S7",
+      "tau_true": 8.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "feedback_interpretation_control_alarm_rate_not_false_positive",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 37,
+        "denominator": 500,
+        "rate": 0.074,
+        "wilson95": [
+          0.054161184751011976,
+          0.10033475332223055
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 37,
+        "denominator": 497,
+        "rate": 0.0744466800804829,
+        "wilson95": [
+          0.05449105540022177,
+          0.10093030089880238
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 0.1734773540521332,
+        "p90": 2.4630573415275907,
+        "p95": 3.9971987791196746
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 888,
+        "R_sensitivity_too_large": 323,
+        "mle_search_boundary": 96,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6,
+        "disconnected_calibrated_confidence_set": 1
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S8",
+      "tau_true": 0.5,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 13,
+        "denominator": 500,
+        "rate": 0.026,
+        "wilson95": [
+          0.015256383923327248,
+          0.04397149083422428
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 13,
+        "denominator": 497,
+        "rate": 0.026156941649899398,
+        "wilson95": [
+          0.015348850090850867,
+          0.04423379486621857
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 0.0,
+        "p90": 2.6768104010352047,
+        "p95": 3.085417533213486
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 933,
+        "mle_search_boundary": 226,
+        "R_sensitivity_too_large": 103,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S8",
+      "tau_true": 0.5,
+      "subgroup": "selected_crossing",
+      "n_pairs": 77,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 77,
+        "denominator": 77,
+        "rate": 1.0,
+        "wilson95": [
+          0.9524815747175658,
+          0.9999999999999999
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 77,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.04751842528243408
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 3,
+        "denominator": 77,
+        "rate": 0.03896103896103896,
+        "wilson95": [
+          0.013337950040590962,
+          0.10839981872632877
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 3,
+        "denominator": 77,
+        "rate": 0.03896103896103896,
+        "wilson95": [
+          0.013337950040590962,
+          0.10839981872632877
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 77,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 77,
+        "median": 0.0,
+        "p90": 2.7668183854844566,
+        "p95": 3.088344842751077
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 154,
+        "calibrated_interval_not_finitely_bounded": 142,
+        "mle_search_boundary": 35,
+        "R_sensitivity_too_large": 15
+      },
+      "selected_fraction_of_original_all": {
+        "numerator": 77,
+        "denominator": 500,
+        "rate": 0.154,
+        "wilson95": [
+          0.1250106802783401,
+          0.18826536332105404
+        ]
+      },
+      "n_distinct_patient_templates": 77
+    },
+    {
+      "scenario": "S8",
+      "tau_true": 2.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 24,
+        "denominator": 500,
+        "rate": 0.048,
+        "wilson95": [
+          0.03246520694135317,
+          0.07042719683589006
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 24,
+        "denominator": 497,
+        "rate": 0.0482897384305835,
+        "wilson95": [
+          0.03266245961809454,
+          0.07084626137070414
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 0.034738615132664234,
+        "p90": 1.774467990365332,
+        "p95": 3.2981972648418703
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "mle_search_boundary": 74,
+        "calibrated_interval_not_finitely_bounded": 763,
+        "R_sensitivity_too_large": 208,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6,
+        "disconnected_calibrated_confidence_set": 1
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S8",
+      "tau_true": 2.0,
+      "subgroup": "selected_crossing",
+      "n_pairs": 55,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 55,
+        "denominator": 55,
+        "rate": 1.0,
+        "wilson95": [
+          0.9347150988829137,
+          1.0
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 55,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.06528490111708637
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 5,
+        "denominator": 55,
+        "rate": 0.09090909090909091,
+        "wilson95": [
+          0.03945815507418035,
+          0.1957749458397994
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 5,
+        "denominator": 55,
+        "rate": 0.09090909090909091,
+        "wilson95": [
+          0.03945815507418035,
+          0.1957749458397994
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 55,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 55,
+        "median": 0.582311667558503,
+        "p90": 2.8871963358635058,
+        "p95": 4.023045133115071
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 110,
+        "calibrated_interval_not_finitely_bounded": 69,
+        "mle_search_boundary": 5,
+        "R_sensitivity_too_large": 21
+      },
+      "selected_fraction_of_original_all": {
+        "numerator": 55,
+        "denominator": 500,
+        "rate": 0.11,
+        "wilson95": [
+          0.0854914151566031,
+          0.14045557040340767
+        ]
+      },
+      "n_distinct_patient_templates": 55
+    },
+    {
+      "scenario": "S8",
+      "tau_true": 8.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 35,
+        "denominator": 500,
+        "rate": 0.07,
+        "wilson95": [
+          0.0507597429450181,
+          0.09579718985191686
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 35,
+        "denominator": 497,
+        "rate": 0.07042253521126761,
+        "wilson95": [
+          0.05106878899308229,
+          0.09636600802744563
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": 0.0,
+        "p90": 2.7060271990372655,
+        "p95": 3.732060598330185
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 884,
+        "R_sensitivity_too_large": 331,
+        "mle_search_boundary": 120,
+        "fit_or_point_estimate_unavailable": 6,
+        "R_sensitivity_unavailable": 6
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S8",
+      "tau_true": 8.0,
+      "subgroup": "selected_crossing",
+      "n_pairs": 33,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 33,
+        "denominator": 33,
+        "rate": 1.0,
+        "wilson95": [
+          0.895730002457548,
+          1.0
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 33,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.10426999754245206
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 1,
+        "denominator": 33,
+        "rate": 0.030303030303030304,
+        "wilson95": [
+          0.00536941053687183,
+          0.1531872538211892
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 1,
+        "denominator": 33,
+        "rate": 0.030303030303030304,
+        "wilson95": [
+          0.00536941053687183,
+          0.1531872538211892
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 33,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 33,
+        "median": 0.14951308760383156,
+        "p90": 2.491780938077851,
+        "p95": 3.071663417982564
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 66,
+        "calibrated_interval_not_finitely_bounded": 57,
+        "R_sensitivity_too_large": 20,
+        "mle_search_boundary": 5
+      },
+      "selected_fraction_of_original_all": {
+        "numerator": 33,
+        "denominator": 500,
+        "rate": 0.066,
+        "wilson95": [
+          0.04737852635977387,
+          0.09123940116085351
+        ]
+      },
+      "n_distinct_patient_templates": 33
+    },
+    {
+      "scenario": "S9",
+      "tau_true": 0.5,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 495,
+        "denominator": 500,
+        "rate": 0.99,
+        "wilson95": [
+          0.9768069002442693,
+          0.9957212461034096
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 0,
+        "denominator": 495,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.007700760938707215
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 495,
+        "median": 0.08916183359029622,
+        "p90": 2.3016121453269482,
+        "p95": 2.492937214506336
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 422,
+        "R_sensitivity_too_large": 97,
+        "mle_search_boundary": 68,
+        "fit_or_point_estimate_unavailable": 5,
+        "R_sensitivity_unavailable": 5
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S9",
+      "tau_true": 2.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 497,
+        "denominator": 500,
+        "rate": 0.994,
+        "wilson95": [
+          0.9825097478959467,
+          0.9979574037280398
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 3,
+        "denominator": 500,
+        "rate": 0.006,
+        "wilson95": [
+          0.0020425962719602363,
+          0.01749025210405338
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 3,
+        "denominator": 497,
+        "rate": 0.006036217303822937,
+        "wilson95": [
+          0.00205493833207112,
+          0.01759491023251718
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 497,
+        "median": -0.4346971906386574,
+        "p90": 1.5506568985366882,
+        "p95": 2.3663875815616744
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 347,
+        "R_sensitivity_too_large": 351,
+        "mle_search_boundary": 32,
+        "fit_or_point_estimate_unavailable": 3,
+        "R_sensitivity_unavailable": 3
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    },
+    {
+      "scenario": "S9",
+      "tau_true": 8.0,
+      "subgroup": "all",
+      "n_pairs": 500,
+      "rate_interpretation": "false_slowing_alarm_rate",
+      "valid_pairs": {
+        "numerator": 496,
+        "denominator": 500,
+        "rate": 0.992,
+        "wilson95": [
+          0.9796129641658948,
+          0.9968846848199377
+        ]
+      },
+      "quality_pair_coverage": {
+        "numerator": 0,
+        "denominator": 500,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ]
+      },
+      "raw_alarm_unconditional": {
+        "available": true,
+        "numerator": 2,
+        "denominator": 500,
+        "rate": 0.004,
+        "wilson95": [
+          0.0010976305226827934,
+          0.014465715215177033
+        ]
+      },
+      "raw_alarm_given_valid": {
+        "available": true,
+        "numerator": 2,
+        "denominator": 496,
+        "rate": 0.004032258064516129,
+        "wilson95": [
+          0.0011064879679388824,
+          0.014581404027244848
+        ]
+      },
+      "quality_alarm_unconditional": {
+        "available": false,
+        "numerator": null,
+        "denominator": 500,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_alarm_given_quality": {
+        "available": false,
+        "numerator": null,
+        "denominator": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "quality_policy_available": false,
+      "cutoffs": {
+        "raw": 3.304014629829523,
+        "quality": null
+      },
+      "score_summary": {
+        "n": 496,
+        "median": -1.3711728478463314,
+        "p90": 1.7224323704980495,
+        "p95": 2.6086376143534724
+      },
+      "quality_rejection_counts": {
+        "no_calibrated_quality_rule": 1000,
+        "calibrated_interval_not_finitely_bounded": 474,
+        "R_sensitivity_too_large": 646,
+        "mle_search_boundary": 74,
+        "fit_or_point_estimate_unavailable": 4,
+        "R_sensitivity_unavailable": 4,
+        "disconnected_calibrated_confidence_set": 1
+      },
+      "selected_fraction_of_original_all": null,
+      "n_distinct_patient_templates": 500
+    }
+  ],
+  "patient_template_calibration_overlap_n": 0,
+  "simulation_seed_calibration_overlap_n": 0,
+  "static_calibration_semantic_sha256": "ef40faa1fe689eabc23bf256b00a5dc119803fd58a91aa87429c933762633bb2",
+  "paired_calibration_semantic_sha256": "825152c08296760d2f66095e9806828f4925a142452bed7e1308ba653ab02d93",
+  "protocol_semantic_sha256": "06b31f18780ab63459bc6483f365e7425498c30bfe3ce44630a9487629ca71d3",
+  "uncertainty_method": "Wilson95 Monte Carlo binomial intervals; invalid fits remain in unconditional denominators and do not alarm",
+  "disabled_quality_policy": "When calibration has fewer than 100 accepted null pairs, quality alarm rates are unavailable (null), not zero false-positive rates.",
+  "S7_interpretation": "Physical dynamics fixed but feedback can change effective recovery; never label S7 alarms statistical false positives.",
+  "S8_selection": "All generated paths retained in all; crossing-selected subgroup reported with its original all denominator.",
+  "conclusion_scope": "Conditional simulation identifiability, not validated patient resilience, intrinsic physiology, bifurcation proximity or clinical predictive gain"
+}

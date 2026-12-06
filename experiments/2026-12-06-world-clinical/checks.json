@@ -1,0 +1,18 @@
+{
+  "overlapping_patients": {
+    "upstream_train_vs_D6_independent_cal": 0,
+    "upstream_selection_vs_D6_independent_cal": 0,
+    "upstream_train_vs_R24_cal": 0,
+    "upstream_selection_vs_R24_cal": 0
+  },
+  "action_prefix_audit": {
+    "EHR": {
+      "max_early_change": 0.0,
+      "mean_later_change": 0.030334020033478737
+    },
+    "Health": {
+      "max_early_change": 0.0,
+      "mean_later_change": 0.04864003136754036
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "up": {
+    "counts": {
+      "candidate_events": 48388,
+      "pre_map_events": 44610,
+      "event_labels_2.0": 14832,
+      "event_labels_2.5": 13631,
+      "event_labels_3.0": 14673,
+      "event_labels_3.5": 13562,
+      "event_labels_4.0": 14567,
+      "matched_before_labels": 1818,
+      "paired_labels_2.0": 160,
+      "paired_labels_2.5": 185,
+      "paired_labels_3.0": 161,
+      "paired_labels_3.5": 173,
+      "paired_labels_4.0": 171
+    },
+    "evaluable_pairs": 409,
+    "patients": 351,
+    "pairs_per_patient_histogram": {
+      "1": 304,
+      "4": 3,
+      "2": 39,
+      "3": 5
+    }
+  },
+  "down": {
+    "counts": {
+      "candidate_events": 57094,
+      "pre_map_events": 52657,
+      "event_labels_2.0": 17226,
+      "event_labels_2.5": 15420,
+      "event_labels_3.0": 17219,
+      "event_labels_3.5": 15370,
+      "event_labels_4.0": 17157,
+      "matched_before_labels": 2046,
+      "paired_labels_2.0": 213,
+      "paired_labels_2.5": 149,
+      "paired_labels_3.0": 200,
+      "paired_labels_3.5": 145,
+      "paired_labels_4.0": 211
+    },
+    "evaluable_pairs": 445,
+    "patients": 363,
+    "pairs_per_patient_histogram": {
+      "1": 304,
+      "2": 41,
+      "3": 14,
+      "4": 3,
+      "5": 1
+    }
+  },
+  "stop": {
+    "counts": {
+      "candidate_events": 10161,
+      "pre_map_events": 9214,
+      "event_labels_2.0": 3087,
+      "event_labels_2.5": 2778,
+      "event_labels_3.0": 3105,
+      "event_labels_3.5": 2751,
+      "event_labels_4.0": 3090,
+      "matched_before_labels": 787,
+      "paired_labels_2.0": 91,
+      "paired_labels_2.5": 64,
+      "paired_labels_3.0": 92,
+      "paired_labels_3.5": 53,
+      "paired_labels_4.0": 93
+    },
+    "evaluable_pairs": 180,
+    "patients": 162,
+    "pairs_per_patient_histogram": {
+      "1": 146,
+      "2": 14,
+      "3": 2
+    }
+  },
+  "all": {
+    "unique_patients": 633,
+    "evaluable_pairs": 1034,
+    "pairs_per_patient_histogram": {
+      "3": 56,
+      "1": 396,
+      "2": 140,
+      "7": 1,
+      "4": 25,
+      "5": 10,
+      "6": 4,
+      "9": 1
+    }
+  }
+}

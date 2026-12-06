@@ -1,0 +1,78 @@
+# ICU 循环恢复力与世界模型实验结果
+
+本仓库汇集 MIMIC 与 eICU 上的循环动力学、调药后生命体征推演、持续脱药（R24）、低血压提前报警（D6）和模拟机制判别实验。各目录提供队列、拟合、校准或评测的汇总结果；工程验证和中止的试验分别标示。不同日期、模板面板或数据划分的结果应在各自协议下解读。
+
+## 最新 M5 结果
+
+在同一批 81 名留出患者模板上，随机移动模拟机制改变时点。每个模型按三个种子分别校准，再平均预测概率。严格等价组和普通组各含 972 条轨迹。把严格等价组高置信数固定为 48 后，普通组的结果如下。
+
+| 模型 | 高置信判对 | 高置信判错 |
+|---|---:|---:|
+| 原 E | 44 | 12 |
+| MAP 波动权重减半 | 51 | 11 |
+| 移除 MAP 波动项 | 73 | 13 |
+| EHR-WM | 52 | 5 |
+
+移除版相对原 E 多判对 29 条（患者配对 95% 区间 +3 至 +54），相对 EHR-WM 多判对 21 条（−7 至 +46）。在固定 80% 置信线下，原先关注的 8 条恢复慢轨迹全部退出高置信误判，改判正确数为 0。这批模板参与了误差发现，结果属于回顾性比较。
+
+## 实验索引
+
+目录按实验日期排列。完整判别依据、各随机种子结果及配对不确定性以相应实验目录为准。
+
+- 2026-11-26 · [eicu audit](experiments/2026-11-26-eicu-audit/)
+- 2026-11-26 · [stage a](experiments/2026-11-26-stage-a/)
+- 2026-11-26 · [stage b](experiments/2026-11-26-stage-b/)
+- 2026-11-27 · [rule review](experiments/2026-11-27-rule-review/)
+- 2026-11-27 · [stage b10 server](experiments/2026-11-27-stage-b10-server/)
+- 2026-11-27 · [stage b11a server](experiments/2026-11-27-stage-b11a-server/)
+- 2026-11-27 · [stage b2](experiments/2026-11-27-stage-b2/)
+- 2026-11-27 · [stage b3](experiments/2026-11-27-stage-b3/)
+- 2026-11-27 · [stage b4](experiments/2026-11-27-stage-b4/)
+- 2026-11-27 · [stage b5](experiments/2026-11-27-stage-b5/)
+- 2026-11-27 · [stage b6](experiments/2026-11-27-stage-b6/)
+- 2026-11-27 · [stage b7](experiments/2026-11-27-stage-b7/)
+- 2026-11-27 · [stage b8](experiments/2026-11-27-stage-b8/)
+- 2026-11-27 · [B8 工程复核](experiments/2026-11-27-stage-b8-engineering-metrics/)
+- 2026-11-27 · [stage b9 server](experiments/2026-11-27-stage-b9-server/)
+- 2026-11-28 · [stage b11b server](experiments/2026-11-28-stage-b11b-server/)
+- 2026-11-29 · [B11b GPU 完整路径工程验证](experiments/2026-11-29-stage-b11b-full-gpu/)
+- 2026-11-29 · [B11b GPU 工程测试](experiments/2026-11-29-stage-b11b-gpu/)
+- 2026-11-29 · [B11b M3 联合拟合，中止记录](experiments/2026-11-29-stage-b11b-m3-joint/)
+- 2026-11-29 · [stage b11b m3 pilot](experiments/2026-11-29-stage-b11b-m3-pilot/)
+- 2026-11-29 · [stage b11b m3 revision](experiments/2026-11-29-stage-b11b-m3-revision/)
+- 2026-11-30 · [clinical v22 pilot](experiments/2026-11-30-clinical-v22-pilot/)
+- 2026-11-30 · [stage b11 m2 pilot](experiments/2026-11-30-stage-b11-m2-pilot/)
+- 2026-12-02 · [clinical v23 abcd r24](experiments/2026-12-02-clinical-v23-abcd-r24/)
+- 2026-12-02 · [clinical v23 development](experiments/2026-12-02-clinical-v23-development/)
+- 2026-12-03 · [d6 threshold loss](experiments/2026-12-03-d6-cpu-pilot/)
+- 2026-12-03 · [四组输入的两层 GRU96 与小模型](experiments/2026-12-03-m1-gru96-four-groups/)
+- 2026-12-03 · [R24 从头训练与预训练微调](experiments/2026-12-03-m1-gru96-r24-paired/)
+- 2026-12-03 · [M1 初次预训练与多视角机制判别](experiments/2026-12-03-m1-pretrain-and-mechanism/)
+- 2026-12-03 · [M1 两阶段预训练，50 轮](experiments/2026-12-03-m1-two-stage/)
+- 2026-12-03 · [sample label audit](experiments/2026-12-03-sample-label-audit/)
+- 2026-12-03 · [p01 stage1](experiments/2026-12-03-stage1-p0-p1/)
+- 2026-12-03 · [stage2 bc 015](experiments/2026-12-03-stage2-bc-p015/)
+- 2026-12-03 · [stage2 bd p0](experiments/2026-12-03-stage2-bd-p0/)
+- 2026-12-04 · [d6 missed markers](experiments/2026-12-04-d6-missed-perfusion/)
+- 2026-12-04 · [d6 r24 error analysis](experiments/2026-12-04-d6-r24-error-analysis/)
+- 2026-12-04 · [d6 urine ablation](experiments/2026-12-04-d6-urine-ablation/)
+- 2026-12-04 · [full blueprint](experiments/2026-12-04-full-blueprint/)
+- 2026-12-04 · [vnext full](experiments/2026-12-04-full-model-250w/)
+- 2026-12-04 · [final integrated](experiments/2026-12-04-integrated-model/)
+- 2026-12-04 · [m1 m2 grid](experiments/2026-12-04-m1-m2-grid/)
+- 2026-12-04 · [m2 fourpath pilot](experiments/2026-12-04-m2-fourpath-pilot/)
+- 2026-12-04 · [scaling](experiments/2026-12-04-model-scaling/)
+- 2026-12-04 · [r24 history](experiments/2026-12-04-r24-history-ablation/)
+- 2026-12-04 · [scaling baselines](experiments/2026-12-04-scaling-baselines/)
+- 2026-12-04 · [stage1 external baselines](experiments/2026-12-04-stage1-external-baselines/)
+- 2026-12-05 · [full revision](experiments/2026-12-05-full-revision/)
+- 2026-12-06 · [M5 与 CEM、EHR-WM 基线](experiments/2026-12-06-m5-cem/)
+- 2026-12-06 · [M5 高置信误判诊断与共有偏移校正](experiments/2026-12-06-m5-confidence/)
+- 2026-12-06 · [M5 的 MAP 波动权重减半与移除](experiments/2026-12-06-m5-mapsd-ablation/)
+- 2026-12-06 · [M5 随机改变时点，A–E 五组对照](experiments/2026-12-06-m5-random-onset/)
+- 2026-12-06 · [随机改变时点下 E 与 EHR-WM 配对比较](experiments/2026-12-06-m5-random-onset-ehr/)
+- 2026-12-06 · [M1–M5 与跨领域世界模型的基线比较](experiments/2026-12-06-world-clinical/)
+
+仓库提供实验级汇总。患者模板、逐条临床预测、数据分片和由受限数据拟合的模型文件保存在受控环境中。[PhysioNet 派生数据与模型共享说明](https://physionet.org/news/post/mimic-derived-datasets-models/)
+
+[结果目录文件清单与 SHA-256](results-manifest.json)

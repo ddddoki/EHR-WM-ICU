@@ -1,0 +1,495 @@
+{
+  "scope": "Primary48h-anchor input-quality candidates; raw within-unit record amplitude, not physiological input effect",
+  "cells": [
+    {
+      "anchor": 2880,
+      "family": "dobutamine",
+      "unit": "mcg/kg/min",
+      "variable": "hr",
+      "n": 1,
+      "significant_changes": {
+        "n": 1,
+        "p10": 6.0,
+        "median": 6.0,
+        "p90": 6.0,
+        "max": 6.0
+      },
+      "relative_amplitude": {
+        "n": 1,
+        "p10": 1.0,
+        "median": 1.0,
+        "p90": 1.0,
+        "max": 1.0
+      },
+      "median_record_gap": {
+        "n": 1,
+        "p10": 60.0,
+        "median": 60.0,
+        "p90": 60.0,
+        "max": 60.0
+      },
+      "fast_step_path_power": {
+        "n": 1,
+        "p10": 0.10239015793458285,
+        "median": 0.10239015793458285,
+        "p90": 0.10239015793458285,
+        "max": 0.10239015793458285
+      }
+    },
+    {
+      "anchor": 2880,
+      "family": "dobutamine",
+      "unit": "mcg/kg/min",
+      "variable": "map",
+      "n": 1,
+      "significant_changes": {
+        "n": 1,
+        "p10": 6.0,
+        "median": 6.0,
+        "p90": 6.0,
+        "max": 6.0
+      },
+      "relative_amplitude": {
+        "n": 1,
+        "p10": 1.0,
+        "median": 1.0,
+        "p90": 1.0,
+        "max": 1.0
+      },
+      "median_record_gap": {
+        "n": 1,
+        "p10": 60.0,
+        "median": 60.0,
+        "p90": 60.0,
+        "max": 60.0
+      },
+      "fast_step_path_power": {
+        "n": 1,
+        "p10": 0.10239015793458285,
+        "median": 0.10239015793458285,
+        "p90": 0.10239015793458285,
+        "max": 0.10239015793458285
+      }
+    },
+    {
+      "anchor": 2880,
+      "family": "dopamine",
+      "unit": "mcg/kg/min",
+      "variable": "hr",
+      "n": 2,
+      "significant_changes": {
+        "n": 2,
+        "p10": 7.1,
+        "median": 7.5,
+        "p90": 7.9,
+        "max": 8.0
+      },
+      "relative_amplitude": {
+        "n": 2,
+        "p10": 0.5666666666666667,
+        "median": 0.8333333333333334,
+        "p90": 1.1,
+        "max": 1.1666666666666667
+      },
+      "median_record_gap": {
+        "n": 2,
+        "p10": 33.0,
+        "median": 45.0,
+        "p90": 57.0,
+        "max": 60.0
+      },
+      "fast_step_path_power": {
+        "n": 2,
+        "p10": 0.09198303580863845,
+        "median": 0.1321864019372505,
+        "p90": 0.17238976806586256,
+        "max": 0.18244060959801559
+      }
+    },
+    {
+      "anchor": 2880,
+      "family": "epinephrine",
+      "unit": "mcg/min",
+      "variable": "hr",
+      "n": 2,
+      "significant_changes": {
+        "n": 2,
+        "p10": 10.3,
+        "median": 11.5,
+        "p90": 12.7,
+        "max": 13.0
+      },
+      "relative_amplitude": {
+        "n": 2,
+        "p10": 1.55,
+        "median": 1.75,
+        "p90": 1.95,
+        "max": 2.0
+      },
+      "median_record_gap": {
+        "n": 2,
+        "p10": 19.5,
+        "median": 37.5,
+        "p90": 55.5,
+        "max": 60.0
+      },
+      "fast_step_path_power": {
+        "n": 2,
+        "p10": 0.0586149476545822,
+        "median": 0.08214018673761568,
+        "p90": 0.10566542582064917,
+        "max": 0.11154673559140753
+      }
+    },
+    {
+      "anchor": 2880,
+      "family": "epinephrine",
+      "unit": "mcg/min",
+      "variable": "map",
+      "n": 1,
+      "significant_changes": {
+        "n": 1,
+        "p10": 10.0,
+        "median": 10.0,
+        "p90": 10.0,
+        "max": 10.0
+      },
+      "relative_amplitude": {
+        "n": 1,
+        "p10": 1.5,
+        "median": 1.5,
+        "p90": 1.5,
+        "max": 1.5
+      },
+      "median_record_gap": {
+        "n": 1,
+        "p10": 15.0,
+        "median": 15.0,
+        "p90": 15.0,
+        "max": 15.0
+      },
+      "fast_step_path_power": {
+        "n": 1,
+        "p10": 0.11154673559140753,
+        "median": 0.11154673559140753,
+        "p90": 0.11154673559140753,
+        "max": 0.11154673559140753
+      }
+    },
+    {
+      "anchor": 2880,
+      "family": "norepinephrine",
+      "unit": "mcg/kg/min",
+      "variable": "hr",
+      "n": 26,
+      "significant_changes": {
+        "n": 26,
+        "p10": 6.5,
+        "median": 9.0,
+        "p90": 15.5,
+        "max": 22.0
+      },
+      "relative_amplitude": {
+        "n": 26,
+        "p10": 0.40568181818181803,
+        "median": 0.9714285714285713,
+        "p90": 1.88,
+        "max": 2.285714285714286
+      },
+      "median_record_gap": {
+        "n": 26,
+        "p10": 25.0,
+        "median": 60.0,
+        "p90": 60.0,
+        "max": 60.0
+      },
+      "fast_step_path_power": {
+        "n": 26,
+        "p10": 0.036300361395761246,
+        "median": 0.08044344186823993,
+        "p90": 0.17458637720667303,
+        "max": 0.43690004439806496
+      }
+    },
+    {
+      "anchor": 2880,
+      "family": "norepinephrine",
+      "unit": "mcg/kg/min",
+      "variable": "map",
+      "n": 20,
+      "significant_changes": {
+        "n": 20,
+        "p10": 6.0,
+        "median": 9.0,
+        "p90": 15.0,
+        "max": 19.0
+      },
+      "relative_amplitude": {
+        "n": 20,
+        "p10": 0.4736363636363638,
+        "median": 1.0,
+        "p90": 2.0060000000000002,
+        "max": 2.285714285714286
+      },
+      "median_record_gap": {
+        "n": 20,
+        "p10": 29.5,
+        "median": 60.0,
+        "p90": 60.0,
+        "max": 60.0
+      },
+      "fast_step_path_power": {
+        "n": 20,
+        "p10": 0.037128749910782556,
+        "median": 0.08245674421535645,
+        "p90": 0.19881369595928797,
+        "max": 0.43690004439806496
+      }
+    },
+    {
+      "anchor": 2880,
+      "family": "norepinephrine",
+      "unit": "mcg/min",
+      "variable": "hr",
+      "n": 47,
+      "significant_changes": {
+        "n": 47,
+        "p10": 6.0,
+        "median": 9.0,
+        "p90": 13.799999999999997,
+        "max": 24.0
+      },
+      "relative_amplitude": {
+        "n": 47,
+        "p10": 0.4531612903225806,
+        "median": 1.0666666666666667,
+        "p90": 2.36,
+        "max": 3.6000000000000014
+      },
+      "median_record_gap": {
+        "n": 47,
+        "p10": 30.0,
+        "median": 60.0,
+        "p90": 60.0,
+        "max": 60.0
+      },
+      "fast_step_path_power": {
+        "n": 47,
+        "p10": 0.029024520054777674,
+        "median": 0.0883519739077741,
+        "p90": 0.1911218484635033,
+        "max": 0.7104383626737706
+      }
+    },
+    {
+      "anchor": 2880,
+      "family": "norepinephrine",
+      "unit": "mcg/min",
+      "variable": "map",
+      "n": 16,
+      "significant_changes": {
+        "n": 16,
+        "p10": 7.0,
+        "median": 10.5,
+        "p90": 15.0,
+        "max": 24.0
+      },
+      "relative_amplitude": {
+        "n": 16,
+        "p10": 0.6111111111111112,
+        "median": 1.0857142857142859,
+        "p90": 1.9428571428571435,
+        "max": 2.75
+      },
+      "median_record_gap": {
+        "n": 16,
+        "p10": 36.25,
+        "median": 60.0,
+        "p90": 60.0,
+        "max": 60.0
+      },
+      "fast_step_path_power": {
+        "n": 16,
+        "p10": 0.04184546701608868,
+        "median": 0.07241245061511253,
+        "p90": 0.18340519085468052,
+        "max": 0.2486915373652382
+      }
+    },
+    {
+      "anchor": 2880,
+      "family": "phenylephrine",
+      "unit": "mcg/kg/min",
+      "variable": "hr",
+      "n": 6,
+      "significant_changes": {
+        "n": 6,
+        "p10": 7.0,
+        "median": 7.0,
+        "p90": 10.0,
+        "max": 12.0
+      },
+      "relative_amplitude": {
+        "n": 6,
+        "p10": 0.3657004830917875,
+        "median": 0.9142857142857141,
+        "p90": 1.3,
+        "max": 1.6
+      },
+      "median_record_gap": {
+        "n": 6,
+        "p10": 60.0,
+        "median": 60.0,
+        "p90": 60.0,
+        "max": 60.0
+      },
+      "fast_step_path_power": {
+        "n": 5,
+        "p10": 0.037982698258307176,
+        "median": 0.07842437166649924,
+        "p90": 0.11767365662565521,
+        "max": 0.1227287671325174
+      }
+    },
+    {
+      "anchor": 2880,
+      "family": "phenylephrine",
+      "unit": "mcg/kg/min",
+      "variable": "map",
+      "n": 4,
+      "significant_changes": {
+        "n": 4,
+        "p10": 7.0,
+        "median": 7.0,
+        "p90": 7.7,
+        "max": 8.0
+      },
+      "relative_amplitude": {
+        "n": 4,
+        "p10": 0.33420289855072466,
+        "median": 0.6365079365079365,
+        "p90": 0.9485714285714285,
+        "max": 1.0
+      },
+      "median_record_gap": {
+        "n": 4,
+        "p10": 60.0,
+        "median": 60.0,
+        "p90": 60.0,
+        "max": 60.0
+      },
+      "fast_step_path_power": {
+        "n": 3,
+        "p10": 0.07783932857997997,
+        "median": 0.07842437166649924,
+        "p90": 0.10375766702558939,
+        "max": 0.11009099086536192
+      }
+    },
+    {
+      "anchor": 2880,
+      "family": "phenylephrine",
+      "unit": "mcg/min",
+      "variable": "hr",
+      "n": 5,
+      "significant_changes": {
+        "n": 5,
+        "p10": 6.4,
+        "median": 13.0,
+        "p90": 15.8,
+        "max": 17.0
+      },
+      "relative_amplitude": {
+        "n": 5,
+        "p10": 0.9972413793103448,
+        "median": 1.5,
+        "p90": 2.213333333333334,
+        "max": 2.3000000000000007
+      },
+      "median_record_gap": {
+        "n": 5,
+        "p10": 39.0,
+        "median": 60.0,
+        "p90": 60.0,
+        "max": 60.0
+      },
+      "fast_step_path_power": {
+        "n": 5,
+        "p10": 0.01612141526094417,
+        "median": 0.04279206765085434,
+        "p90": 0.10657795564562672,
+        "max": 0.14243928450065327
+      }
+    },
+    {
+      "anchor": 2880,
+      "family": "phenylephrine",
+      "unit": "mcg/min",
+      "variable": "map",
+      "n": 2,
+      "significant_changes": {
+        "n": 2,
+        "p10": 13.1,
+        "median": 13.5,
+        "p90": 13.9,
+        "max": 14.0
+      },
+      "relative_amplitude": {
+        "n": 2,
+        "p10": 0.8493103448275863,
+        "median": 1.046551724137931,
+        "p90": 1.2437931034482759,
+        "max": 1.293103448275862
+      },
+      "median_record_gap": {
+        "n": 2,
+        "p10": 32.25,
+        "median": 41.25,
+        "p90": 50.25,
+        "max": 52.5
+      },
+      "fast_step_path_power": {
+        "n": 2,
+        "p10": 0.02042461388391565,
+        "median": 0.07465335638024348,
+        "p90": 0.12888209887657132,
+        "max": 0.14243928450065327
+      }
+    },
+    {
+      "anchor": 2880,
+      "family": "vasopressin",
+      "unit": "units/min",
+      "variable": "hr",
+      "n": 1,
+      "significant_changes": {
+        "n": 1,
+        "p10": 10.0,
+        "median": 10.0,
+        "p90": 10.0,
+        "max": 10.0
+      },
+      "relative_amplitude": {
+        "n": 1,
+        "p10": 1.3333333333333335,
+        "median": 1.3333333333333335,
+        "p90": 1.3333333333333335,
+        "max": 1.3333333333333335
+      },
+      "median_record_gap": {
+        "n": 1,
+        "p10": 15.0,
+        "median": 15.0,
+        "p90": 15.0,
+        "max": 15.0
+      },
+      "fast_step_path_power": {
+        "n": 1,
+        "p10": 0.03387828126361436,
+        "median": 0.03387828126361436,
+        "p90": 0.03387828126361436,
+        "max": 0.03387828126361436
+      }
+    }
+  ]
+}

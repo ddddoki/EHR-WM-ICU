@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "events": 6641,
+    "origins": 727932,
+    "well_observed_negative_origins": 556447,
+    "positive_origins": 16568
+  },
+  "patients": 28789,
+  "eligible_patient_days": 29988.130543981486,
+  "lead_windows": 7778,
+  "lead_events": 3927,
+  "matched_events": 3926,
+  "neg_patients": 19653,
+  "control_patients_used": 3926
+}

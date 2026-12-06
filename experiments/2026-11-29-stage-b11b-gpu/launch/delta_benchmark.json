@@ -1,0 +1,114 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "bundle": "D30",
+      "delta": 0.0,
+      "gpu_nll": 584.1186448135577,
+      "reference_nll": 584.1186448087554,
+      "optimizer_nll_error": 4.802245712198783e-09,
+      "dense_error": 4.547473508864641e-13,
+      "all_branches_solved": true,
+      "reference_all_branches_solved": true,
+      "seconds_three_points": 2.70182936033234,
+      "projection_repairs": 0
+    },
+    {
+      "bundle": "D30",
+      "delta": 0.6931471805599453,
+      "gpu_nll": 585.5779441486358,
+      "reference_nll": 585.5779441466384,
+      "optimizer_nll_error": 1.997364051931072e-09,
+      "dense_error": 1.1368683772161603e-13,
+      "all_branches_solved": true,
+      "reference_all_branches_solved": true,
+      "seconds_three_points": 2.70182936033234,
+      "projection_repairs": 0
+    },
+    {
+      "bundle": "D30",
+      "delta": 0.1024755436221199,
+      "gpu_nll": 584.0696207630767,
+      "reference_nll": 584.0696207630706,
+      "optimizer_nll_error": 6.139089236967266e-12,
+      "dense_error": 2.2737367544323206e-13,
+      "all_branches_solved": true,
+      "reference_all_branches_solved": true,
+      "seconds_three_points": 2.70182936033234,
+      "projection_repairs": 0
+    },
+    {
+      "bundle": "D60",
+      "delta": 0.0,
+      "gpu_nll": 584.1186448135577,
+      "reference_nll": 584.1186448087554,
+      "optimizer_nll_error": 4.802245712198783e-09,
+      "dense_error": 4.547473508864641e-13,
+      "all_branches_solved": true,
+      "reference_all_branches_solved": true,
+      "seconds_three_points": 1.5485335569828749,
+      "projection_repairs": 0
+    },
+    {
+      "bundle": "D60",
+      "delta": 0.6931471805599453,
+      "gpu_nll": 585.5779441486358,
+      "reference_nll": 585.5779441466384,
+      "optimizer_nll_error": 1.997364051931072e-09,
+      "dense_error": 1.1368683772161603e-13,
+      "all_branches_solved": true,
+      "reference_all_branches_solved": true,
+      "seconds_three_points": 1.5485335569828749,
+      "projection_repairs": 0
+    },
+    {
+      "bundle": "D60",
+      "delta": 0.1024755436221199,
+      "gpu_nll": 584.0696207630767,
+      "reference_nll": 584.0696207630706,
+      "optimizer_nll_error": 6.139089236967266e-12,
+      "dense_error": 2.2737367544323206e-13,
+      "all_branches_solved": true,
+      "reference_all_branches_solved": true,
+      "seconds_three_points": 1.5485335569828749,
+      "projection_repairs": 0
+    },
+    {
+      "bundle": "C60",
+      "delta": 0.0,
+      "gpu_nll": 583.497933822184,
+      "reference_nll": 583.4979338219289,
+      "optimizer_nll_error": 2.5511326384730637e-10,
+      "dense_error": 4.547473508864641e-13,
+      "all_branches_solved": true,
+      "reference_all_branches_solved": true,
+      "seconds_three_points": 2.4965982572175562,
+      "projection_repairs": 0
+    },
+    {
+      "bundle": "C60",
+      "delta": 0.6931471805599453,
+      "gpu_nll": 583.6194277809557,
+      "reference_nll": 583.6194277807601,
+      "optimizer_nll_error": 1.9554136088117957e-10,
+      "dense_error": 4.547473508864641e-13,
+      "all_branches_solved": true,
+      "reference_all_branches_solved": true,
+      "seconds_three_points": 2.4965982572175562,
+      "projection_repairs": 0
+    },
+    {
+      "bundle": "C60",
+      "delta": -2.149451864892684,
+      "gpu_nll": 583.2519407435957,
+      "reference_nll": 583.2519407436025,
+      "optimizer_nll_error": 6.821210263296962e-12,
+      "dense_error": 2.2737367544323206e-13,
+      "all_branches_solved": true,
+      "reference_all_branches_solved": true,
+      "seconds_three_points": 2.4965982572175562,
+      "projection_repairs": 0
+    }
+  ],
+  "scope": "Engineering points only; not a full profile or migration approval"
+}

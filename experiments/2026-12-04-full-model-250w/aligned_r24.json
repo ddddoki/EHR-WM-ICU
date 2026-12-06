@@ -1,0 +1,95 @@
+{
+  "reserved": {
+    "patients": 1937,
+    "origins": 2682,
+    "positive": 812,
+    "models": {
+      "clinical": {
+        "Brier": 0.20885612635163675,
+        "AUPRC": 0.4084391131679634,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.2113431261155634,
+          "joint_intercept": -0.17637359353646365,
+          "slope": 0.5488970321272496
+        }
+      },
+      "GRUD": {
+        "Brier": 0.20277326386877,
+        "AUPRC": 0.41337417415322697,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.2093734368669806,
+          "joint_intercept": 0.02810339623367386,
+          "slope": 0.7793428680015686
+        }
+      },
+      "w192": {
+        "Brier": 0.2084882250256971,
+        "AUPRC": 0.4007761147858958,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.15587411075799584,
+          "joint_intercept": 0.1079113740598735,
+          "slope": 0.9445695215899415
+        }
+      },
+      "new": {
+        "Brier": 0.20326276326156373,
+        "AUPRC": 0.4321210571029934,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.16312317248568178,
+          "joint_intercept": 0.03320232239234566,
+          "slope": 0.840535675458959
+        }
+      }
+    },
+    "Brier_differences": {
+      "new_minus_clinical": {
+        "delta": -0.005593363090073046,
+        "ci": [
+          -0.010317762685444832,
+          -0.0007950160881137653
+        ]
+      },
+      "new_minus_GRUD": {
+        "delta": 0.0004894993927937032,
+        "ci": [
+          -0.0030099481232042763,
+          0.004152049876841711
+        ]
+      },
+      "new_minus_w192": {
+        "delta": -0.005225461764133375,
+        "ci": [
+          -0.009155224011017265,
+          -0.0012207600602711442
+        ]
+      }
+    },
+    "paired_AUPRC_differences": {
+      "clinical": {
+        "delta": 0.023681943935029925,
+        "ci": [
+          -0.004687918829707331,
+          0.05273458436496037
+        ]
+      },
+      "GRUD": {
+        "delta": 0.018746882949766397,
+        "ci": [
+          -0.011513324088414156,
+          0.04757099863172754
+        ]
+      },
+      "w192": {
+        "delta": 0.03134494231709767,
+        "ci": [
+          -0.0010629001768192828,
+          0.06311033475428655
+        ]
+      }
+    }
+  },
+  "eicu": {
+    "patients": 20,
+    "status": "Too few positive outcomes for external comparison."
+  }
+}

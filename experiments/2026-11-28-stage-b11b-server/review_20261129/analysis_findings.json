@@ -1,0 +1,124 @@
+{
+  "completed": "2026-11-29 19:22 Asia/Shanghai",
+  "total_paths": 9090,
+  "diagnostic_paths": 2430,
+  "diagnostic_patients": 6,
+  "strong_input": [
+    {
+      "target": "HR 30分钟",
+      "variable": "hr",
+      "minutes": 30,
+      "M1-30": {
+        "true_detection": 1.0,
+        "true_delay_detection": 1.0,
+        "max_false_all": 0.13333333333333333,
+        "max_false_conditional": 0.13333333333333333,
+        "pooled_false_alarms": 6,
+        "pooled_false_n": 150,
+        "ordinary_cells_pass": false
+      },
+      "M1-60": {
+        "true_detection": 1.0,
+        "true_delay_detection": 1.0,
+        "max_false_all": 0.13333333333333333,
+        "max_false_conditional": 0.13333333333333333,
+        "pooled_false_alarms": 5,
+        "pooled_false_n": 150,
+        "ordinary_cells_pass": false
+      }
+    },
+    {
+      "target": "HR 60分钟",
+      "variable": "hr",
+      "minutes": 60,
+      "M1-30": {
+        "true_detection": 0.9666666666666667,
+        "true_delay_detection": 0.9,
+        "max_false_all": 0.06666666666666667,
+        "max_false_conditional": 0.06896551724137931,
+        "pooled_false_alarms": 3,
+        "pooled_false_n": 150,
+        "ordinary_cells_pass": true
+      },
+      "M1-60": {
+        "true_detection": 0.9666666666666667,
+        "true_delay_detection": 0.9,
+        "max_false_all": 0.06666666666666667,
+        "max_false_conditional": 0.06896551724137931,
+        "pooled_false_alarms": 3,
+        "pooled_false_n": 150,
+        "ordinary_cells_pass": true
+      }
+    },
+    {
+      "target": "MAP 30分钟",
+      "variable": "map",
+      "minutes": 30,
+      "M1-30": {
+        "true_detection": 1.0,
+        "true_delay_detection": 0.9333333333333333,
+        "max_false_all": 0.0,
+        "max_false_conditional": 0.0,
+        "pooled_false_alarms": 0,
+        "pooled_false_n": 150,
+        "ordinary_cells_pass": true
+      },
+      "M1-60": {
+        "true_detection": 1.0,
+        "true_delay_detection": 0.9333333333333333,
+        "max_false_all": 0.0,
+        "max_false_conditional": 0.0,
+        "pooled_false_alarms": 0,
+        "pooled_false_n": 150,
+        "ordinary_cells_pass": true
+      }
+    }
+  ],
+  "mechanism_reasons": [
+    {
+      "regime": "strong_input",
+      "label": "强输入",
+      "n": 810,
+      "reasons": {
+        "区间／机制质量校准缺失": 810,
+        "明确机制歧义": 0,
+        "候选数值失败": 0,
+        "其他精度／质量筛选": 0,
+        "精度通过但报警规则缺失": 0
+      }
+    },
+    {
+      "regime": "closed",
+      "label": "普通闭环",
+      "n": 810,
+      "reasons": {
+        "区间／机制质量校准缺失": 540,
+        "明确机制歧义": 247,
+        "候选数值失败": 4,
+        "其他精度／质量筛选": 11,
+        "精度通过但报警规则缺失": 8
+      }
+    },
+    {
+      "regime": "combined",
+      "label": "组合干扰",
+      "n": 810,
+      "reasons": {
+        "区间／机制质量校准缺失": 0,
+        "明确机制歧义": 741,
+        "候选数值失败": 27,
+        "其他精度／质量筛选": 22,
+        "精度通过但报警规则缺失": 20
+      }
+    }
+  ],
+  "equivalence": {
+    "total_pairs": 270,
+    "bitwise_identical": 270,
+    "mechanism_calibration_available": 120,
+    "explicit_ambiguity": 110,
+    "blocked_by_missing_calibration": 150
+  },
+  "headline": "扩大时移有局部精度收益；机制竞争能提示部分歧义，但本轮未建立普通输入下可靠的真假减速区分规则。",
+  "no_new_experiment_started": true
+}

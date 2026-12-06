@@ -1,0 +1,28 @@
+{
+  "initial": {
+    "all_stays": 94458,
+    "unique_subjects": 65366,
+    "first_stays": 65366,
+    "adult_first_stays_before_time_qc": 65366,
+    "adult_first_valid_stays": 65354,
+    "adult_first_stays_ge24h": 51838
+  },
+  "risk_set": {
+    "adult_first_valid_stays": 100,
+    "stays_with_valid_map": 100,
+    "stays_with_valid_hr": 100,
+    "stays_ge24h": 88,
+    "stays_entering_risk_set": 82,
+    "risk_timepoints": 1320,
+    "risk_times_future_map_gap_gt2h": 198,
+    "risk_times_future_map_gap_gt4h": 26,
+    "target_events": 19,
+    "target_events_with_2h_advance_opportunity": 11
+  },
+  "first_states": {
+    "discharge": 50,
+    "hypotension": 19,
+    "timing_ambiguous": 9,
+    "pressor": 4
+  }
+}

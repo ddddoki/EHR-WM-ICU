@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0",
+  "review_date": "2026-11-26",
+  "completed_date": "2026-11-27",
+  "reviewer": "independent_design_review",
+  "scope": {
+    "task": "eICU adult ICU dense HR/MAP coverage audit before B2",
+    "permitted_sources": [
+      "patient metadata needed for age, identifiers, ordering, unit type and stay duration",
+      "vitalPeriodic HR and systemic MAP sampling",
+      "vitalAperiodic header and official schema"
+    ],
+    "excluded": [
+      "clinical outcomes",
+      "diagnoses",
+      "treatments",
+      "new OU fits or simulations",
+      "prediction models"
+    ],
+    "status": "independent review aligned with root-confirmed protocol choices; protocol artifact controls implementation",
+    "prior_A_B_artifacts": "read only"
+  },
+  "sources": [
+    {
+      "kind": "official eICU-CRD v2.0 documentation",
+      "facts": [
+        "ICU admission is offset zero; offsets are minutes.",
+        "patientunitstayid identifies a unit stay; patienthealthsystemstayid identifies a hospital admission; uniquepid identifies a patient.",
+        "Within one hospital admission, larger hospitaladmitoffset denotes an earlier unit admission. Numeric stay IDs are not chronological.",
+        "Hospital admissions for the same patient within the same year cannot systematically be ordered chronologically.",
+        "Age above 89 is encoded as > 89.",
+        "unitvisitnumber is a within-hospital visit number; unittype and unitstaytype describe different aspects of a stay."
+      ]
+    },
+    {
+      "kind": "official eICU-CRD v2.0 documentation",
+      "facts": [
+        "Monitor data are generally interfaced as one-minute averages and archived as five-minute medians.",
+        "Periodic measurements are unvalidated by a bedside provider and may contain artifacts.",
+        "heartrate is HR; systemicmean is invasive systemic MAP; pamean is pulmonary artery pressure.",
+        "observationoffset is minutes from unit admission when the value was entered. The schema has no separate measurement and storage clock."
+      ]
+    },
+    {
+      "kind": "official eICU-CRD v2.0 documentation",
+      "facts": [
+        "Noninvasive blood pressure is irregularly recorded; noninvasivemean is distinct from periodic invasive systemicmean."
+      ]
+    }
+  ],
+  "input_header_check": {
+    "method": "Read gzip CSV headers within zip only; no patient rows or clinical outcomes inspected by this review.",
+    "patient_fields_confirmed": [
+      "patientunitstayid",
+      "patienthealthsystemstayid",
+      "uniquepid",
+      "age",
+      "hospitalid",
+      "hospitaladmitoffset",
+      "hospitaldischargeyear",
+      "unitvisitnumber",
+      "unittype",
+      "unitstaytype",
+      "unitdischargeoffset"
+    ],
+    "periodic_fields_confirmed": [
+      "patientunitstayid",
+      "observationoffset",
+      "heartrate",
+      "systemicmean",
+      "systemicsystolic",
+      "systemicdiastolic",
+      "pamean"
+    ],
+    "aperiodic_field_confirmed": "noninvasivemean"
+  },
+  "recommended_denominators": {
+    "adult_definition": "Trim whitespace; numeric age >=18 or normalized >89 token. Preserve >89 as censored age band 90+, never as an exact age. Unknown/malformed age is a separate exclusion count.",
+    "unit_scope": "Audit observed unittype categories before fixing ICU membership. Keep stepdown/test/other units separate if present; unitstaytype alone must not define ICU membership.",
+    "all_adult_unit_stays": "Every adult stay satisfying the declared ICU-type and valid-duration rules; include short stays in the cohort flow.",
+    "main_hospital_first": "Select the first recorded unit stay per hospital admission before adult, exit-duration or density QC, then apply the declared analysis eligibility. Order hospitaladmitoffset descending; compare unitvisitnumber for inconsistencies. Never replace an excluded, short or sparse first stay with a later dense stay. Interpret as first recorded ICU stay only within the documented unit scope, not lifetime first.",
+    "ordering_ambiguities": "Count missing/tied/disagreeing ordering fields. Tie-breaking by stable ID is deterministic only, not proof of chronology; mark ambiguity and report sensitivity.",
+    "distinct_patients": "Count distinct valid uniquepid separately for every cohort. Missing/ambiguous linkage must not inflate independent patient counts.",
+    "one_per_patient_representative": "Select one hospital-first candidate per uniquepid by a frozen salted hash before age, LOS and density screening, then apply eligibility. Call it a representative admission, never earliest lifetime ICU admission.",
+    "any_dense_patient_supply": "Also count distinct patients with any qualifying fixed-anchor window among the declared candidates; label this conditional dense-subgroup availability. Repeated admission opportunities make it unsuitable as the sole representative coverage percentage.",
+    "future_B2_split": "All admissions/windows from the same uniquepid must remain in one split. Split hashes and synthetic random seeds need distinct namespaces."
+  },
+  "recommended_windows": {
+    "primary": [
+      {
+        "name": "admission_24h",
+        "start_minute": 0,
+        "end_minute": 1440,
+        "bins_5min": 288
+      },
+      {
+        "name": "admission_48h",
+        "start_minute": 0,
+        "end_minute": 2880,
+        "bins_5min": 576
+      }
+    ],
+    "matched_anchor_diagnostic": [
+      {
+        "name": "ending48_24h",
+        "start_minute": 1440,
+        "end_minute": 2880,
+        "bins_5min": 288
+      },
+      {
+        "name": "ending48_48h",
+        "start_minute": 0,
+        "end_minute": 2880,
+        "bins_5min": 576
+      }
+    ],
+    "matched_anchor_population": "Use the same LOS>48h cohort for the paired ending-at-48h comparison under anchor<exit, so a window-length difference is not confused with an anchor/cohort difference.",
+    "selection": "Primary comparisons use fixed anchors at24h and at48h. Also enumerate every hourly anchor from24h onward with anchor strictly before ICU exit, for windows24h/48h where full historical span exists. This full-anchor enumeration measures candidate-window opportunities and any-qualifying-patient supply; it must not replace fixed-anchor representative coverage. Do not select only each stay's densest window.",
+    "interval_convention": "For anchor a and width W use (a-W,a], excluding the left endpoint and including the right endpoint. At24h/at48h summaries inherit the strict anchor<exit rule; report boundary-at-exit exclusions separately from shorter LOS if material.",
+    "short_stays": "Count LOS<=anchor as structurally ineligible under anchor<exit; distinguish exact exit-boundary cases from shorter stays when material. Report qualifying/all cohort and qualifying/duration-eligible denominators; do not label lack of post-discharge data as measurement missingness.",
+    "within_stay": "Require finite observation offsets within the stay, and then apply the right-closed window filter (a-W,a]. Because a<exit, no discharge-time observation can enter an evaluated window; offset0 is excluded from a window beginning at0. Report excluded pre/post-ICU observations."
+  },
+  "proposed_density_rules": {
+    "status": "Root-confirmed engineering choices for observed sampling coverage; not validated clinical thresholds and not OU identifiability gates.",
+    "primary": {
+      "minimum_bin_coverage": 0.95,
+      "maximum_gap_minutes": 15,
+      "maximum_edge_gap_minutes": 5,
+      "minimum_occupied_24h": 274,
+      "minimum_occupied_48h": 548
+    },
+    "lenient_sensitivity": {
+      "minimum_bin_coverage": 0.9,
+      "maximum_gap_minutes": 30,
+      "maximum_edge_gap_minutes": 10
+    },
+    "strict_sensitivity": {
+      "minimum_bin_coverage": 0.98,
+      "maximum_gap_minutes": 10,
+      "maximum_edge_gap_minutes": 5
+    },
+    "binning": "N=(end-start)/5; include t in (start,end]. Integer offsets use bin=floor((t-start-1)/5), assigning intervals (start+5j,start+5(j+1)] to bins j=0..N-1. Equivalently absolute rightclosed bin=floor((integer_t-1)/5) for anchors aligned to5min. Occupancy is distinct nonempty bins divided by N, never by the number of endpoint-inclusive timestamps.",
+    "maximum_gap": "Sort unique QC-valid timestamps; include distance from start to first and last to end alongside successive timestamp gaps. Empty window gap=end-start; no edge observation passes.",
+    "no_fill": "Do not interpolate, carry values forward, or replace missing MAP using other pressure fields.",
+    "separate_variables": "Report HR, invasive systemic MAP, and their joint coverage separately.",
+    "joint_definition": "Require each variable to pass its individual rule plus joint occupied-bin fraction >= rule threshold. Report exact co-observation timestamp density separately: sharing a bin is not measurement synchrony.",
+    "raw_density": "Report raw nonmissing density and QC-valid density side by side. Duplicate rows and identical timestamps cannot increase occupancy."
+  },
+  "quality_control_recommendations": {
+    "broad_value_bounds": {
+      "HR": {
+        "min_exclusive": 0,
+        "max_inclusive": 300
+      },
+      "MAP": {
+        "min_exclusive": 0,
+        "max_inclusive": 250
+      }
+    },
+    "bounds_status": "Proposed broad plausibility bounds, not clinician-verified artifact labels; root may retain predeclared bounds consistently.",
+    "duplicates": "Audit same-stay/same-offset duplicates and differing values. For occupancy, count each offset/bin once; retain conflict flags and sensitivity omitting conflicting timestamps.",
+    "out_of_window": "Count invalid/nonfinite values, missing values, invalid offsets, pre-admission and post-discharge separately.",
+    "artifacts": "Summarize long constant runs and simultaneous systemic SBP/MAP/DBP inconsistencies as flags; do not automatically classify all constant signals as invalid physiology.",
+    "pressure_source": "Use systemicmean directly. Do not substitute pamean, derive MAP from SBP/DBP, or fill using aperiodic noninvasivemean.",
+    "timing": "Audit offset modulo 5, unique timestamp count, span, interval quantiles and maximum gap. Do not claim observationoffset separates physical measurement from record availability."
+  },
+  "aggregate_reporting": [
+    "Cohort flow: all patient-table rows, adult, declared ICU type, valid identifiers/duration, hospital-first, unique patients, duration-eligible by window.",
+    "For each cohort/window/variable/rule: qualifying count, fraction of whole cohort, fraction of duration-eligible cohort, distinct qualifying patients.",
+    "Coverage and gap distributions, endpoint-gap failure counts, QC loss, duplicate/conflict counts, exact joint timestamps versus shared bins.",
+    "Stratify coverage by hospital, unit type and available year; report concentration of dense windows/patients in a few hospitals.",
+    "Report preselected one-per-patient yield and any-qualifying-patient supply separately.",
+    "No clinical outcomes, diagnostic labels or treatment status included."
+  ],
+  "interpretation_limits": [
+    "Observed density estimates template supply; it does not establish individual recovery-time identifiability.",
+    "Even regular 5-minute values are temporally aggregated one-minute averages/medians, not raw instantaneous independent-noise samples.",
+    "The precise alignment of each archived median bucket and a separate acquisition/storage delay are not recoverable from this schema alone.",
+    "Invasive MAP availability selects patients and care practices with invasive monitoring; a dense subset is not representative of all adult ICU stays.",
+    "Later B2 must explicitly simulate temporal aggregation, measurement noise, baseline uncertainty, actual missingness and patient-level independence before interpreting tau.",
+    "Known-fixed measurement noise remains an optimistic condition and must not be described as estimated population noise."
+  ],
+  "implementation_invariants": [
+    "Each stay contributes at most one row per anchor/window-width/variable/rule key.",
+    "Occupied bins <=288 or576 as applicable; coverage in [0,1].",
+    "QC-valid density <= raw nonmissing density when both use the same timestamps and bin definition.",
+    "Strict count <= primary count <= lenient count for nested rules.",
+    "Joint qualifying counts <= both HR and MAP qualifying counts.",
+    "Distinct patient counts <= corresponding stay counts.",
+    "One-per-patient representative selection is invariant to adding/changing vitals.",
+    "Admission-first selection is invariant to changing LOS/density and never uses numeric stay ID as chronology.",
+    "Adding an out-of-window observation cannot change that window's coverage.",
+    "Zero observations yield coverage0 and failure, not NaN pass.",
+    "Source ZIP identity, inspected member names, protocol hash, code hash and output hashes should be recorded."
+  ],
+  "unresolved_before_B2": [
+    "Freeze exact ICU-type scope after listing observed categories, while keeping a transparent all-unit sensitivity.",
+    "Freeze whether ordering ambiguities are excluded from the primary hospital-first cohort or retained with a flagged deterministic representative.",
+    "Verify the frozen engineering thresholds and right-closed endpoint convention against implementation before reporting prevalence.",
+    "Use density results only to decide whether an independent B2 identifiability experiment has enough template supply."
+  ]
+}

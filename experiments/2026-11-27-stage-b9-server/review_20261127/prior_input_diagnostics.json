@@ -1,0 +1,133 @@
+{
+  "created": "2026-11-27T10:12:57.513322+00:00",
+  "associations": [
+    {
+      "variable": "hr",
+      "tau": 0.5,
+      "event": "co",
+      "templates": 24,
+      "spearman": -0.34641016151377546
+    },
+    {
+      "variable": "hr",
+      "tau": 0.5,
+      "event": "delay",
+      "templates": 24,
+      "spearman": -0.0834057656228299
+    },
+    {
+      "variable": "hr",
+      "tau": 0.5,
+      "event": "driver",
+      "templates": 24,
+      "spearman": -0.2096720274577147
+    },
+    {
+      "variable": "hr",
+      "tau": 0.5,
+      "event": "feedback",
+      "templates": 24,
+      "spearman": -0.34641016151377546
+    },
+    {
+      "variable": "hr",
+      "tau": 0.5,
+      "event": "null",
+      "templates": 24,
+      "spearman": -0.34641016151377546
+    },
+    {
+      "variable": "hr",
+      "tau": 0.5,
+      "event": "true",
+      "templates": 24,
+      "spearman": -0.4587317109255645
+    },
+    {
+      "variable": "hr",
+      "tau": 1.0,
+      "event": "co",
+      "templates": 24,
+      "spearman": -0.034815531191139566
+    },
+    {
+      "variable": "hr",
+      "tau": 1.0,
+      "event": "delay",
+      "templates": 24,
+      "spearman": -0.38108890225249864
+    },
+    {
+      "variable": "hr",
+      "tau": 1.0,
+      "event": "driver",
+      "templates": 24,
+      "spearman": -0.309442939588667
+    },
+    {
+      "variable": "hr",
+      "tau": 1.0,
+      "event": "feedback",
+      "templates": 24,
+      "spearman": -0.24554350009733247
+    },
+    {
+      "variable": "hr",
+      "tau": 1.0,
+      "event": "null",
+      "templates": 24,
+      "spearman": -0.3028496681970138
+    },
+    {
+      "variable": "hr",
+      "tau": 1.0,
+      "event": "true",
+      "templates": 24,
+      "spearman": -0.5473972694046791
+    },
+    {
+      "variable": "map",
+      "tau": 0.5,
+      "event": "co",
+      "templates": 8,
+      "spearman": -0.21821789023599242
+    },
+    {
+      "variable": "map",
+      "tau": 0.5,
+      "event": "delay",
+      "templates": 8,
+      "spearman": -0.5773502691896257
+    },
+    {
+      "variable": "map",
+      "tau": 0.5,
+      "event": "driver",
+      "templates": 8,
+      "spearman": -0.475594865605671
+    },
+    {
+      "variable": "map",
+      "tau": 0.5,
+      "event": "feedback",
+      "templates": 8,
+      "spearman": -0.21821789023599242
+    },
+    {
+      "variable": "map",
+      "tau": 0.5,
+      "event": "null",
+      "templates": 8,
+      "spearman": -0.5773502691896257
+    },
+    {
+      "variable": "map",
+      "tau": 0.5,
+      "event": "true",
+      "templates": 8,
+      "spearman": -0.3273268353539886
+    }
+  ],
+  "used_to_select_rules": false,
+  "interpretation": "Descriptive B8 reference-template geometry association, not causal or deployed observed-input classifier. B9 decisions use observed simulated input on both windows."
+}

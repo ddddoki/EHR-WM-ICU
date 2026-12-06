@@ -1,0 +1,56 @@
+{
+  "patients": 599,
+  "landmarks": 847,
+  "verified_paired_brier_mean_and_ci95": {
+    "C-B": [
+      4.590463614152737e-06,
+      -0.00031366172912766674,
+      0.0003320059369291041
+    ],
+    "D-A": [
+      -0.00035935611735673844,
+      -0.0035935530695838315,
+      0.003171450160370886
+    ]
+  },
+  "verified_map_mae": {
+    "30": {
+      "patients": 243,
+      "m4": 7.887728567147783,
+      "last": 9.25514403292181
+    },
+    "60": {
+      "patients": 343,
+      "m4": 7.4355924830676505,
+      "last": 7.959912536443149
+    }
+  },
+  "risk_shift_C_minus_B_percentage_points": {
+    "mean": -0.03731373643575692,
+    "mean_absolute": 0.28225766242753514,
+    "root_mean_square": 0.43619196720049247,
+    "quantiles_signed": {
+      "10": -0.45017163034056784,
+      "25": -0.20595708784662548,
+      "50": -0.010430920851633996,
+      "75": 0.16348132658307035,
+      "90": 0.3954043477571889,
+      "95": 0.6116734776158261,
+      "99": 1.0703694030362532
+    },
+    "quantiles_absolute": {
+      "10": 0.020286149387968577,
+      "25": 0.07125030042121061,
+      "50": 0.18481169422110977,
+      "75": 0.3779362837284861,
+      "90": 0.6257371424048419,
+      "95": 0.8713534219307206,
+      "99": 1.4500227419275369
+    }
+  },
+  "brier_difference_decomposition": {
+    "two_times_residual_times_shift": -1.4435879610872573e-05,
+    "squared_shift": 1.9026343225023547e-05
+  },
+  "methods": "One weight per patient divided equally across own eligible landmarks. Shift quantiles use the inverse weighted empirical CDF. Bootstrap held fitted models fixed."
+}

@@ -1,0 +1,44 @@
+{
+  "train": {
+    "patients": 3000,
+    "rows": 36000,
+    "windows_sha256": "e032b28e40606aca7792caa79a95589ff04a8feeb80b17dfd23a5d1bcfdb57ea",
+    "meta_sha256": "aa1f238cde4e299ad9afc5b5b9ac8511af8c161b5f6ce371768f211440784e41"
+  },
+  "dev": {
+    "patients": 86,
+    "rows": 2064,
+    "windows_sha256": "7a1bdc64cf3f7ec9fddcbb9239ec2bebd797ac9f2c1595410bc61bf2189d584a",
+    "meta_sha256": "215960b82b2fd2a6519a993decb2eb2df3c20c4efc776d48023d4ab0e63ef197"
+  },
+  "cal": {
+    "patients": 87,
+    "rows": 2088,
+    "windows_sha256": "4d87ea3fd6f757747eba0b85f41700b75db063ea382c5bdff107b1a01735a69f",
+    "meta_sha256": "e549dc216bf913f548fad5492a07f091c5f6df154262233e0d5b6bd21909edd5"
+  },
+  "blind": {
+    "patients": 81,
+    "rows": 1944,
+    "windows_sha256": "de8662fe10e81d138d732e912bee4fc0ad81e61a8399b4ec8c02e5c958319876",
+    "meta_sha256": "e513c33e8784b4253fd895f2657260d86bb592a9f4f303c08aa33fab074ab1ca"
+  },
+  "frozen_E_results_sha256": "c946f7f6421c6ea1ea8d280319f1fea778e2365c61b260f783b590527720cec9",
+  "code_sha256": {
+    "world.py": "18f4feef604dbf85902859539c49def3d1313c0666b3182934f555672469732d",
+    "run.py": "fa44914a76656bbb220d39ba1534cdd0bbd4a21ba36ad9ed892ae4b3a73218a6",
+    "experiments/models.py": "2604c6e72e83927f2689baa5d0fbb91c56a4e24165a34d80c79952ed909c241c"
+  },
+  "predictions_E": {
+    "cal": {
+      "1203": "8bc298b8c739af3cfb35224c56ec122a3b139aca8f46819d545eda35f318ef3f",
+      "1204": "286fe8fc6e0c932e387ea73f23329d394ce90b5b3c008f60b3d58ccd2b432073",
+      "1205": "801d440c684a71aedae9d169b5afa6fec36748ce5c718470024eef6cdc3a2570"
+    },
+    "blind": {
+      "1203": "3fdaf7fb3292d8eebe430cce1df25e21300f9d9c26934c8056a6d0ad534a9939",
+      "1204": "f011c2ef551bbb1000616bdc2b896c64fad5146d8b0a784b291bd24a98578855",
+      "1205": "98eeda2102066b124d81aafd59aa0241b6b0092d3d4d7f0a9e0ae6d6d7759e35"
+    }
+  }
+}

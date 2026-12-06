@@ -1,0 +1,3726 @@
+{
+  "cells": {
+    "hr|closed": {
+      "D60": {
+        "marginal_cutoff": 12.203129449940832,
+        "delta_cutoff": 25.848394366746106,
+        "Q_cutoff": 14.970486487865248,
+        "gap_cutoff": 12.877543243146192,
+        "available": {
+          "marginal": true,
+          "delta": true,
+          "Q": true,
+          "gap": true
+        },
+        "counts": [
+          {
+            "minutes": 30,
+            "event": "null",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.969478419297275
+          },
+          {
+            "minutes": 30,
+            "event": "null",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.602295475112669
+          },
+          {
+            "minutes": 30,
+            "event": "null",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 7.3611512429833965
+          },
+          {
+            "minutes": 30,
+            "event": "null",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 13.496173359601963
+          },
+          {
+            "minutes": 30,
+            "event": "null",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.6394259832325133
+          },
+          {
+            "minutes": 30,
+            "event": "true",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.812732970486422
+          },
+          {
+            "minutes": 30,
+            "event": "true",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.496040494701106
+          },
+          {
+            "minutes": 30,
+            "event": "true",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.57943010256713
+          },
+          {
+            "minutes": 30,
+            "event": "true",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 13.946740250055578
+          },
+          {
+            "minutes": 30,
+            "event": "true",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 2.915268096549198
+          },
+          {
+            "minutes": 30,
+            "event": "driver",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.240461593322493
+          },
+          {
+            "minutes": 30,
+            "event": "driver",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.228290763450104
+          },
+          {
+            "minutes": 30,
+            "event": "driver",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.0842741662384014
+          },
+          {
+            "minutes": 30,
+            "event": "driver",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 12.135589670011544
+          },
+          {
+            "minutes": 30,
+            "event": "driver",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 8.184127934409617
+          },
+          {
+            "minutes": 30,
+            "event": "feedback",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 7.275611937160761
+          },
+          {
+            "minutes": 30,
+            "event": "feedback",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.734538514965493
+          },
+          {
+            "minutes": 30,
+            "event": "feedback",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 11.205986236198441
+          },
+          {
+            "minutes": 30,
+            "event": "feedback",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 13.503101215837455
+          },
+          {
+            "minutes": 30,
+            "event": "feedback",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.6802212682769095
+          },
+          {
+            "minutes": 30,
+            "event": "co",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.936593644596769
+          },
+          {
+            "minutes": 30,
+            "event": "co",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 11.132627441332033
+          },
+          {
+            "minutes": 30,
+            "event": "co",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.060012940724846
+          },
+          {
+            "minutes": 30,
+            "event": "co",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 10.908368654481874
+          },
+          {
+            "minutes": 30,
+            "event": "co",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.154017776387491
+          },
+          {
+            "minutes": 30,
+            "event": "delay",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.3271847489604625
+          },
+          {
+            "minutes": 30,
+            "event": "delay",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.212012807850783
+          },
+          {
+            "minutes": 30,
+            "event": "delay",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.316211367777669
+          },
+          {
+            "minutes": 30,
+            "event": "delay",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 13.820210217824258
+          },
+          {
+            "minutes": 30,
+            "event": "delay",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.282569766760162
+          },
+          {
+            "minutes": 30,
+            "event": "true_delay",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 11.298346275297035
+          },
+          {
+            "minutes": 30,
+            "event": "true_delay",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.277273569872591
+          },
+          {
+            "minutes": 30,
+            "event": "true_delay",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.983120538215189
+          },
+          {
+            "minutes": 30,
+            "event": "true_delay",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 13.074978396531364
+          },
+          {
+            "minutes": 30,
+            "event": "true_delay",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.169169724772701
+          },
+          {
+            "minutes": 30,
+            "event": "gain_up",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 7.277567808546678
+          },
+          {
+            "minutes": 30,
+            "event": "gain_up",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.723593167230092
+          },
+          {
+            "minutes": 30,
+            "event": "gain_up",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 25.848394366746106
+          },
+          {
+            "minutes": 30,
+            "event": "gain_up",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 10.589294082444727
+          },
+          {
+            "minutes": 30,
+            "event": "gain_up",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 9.012532498560404
+          },
+          {
+            "minutes": 30,
+            "event": "gain_down",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.600628257931589
+          },
+          {
+            "minutes": 30,
+            "event": "gain_down",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.887759195825765
+          },
+          {
+            "minutes": 30,
+            "event": "gain_down",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 19.10419929673617
+          },
+          {
+            "minutes": 30,
+            "event": "gain_down",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 11.840214309667003
+          },
+          {
+            "minutes": 30,
+            "event": "gain_down",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.9918616770485187
+          },
+          {
+            "minutes": 60,
+            "event": "null",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.8156704941583826
+          },
+          {
+            "minutes": 60,
+            "event": "null",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 9.805573314731589
+          },
+          {
+            "minutes": 60,
+            "event": "null",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.377587691631561
+          },
+          {
+            "minutes": 60,
+            "event": "null",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 12.349975196365898
+          },
+          {
+            "minutes": 60,
+            "event": "null",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.22462340360903
+          },
+          {
+            "minutes": 60,
+            "event": "true",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 7.226755590049152
+          },
+          {
+            "minutes": 60,
+            "event": "true",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.234845416855592
+          },
+          {
+            "minutes": 60,
+            "event": "true",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.795452680142944
+          },
+          {
+            "minutes": 60,
+            "event": "true",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 14.970486487865248
+          },
+          {
+            "minutes": 60,
+            "event": "true",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 7.470988275323634
+          },
+          {
+            "minutes": 60,
+            "event": "driver",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.859962869559695
+          },
+          {
+            "minutes": 60,
+            "event": "driver",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 12.203129449940832
+          },
+          {
+            "minutes": 60,
+            "event": "driver",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 14.737180758919976
+          },
+          {
+            "minutes": 60,
+            "event": "driver",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 14.059212944081803
+          },
+          {
+            "minutes": 60,
+            "event": "driver",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 12.877543243146192
+          },
+          {
+            "minutes": 60,
+            "event": "feedback",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 9.98006742750158
+          },
+          {
+            "minutes": 60,
+            "event": "feedback",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.41143655059841
+          },
+          {
+            "minutes": 60,
+            "event": "feedback",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.106528864024085
+          },
+          {
+            "minutes": 60,
+            "event": "feedback",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 13.925993602165185
+          },
+          {
+            "minutes": 60,
+            "event": "feedback",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 4.929596728404249
+          },
+          {
+            "minutes": 60,
+            "event": "co",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 7.041000975800671
+          },
+          {
+            "minutes": 60,
+            "event": "co",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.370847775084485
+          },
+          {
+            "minutes": 60,
+            "event": "co",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.113834236266484
+          },
+          {
+            "minutes": 60,
+            "event": "co",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 11.492821894738459
+          },
+          {
+            "minutes": 60,
+            "event": "co",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.273239504836283
+          },
+          {
+            "minutes": 60,
+            "event": "delay",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 10.090849745091418
+          },
+          {
+            "minutes": 60,
+            "event": "delay",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.144932750860448
+          },
+          {
+            "minutes": 60,
+            "event": "delay",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.853838007908735
+          },
+          {
+            "minutes": 60,
+            "event": "delay",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 14.63483589093837
+          },
+          {
+            "minutes": 60,
+            "event": "delay",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 2.7833658389915854
+          },
+          {
+            "minutes": 60,
+            "event": "true_delay",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 8.301460518563886
+          },
+          {
+            "minutes": 60,
+            "event": "true_delay",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 11.306221764900329
+          },
+          {
+            "minutes": 60,
+            "event": "true_delay",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 8.31575795534468
+          },
+          {
+            "minutes": 60,
+            "event": "true_delay",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 10.10344753951218
+          },
+          {
+            "minutes": 60,
+            "event": "true_delay",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.437295365424916
+          },
+          {
+            "minutes": 60,
+            "event": "gain_up",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.9249738870904025
+          },
+          {
+            "minutes": 60,
+            "event": "gain_up",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.300801501524234
+          },
+          {
+            "minutes": 60,
+            "event": "gain_up",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 24.141713252945692
+          },
+          {
+            "minutes": 60,
+            "event": "gain_up",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 12.959271765141414
+          },
+          {
+            "minutes": 60,
+            "event": "gain_up",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 8.52957601109756
+          },
+          {
+            "minutes": 60,
+            "event": "gain_down",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.74358864523731
+          },
+          {
+            "minutes": 60,
+            "event": "gain_down",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 7.126718111466403
+          },
+          {
+            "minutes": 60,
+            "event": "gain_down",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 12.207535762540829
+          },
+          {
+            "minutes": 60,
+            "event": "gain_down",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 10.5367026530898
+          },
+          {
+            "minutes": 60,
+            "event": "gain_down",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 8.248262287134821
+          }
+        ]
+      },
+      "C60": {
+        "marginal_cutoff": 6.823119894298316,
+        "delta_cutoff": 9.53000188778924,
+        "Q_cutoff": 19.048668655578773,
+        "gap_cutoff": 11.9142062811693,
+        "available": {
+          "marginal": true,
+          "delta": true,
+          "Q": true,
+          "gap": true
+        },
+        "counts": [
+          {
+            "minutes": 30,
+            "event": "cascade_null",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.823119894298316
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_null",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.3841625890673868
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_null",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 1.7971736074275668
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_null",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 19.048668655578773
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_null",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 11.381081714358515
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_up",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 1.4283105200433965
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_up",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.485801115336926
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_up",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 9.53000188778924
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_up",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 12.96870498895053
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_up",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 7.90477985490088
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_down",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 1.801855424420637
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_down",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 1.0591330592063741
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_down",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 1.9058185781307202
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_down",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 9.386281948194997
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_down",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 9.494959427085405
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_null",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.2862002773492804
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_null",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 2.049023133669266
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_null",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 7.447731937218919
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_null",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 17.900977275313757
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_null",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 4.909059114620504
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_gain_up",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.7128929928093157
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_gain_up",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.251949110624082
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_gain_up",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.600077455697942
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_gain_up",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 13.991082942684633
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_gain_up",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 11.9142062811693
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_gain_down",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.711142158078644
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_gain_down",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.876353730306448
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_gain_down",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 3.067780390875214
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_gain_down",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 13.761116703838042
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_gain_down",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 8.872804695611876
+          }
+        ]
+      }
+    },
+    "hr|combined": {
+      "D60": {
+        "marginal_cutoff": 16.858153278285272,
+        "delta_cutoff": 57.62713835283898,
+        "Q_cutoff": 17.290527965476223,
+        "gap_cutoff": null,
+        "available": {
+          "marginal": true,
+          "delta": true,
+          "Q": true,
+          "gap": false
+        },
+        "counts": [
+          {
+            "minutes": 30,
+            "event": "null",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 2.757034326667963
+          },
+          {
+            "minutes": 30,
+            "event": "null",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.463645124943014
+          },
+          {
+            "minutes": 30,
+            "event": "null",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 2.585339163493245
+          },
+          {
+            "minutes": 30,
+            "event": "null",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 12.390692137849305
+          },
+          {
+            "minutes": 30,
+            "event": "null",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 2.3354762227488663
+          },
+          {
+            "minutes": 30,
+            "event": "true",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.1533443407282675
+          },
+          {
+            "minutes": 30,
+            "event": "true",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.338678244445077
+          },
+          {
+            "minutes": 30,
+            "event": "true",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.535903541457401
+          },
+          {
+            "minutes": 30,
+            "event": "true",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 13.03054521734864
+          },
+          {
+            "minutes": 30,
+            "event": "true",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 0.0
+          },
+          {
+            "minutes": 30,
+            "event": "driver",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.992509260591987
+          },
+          {
+            "minutes": 30,
+            "event": "driver",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 9.905940668879566
+          },
+          {
+            "minutes": 30,
+            "event": "driver",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.283893141347562
+          },
+          {
+            "minutes": 30,
+            "event": "driver",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 13.43115372087609
+          },
+          {
+            "minutes": 30,
+            "event": "driver",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 0.0
+          },
+          {
+            "minutes": 30,
+            "event": "feedback",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.543332915808833
+          },
+          {
+            "minutes": 30,
+            "event": "feedback",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.9017084423021515
+          },
+          {
+            "minutes": 30,
+            "event": "feedback",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.88458570783132
+          },
+          {
+            "minutes": 30,
+            "event": "feedback",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 14.638807440182937
+          },
+          {
+            "minutes": 30,
+            "event": "feedback",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 2.6540295010092905
+          },
+          {
+            "minutes": 30,
+            "event": "co",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.676917919886023
+          },
+          {
+            "minutes": 30,
+            "event": "co",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 7.109556057049076
+          },
+          {
+            "minutes": 30,
+            "event": "co",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.985778234397458
+          },
+          {
+            "minutes": 30,
+            "event": "co",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 17.290527965476223
+          },
+          {
+            "minutes": 30,
+            "event": "co",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 38,
+            "passed": false,
+            "q95": null
+          },
+          {
+            "minutes": 30,
+            "event": "delay",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.2818685351554677
+          },
+          {
+            "minutes": 30,
+            "event": "delay",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 2.1314052056211494
+          },
+          {
+            "minutes": 30,
+            "event": "delay",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 2.8385485645596873
+          },
+          {
+            "minutes": 30,
+            "event": "delay",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 9.463095750613995
+          },
+          {
+            "minutes": 30,
+            "event": "delay",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.0556948393027596
+          },
+          {
+            "minutes": 30,
+            "event": "true_delay",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 12.252919711466575
+          },
+          {
+            "minutes": 30,
+            "event": "true_delay",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.111040693919108
+          },
+          {
+            "minutes": 30,
+            "event": "true_delay",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.552073295965101
+          },
+          {
+            "minutes": 30,
+            "event": "true_delay",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 10.790374057611713
+          },
+          {
+            "minutes": 30,
+            "event": "true_delay",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 2.3759530258569157
+          },
+          {
+            "minutes": 30,
+            "event": "gain_up",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 1.894214812335349
+          },
+          {
+            "minutes": 30,
+            "event": "gain_up",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.1259896661124458
+          },
+          {
+            "minutes": 30,
+            "event": "gain_up",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 57.62713835283898
+          },
+          {
+            "minutes": 30,
+            "event": "gain_up",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 12.857637131472773
+          },
+          {
+            "minutes": 30,
+            "event": "gain_up",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 52.082490709129615
+          },
+          {
+            "minutes": 30,
+            "event": "gain_down",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.387716215116598
+          },
+          {
+            "minutes": 30,
+            "event": "gain_down",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 10.559938218952993
+          },
+          {
+            "minutes": 30,
+            "event": "gain_down",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 21.00639362166521
+          },
+          {
+            "minutes": 30,
+            "event": "gain_down",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 12.32610885805222
+          },
+          {
+            "minutes": 30,
+            "event": "gain_down",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 18.826987348718376
+          },
+          {
+            "minutes": 60,
+            "event": "null",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 15.336113140598172
+          },
+          {
+            "minutes": 60,
+            "event": "null",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 10.562923219198979
+          },
+          {
+            "minutes": 60,
+            "event": "null",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.663828088380569
+          },
+          {
+            "minutes": 60,
+            "event": "null",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 11.51489393260408
+          },
+          {
+            "minutes": 60,
+            "event": "null",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.310597774804137
+          },
+          {
+            "minutes": 60,
+            "event": "true",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 13.930049735206012
+          },
+          {
+            "minutes": 60,
+            "event": "true",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 12.0303715961914
+          },
+          {
+            "minutes": 60,
+            "event": "true",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.112889940889545
+          },
+          {
+            "minutes": 60,
+            "event": "true",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 9.3143701876259
+          },
+          {
+            "minutes": 60,
+            "event": "true",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 11.276087429128893
+          },
+          {
+            "minutes": 60,
+            "event": "driver",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 16.858153278285272
+          },
+          {
+            "minutes": 60,
+            "event": "driver",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 14.945198206092016
+          },
+          {
+            "minutes": 60,
+            "event": "driver",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.806994942321808
+          },
+          {
+            "minutes": 60,
+            "event": "driver",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 13.47851466125136
+          },
+          {
+            "minutes": 60,
+            "event": "driver",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 9.850621514107615
+          },
+          {
+            "minutes": 60,
+            "event": "feedback",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 16.39667577821001
+          },
+          {
+            "minutes": 60,
+            "event": "feedback",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.055611214170767
+          },
+          {
+            "minutes": 60,
+            "event": "feedback",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.244904276433772
+          },
+          {
+            "minutes": 60,
+            "event": "feedback",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 12.227152110469707
+          },
+          {
+            "minutes": 60,
+            "event": "feedback",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.450841430850005
+          },
+          {
+            "minutes": 60,
+            "event": "co",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.9493785239030785
+          },
+          {
+            "minutes": 60,
+            "event": "co",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 16.154591642137007
+          },
+          {
+            "minutes": 60,
+            "event": "co",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.954315907842783
+          },
+          {
+            "minutes": 60,
+            "event": "co",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 11.853938369105801
+          },
+          {
+            "minutes": 60,
+            "event": "co",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 2.513450805792445
+          },
+          {
+            "minutes": 60,
+            "event": "delay",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 13.320711872527909
+          },
+          {
+            "minutes": 60,
+            "event": "delay",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.512329735131971
+          },
+          {
+            "minutes": 60,
+            "event": "delay",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.432076463644762
+          },
+          {
+            "minutes": 60,
+            "event": "delay",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 12.6458444186133
+          },
+          {
+            "minutes": 60,
+            "event": "delay",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 38,
+            "passed": false,
+            "q95": null
+          },
+          {
+            "minutes": 60,
+            "event": "true_delay",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 15.794446350406474
+          },
+          {
+            "minutes": 60,
+            "event": "true_delay",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 8.40127570092477
+          },
+          {
+            "minutes": 60,
+            "event": "true_delay",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.485947352825406
+          },
+          {
+            "minutes": 60,
+            "event": "true_delay",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 9.832130519053111
+          },
+          {
+            "minutes": 60,
+            "event": "true_delay",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 4.643134349060574
+          },
+          {
+            "minutes": 60,
+            "event": "gain_up",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 9.41934283373871
+          },
+          {
+            "minutes": 60,
+            "event": "gain_up",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.563445736332028
+          },
+          {
+            "minutes": 60,
+            "event": "gain_up",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 33.62429433043985
+          },
+          {
+            "minutes": 60,
+            "event": "gain_up",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 11.942988151881092
+          },
+          {
+            "minutes": 60,
+            "event": "gain_up",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 32.192676344868914
+          },
+          {
+            "minutes": 60,
+            "event": "gain_down",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 8.904186838160854
+          },
+          {
+            "minutes": 60,
+            "event": "gain_down",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 14.845347304036068
+          },
+          {
+            "minutes": 60,
+            "event": "gain_down",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 12.760422861795632
+          },
+          {
+            "minutes": 60,
+            "event": "gain_down",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 12.159220166501962
+          },
+          {
+            "minutes": 60,
+            "event": "gain_down",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.14564790411896
+          }
+        ]
+      },
+      "C60": {
+        "marginal_cutoff": 5.834911767559504,
+        "delta_cutoff": 9.994423747522205,
+        "Q_cutoff": 19.7915167928647,
+        "gap_cutoff": 26.923587090085675,
+        "available": {
+          "marginal": true,
+          "delta": true,
+          "Q": true,
+          "gap": true
+        },
+        "counts": [
+          {
+            "minutes": 30,
+            "event": "cascade_null",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 2.252120970693113
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_null",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.805303101651475
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_null",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 2.9576771459517204
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_null",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 11.026537243532248
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_null",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 13.784154112632677
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_up",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.698627766602499
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_up",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.7392339115299364
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_up",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 9.994423747522205
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_up",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 15.432571083608911
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_up",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 5.227009462050773
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_down",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.262109614729525
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_down",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 1.4656063564391388
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_down",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 2.5746675592570227
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_down",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 11.71917832590304
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_down",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 26.923587090085675
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_null",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.5927419339725475
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_null",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.778202074227181
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_null",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 3.3140509000800193
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_null",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 19.7915167928647
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_null",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 7.847684156479204
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_gain_up",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.619092349411233
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_gain_up",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.834911767559504
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_gain_up",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.058327693742399
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_gain_up",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 13.635647293549178
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_gain_up",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 0.6636194294367215
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_gain_down",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.353509112726442
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_gain_down",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 2.560219191809324
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_gain_down",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.583846261905819
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_gain_down",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 15.041897452566468
+          },
+          {
+            "minutes": 60,
+            "event": "cascade_gain_down",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 16.55546537345822
+          }
+        ]
+      }
+    },
+    "map|closed": {
+      "D60": {
+        "marginal_cutoff": 10.63061984949843,
+        "delta_cutoff": 32.60859238330295,
+        "Q_cutoff": 12.585378193486104,
+        "gap_cutoff": 8.413254255384345,
+        "available": {
+          "marginal": true,
+          "delta": true,
+          "Q": true,
+          "gap": true
+        },
+        "counts": [
+          {
+            "minutes": 30,
+            "event": "null",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.609526434430563
+          },
+          {
+            "minutes": 30,
+            "event": "null",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.275470148573163
+          },
+          {
+            "minutes": 30,
+            "event": "null",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 7.416583218360529
+          },
+          {
+            "minutes": 30,
+            "event": "null",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 10.354400212169681
+          },
+          {
+            "minutes": 30,
+            "event": "null",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.2834070553758465
+          },
+          {
+            "minutes": 30,
+            "event": "true",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.472872982102672
+          },
+          {
+            "minutes": 30,
+            "event": "true",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 7.027392222577873
+          },
+          {
+            "minutes": 30,
+            "event": "true",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.376785255321238
+          },
+          {
+            "minutes": 30,
+            "event": "true",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 11.631264570536137
+          },
+          {
+            "minutes": 30,
+            "event": "true",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 4.511970094086564
+          },
+          {
+            "minutes": 30,
+            "event": "driver",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.364029102574136
+          },
+          {
+            "minutes": 30,
+            "event": "driver",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 7.9526790765967235
+          },
+          {
+            "minutes": 30,
+            "event": "driver",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.5040904775007675
+          },
+          {
+            "minutes": 30,
+            "event": "driver",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 11.032687679308797
+          },
+          {
+            "minutes": 30,
+            "event": "driver",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.4873861385790406
+          },
+          {
+            "minutes": 30,
+            "event": "feedback",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.968832598467429
+          },
+          {
+            "minutes": 30,
+            "event": "feedback",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.189445608902361
+          },
+          {
+            "minutes": 30,
+            "event": "feedback",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.401579888358356
+          },
+          {
+            "minutes": 30,
+            "event": "feedback",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 12.585378193486104
+          },
+          {
+            "minutes": 30,
+            "event": "feedback",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.6647308172841804
+          },
+          {
+            "minutes": 30,
+            "event": "co",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.831708960174069
+          },
+          {
+            "minutes": 30,
+            "event": "co",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 7.621362436917707
+          },
+          {
+            "minutes": 30,
+            "event": "co",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.5287785131502005
+          },
+          {
+            "minutes": 30,
+            "event": "co",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 11.01138072321125
+          },
+          {
+            "minutes": 30,
+            "event": "co",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.1710405438989255
+          },
+          {
+            "minutes": 30,
+            "event": "delay",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.073276752459606
+          },
+          {
+            "minutes": 30,
+            "event": "delay",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 10.63061984949843
+          },
+          {
+            "minutes": 30,
+            "event": "delay",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 9.277225439072708
+          },
+          {
+            "minutes": 30,
+            "event": "delay",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 9.320960101827918
+          },
+          {
+            "minutes": 30,
+            "event": "delay",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.052268219288635
+          },
+          {
+            "minutes": 30,
+            "event": "true_delay",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 7.906810796174341
+          },
+          {
+            "minutes": 30,
+            "event": "true_delay",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.706758351221424
+          },
+          {
+            "minutes": 30,
+            "event": "true_delay",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.633315880852251
+          },
+          {
+            "minutes": 30,
+            "event": "true_delay",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 9.761214977862217
+          },
+          {
+            "minutes": 30,
+            "event": "true_delay",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 3.277045806418073
+          },
+          {
+            "minutes": 30,
+            "event": "gain_up",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.3451825638014725
+          },
+          {
+            "minutes": 30,
+            "event": "gain_up",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.41309202802438
+          },
+          {
+            "minutes": 30,
+            "event": "gain_up",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 32.60859238330295
+          },
+          {
+            "minutes": 30,
+            "event": "gain_up",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 12.320237669383497
+          },
+          {
+            "minutes": 30,
+            "event": "gain_up",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 8.413254255384345
+          },
+          {
+            "minutes": 30,
+            "event": "gain_down",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.4099928666928463
+          },
+          {
+            "minutes": 30,
+            "event": "gain_down",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.439311431584656
+          },
+          {
+            "minutes": 30,
+            "event": "gain_down",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 15.814683751437542
+          },
+          {
+            "minutes": 30,
+            "event": "gain_down",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 11.03058994065841
+          },
+          {
+            "minutes": 30,
+            "event": "gain_down",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.998155749171019
+          }
+        ]
+      },
+      "C60": {
+        "marginal_cutoff": 5.661693167055546,
+        "delta_cutoff": null,
+        "Q_cutoff": null,
+        "gap_cutoff": null,
+        "available": {
+          "marginal": true,
+          "delta": false,
+          "Q": false,
+          "gap": false
+        },
+        "counts": [
+          {
+            "minutes": 30,
+            "event": "cascade_null",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.661693167055546
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_null",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.6065082261401358
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_null",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 2.1989629103004518
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_null",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 13.546061619570196
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_null",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.3033201452381036
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_up",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.681141946845628
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_up",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 1.9974818236510146
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_up",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 38,
+            "passed": false,
+            "q95": null
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_up",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 38,
+            "passed": false,
+            "q95": null
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_up",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 38,
+            "passed": false,
+            "q95": null
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_down",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.715497510702903
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_down",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 2.8199171737428514
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_down",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.254063369178311
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_down",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 10.64112895761346
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_down",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 8.688203940743279
+          }
+        ]
+      }
+    },
+    "map|combined": {
+      "D60": {
+        "marginal_cutoff": 10.822625486849347,
+        "delta_cutoff": 54.40893740029014,
+        "Q_cutoff": 14.862674933049004,
+        "gap_cutoff": null,
+        "available": {
+          "marginal": true,
+          "delta": true,
+          "Q": true,
+          "gap": false
+        },
+        "counts": [
+          {
+            "minutes": 30,
+            "event": "null",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.679439159565618
+          },
+          {
+            "minutes": 30,
+            "event": "null",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 10.822625486849347
+          },
+          {
+            "minutes": 30,
+            "event": "null",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.936210190252268
+          },
+          {
+            "minutes": 30,
+            "event": "null",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 13.102098870369424
+          },
+          {
+            "minutes": 30,
+            "event": "null",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 10.71966329366819
+          },
+          {
+            "minutes": 30,
+            "event": "true",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 8.430117960272582
+          },
+          {
+            "minutes": 30,
+            "event": "true",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.407418940643765
+          },
+          {
+            "minutes": 30,
+            "event": "true",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 8.535612680218037
+          },
+          {
+            "minutes": 30,
+            "event": "true",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 14.862674933049004
+          },
+          {
+            "minutes": 30,
+            "event": "true",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 38,
+            "passed": false,
+            "q95": null
+          },
+          {
+            "minutes": 30,
+            "event": "driver",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.954159144071582
+          },
+          {
+            "minutes": 30,
+            "event": "driver",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 2.9311194064144956
+          },
+          {
+            "minutes": 30,
+            "event": "driver",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.474186354178528
+          },
+          {
+            "minutes": 30,
+            "event": "driver",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 10.15825268093767
+          },
+          {
+            "minutes": 30,
+            "event": "driver",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 0.0
+          },
+          {
+            "minutes": 30,
+            "event": "feedback",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 2.538437217225919
+          },
+          {
+            "minutes": 30,
+            "event": "feedback",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.997543658457516
+          },
+          {
+            "minutes": 30,
+            "event": "feedback",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.850312104808836
+          },
+          {
+            "minutes": 30,
+            "event": "feedback",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 9.7266277944634
+          },
+          {
+            "minutes": 30,
+            "event": "feedback",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 38,
+            "passed": false,
+            "q95": null
+          },
+          {
+            "minutes": 30,
+            "event": "co",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.3159710143295342
+          },
+          {
+            "minutes": 30,
+            "event": "co",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 6.515772244214077
+          },
+          {
+            "minutes": 30,
+            "event": "co",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.02702011321071
+          },
+          {
+            "minutes": 30,
+            "event": "co",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 11.475493738730592
+          },
+          {
+            "minutes": 30,
+            "event": "co",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 1.3787289272524959
+          },
+          {
+            "minutes": 30,
+            "event": "delay",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 10.486332891553957
+          },
+          {
+            "minutes": 30,
+            "event": "delay",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.673847195081862
+          },
+          {
+            "minutes": 30,
+            "event": "delay",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 9.23119821776595
+          },
+          {
+            "minutes": 30,
+            "event": "delay",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 9.34401877242316
+          },
+          {
+            "minutes": 30,
+            "event": "delay",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 0.0
+          },
+          {
+            "minutes": 30,
+            "event": "true_delay",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.35353238818675
+          },
+          {
+            "minutes": 30,
+            "event": "true_delay",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.271011207796619
+          },
+          {
+            "minutes": 30,
+            "event": "true_delay",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.067709166389022
+          },
+          {
+            "minutes": 30,
+            "event": "true_delay",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 10.822218981577777
+          },
+          {
+            "minutes": 30,
+            "event": "true_delay",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 2.218562685126699
+          },
+          {
+            "minutes": 30,
+            "event": "gain_up",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.2666424816716244
+          },
+          {
+            "minutes": 30,
+            "event": "gain_up",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.748521559700066
+          },
+          {
+            "minutes": 30,
+            "event": "gain_up",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 54.40893740029014
+          },
+          {
+            "minutes": 30,
+            "event": "gain_up",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 9.901842734333455
+          },
+          {
+            "minutes": 30,
+            "event": "gain_up",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 39,
+            "passed": true,
+            "q95": 98.12666368219175
+          },
+          {
+            "minutes": 30,
+            "event": "gain_down",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.828664540495311
+          },
+          {
+            "minutes": 30,
+            "event": "gain_down",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 9.003239741629613
+          },
+          {
+            "minutes": 30,
+            "event": "gain_down",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 23.672230446200274
+          },
+          {
+            "minutes": 30,
+            "event": "gain_down",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 14.792627502645228
+          },
+          {
+            "minutes": 30,
+            "event": "gain_down",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.997996645043031
+          }
+        ]
+      },
+      "C60": {
+        "marginal_cutoff": 5.506415428331081,
+        "delta_cutoff": 8.597243949645417,
+        "Q_cutoff": 16.82453134352291,
+        "gap_cutoff": 7.656220840225842,
+        "available": {
+          "marginal": true,
+          "delta": true,
+          "Q": true,
+          "gap": true
+        },
+        "counts": [
+          {
+            "minutes": 30,
+            "event": "cascade_null",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.647937712272551
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_null",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.506415428331081
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_null",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.182937932310324
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_null",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 16.82453134352291
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_null",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.9035991738046505
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_up",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.556401331601478
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_up",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 3.531891041476115
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_up",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 8.597243949645417
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_up",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 13.57263541147925
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_up",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 0.0
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_down",
+            "kind": "marginal",
+            "side": "before",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 4.52720595423466
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_down",
+            "kind": "marginal",
+            "side": "after",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 5.429247494759579
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_down",
+            "kind": "delta",
+            "side": "joint",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 2.935437142175033
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_down",
+            "kind": "Q",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 13.797702195989318
+          },
+          {
+            "minutes": 30,
+            "event": "cascade_gain_down",
+            "kind": "gap",
+            "side": "quality",
+            "n": 40,
+            "valid": 40,
+            "passed": true,
+            "q95": 7.656220840225842
+          }
+        ]
+      }
+    }
+  },
+  "source_sha256": "4f6da9971f462a105b7b22ab8c12eba84efa7bbd992edd35a0ce24f8fc61bb50",
+  "created": "2026-11-29T13:34:19.677315+00:00"
+}

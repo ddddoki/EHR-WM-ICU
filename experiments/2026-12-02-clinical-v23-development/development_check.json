@@ -1,0 +1,230 @@
+{
+  "partitions": {
+    "fit": 110,
+    "cal": 46,
+    "check": 44
+  },
+  "settings": {
+    "map": [
+      {
+        "fit_patients": 43,
+        "cal_patients": 18,
+        "blend": 0.8004823220666288,
+        "scale": 0.6171190488681627,
+        "interval_calibrated": true
+      },
+      {
+        "fit_patients": 55,
+        "cal_patients": 23,
+        "blend": 0.23723787139874122,
+        "scale": 0.6927134881772136,
+        "interval_calibrated": true
+      }
+    ],
+    "risk_fitted": true,
+    "risk_cal_event_patients": 9,
+    "risk_calibrated": true
+  },
+  "before": {
+    "R": {
+      "patients": 23,
+      "value": 0.30452775038164576
+    },
+    "R_ref": {
+      "patients": 23,
+      "value": 0.3052627477495836
+    },
+    "R_pred": {
+      "patients": 23,
+      "value": 0.3515403969785302
+    },
+    "R_obs": {
+      "patients": 23,
+      "value": 0.6086956521739131
+    },
+    "R_basepred": {
+      "patients": 23,
+      "value": 0.34995938769779733
+    },
+    "V30": {
+      "patients": 11,
+      "value": 13.90469640590892
+    },
+    "V30_ref": {
+      "patients": 11,
+      "value": 9.076794072723207
+    },
+    "V30_last": {
+      "patients": 11,
+      "value": 9.045454545454545
+    },
+    "V30_lastmatched": {
+      "patients": 11,
+      "value": 13.90469640590892
+    },
+    "V30_covered": {
+      "patients": 11,
+      "value": 0.9090909090909091
+    },
+    "V30_width": {
+      "patients": 11,
+      "value": 66.42258864897009
+    },
+    "V60": {
+      "patients": 27,
+      "value": 8.96369114928374
+    },
+    "V60_ref": {
+      "patients": 27,
+      "value": 7.466246671239292
+    },
+    "V60_last": {
+      "patients": 27,
+      "value": 7.583333333333333
+    },
+    "V60_lastmatched": {
+      "patients": 27,
+      "value": 8.96369114928374
+    },
+    "V60_covered": {
+      "patients": 27,
+      "value": 1.0
+    },
+    "V60_width": {
+      "patients": 27,
+      "value": 67.54441455565022
+    },
+    "D": {
+      "patients": 21,
+      "value": 0.06599493490386037
+    },
+    "D_ref": {
+      "patients": 21,
+      "value": 0.0661040186532715
+    },
+    "D_pred": {
+      "patients": 21,
+      "value": 0.06770229659352778
+    },
+    "D_obs": {
+      "patients": 21,
+      "value": 0.07142857142857142
+    },
+    "D_basepred": {
+      "patients": 21,
+      "value": 0.0667665158468591
+    },
+    "R_auc": 0.4662698412698413,
+    "R_positive_patients": 14
+  },
+  "after": {
+    "R": {
+      "patients": 23,
+      "value": 0.29236921614267347
+    },
+    "R_ref": {
+      "patients": 23,
+      "value": 0.3052627477495836
+    },
+    "R_pred": {
+      "patients": 23,
+      "value": 0.400788615493207
+    },
+    "R_obs": {
+      "patients": 23,
+      "value": 0.6086956521739131
+    },
+    "R_basepred": {
+      "patients": 23,
+      "value": 0.34995938769779733
+    },
+    "V30": {
+      "patients": 11,
+      "value": 12.318500748873104
+    },
+    "V30_ref": {
+      "patients": 11,
+      "value": 9.076794072723207
+    },
+    "V30_last": {
+      "patients": 11,
+      "value": 9.045454545454545
+    },
+    "V30_lastmatched": {
+      "patients": 11,
+      "value": 12.318500748873104
+    },
+    "V30_covered": {
+      "patients": 11,
+      "value": 0.8636363636363636
+    },
+    "V30_width": {
+      "patients": 11,
+      "value": 40.99064473041363
+    },
+    "V60": {
+      "patients": 27,
+      "value": 6.951363090882961
+    },
+    "V60_ref": {
+      "patients": 27,
+      "value": 7.466246671239292
+    },
+    "V60_last": {
+      "patients": 27,
+      "value": 7.583333333333333
+    },
+    "V60_lastmatched": {
+      "patients": 27,
+      "value": 6.951363090882961
+    },
+    "V60_covered": {
+      "patients": 27,
+      "value": 0.9814814814814815
+    },
+    "V60_width": {
+      "patients": 27,
+      "value": 46.788927013732234
+    },
+    "D": {
+      "patients": 21,
+      "value": 0.06599493490386037
+    },
+    "D_ref": {
+      "patients": 21,
+      "value": 0.0661040186532715
+    },
+    "D_pred": {
+      "patients": 21,
+      "value": 0.06770229659352778
+    },
+    "D_obs": {
+      "patients": 21,
+      "value": 0.07142857142857142
+    },
+    "D_basepred": {
+      "patients": 21,
+      "value": 0.0667665158468591
+    },
+    "R_auc": 0.5238095238095238,
+    "R_positive_patients": 14
+  },
+  "paired": {
+    "R": [
+      -0.012158534238972184,
+      -0.05335471343811858,
+      0.034785365532720436
+    ],
+    "V30": [
+      -1.5861956570358187,
+      -2.3865302982359564,
+      -0.7266358392831909
+    ],
+    "V60": [
+      -2.01232805840078,
+      -4.218218874487018,
+      0.05937812012486857
+    ]
+  },
+  "scope": "development only; recorded-withdrawal proxy; original 120-patient evaluation split excluded from all analyses"
+}

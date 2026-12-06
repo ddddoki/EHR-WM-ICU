@@ -1,0 +1,44 @@
+{
+  "initial": {
+    "all_stays": 94458,
+    "unique_subjects": 65366,
+    "first_stays": 65366,
+    "adult_first_stays_before_time_qc": 65366,
+    "adult_first_valid_stays": 65354,
+    "adult_first_stays_ge24h": 51838
+  },
+  "risk_set": {
+    "adult_first_valid_stays": 65354,
+    "stays_with_valid_map": 65286,
+    "stays_with_valid_hr": 65337,
+    "stays_ge24h": 51838,
+    "stays_entering_risk_set": 46388,
+    "risk_timepoints": 1154543,
+    "stays_with_uncertain_death_clock": 23,
+    "risk_stays_with_uncertain_death_clock": 5,
+    "target_events_with_uncertain_death_clock": 1,
+    "risk_stays_with_prior_hypotension": 16085,
+    "risk_stays_with_prior_pressor": 14524,
+    "online_first_discharge": 29215,
+    "risk_times_future_map_gap_gt2h": 138867,
+    "risk_times_future_map_gap_gt4h": 16155,
+    "target_events_same_source": 10241,
+    "target_events_source_conflict": 214,
+    "target_events_delayed_recognition": 10324,
+    "online_first_hypotension": 10793,
+    "pressor_segments_available_at_or_after_end": 140127,
+    "valid_pressor_segments": 542472,
+    "target_events": 10544,
+    "target_events_with_2h_advance_opportunity": 6187,
+    "online_first_pressor": 5878,
+    "online_first_death": 502
+  },
+  "first_states": {
+    "discharge": 29214,
+    "hypotension": 10544,
+    "timing_ambiguous": 3886,
+    "pressor": 2241,
+    "death": 502,
+    "exit_death_time_uncertain": 1
+  }
+}

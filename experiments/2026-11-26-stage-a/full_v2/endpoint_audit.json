@@ -1,0 +1,42 @@
+{
+  "first_states": {
+    "discharge": 29214,
+    "hypotension": 10544,
+    "timing_ambiguous": 3886,
+    "pressor": 2241,
+    "death": 502,
+    "exit_death_time_uncertain": 1
+  },
+  "first_24h": {
+    "hypotension_by_onset": 42055,
+    "hypotension_by_confirmation": 40655,
+    "hypotension_by_availability": 39762,
+    "pressor_by_start": 199752,
+    "pressor_by_availability": 195714,
+    "pressor_episodes_by_start": 28924,
+    "stays_with_hypotension": 22474,
+    "hypotension_events": 39762,
+    "stays_with_pressor": 18104,
+    "pressor_events": 195714,
+    "stays_with_discharge": 12368,
+    "discharge_events": 12368,
+    "stays_with_death": 1318,
+    "death_events": 1318
+  },
+  "risk_horizon_outcomes": {
+    "no_recorded_event": 1003772,
+    "discharge": 109056,
+    "timing_ambiguous": 7363,
+    "hypotension": 25939,
+    "pressor": 7135,
+    "death": 1272,
+    "exit_death_time_uncertain": 6
+  },
+  "ambiguities": {
+    "low_measurement_during_recorded_support": 285,
+    "late_support_precedes_low_confirmation": 323,
+    "late_support_started_before_risk_entry": 3587,
+    "late_low_confirmation_precedes_actual_support": 50,
+    "simultaneous_terminal_notifications": 36
+  }
+}

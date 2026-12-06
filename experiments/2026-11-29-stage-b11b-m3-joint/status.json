@@ -1,0 +1,14 @@
+{
+  "state": "stopped_by_user",
+  "phase": "rule_calibration",
+  "completed": 0,
+  "total": 3240,
+  "workers": 0,
+  "preserved": {
+    "interval_calibration": 2880,
+    "rule_calibration": 0,
+    "diagnostic": 0
+  },
+  "updated": "2026-11-29T13:46:50.598295+00:00",
+  "automatic_resume": false
+}

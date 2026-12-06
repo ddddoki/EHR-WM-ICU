@@ -1,0 +1,110 @@
+{
+  "complete": true,
+  "counts": [
+    {
+      "branch": "aggregation",
+      "partition": "calibration",
+      "variable": "hr",
+      "anchor": 24.0,
+      "available": 141,
+      "selected": 100
+    },
+    {
+      "branch": "aggregation",
+      "partition": "calibration",
+      "variable": "hr",
+      "anchor": 48.0,
+      "available": 142,
+      "selected": 100
+    },
+    {
+      "branch": "aggregation",
+      "partition": "calibration",
+      "variable": "map",
+      "anchor": 24.0,
+      "available": 138,
+      "selected": 100
+    },
+    {
+      "branch": "aggregation",
+      "partition": "calibration",
+      "variable": "map",
+      "anchor": 48.0,
+      "available": 142,
+      "selected": 100
+    },
+    {
+      "branch": "aggregation",
+      "partition": "heldout_simulation_templates",
+      "variable": "hr",
+      "anchor": 24.0,
+      "available": 257,
+      "selected": 100
+    },
+    {
+      "branch": "aggregation",
+      "partition": "heldout_simulation_templates",
+      "variable": "hr",
+      "anchor": 48.0,
+      "available": 263,
+      "selected": 100
+    },
+    {
+      "branch": "aggregation",
+      "partition": "heldout_simulation_templates",
+      "variable": "map",
+      "anchor": 24.0,
+      "available": 121,
+      "selected": 100
+    },
+    {
+      "branch": "aggregation",
+      "partition": "heldout_simulation_templates",
+      "variable": "map",
+      "anchor": 48.0,
+      "available": 242,
+      "selected": 100
+    },
+    {
+      "branch": "input",
+      "partition": "calibration",
+      "variable": "hr",
+      "anchor": 48,
+      "available": 136,
+      "selected": 120
+    },
+    {
+      "branch": "input",
+      "partition": "calibration",
+      "variable": "map",
+      "anchor": 48,
+      "available": 62,
+      "selected": 62
+    },
+    {
+      "branch": "input",
+      "partition": "heldout_simulation_templates",
+      "variable": "hr",
+      "anchor": 48,
+      "available": 121,
+      "selected": 100
+    },
+    {
+      "branch": "input",
+      "partition": "heldout_simulation_templates",
+      "variable": "map",
+      "anchor": 48,
+      "available": 54,
+      "selected": 54
+    }
+  ],
+  "distinct_patients": {
+    "calibration": 516,
+    "test": 507
+  },
+  "B2_B3_patient_overlap": 0,
+  "calibration_test_overlap": 0,
+  "templates_sha256": "7d03c13cb0da853f710bc0f57724c74156ca2e6d016c5acaa685786acc748c49",
+  "input48h_anchor_choice": "data availability before any B4 simulation;24h windows retained",
+  "scope": "Input profiles are same patient, same window as vital timestamps; no physiological values used"
+}

@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "scenario": 0,
+      "method": "M1-30",
+      "equal": true
+    },
+    {
+      "scenario": 0,
+      "method": "M1-60",
+      "equal": true
+    },
+    {
+      "scenario": 0,
+      "method": "M3-60",
+      "equal": true
+    },
+    {
+      "scenario": 1,
+      "method": "M1-30",
+      "equal": true
+    },
+    {
+      "scenario": 1,
+      "method": "M1-60",
+      "equal": true
+    },
+    {
+      "scenario": 1,
+      "method": "M3-60",
+      "equal": true
+    },
+    {
+      "scenario": 2,
+      "method": "M1-30",
+      "equal": true
+    },
+    {
+      "scenario": 2,
+      "method": "M1-60",
+      "equal": true
+    },
+    {
+      "scenario": 2,
+      "method": "M3-60",
+      "equal": true
+    },
+    {
+      "scenario": 3,
+      "method": "M1-30",
+      "equal": true
+    },
+    {
+      "scenario": 3,
+      "method": "M1-60",
+      "equal": true
+    },
+    {
+      "scenario": 3,
+      "method": "M3-60",
+      "equal": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "candidates": 34972,
+  "patients": 33453,
+  "origins": 445529,
+  "bins": 6909571,
+  "splits": {
+    "train": {
+      "patients": 30729,
+      "origins": 408766
+    },
+    "validation": {
+      "patients": 1388,
+      "origins": 19791
+    },
+    "audit": {
+      "patients": 1336,
+      "origins": 16972
+    }
+  }
+}

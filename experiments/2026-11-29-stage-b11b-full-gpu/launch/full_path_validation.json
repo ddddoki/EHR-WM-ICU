@@ -1,0 +1,110 @@
+{
+  "passed": true,
+  "seconds": 329.5461761611514,
+  "cpu_numerical_calls": 0,
+  "gpu_execution": {
+    "likelihood_evaluations": 17907117,
+    "kernel_launches": 11493,
+    "optimizer_jobs": 84996,
+    "cpu_numerical_fallbacks": 0
+  },
+  "checks": [
+    {
+      "bundle": "D30",
+      "error": null,
+      "same_error": true,
+      "same_numeric_flags": true,
+      "support_checks": [
+        {
+          "side": "before",
+          "same_components": true,
+          "max_endpoint_error": 0.0,
+          "passed": true
+        },
+        {
+          "side": "after",
+          "same_components": true,
+          "max_endpoint_error": 0.0,
+          "passed": true
+        },
+        {
+          "side": "joint",
+          "same_components": true,
+          "max_endpoint_error": 4.130837189197933e-06,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "bundle": "D60",
+      "error": null,
+      "same_error": true,
+      "same_numeric_flags": true,
+      "support_checks": [
+        {
+          "side": "before",
+          "same_components": true,
+          "max_endpoint_error": 0.0,
+          "passed": true
+        },
+        {
+          "side": "after",
+          "same_components": true,
+          "max_endpoint_error": 7.663545452716818e-07,
+          "passed": true
+        },
+        {
+          "side": "joint",
+          "same_components": true,
+          "max_endpoint_error": 4.130837189197933e-06,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "bundle": "C60",
+      "error": null,
+      "same_error": true,
+      "same_numeric_flags": true,
+      "support_checks": [
+        {
+          "side": "before",
+          "same_components": true,
+          "max_endpoint_error": 0.0,
+          "passed": true
+        },
+        {
+          "side": "after",
+          "same_components": true,
+          "max_endpoint_error": 0.0,
+          "passed": true
+        },
+        {
+          "side": "joint",
+          "same_components": true,
+          "max_endpoint_error": 0.0,
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "features": [
+    {
+      "method": "M1-30",
+      "decision_features_equal": true,
+      "both_truth_memberships_equal": true
+    },
+    {
+      "method": "M1-60",
+      "decision_features_equal": true,
+      "both_truth_memberships_equal": true
+    },
+    {
+      "method": "M3-60",
+      "decision_features_equal": true,
+      "both_truth_memberships_equal": true
+    }
+  ],
+  "endpoint_comparison_tolerance": 0.011,
+  "qualification": "Grid endpoints can differ by up to two original refinement brackets; no scientific threshold was relaxed. One engineering path, not exhaustive numerical equivalence."
+}

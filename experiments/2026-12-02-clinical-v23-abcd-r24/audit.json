@@ -1,0 +1,37 @@
+{
+  "eligible_pool": 4318,
+  "excluded_old_clinical_patients": 320,
+  "old_review_stays": 49,
+  "selected": {
+    "audit_pool": 320,
+    "fit": 1200,
+    "cal": 300,
+    "test": 600
+  },
+  "usable": {
+    "fit": {
+      "patients": 1199,
+      "origins": 1671
+    },
+    "cal": {
+      "patients": 300,
+      "origins": 416
+    },
+    "test": {
+      "patients": 599,
+      "origins": 847
+    }
+  },
+  "audit_categories": {
+    "restart": 15,
+    "switch_or_overlap": 15,
+    "exit": 15,
+    "sustained_stop": 15
+  },
+  "checks": {
+    "independent_origin_checks": 3408,
+    "asof_replays": 95
+  },
+  "blinded_human_reviews_completed": 0,
+  "evidence": "Raw-CSV/warehouse event type and event/competing time match; chart- and pump-feed completeness not independently established."
+}

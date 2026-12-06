@@ -1,0 +1,1401 @@
+{
+  "experiment_directories": 53,
+  "file_hash_basis": "Git blob bytes (LF for normalized text)",
+  "files": [
+    {
+      "file": "experiments/2026-11-26-eicu-audit/cohort_audit.json",
+      "bytes": 1805,
+      "sha256": "994436d14793d70d6357fda39487d5c669b1e584f3b07ebef807075e28396bdf"
+    },
+    {
+      "file": "experiments/2026-11-26-eicu-audit/eicu_audit_design_review.json",
+      "bytes": 13473,
+      "sha256": "b4f2d71bbc018cb9c02b53488feebf4477d0f36ce773478215b358f315d558c3"
+    },
+    {
+      "file": "experiments/2026-11-26-eicu-audit/eicu_audit_summary.json",
+      "bytes": 80135,
+      "sha256": "40f5cc223da7c7154bbd0514e58c22b56d1507d0f9514fcfc9ffcdcc2aab838d"
+    },
+    {
+      "file": "experiments/2026-11-26-eicu-audit/source_quality.json",
+      "bytes": 2276,
+      "sha256": "d96218c5713941a2c33c638ff3145dac65d1ec757c5b39c500015584f5b58e94"
+    },
+    {
+      "file": "experiments/2026-11-26-eicu-audit/time_semantics_supplement.json",
+      "bytes": 13083,
+      "sha256": "b1b5cf9b9435a738b5de40b4eb927140d23fe0f5937843f6fd26dbcd3fd8eb7c"
+    },
+    {
+      "file": "experiments/2026-11-26-stage-a/full_v2/cohort_flow.json",
+      "bytes": 1403,
+      "sha256": "409773f416965304a6d243a99b4bf869527895030e667804e1e2e7a2c11f1f31"
+    },
+    {
+      "file": "experiments/2026-11-26-stage-a/full_v2/endpoint_audit.json",
+      "bytes": 1194,
+      "sha256": "fe5c7d2a6de8470492756a3a66f069596b8d3738e3b6062e04794e8044b958b0"
+    },
+    {
+      "file": "experiments/2026-11-26-stage-a/full_v2/observation_audit.json",
+      "bytes": 44688,
+      "sha256": "673ae0a051ab412fdfc1ca3b6a7d983031cde7db625ae7800a9df2c86ea27591"
+    },
+    {
+      "file": "experiments/2026-11-26-stage-a/full_v2/stage_a_summary.json",
+      "bytes": 64415,
+      "sha256": "ef2f0e96d2548895a09735b83f559e6d7d07615b764e44c026462dffdfc2f827"
+    },
+    {
+      "file": "experiments/2026-11-26-stage-a/pilot100/cohort_flow.json",
+      "bytes": 709,
+      "sha256": "f42d1ea1b6dfcf75e488f82202541e68703311454f8a1f393cde939287ea0d8f"
+    },
+    {
+      "file": "experiments/2026-11-26-stage-a/pilot100/endpoint_audit.json",
+      "bytes": 806,
+      "sha256": "464a61dd96a0800a6e8fb9d3f78eafa0c0a9d16b456560696c69223735765b39"
+    },
+    {
+      "file": "experiments/2026-11-26-stage-a/pilot100/observation_audit.json",
+      "bytes": 43210,
+      "sha256": "755636cf1b28672b0aa0efc60b159142b517c27f26662b4fdf0b1d6b1dca0add"
+    },
+    {
+      "file": "experiments/2026-11-26-stage-a/pilot100/stage_a_summary.json",
+      "bytes": 61219,
+      "sha256": "9dc446f2a886fcded1dadf980d1463bd2a6e91794be35ec286f4e81be7a0242e"
+    },
+    {
+      "file": "experiments/2026-11-26-stage-b/controls_summary.json",
+      "bytes": 288496,
+      "sha256": "f31f7485e5fe698b885555244a8a764431417a1d3ddc0317a73871fbc6b3ffef"
+    },
+    {
+      "file": "experiments/2026-11-26-stage-b/independent_aggregate_verification.json",
+      "bytes": 25315,
+      "sha256": "4086b9a57708ddb6543718bebf5bd8e4ad4755da01db116a797c64a52538a24d"
+    },
+    {
+      "file": "experiments/2026-11-26-stage-b/independent_controls_error_audit.json",
+      "bytes": 3364,
+      "sha256": "41e61434a2362c2f7231ef4045fba9b1333f48ddcbafe27e3fc3447e39090a0f"
+    },
+    {
+      "file": "experiments/2026-11-26-stage-b/independent_static_error_audit.json",
+      "bytes": 10561,
+      "sha256": "a0d52c89c67fd33b55fd4da39493b348fc680f114f36270fac68ccbb344648bb"
+    },
+    {
+      "file": "experiments/2026-11-26-stage-b/paired_summary.json",
+      "bytes": 103798,
+      "sha256": "55228523b079be02725f7b79216e0a11c98eaf7e0d7206e34cd6d1fa179e6f2c"
+    },
+    {
+      "file": "experiments/2026-11-26-stage-b/static_summary.json",
+      "bytes": 606112,
+      "sha256": "51c3603361734adadaa9a9e03e0f078ada2fb99c8cfd9e2d5d40f4dfbdef1a0e"
+    },
+    {
+      "file": "experiments/2026-11-27-rule-review/width_diagnostics.json",
+      "bytes": 125331,
+      "sha256": "519043864f0ca2d065ad6f58ba052d058477beccffed0720044e4411e83b158a"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b10-server/review_20261127/analysis.json",
+      "bytes": 28563,
+      "sha256": "72c7071e9554341a71567c9428e0847b001b4469d733983b4201acff5ac56d9f"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b10-server/review_20261127/summary.json",
+      "bytes": 854977,
+      "sha256": "5d048344acddeb83135e0dbb8991a3b954cf899149f1bef6b3ba08da61bdfbdb"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b11a-server/review_20261128/analysis.json",
+      "bytes": 146997,
+      "sha256": "5b0360dc16f8fb91d44fb718209e856c76b569c8ae4de2e12d361bb79a1fd8c8"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b11a-server/review_20261128/summary.json",
+      "bytes": 612279,
+      "sha256": "eedc6e8ea8c1291c6f8db8e3483300fd96c47fd309ccb2ac95c6558e8ddd0e3d"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b2/independent_aggregate_verification.json",
+      "bytes": 979,
+      "sha256": "8bcee09da7f2da3ae1adc896bab64e7a1875aede1753c030b674ced805fee0e0"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b2/independent_calibration_aggregate_verification.json",
+      "bytes": 760,
+      "sha256": "af96333ccfbe3d634efbf3fe627e152480b7602d0ab42d60d786a28052ac5ba7"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b2/summary.json",
+      "bytes": 809487,
+      "sha256": "853d31f1fc11f6fab329afa3fe41b95d5ad33c387c9baad4cfe6a3f6f2dd6b78"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b3/independent_aggregate_verification.json",
+      "bytes": 104,
+      "sha256": "4c6fb03dbeecff9f374ea093e36d2035e23cb748acb8fb4b6f2005f1522818ef"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b3/summary.json",
+      "bytes": 543119,
+      "sha256": "cdf8d815d2de590a6f20232b79fab331ff780d7c348d9d04e3d237fef51671c0"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b4/input_audit.json",
+      "bytes": 11216,
+      "sha256": "ccc22f91d9651d4d2fa7788287503918784f46e81a5fae00a52e33a1eb3b6a5c"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b4/summary.json",
+      "bytes": 1332790,
+      "sha256": "b64d112471340227ad41a923cbe2f020a961c4ed028bf2254771cd35b4d2f9e4"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b4/template_audit.json",
+      "bytes": 2580,
+      "sha256": "0d6fc2e4c9e410efff18b88ad446a0a8ea13a1f5366402b37f9a16912dbe5f85"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b5/clock_audit.json",
+      "bytes": 910,
+      "sha256": "db45aaf5aa9e1b8d3d75b3c89b37d0c960492c8032fd410bbee71b1c971f5c13"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b5/input_strength_summary.json",
+      "bytes": 11164,
+      "sha256": "8d1852b34fdc8e4d50b8f8fc007e688d6129d79f304849ae30c9059228e8f76d"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b5/summary.json",
+      "bytes": 904679,
+      "sha256": "39e8a602546d271975ead2ba95f8c156c4d191c10c2c477fbb7dea2496bf66cf"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b6/fit_verification.json",
+      "bytes": 461,
+      "sha256": "698ee6b0f0ae3cf9ab38d8c0a74c306ed2846226b2c14db6058cb07830af3dc3"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b6/policy_model.json",
+      "bytes": 480,
+      "sha256": "4b7b963bea2ba5efb31f973f8db827b799eb9cd5875049f7908ac24f05e28da3"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b6/summary.json",
+      "bytes": 21673,
+      "sha256": "464ae96e92300416f1de86a2016cd4d9a15dd9aa744a4e3d28a193298437c3cd"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b7/extended_numerical_verification.json",
+      "bytes": 178832,
+      "sha256": "e6fdca9d5040382606159afdd4ba2788b0df107aa70bfc6e3ce673442bdb8ea7"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b7/grid_aggregate_verification.json",
+      "bytes": 454,
+      "sha256": "4bb7f40cc33f156dac5f67fd1a75d3604a7446b071d45d0583be991609693cd0"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b7/summary.json",
+      "bytes": 519856,
+      "sha256": "6d5645b7dafbe6db2865830962301a02bac6381a8f626f18ac05263054cd2043"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b8-engineering-metrics/1ca0be82-e2bc-4e92-bbcc-81f6d4d3e008/summary.json",
+      "bytes": 379795,
+      "sha256": "ceb11648779a2e9b212d97832b681d66d78defb96f08ae87d0ee6b6fcd5177e1"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b8-engineering-metrics/7d3d0a61-a766-4768-bbff-6c8edcf78bca/summary.json",
+      "bytes": 383917,
+      "sha256": "ea448d9091b23894a85ff0249c29826340b3aae739787d9de07eb491bf09a2e4"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b8-engineering-metrics/8b9bff53-bf9c-421c-9f4d-53d176fb0490/summary.json",
+      "bytes": 384574,
+      "sha256": "b12425bf5e3b3c98890b98cb77b6d20df62b33c3f5a20820f7c9b7a9f0f804e4"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b8-engineering-metrics/9e5511c9-1fae-42d2-9d37-3b18d022a6d4/summary.json",
+      "bytes": 385056,
+      "sha256": "7339116cb64077d77409a4c5de96fc857f0eaaee8b261e7d5715ffa23915d11b"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b8/results_verification.json",
+      "bytes": 2316,
+      "sha256": "55439d5247eeeac08010f37cea94d9a127cb58e1f75715bf6727c25188de1aa8"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b8/summary.json",
+      "bytes": 428236,
+      "sha256": "2995523dfe36e7f66db0f83b53ac317492619f09f249ed7385da4ed5470e884a"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b9-server/review_20261127/analysis.json",
+      "bytes": 10209,
+      "sha256": "5f0bbf9b11e43a572cddd9aa79533efd9edf8b3c3ecd7a093440269450909668"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b9-server/review_20261127/prior_input_diagnostics.json",
+      "bytes": 2821,
+      "sha256": "404ac98185ff57be10a727ab2c08b7a4fef08aaec6f3a8bcc117e8f30c797489"
+    },
+    {
+      "file": "experiments/2026-11-27-stage-b9-server/review_20261127/summary.json",
+      "bytes": 2092130,
+      "sha256": "3a70e5997254400b838155c2bf37b8c84a5f8d54936d153ca6cd50bc73917bc9"
+    },
+    {
+      "file": "experiments/2026-11-28-stage-b11b-server/review_20261129/analysis_findings.json",
+      "bytes": 3574,
+      "sha256": "f1a267c0fd69e8de7408a6b62076688895d52cf7a5eb4ff99911c5cef6435143"
+    },
+    {
+      "file": "experiments/2026-11-28-stage-b11b-server/review_20261129/detailed_diagnostics.json",
+      "bytes": 602580,
+      "sha256": "37e498115b6893614aea2309a4c49933f81249e29a032c124014159cb3925f82"
+    },
+    {
+      "file": "experiments/2026-11-28-stage-b11b-server/review_20261129/mechanism_calibration_audit.json",
+      "bytes": 21802,
+      "sha256": "064f3744409385dfe333764941f34389fec1a28315017da550fdcf30ca7edd09"
+    },
+    {
+      "file": "experiments/2026-11-28-stage-b11b-server/review_20261129/numerical_failures.json",
+      "bytes": 5407,
+      "sha256": "cee43b7c34ee28b42b327c7e959d6f8ad2e5681da21c003301f526e3f4f599a6"
+    },
+    {
+      "file": "experiments/2026-11-28-stage-b11b-server/review_20261129/summary.json",
+      "bytes": 437001,
+      "sha256": "fc440c0ce9358150406db165d970f66b6557ef4d2e1065933f3e323cb4fb45fe"
+    },
+    {
+      "file": "experiments/2026-11-28-stage-b11b-server/review_b11b1/interim_calibration_audit.json",
+      "bytes": 4781,
+      "sha256": "0d2e2f09f61a729b47a7a9b58ce9186ffac2534b2ebcec19111d52852683e23c"
+    },
+    {
+      "file": "experiments/2026-11-29-stage-b11b-full-gpu/launch/calibration_validation.json",
+      "bytes": 987,
+      "sha256": "9a7c238ff0a04fae80075b40c441fcdcec00825f773bbd29b5094ece3708b667"
+    },
+    {
+      "file": "experiments/2026-11-29-stage-b11b-full-gpu/launch/full_path_validation.json",
+      "bytes": 2679,
+      "sha256": "da8c29f5e931e1aff3fae68711c36c4f5944daa49ed859ed3febaa32899bd2b4"
+    },
+    {
+      "file": "experiments/2026-11-29-stage-b11b-full-gpu/launch/model_validation.json",
+      "bytes": 1672,
+      "sha256": "5dfd3aa3c176583f21cc16d7557311aa4bdfc9cda36a6f520462f4d419c27557"
+    },
+    {
+      "file": "experiments/2026-11-29-stage-b11b-full-gpu/launch/optimizer_validation.json",
+      "bytes": 763,
+      "sha256": "451016682f8272590fcb104590639de3763a3760a442c7cd75e00cf587932489"
+    },
+    {
+      "file": "experiments/2026-11-29-stage-b11b-full-gpu/launch/simulation_validation.json",
+      "bytes": 1554,
+      "sha256": "906b2137ba347c9ea462f39e965a8ade6da3cc4d8b349fbbc545f23e02304980"
+    },
+    {
+      "file": "experiments/2026-11-29-stage-b11b-gpu/launch/cpu_process_benchmark.json",
+      "bytes": 557,
+      "sha256": "ece473b9268e76ff2f7e0ac2433f651c0ef778d6811b6f3d290de955bd574576"
+    },
+    {
+      "file": "experiments/2026-11-29-stage-b11b-gpu/launch/delta_benchmark.json",
+      "bytes": 3719,
+      "sha256": "5211987c0d6f87c0ed1917851e2b1847f82ddf05dce481b81ff2a6507853bf16"
+    },
+    {
+      "file": "experiments/2026-11-29-stage-b11b-gpu/launch/kernel_benchmark.json",
+      "bytes": 2671,
+      "sha256": "ce7f101092cbf90f3cd056dab25e0af7016350e6c772b294bbc10eb247e4b167"
+    },
+    {
+      "file": "experiments/2026-11-29-stage-b11b-gpu/launch/profile_benchmark.json",
+      "bytes": 1270,
+      "sha256": "8a9744a2e55c475bc1ffa485dc8c1a51cd8a38d8e3937a658c320df3b27d49c4"
+    },
+    {
+      "file": "experiments/2026-11-29-stage-b11b-m3-joint/engineering_tests.json",
+      "bytes": 341,
+      "sha256": "3c4b2cbf7436fd960ae97b99e8d52fab5268de4adcc943feb8945e61a09f613a"
+    },
+    {
+      "file": "experiments/2026-11-29-stage-b11b-m3-joint/protocol.json",
+      "bytes": 9388,
+      "sha256": "2f72b1be6603b648432e559f373ecd94ce66986c31b83987ffe767a0ce55e674"
+    },
+    {
+      "file": "experiments/2026-11-29-stage-b11b-m3-joint/status.json",
+      "bytes": 296,
+      "sha256": "28cd840f76cc21f9e65c38b8d7c7c3945a6e237801b406951c09041067f003ef"
+    },
+    {
+      "file": "experiments/2026-11-29-stage-b11b-m3-joint/stop_receipt.json",
+      "bytes": 386,
+      "sha256": "04f6f1aafd3246dbd1ae871b2b42e40a100696bed9210ac8ee265e51c3713316"
+    },
+    {
+      "file": "experiments/2026-11-29-stage-b11b-m3-pilot/cache_validation.json",
+      "bytes": 466,
+      "sha256": "e9bf5d6bba0a4f63fbede7989cb5080a671b2040afe6a0194222ae48e470d64e"
+    },
+    {
+      "file": "experiments/2026-11-29-stage-b11b-m3-pilot/intervals_from_stopped_run.json",
+      "bytes": 94865,
+      "sha256": "e12aa98ec84d4921435189c37f25a7b579a9afbdd72417aa39134bcd10e89b82"
+    },
+    {
+      "file": "experiments/2026-11-29-stage-b11b-m3-pilot/protocol.json",
+      "bytes": 1480,
+      "sha256": "ce3633754fbe7e708d0b808285a9ca26ad557a523cf61d7ab591bbbb80cba256"
+    },
+    {
+      "file": "experiments/2026-11-29-stage-b11b-m3-revision/protocol.json",
+      "bytes": 9908,
+      "sha256": "49509013195e7ee5d6c3705741701efb43d2e8a38fc3fbc7db60b63a07301950"
+    },
+    {
+      "file": "experiments/2026-11-29-stage-b11b-m3-revision/revised_intervals.json",
+      "bytes": 235080,
+      "sha256": "55df257f89dc7e98887db3d6aa890d4e63f23fa48e54d6e5f930e05c831418e7"
+    },
+    {
+      "file": "experiments/2026-11-29-stage-b11b-m3-revision/revised_rules.json",
+      "bytes": 40110,
+      "sha256": "cfe704e30e2e2304bbeb5278ee8aeef42b30fa629a3ac8ffd96c4bdce5c0fc84"
+    },
+    {
+      "file": "experiments/2026-11-29-stage-b11b-m3-revision/summary.json",
+      "bytes": 316629,
+      "sha256": "d3f65d3e17e06f176221280402c0cf010d691476839b7fc2602c11142a613f58"
+    },
+    {
+      "file": "experiments/2026-11-30-clinical-v22-pilot/baseline_check.json",
+      "bytes": 633,
+      "sha256": "6643c767fa330a17d89dbf14d57a81be256db33a92d83e15cf99e3617ecc41f5"
+    },
+    {
+      "file": "experiments/2026-11-30-clinical-v22-pilot/design.json",
+      "bytes": 1945,
+      "sha256": "b7adb9abbac937ac2e3df164e1b7d7dc23650ac0ff658db17ccd7bf62d2aeb60"
+    },
+    {
+      "file": "experiments/2026-11-30-clinical-v22-pilot/diagnostics.json",
+      "bytes": 1595,
+      "sha256": "e6773f94ae1976dfde59b744c1e55449c4f9f086f366c43ff0d67c4b2733c11a"
+    },
+    {
+      "file": "experiments/2026-11-30-clinical-v22-pilot/summary.json",
+      "bytes": 12818,
+      "sha256": "cf91aa9f39913553f2c215e01c6b3c5fe08290bf6dd5e564d50cca640a787b87"
+    },
+    {
+      "file": "experiments/2026-11-30-stage-b11-m2-pilot/analysis.json",
+      "bytes": 28173,
+      "sha256": "eeb3839ade2a899dcd633302ec1e9d143f43788238efe5b77583642f629ebe3e"
+    },
+    {
+      "file": "experiments/2026-11-30-stage-b11-m2-pilot/dose.json",
+      "bytes": 754,
+      "sha256": "5e5c04fe3e0bb75579dd4051cd82e831e36a901002ac74a8a0dce05555b7aeec"
+    },
+    {
+      "file": "experiments/2026-12-02-clinical-v23-abcd-r24/audit.json",
+      "bytes": 783,
+      "sha256": "c3ec114c2b850c9165c0f2d124d2ceaccb3a0af5cf92840d85ba61093672de87"
+    },
+    {
+      "file": "experiments/2026-12-02-clinical-v23-abcd-r24/audit_supplement.json",
+      "bytes": 1478,
+      "sha256": "cd7e66b6b754ac0e499fa1c3921ab93da70bbb387899caa8b806c77c7d1b3d26"
+    },
+    {
+      "file": "experiments/2026-12-02-clinical-v23-abcd-r24/evaluation.json",
+      "bytes": 15717,
+      "sha256": "9a3668fe5508de0c89c48feeb9acc8499de5d3f685a7d5398feedec6cd2d3e1c"
+    },
+    {
+      "file": "experiments/2026-12-02-clinical-v23-abcd-r24/paired_verification.json",
+      "bytes": 1568,
+      "sha256": "0fb0661d957ae2ff4c8b0de6c66b3195d75e3c340a294263033f1117969858d8"
+    },
+    {
+      "file": "experiments/2026-12-02-clinical-v23-abcd-r24/protocol.json",
+      "bytes": 3481,
+      "sha256": "71907683ab8c16de4fa89e67283b263c372ab178b29f333d5a7416302fd35ecc"
+    },
+    {
+      "file": "experiments/2026-12-02-clinical-v23-abcd-r24/verification.json",
+      "bytes": 1294,
+      "sha256": "c45cdbc18e0ad6b4e031e0e3f9c6304a7442b4135c971e3c29ab1c6e1a8e222f"
+    },
+    {
+      "file": "experiments/2026-12-02-clinical-v23-development/development_check.json",
+      "bytes": 4678,
+      "sha256": "581e479f0742bd54a693396589df03dbb1eecf034863c3c8a67afe8b9f2fb1f0"
+    },
+    {
+      "file": "experiments/2026-12-03-d6-cpu-pilot/README.md",
+      "bytes": 885,
+      "sha256": "aecd40473c91644006d20cb5358f1cca83bc7f8dfd08272c1b0d94e899b833e6"
+    },
+    {
+      "file": "experiments/2026-12-03-d6-cpu-pilot/comparison.json",
+      "bytes": 3034,
+      "sha256": "4939ea31670f3a679fbc309631d219cf7cd273c4395ae549472e37fd32993fe8"
+    },
+    {
+      "file": "experiments/2026-12-03-d6-cpu-pilot/cutoff_0.json",
+      "bytes": 482,
+      "sha256": "a6d16c95f97dd0af709e1ee861906121899b3012593861a1f9a8b5da9c886960"
+    },
+    {
+      "file": "experiments/2026-12-03-d6-cpu-pilot/cutoff_1.json",
+      "bytes": 485,
+      "sha256": "bf06a83ca3d26f70ae7fb3ae71941bf9606b7609fbca2b97d183dd39e0709fcd"
+    },
+    {
+      "file": "experiments/2026-12-03-d6-cpu-pilot/cutoff_2.json",
+      "bytes": 484,
+      "sha256": "044947329f045a29a92da59933a18da1f71abe3e03e354bd3cf64748b280a5a9"
+    },
+    {
+      "file": "experiments/2026-12-03-d6-cpu-pilot/diagnostic.json",
+      "bytes": 1137,
+      "sha256": "cd29d336e2a87c07b8f4c5e66c1683d64d98c8d8d362e41b6bc7a24342b00c13"
+    },
+    {
+      "file": "experiments/2026-12-03-m1-gru96-four-groups/epochs.json",
+      "bytes": 7311,
+      "sha256": "a70dc62787c05b533a5b030f9ab0e3b2443f63045e55db47d00c20688bab43da"
+    },
+    {
+      "file": "experiments/2026-12-03-m1-gru96-four-groups/paired_adjustment_audit.json",
+      "bytes": 4000,
+      "sha256": "647f1317799a4cd9dcc2d92cdc98066fc04bee41c23dfee7f2dbcf2a21f7e246"
+    },
+    {
+      "file": "experiments/2026-12-03-m1-gru96-r24-paired/cohort.json",
+      "bytes": 152,
+      "sha256": "afb001cd5bbdfa1fb57eb392368debaf165b6b0cb0d210323d68c48049405a32"
+    },
+    {
+      "file": "experiments/2026-12-03-m1-gru96-r24-paired/comparison.json",
+      "bytes": 2275,
+      "sha256": "4662324758059a672af38dfe7d085a8fa6287a54491236c35d4152fd23f79f30"
+    },
+    {
+      "file": "experiments/2026-12-03-m1-gru96-r24-paired/fit.json",
+      "bytes": 241,
+      "sha256": "845e0395dac02b572f5ece6c81f2b4b8301cef853c283b093eeeab6558c7a66f"
+    },
+    {
+      "file": "experiments/2026-12-03-m1-pretrain-and-mechanism/compare_actions_map.json",
+      "bytes": 8159,
+      "sha256": "4e9b3bfffacfb355b8613947cf361df52551a4a7a5c8da284333627b849f3923"
+    },
+    {
+      "file": "experiments/2026-12-03-m1-pretrain-and-mechanism/compare_single_map.json",
+      "bytes": 8137,
+      "sha256": "6711467892e97414a39b8155a8aa1e92d96727e6a33e8a76d582fe05e2bca386"
+    },
+    {
+      "file": "experiments/2026-12-03-m1-pretrain-and-mechanism/compare_stable_map.json",
+      "bytes": 8201,
+      "sha256": "dda52fd6c94a4b012129a78a7905f58daa6b129ed3cf445bb4bf8a251016a4fb"
+    },
+    {
+      "file": "experiments/2026-12-03-m1-pretrain-and-mechanism/compare_workflow.json",
+      "bytes": 8177,
+      "sha256": "f54a01d612e1cd97843088eb17bbd8cc22ba1102efd368f007136cbfecbae9c5"
+    },
+    {
+      "file": "experiments/2026-12-03-m1-pretrain-and-mechanism/historical_full_metrics.json",
+      "bytes": 51641,
+      "sha256": "2e485e00f5f2728b7eeefb6e17dd1dd6ed8100ed147395ee93be44fc7db4c416"
+    },
+    {
+      "file": "experiments/2026-12-03-m1-pretrain-and-mechanism/m1/audit.json",
+      "bytes": 1087,
+      "sha256": "90a23cd0d05ff5b8667fb61374bb6c258b7f5aab4247c8de10225827cf73974f"
+    },
+    {
+      "file": "experiments/2026-12-03-m1-pretrain-and-mechanism/m1/curve.json",
+      "bytes": 287,
+      "sha256": "918be39a44bbf391108a1e8a1f7c787cede06bf76ddbc1cffb601f5561f36ca5"
+    },
+    {
+      "file": "experiments/2026-12-03-m1-pretrain-and-mechanism/m1_cohort.json",
+      "bytes": 319,
+      "sha256": "3e92acdd1398908d05a9deee7f04dfdbb3ef06722082ce4b043a93fb4df866f4"
+    },
+    {
+      "file": "experiments/2026-12-03-m1-pretrain-and-mechanism/mechanism_full_metrics.json",
+      "bytes": 51293,
+      "sha256": "7dcea3e4ec497f8dcc9937bbcf3f1836ff65156c03c3e1c190306b63e66f2df0"
+    },
+    {
+      "file": "experiments/2026-12-03-m1-pretrain-and-mechanism/mechanism_summary.json",
+      "bytes": 13853,
+      "sha256": "8c139c21f466229db557ab8d3d26099b20aed45e0e7fae54191ba9824f8c3d50"
+    },
+    {
+      "file": "experiments/2026-12-03-m1-pretrain-and-mechanism/test_actions_map_metrics.json",
+      "bytes": 49664,
+      "sha256": "dbaa21b9ee4f0346a4ccbfce73ff6a0d292f39018f7f289cacba5dcdd99cce23"
+    },
+    {
+      "file": "experiments/2026-12-03-m1-pretrain-and-mechanism/test_full_metrics.json",
+      "bytes": 51293,
+      "sha256": "7dcea3e4ec497f8dcc9937bbcf3f1836ff65156c03c3e1c190306b63e66f2df0"
+    },
+    {
+      "file": "experiments/2026-12-03-m1-pretrain-and-mechanism/test_single_map_metrics.json",
+      "bytes": 46225,
+      "sha256": "42eb92f2b65105edf117dd11625a18577ce2b379df8043a1b94c5e261e70444d"
+    },
+    {
+      "file": "experiments/2026-12-03-m1-pretrain-and-mechanism/test_stable_map_metrics.json",
+      "bytes": 52033,
+      "sha256": "4b5dd6acf53ceedee88e8f38596d994dc99b314f31201e201347f15b721a7fd7"
+    },
+    {
+      "file": "experiments/2026-12-03-m1-pretrain-and-mechanism/test_workflow_metrics.json",
+      "bytes": 43992,
+      "sha256": "f60f74324fb72ff15010b4048866e5d2520f467589814fe83d2c94427d87b1ee"
+    },
+    {
+      "file": "experiments/2026-12-03-m1-two-stage/epochs.json",
+      "bytes": 7287,
+      "sha256": "289b4840e6c60e785399745db5d538e59e859bfd6948b35d44c6f632b974522e"
+    },
+    {
+      "file": "experiments/2026-12-03-sample-label-audit/d6.json",
+      "bytes": 340,
+      "sha256": "361ba9c07965eead2b3c9cf64fe7836cdad46a42b869b1265d88f39083902eb1"
+    },
+    {
+      "file": "experiments/2026-12-03-sample-label-audit/pairs.json",
+      "bytes": 2069,
+      "sha256": "cd88bc00324d6f9f232dc414697ab3fda027b8cc052be7e51becf4df7b2f10ed"
+    },
+    {
+      "file": "experiments/2026-12-03-sample-label-audit/r24.json",
+      "bytes": 824,
+      "sha256": "2f5f413e56b17a7388f1500763eb29dfb0441b6affe339747fd85eb93b96a5d3"
+    },
+    {
+      "file": "experiments/2026-12-03-stage1-p0-p1/README.md",
+      "bytes": 1783,
+      "sha256": "fa190b1e174a45bffefcf81904a19864336ef58799f751e1da09f68abe51fc23"
+    },
+    {
+      "file": "experiments/2026-12-03-stage1-p0-p1/comparison.json",
+      "bytes": 33743,
+      "sha256": "7210eab21c46b3e37da71a77e453c728948ee9b678b0d5102b1c1b17dd5dc5dd"
+    },
+    {
+      "file": "experiments/2026-12-03-stage1-p0-p1/comparison_intermediate.json",
+      "bytes": 59872,
+      "sha256": "69b8cf67f4cf79c472d5e5e005a538b59c733ed9d840e0b90863e6f17a8fab18"
+    },
+    {
+      "file": "experiments/2026-12-03-stage1-p0-p1/intermediate-weights.md",
+      "bytes": 2421,
+      "sha256": "10dd88b64bc2cc0ecb8a41277cf0e8f877781eb4e863379219cc1c778943c79b"
+    },
+    {
+      "file": "experiments/2026-12-03-stage2-bc-p015/README.md",
+      "bytes": 4072,
+      "sha256": "91d8bf9c4668c5f0cf214f133a42076f7bd3a566fcae93916c75b44240c83d83"
+    },
+    {
+      "file": "experiments/2026-12-03-stage2-bc-p015/d6_comparison.json",
+      "bytes": 4076,
+      "sha256": "f5ed2f34fab5be975f997fb8c624c4de077bb0c2a2df174fe98d446504bdab76"
+    },
+    {
+      "file": "experiments/2026-12-03-stage2-bc-p015/r24_comparison.json",
+      "bytes": 3754,
+      "sha256": "490512ee310f6b1c2b9a873f2743a0f3027f4ea1825f05bbd25f20573de41199"
+    },
+    {
+      "file": "experiments/2026-12-03-stage2-bd-p0/README.md",
+      "bytes": 4701,
+      "sha256": "3ba1bba60eab9fb8932076c6d866bf73478e4c1aa16c81486f0ae29a1c1d496d"
+    },
+    {
+      "file": "experiments/2026-12-03-stage2-bd-p0/d6_comparison.json",
+      "bytes": 9620,
+      "sha256": "5fed668cd7498c2b16ee4bf08e5cd2498f428ce4cc549cc2b8c517e1054fac4a"
+    },
+    {
+      "file": "experiments/2026-12-03-stage2-bd-p0/r24_comparison.json",
+      "bytes": 9077,
+      "sha256": "b908b8da9ece6cae3eb2a5185f690e0fcf50518cd1a790c6756c39465c300df9"
+    },
+    {
+      "file": "experiments/2026-12-04-d6-missed-perfusion/README.md",
+      "bytes": 6051,
+      "sha256": "9e472f370c93b1a380545a9fcc8014a69ffe89c03c0b414f7395dee76e161409"
+    },
+    {
+      "file": "experiments/2026-12-04-d6-missed-perfusion/markers.json",
+      "bytes": 10100,
+      "sha256": "eb4342ac83d17a585067a616b047980dbabecde6d6f79deadeb9b46eaed77280"
+    },
+    {
+      "file": "experiments/2026-12-04-d6-missed-perfusion/matching.json",
+      "bytes": 629,
+      "sha256": "39d27aa8ce8e5d059bffa87c5813203b27bcd1f56d605a6fe08eb545d822e6ca"
+    },
+    {
+      "file": "experiments/2026-12-04-d6-missed-perfusion/sensitivity.json",
+      "bytes": 1680,
+      "sha256": "7e2da4679e0959a822c3642e51a6a99da00e035798f21ecfb065669ea7523ab6"
+    },
+    {
+      "file": "experiments/2026-12-04-d6-r24-error-analysis/README.md",
+      "bytes": 4499,
+      "sha256": "05997e9e5e4119756dd7b83df9f47baabaee4d319bdc54060b7b088969c1e5b6"
+    },
+    {
+      "file": "experiments/2026-12-04-d6-r24-error-analysis/d6.json",
+      "bytes": 2869,
+      "sha256": "a408ff42855d8ce81efc405c898a8e90d9b4e5511ab73473acb551c3d4ce2872"
+    },
+    {
+      "file": "experiments/2026-12-04-d6-r24-error-analysis/r24.json",
+      "bytes": 7253,
+      "sha256": "07ceb8b245500593fd9122edbc203521b7db7de1eecd0382359f137e749a73cc"
+    },
+    {
+      "file": "experiments/2026-12-04-d6-r24-error-analysis/standalone_check.json",
+      "bytes": 369,
+      "sha256": "03ff5de9036acfc347955768f6c3f641f01e49f9d15e097c7a9987b0779af83c"
+    },
+    {
+      "file": "experiments/2026-12-04-d6-urine-ablation/README.md",
+      "bytes": 3209,
+      "sha256": "25198c587b771ed5e60b762391b93562f70fadee888e49c0ef2476fba7763f2e"
+    },
+    {
+      "file": "experiments/2026-12-04-d6-urine-ablation/comparison.json",
+      "bytes": 7903,
+      "sha256": "e74806c8d8791fb730f3c00cda5e3f6bd0d52f2e7604e9535a0b7f6ee694b529"
+    },
+    {
+      "file": "experiments/2026-12-04-d6-urine-ablation/coverage.json",
+      "bytes": 336,
+      "sha256": "dfdc659c98ac6e9abf7a39ff83543dc6100093824ebdbfe0aef4b923077a3d6f"
+    },
+    {
+      "file": "experiments/2026-12-04-full-blueprint/README.md",
+      "bytes": 1645,
+      "sha256": "7e4c0aefcf99ace4a064c3d90b440ec9bf364b11b22a0a8ec386e5d4af234fda"
+    },
+    {
+      "file": "experiments/2026-12-04-full-blueprint/d6_results.json",
+      "bytes": 4457,
+      "sha256": "7cac14930c72ec1e3965e2f8a1bb2e66be4b5962d78f8eff4ce42e3ff385e4cd"
+    },
+    {
+      "file": "experiments/2026-12-04-full-blueprint/downstream_comparisons.json",
+      "bytes": 50983,
+      "sha256": "e7ddae9b85e6e8a06be0020510f9a35be75bacca4f6f4cff1ed231551d36078a"
+    },
+    {
+      "file": "experiments/2026-12-04-full-blueprint/eicu_results.json",
+      "bytes": 55554,
+      "sha256": "cc494784e11973d0b84b40e88b157e0d68e49df41b9be2c99dbf89e28f95aae3"
+    },
+    {
+      "file": "experiments/2026-12-04-full-blueprint/eicu_trajectory_baselines.json",
+      "bytes": 17470,
+      "sha256": "6c7a0c17e87cc2645bf70f82aff1a408956cf2ed4e2fb1b4dea65b3c1e5b11a9"
+    },
+    {
+      "file": "experiments/2026-12-04-full-blueprint/m1_m2_downstream.json",
+      "bytes": 5306,
+      "sha256": "fb0a8d8589f844ec7e830fac1567612cbcc41ff243c9e4e5bbf31acda72d47d7"
+    },
+    {
+      "file": "experiments/2026-12-04-full-blueprint/m5_results.json",
+      "bytes": 2982,
+      "sha256": "81346b603f971c7d05efad52b3ad240620fc12cc9d38540d3df0a5847c6518f7"
+    },
+    {
+      "file": "experiments/2026-12-04-full-blueprint/paired_response.json",
+      "bytes": 678,
+      "sha256": "a303b9d7bc7802f5c8b057a4a930a239f80b0c45584e54a732975e64ad63203f"
+    },
+    {
+      "file": "experiments/2026-12-04-full-blueprint/primary_aggregates.json",
+      "bytes": 6749,
+      "sha256": "e3a5f7c37deb1bd8bd80143461fbb728ca9f41a38bb405a8ddb445848ce16d06"
+    },
+    {
+      "file": "experiments/2026-12-04-full-blueprint/r24_results.json",
+      "bytes": 8247,
+      "sha256": "a7aa1dd32b61166a13f7ddcf86d980b40393a62ad1b9586f7825754aeecd7c84"
+    },
+    {
+      "file": "experiments/2026-12-04-full-blueprint/reserved_results.json",
+      "bytes": 32689,
+      "sha256": "45f26aab02ca63a0a8d1c5ef7ecb884532d3c78a761d9bfa3c6488b1411316c8"
+    },
+    {
+      "file": "experiments/2026-12-04-full-blueprint/reserved_trajectory_baselines.json",
+      "bytes": 17636,
+      "sha256": "0f1e519f538f11e827c7e5ea33ba8e4898d32675cf3252b7ff8c91b77a38ac49"
+    },
+    {
+      "file": "experiments/2026-12-04-full-blueprint/stage1_path_ablation.json",
+      "bytes": 7155,
+      "sha256": "146ae82d2647f3b402ff6363e7827da28d0d64c60a4edbd6b8d364e932131523"
+    },
+    {
+      "file": "experiments/2026-12-04-full-blueprint/stage1_results.json",
+      "bytes": 66518,
+      "sha256": "4496717b17395c6a19e5b2aad2cb2db906b27b6c1f1b8a2328a2d4e49cd9e296"
+    },
+    {
+      "file": "experiments/2026-12-04-full-model-250w/README.md",
+      "bytes": 2302,
+      "sha256": "aa6578e9bdbfce78657e4172c67b9e31befbf82db41a8aeea735ccc9906320ae"
+    },
+    {
+      "file": "experiments/2026-12-04-full-model-250w/aligned_d6.json",
+      "bytes": 5724,
+      "sha256": "9ba08be04ba0b74f68e0220a90b63c8b90121fa3d762048df3eac3abb51c0a61"
+    },
+    {
+      "file": "experiments/2026-12-04-full-model-250w/aligned_m5_equivalent.json",
+      "bytes": 990,
+      "sha256": "71f5b0d479ff20da92bf4af119e285dd67bb9826f92808f99e0b514f291a3f0b"
+    },
+    {
+      "file": "experiments/2026-12-04-full-model-250w/aligned_oof_d6.json",
+      "bytes": 864,
+      "sha256": "20070050848751d1ff3c6e1881db397d1e66895940ceafce96ec337d02405886"
+    },
+    {
+      "file": "experiments/2026-12-04-full-model-250w/aligned_oof_r24.json",
+      "bytes": 2231,
+      "sha256": "a0e0e5241c39c308b43928ecde7604c5795a4433ba1835c66c21d2dda3b69920"
+    },
+    {
+      "file": "experiments/2026-12-04-full-model-250w/aligned_r24.json",
+      "bytes": 2442,
+      "sha256": "b852c7e5613433b24467486a713c73fa38b8a3c1e4a8885553455118a172e6cd"
+    },
+    {
+      "file": "experiments/2026-12-04-full-model-250w/aligned_trajectory.json",
+      "bytes": 21030,
+      "sha256": "e9d0a1f0b23e3398fbaa4358a4025c7895f4c00868e2c0fd9e0da84bf855a072"
+    },
+    {
+      "file": "experiments/2026-12-04-full-model-250w/baseline_comparison.json",
+      "bytes": 51408,
+      "sha256": "f2b78b1b964fa0a3ca5fdff19bfd6f98713a7e10812e31456d16617142341640"
+    },
+    {
+      "file": "experiments/2026-12-04-full-model-250w/baseline_comparison.md",
+      "bytes": 9170,
+      "sha256": "7af56dcb7650caecc38ec0a181c27ad98bdd630da8ee8db8396f7bac1c7801e7"
+    },
+    {
+      "file": "experiments/2026-12-04-full-model-250w/eicu_scores.json",
+      "bytes": 11466,
+      "sha256": "c5baeb4ac07904508956d8f11c30d1816af65317cc4dc2f3c3ee58c129518355"
+    },
+    {
+      "file": "experiments/2026-12-04-full-model-250w/mechanism_scores.json",
+      "bytes": 3002,
+      "sha256": "164e101cd108c64dd9bcde140bc52776cf544a5698cf4a45d7b0a2c17107c78f"
+    },
+    {
+      "file": "experiments/2026-12-04-full-model-250w/module_diagnostics.json",
+      "bytes": 5934,
+      "sha256": "f06a6c4769717599d3a89a0f977d3cfd43e2b8ac2e58e13b0fa4c4b8ddc05f18"
+    },
+    {
+      "file": "experiments/2026-12-04-full-model-250w/module_diagnostics.md",
+      "bytes": 5545,
+      "sha256": "530669f6fbd5674c6401c403192796721f35d4efe87c005cf982620976771300"
+    },
+    {
+      "file": "experiments/2026-12-04-full-model-250w/oof_scores.json",
+      "bytes": 15302,
+      "sha256": "d8c6829d7ad8cd77c9741f9e21b5e2bc65758f49309da506fe1135de622e79da"
+    },
+    {
+      "file": "experiments/2026-12-04-full-model-250w/reserved_scores.json",
+      "bytes": 11952,
+      "sha256": "7485e1eb41f5825e7e0e4d0d02d22ca91202aba74bb0d5dd2bb6a90367a60e72"
+    },
+    {
+      "file": "experiments/2026-12-04-full-model-250w/scores.json",
+      "bytes": 7215,
+      "sha256": "a907957df913298e8ed7c252be324a12c797c236ee2e3f35b4540aed46d2f562"
+    },
+    {
+      "file": "experiments/2026-12-04-integrated-model/README.md",
+      "bytes": 3520,
+      "sha256": "97726e434834d1ea0b6b2b98a48ed26fe0dcfddc3a5d750600f41a961d40b883"
+    },
+    {
+      "file": "experiments/2026-12-04-integrated-model/availability.json",
+      "bytes": 353,
+      "sha256": "f5ac40f7cb1a7ca3fcf9283d4df0a43bed314352ed746d71e33dc108c853e30f"
+    },
+    {
+      "file": "experiments/2026-12-04-integrated-model/clinical_bundle.json",
+      "bytes": 534,
+      "sha256": "e1f62615035ab3cc5c291bcc0eb546282d4688723e333285b974e41a08039c71"
+    },
+    {
+      "file": "experiments/2026-12-04-integrated-model/diagnosis_mechanisms.json",
+      "bytes": 1598,
+      "sha256": "160b6836ef1bd9e14a2bead71abc6699c37b446bda19a2e5ec91b0dd693f6c09"
+    },
+    {
+      "file": "experiments/2026-12-04-integrated-model/diagnosis_paths.json",
+      "bytes": 1224,
+      "sha256": "5a7ab951a0b2d8f06ff2bd3257e2ac7fd1284c10a6fa97e2ec1e60d8ea533196"
+    },
+    {
+      "file": "experiments/2026-12-04-integrated-model/final_scorecard.json",
+      "bytes": 138667,
+      "sha256": "fd8934445859eceb312a112852e01c74d445273768506eb79a474ab9aa2df565"
+    },
+    {
+      "file": "experiments/2026-12-04-integrated-model/m5_results.json",
+      "bytes": 2982,
+      "sha256": "964697a3a140c8a7d0b9dd965253408166dfa13c8eeaa39d745231c538eb8563"
+    },
+    {
+      "file": "experiments/2026-12-04-integrated-model/path_mechanism_diagnosis.md",
+      "bytes": 2082,
+      "sha256": "18e8d5244183ee5311c3322452bf74ffb720770ef5270d5a0828c43de5171551"
+    },
+    {
+      "file": "experiments/2026-12-04-integrated-model/reserved_results.json",
+      "bytes": 32671,
+      "sha256": "e5355f58a8413724845726c58205359c2e9d23a7a36271ed45f97cd37ecc57fb"
+    },
+    {
+      "file": "experiments/2026-12-04-integrated-model/v_reserved.json",
+      "bytes": 3617,
+      "sha256": "7b2868038c89bd29df201dd815abe911f9cc1761fe76e48c2fbfe482c8da732c"
+    },
+    {
+      "file": "experiments/2026-12-04-m1-m2-grid/README.md",
+      "bytes": 2065,
+      "sha256": "68c808465d8a74bec9be6947deb5783e1960930bf01dda2848f53e483e8aab52"
+    },
+    {
+      "file": "experiments/2026-12-04-m1-m2-grid/results.json",
+      "bytes": 39442,
+      "sha256": "4ec964d838afa6d033715562d6375cbe70ad2ace7f0816e550902320cf1185c7"
+    },
+    {
+      "file": "experiments/2026-12-04-m2-fourpath-pilot/README.md",
+      "bytes": 3763,
+      "sha256": "94ffbc4c33c351cc82ef762a26a0f27ae5c1a91a44d383e82c7763bd7249c195"
+    },
+    {
+      "file": "experiments/2026-12-04-m2-fourpath-pilot/frozen_paths.json",
+      "bytes": 412,
+      "sha256": "af4b559f8d6a5adbc0536b3d6e0b020f2fb08307120f24e3f8bf914949035217"
+    },
+    {
+      "file": "experiments/2026-12-04-m2-fourpath-pilot/frozen_summary.json",
+      "bytes": 8838,
+      "sha256": "c84af8d30c728768889c69ebce26bba0882f069cb23a8ab1aa98730561f328fe"
+    },
+    {
+      "file": "experiments/2026-12-04-m2-fourpath-pilot/learning_effect.json",
+      "bytes": 9120,
+      "sha256": "83258dd17839bc576d6cccaca3de5826d227406f1eaf8e09991bd9249094e5a6"
+    },
+    {
+      "file": "experiments/2026-12-04-m2-fourpath-pilot/paths.json",
+      "bytes": 413,
+      "sha256": "f5803d5742ce63768947d7bc4681d378b2faf168f79ffab62a591bf07222da2c"
+    },
+    {
+      "file": "experiments/2026-12-04-m2-fourpath-pilot/summary.json",
+      "bytes": 8717,
+      "sha256": "cb935b641be52dcd12f0c1d776aa836cec02faffa73fd62744a2a782a9fbc5e5"
+    },
+    {
+      "file": "experiments/2026-12-04-m2-fourpath-pilot/timecourse.json",
+      "bytes": 21377,
+      "sha256": "780ea30dcf75d6080dbb091b425a8f8bb37d5645d375fd1b85b31e6afaf40573"
+    },
+    {
+      "file": "experiments/2026-12-04-m2-fourpath-pilot/timecourse.md",
+      "bytes": 1843,
+      "sha256": "3e7a81aa6a850fae34026ec303a03ece2909c2c3fc3fa1dd5b90ef4447079fb0"
+    },
+    {
+      "file": "experiments/2026-12-04-m2-fourpath-pilot/timecourse.png",
+      "bytes": 119137,
+      "sha256": "4dac241bcd88646b9eb354eac3516e96bbacc01296c9f29a27e49ad52154123c"
+    },
+    {
+      "file": "experiments/2026-12-04-model-scaling/README.md",
+      "bytes": 2936,
+      "sha256": "cbb083f96826e80cb0c72890ea31bb6d125369a76eb7dc5030f520a896257781"
+    },
+    {
+      "file": "experiments/2026-12-04-model-scaling/baseline_comparison.json",
+      "bytes": 24904,
+      "sha256": "6ffdb357b772ad7892a8452a1c409c6dcd3b9987985d63b9842acb0b409dded1"
+    },
+    {
+      "file": "experiments/2026-12-04-model-scaling/baseline_comparison.md",
+      "bytes": 6024,
+      "sha256": "6eb67b984c4cb9a45d8740f3cd854aad3c9462399c59a7350e338dda57faa76f"
+    },
+    {
+      "file": "experiments/2026-12-04-model-scaling/mechanism_expanded_32.json",
+      "bytes": 1236,
+      "sha256": "b25976505a79e51f96af30bb74d30f68778a28e13c6ab943eb682218cd0a8e1f"
+    },
+    {
+      "file": "experiments/2026-12-04-model-scaling/mechanism_expanded_64.json",
+      "bytes": 1236,
+      "sha256": "d85884b0b4179b61b8e3c71061fc8b1f5c4d94282c306eee2a5a929793044583"
+    },
+    {
+      "file": "experiments/2026-12-04-model-scaling/mechanism_original_32.json",
+      "bytes": 1144,
+      "sha256": "f1e224809ce07369481e27df11b06ffd5dea0b7f31b135d5a5c1974699384e67"
+    },
+    {
+      "file": "experiments/2026-12-04-model-scaling/mechanism_original_64.json",
+      "bytes": 1162,
+      "sha256": "a6578441d09e86ad674d41c3893511647e4a750a85e8a3145a254ced87c7fffd"
+    },
+    {
+      "file": "experiments/2026-12-04-model-scaling/mechanism_paired_ci.json",
+      "bytes": 931,
+      "sha256": "a174a4a1089e42c81d8349e2ed76d1505933810df4b1492e2dedc203ea89f959"
+    },
+    {
+      "file": "experiments/2026-12-04-model-scaling/results.md",
+      "bytes": 2607,
+      "sha256": "503ff3ec9f036be02aee19e1351bcea8fe5a4cc4b72f52384e2c66bc4c158341"
+    },
+    {
+      "file": "experiments/2026-12-04-model-scaling/scaling_results.json",
+      "bytes": 94085,
+      "sha256": "8d5ae1a4e2fba6f3f81c9e7301799b47170307f33ef9baff072c5d131f5632e9"
+    },
+    {
+      "file": "experiments/2026-12-04-model-scaling/trajectory_scaling.json",
+      "bytes": 37708,
+      "sha256": "ebac1f99b8e1a2a24cd5f42c9b3e1c028a8e201b45e52a9867512a44241e24af"
+    },
+    {
+      "file": "experiments/2026-12-04-r24-history-ablation/README.md",
+      "bytes": 3517,
+      "sha256": "76d1539ed4f94f84fb39ac87b2ce5024beddc0609e01b7b0387c58ddacb72bae"
+    },
+    {
+      "file": "experiments/2026-12-04-r24-history-ablation/comparison.json",
+      "bytes": 7508,
+      "sha256": "1156699840cd9093733f66bee15c056b87c8b03c164cca8ca4143bffe6185e37"
+    },
+    {
+      "file": "experiments/2026-12-04-r24-history-ablation/coverage.json",
+      "bytes": 1562,
+      "sha256": "c94bbd60b10db85e0999893e93c0c0c7a86f1d76ef648351fd8ac7dfcb4a9a3a"
+    },
+    {
+      "file": "experiments/2026-12-04-scaling-baselines/baseline_comparison.json",
+      "bytes": 24904,
+      "sha256": "6ffdb357b772ad7892a8452a1c409c6dcd3b9987985d63b9842acb0b409dded1"
+    },
+    {
+      "file": "experiments/2026-12-04-scaling-baselines/d6_aligned.json",
+      "bytes": 6582,
+      "sha256": "d62c817d833de2624b148580a21f5007f292c69a40352f68e250712dc448c73d"
+    },
+    {
+      "file": "experiments/2026-12-04-scaling-baselines/d6_comparison.json",
+      "bytes": 6582,
+      "sha256": "678df1d090f5e4577a5d45313753035353319d342c465fcb8cdd39e1b4e8e7ad"
+    },
+    {
+      "file": "experiments/2026-12-04-scaling-baselines/r24_comparison.json",
+      "bytes": 3990,
+      "sha256": "a69e852a0e50792adb386e48c26f7553733616b227e30816c6a11a518cd8afe5"
+    },
+    {
+      "file": "experiments/2026-12-04-scaling-baselines/stage1_comparison.json",
+      "bytes": 13933,
+      "sha256": "158b46664599fa96502fcce9d4d5f64a076777931ce2cc1e8fc41dbe65bf7a83"
+    },
+    {
+      "file": "experiments/2026-12-04-scaling-baselines/stage1_hr_comparison.json",
+      "bytes": 13965,
+      "sha256": "e79715ca597fdcda7f0da0994ab8494d2b45f6dbc3f9d4e38527b09fc1cb1ad0"
+    },
+    {
+      "file": "experiments/2026-12-04-stage1-external-baselines/README.md",
+      "bytes": 4558,
+      "sha256": "6d963e0cdb18d63ca18076e32586d311f2b8d51566a735753b3a81fbcdda0360"
+    },
+    {
+      "file": "experiments/2026-12-04-stage1-external-baselines/checkpoints.sha256",
+      "bytes": 1980,
+      "sha256": "a36039ff53416874224b4d411524a8f04c204bab52fb1d0bfc234b9d36d4a782"
+    },
+    {
+      "file": "experiments/2026-12-04-stage1-external-baselines/code/.gitignore",
+      "bytes": 98,
+      "sha256": "edd732b48c096928073c189843450bc920582f791aee0a786eeac9ce9f4c4b2d"
+    },
+    {
+      "file": "experiments/2026-12-04-stage1-external-baselines/code/cv.sh",
+      "bytes": 681,
+      "sha256": "606e8812a1439bb5e16340045e63b8e36d46ce74b960e7c48b699d4523088421"
+    },
+    {
+      "file": "experiments/2026-12-04-stage1-external-baselines/code/foundation.py",
+      "bytes": 6168,
+      "sha256": "892dccf141ba24e26312d2465ba28d0d4ffc02ffbbe20bbb7c65f7f14af12898"
+    },
+    {
+      "file": "experiments/2026-12-04-stage1-external-baselines/code/idle.sh",
+      "bytes": 715,
+      "sha256": "a89b40013aba38b09a082c1c2a38a903d2873d280acbe22bbeb3279878b7cdf4"
+    },
+    {
+      "file": "experiments/2026-12-04-stage1-external-baselines/code/launch.sh",
+      "bytes": 1056,
+      "sha256": "1a53377021a4681cfe95dd11235592c5cfa97cf23f34e0e8ad9d5caef32862b9"
+    },
+    {
+      "file": "experiments/2026-12-04-stage1-external-baselines/code/metadata.py",
+      "bytes": 780,
+      "sha256": "a3dbee33a9ff2c6acd098027cf8c9d5f8458a24b3ed209cbd0af5dd4c174c39b"
+    },
+    {
+      "file": "experiments/2026-12-04-stage1-external-baselines/code/panels.py",
+      "bytes": 501,
+      "sha256": "49be3c82d86fa9be45e306a24f4db315bfde7f810779c51c5422ac74b570f1a7"
+    },
+    {
+      "file": "experiments/2026-12-04-stage1-external-baselines/code/reference.py",
+      "bytes": 2460,
+      "sha256": "7db5c3f4b3dd591e332590891713b091bc65c9bd2b162e3cc8fb65efa46afcbe"
+    },
+    {
+      "file": "experiments/2026-12-04-stage1-external-baselines/code/run.py",
+      "bytes": 6402,
+      "sha256": "a18de322b65c35077120b0fccb7d112f4d9ec2efc14490ebe4a42efa41a4862b"
+    },
+    {
+      "file": "experiments/2026-12-04-stage1-external-baselines/code/score_baselines.py",
+      "bytes": 6276,
+      "sha256": "e0476d1823a7ed75c69865002d03970ba5133d8cda63c22d3411cd84b1daec98"
+    },
+    {
+      "file": "experiments/2026-12-04-stage1-external-baselines/code/setup.sh",
+      "bytes": 1214,
+      "sha256": "7b65c4ad74d79e41050dba34318401d0a2e9af729c4a991b963beb0e3d0d916a"
+    },
+    {
+      "file": "experiments/2026-12-04-stage1-external-baselines/dev_active_gpu.txt",
+      "bytes": 155,
+      "sha256": "2f43cb14fde2ff6d06c453fcd5388c6d2409ca34bb551957a9d8727e4ad70999"
+    },
+    {
+      "file": "experiments/2026-12-04-stage1-external-baselines/independent_scores.json",
+      "bytes": 183702,
+      "sha256": "beb9cbadbca2b34ade4f3fcde114f0e733cc3a6c6c9b1458e10cf95ffc3b9cf3"
+    },
+    {
+      "file": "experiments/2026-12-04-stage1-external-baselines/oof_scores.json",
+      "bytes": 3735,
+      "sha256": "3f766641bf0ee1c1908a69f4fce019439b3071cc91e1bf59451d7227063ad7b3"
+    },
+    {
+      "file": "experiments/2026-12-04-stage1-external-baselines/run_metadata.json",
+      "bytes": 27062,
+      "sha256": "efefc80de2383d0ae582a972d41db5be61753f568867e62d1e07bae4da2eb2fc"
+    },
+    {
+      "file": "experiments/2026-12-05-full-revision/ICU循环世界模型_阶段总结与基线对照_2026-12-05.md",
+      "bytes": 11668,
+      "sha256": "f35f2d27b26ce023962a0c71527311ef160d1c750d9be36f60b7ee03f0aae830"
+    },
+    {
+      "file": "experiments/2026-12-05-full-revision/README.md",
+      "bytes": 42639,
+      "sha256": "02e5179b279f66765cb42f49109254659b638ab93452c66afc0494bae3806ae9"
+    },
+    {
+      "file": "experiments/2026-12-05-full-revision/eicu_copressor_replay.json",
+      "bytes": 17168,
+      "sha256": "33c0264a0ecbb731584bf4b4e67d8c7c5ee4097c7969b3709a09a1991c7ec414"
+    },
+    {
+      "file": "experiments/2026-12-05-full-revision/eicu_map_transport.json",
+      "bytes": 35697,
+      "sha256": "b281fa65efafbfbb5d25253e7c5d44a3de9f1949eb74764d293fbfdbed3d3280"
+    },
+    {
+      "file": "experiments/2026-12-05-full-revision/locked_m3_readout.json",
+      "bytes": 1070,
+      "sha256": "85fa108911dadf28bbd07c4847aa8eab28367166a86124468943d367a2c6bc48"
+    },
+    {
+      "file": "experiments/2026-12-05-full-revision/m3_latent_probe.json",
+      "bytes": 670,
+      "sha256": "e39ee87b11d198328af0716aff89f84affc5ef0881c8e6495547a22ced12c544"
+    },
+    {
+      "file": "experiments/2026-12-05-full-revision/m3_latent_results.json",
+      "bytes": 53349,
+      "sha256": "8d982d00bd43d3939be54f83c265ac72cc185916f1b67bda3339048aec428648"
+    },
+    {
+      "file": "experiments/2026-12-05-full-revision/m3_route_results.json",
+      "bytes": 62544,
+      "sha256": "eaa4f938d946943ca1801a640284f533ac28450011a9582579f9eeb8a34e32f2"
+    },
+    {
+      "file": "experiments/2026-12-05-full-revision/m3_time_results.json",
+      "bytes": 22854,
+      "sha256": "a7c21739afd47aaa4fdd98dae6dfac25a1abbab11661b2593bee4f527ee17ef3"
+    },
+    {
+      "file": "experiments/2026-12-05-full-revision/map_transport_audit.json",
+      "bytes": 28047,
+      "sha256": "926f312af50d21d7ac6c126251c14a497060fc3f3070ca25bd2999deabfce25e"
+    },
+    {
+      "file": "experiments/2026-12-05-full-revision/map_transport_sensitivity.json",
+      "bytes": 9212,
+      "sha256": "e76210119dc8093a3657694b9047aa242b0cb86d4a1a3d4a97e3d03b7e8ba155"
+    },
+    {
+      "file": "experiments/2026-12-05-full-revision/paired_d6_generations.json",
+      "bytes": 5324,
+      "sha256": "0475e95d8b7d5588e7dc9c8e71d085079975446850c0df8e30c8707c28e98907"
+    },
+    {
+      "file": "experiments/2026-12-05-full-revision/paired_d6_trend.json",
+      "bytes": 4097,
+      "sha256": "8ebf0f88a70a1aa296f20599b48794459cd3656a47584f2b0c254d2ebd66c727"
+    },
+    {
+      "file": "experiments/2026-12-05-full-revision/paired_m1_m2_calibration.json",
+      "bytes": 5732,
+      "sha256": "8de49c5776cf4e4fe19a3fb53818a1d8b5e49eac28d71a0a26c2b0bd13456ff3"
+    },
+    {
+      "file": "experiments/2026-12-05-full-revision/paired_m2_action_correction.json",
+      "bytes": 24099,
+      "sha256": "0306f9dd2f907e62583d2fd187736883353ac8987a90648f08a61989897f3623"
+    },
+    {
+      "file": "experiments/2026-12-05-full-revision/paired_trajectory_medians.json",
+      "bytes": 41725,
+      "sha256": "92146cebfa2ac8111e2f8b8c77622295be8ba9f7bb9fa38ee3d50303833c1227"
+    },
+    {
+      "file": "experiments/2026-12-05-full-revision/r24_fixed_baselines.json",
+      "bytes": 3283,
+      "sha256": "f63f392ece74e33c30e1e93f2a51fd0238b4674dbdec9a9a329188f54086f626"
+    },
+    {
+      "file": "experiments/2026-12-05-full-revision/r24_fixed_pair_routes.json",
+      "bytes": 17024,
+      "sha256": "1e9f1b3956167c9da2860ff30e563e96f7e6ce8a376681a6eb4e5233368a50e5"
+    },
+    {
+      "file": "experiments/2026-12-05-full-revision/r24_history_extension.json",
+      "bytes": 19335,
+      "sha256": "4b41c0fff8aca26a6e0418edec175450889d90e9eb113e76d09c314c5c5ef2ac"
+    },
+    {
+      "file": "experiments/2026-12-05-full-revision/r24_history_replication.json",
+      "bytes": 2765,
+      "sha256": "23628e5030e0121f38df379da531311e28e078d999cae864a91725e4ce530048"
+    },
+    {
+      "file": "experiments/2026-12-05-full-revision/r24_readout_development.json",
+      "bytes": 9076,
+      "sha256": "e365297750d120680da97d14f8b29333ebff98883b7ba8bdbb1bb0e1a2e303c7"
+    },
+    {
+      "file": "experiments/2026-12-05-full-revision/scorecard.json",
+      "bytes": 124402,
+      "sha256": "00442f65825873c3bee0b46b04a01c28b068d54730b8b1159f4cb41dde1d1b12"
+    },
+    {
+      "file": "experiments/2026-12-05-full-revision/typed_m2_results.json",
+      "bytes": 21199,
+      "sha256": "fe8f9dc612c02c07a56a891c5c44a3003d03b11454f2c1aa898b7cc3aa130903"
+    },
+    {
+      "file": "experiments/2026-12-06-m5-cem/README.md",
+      "bytes": 3784,
+      "sha256": "96ab46d3acec2f7e08688e2c7052b5c30896f830abd33488ef7c8c25d2f7d54d"
+    },
+    {
+      "file": "experiments/2026-12-06-m5-cem/results.json",
+      "bytes": 59927,
+      "sha256": "882b61b4aeae9d379994161e97cb7d03e6a24ac71ac854d5b4ccf992882b24ad"
+    },
+    {
+      "file": "experiments/2026-12-06-m5-confidence/PROTOCOL.md",
+      "bytes": 1610,
+      "sha256": "f1c650544557cd3a1440eb92b0fb12832b9f1fed2244f37e0825fffe210d6645"
+    },
+    {
+      "file": "experiments/2026-12-06-m5-confidence/README.md",
+      "bytes": 782,
+      "sha256": "626b8d5f27db5b3970f51fc605dced64c8cd86e18f928463fca98ced31779e33"
+    },
+    {
+      "file": "experiments/2026-12-06-m5-confidence/comparison.json",
+      "bytes": 7344,
+      "sha256": "167870ab136ead65f6934c7b88d22acf0682157b3d63db998d1e19d2fafa238c"
+    },
+    {
+      "file": "experiments/2026-12-06-m5-confidence/diagnosis.json",
+      "bytes": 13968,
+      "sha256": "db784262fb8f5bffed1f5811d0f227d454b4bbc7ee6f1288e4e70fc49ba2cca3"
+    },
+    {
+      "file": "experiments/2026-12-06-m5-confidence/stat_audit.json",
+      "bytes": 5919,
+      "sha256": "0d6987ebb645abd64c2ccef493ca3bd7b9cc7575386c702c5d6de7ae80e4573b"
+    },
+    {
+      "file": "experiments/2026-12-06-m5-mapsd-ablation/PROTOCOL.md",
+      "bytes": 1273,
+      "sha256": "e5f7b468182d75a592f9451a373e3f7c575d5a6033d0f72959bd203efa2b0649"
+    },
+    {
+      "file": "experiments/2026-12-06-m5-mapsd-ablation/README.md",
+      "bytes": 2240,
+      "sha256": "ca85183b91e6b89f83b4379ae76e9001b5ca648032ecaabe93a131891375ca69"
+    },
+    {
+      "file": "experiments/2026-12-06-m5-mapsd-ablation/checkpoint_receipt.json",
+      "bytes": 160,
+      "sha256": "6bee86110aa927c95b98a3637fac0309424f16d15601e8e2c4b0563be501d3e9"
+    },
+    {
+      "file": "experiments/2026-12-06-m5-mapsd-ablation/comparison.json",
+      "bytes": 31508,
+      "sha256": "ffcb872bbec01a3d51e9f8803e3007dd581e4d224c2bdd3dfec8c3d6ba33af01"
+    },
+    {
+      "file": "experiments/2026-12-06-m5-mapsd-ablation/evaluate_coverage.py",
+      "bytes": 4673,
+      "sha256": "37ed16b8293175a82126f40db99c6fecb862580cd90b7ddea8c4642f2d335a49"
+    },
+    {
+      "file": "experiments/2026-12-06-m5-mapsd-ablation/prepared.json",
+      "bytes": 766,
+      "sha256": "9bdbe303b45b90eaad8010a007c1f1cd587b1fe9314723f227541fbb29009353"
+    },
+    {
+      "file": "experiments/2026-12-06-m5-random-onset-ehr/README.md",
+      "bytes": 722,
+      "sha256": "58921c0e317d29d39b7a151bd23543b315c444ecda0f8602de2b28d186d66918"
+    },
+    {
+      "file": "experiments/2026-12-06-m5-random-onset-ehr/comparison.json",
+      "bytes": 7800,
+      "sha256": "61979139ca0a0faa491a22e606f56e874c4accc375b309a2cbe991446e552e4d"
+    },
+    {
+      "file": "experiments/2026-12-06-m5-random-onset-ehr/exclusive_calls.json",
+      "bytes": 2293,
+      "sha256": "5570668e838803b000c9aabb5c7272f3c903bb73ab577d63100e76d66920b757"
+    },
+    {
+      "file": "experiments/2026-12-06-m5-random-onset-ehr/inputs.json",
+      "bytes": 1870,
+      "sha256": "3ed8401e5c55f987cbc6221fa77f5bbf94521a73f7add732a4fed16436976e56"
+    },
+    {
+      "file": "experiments/2026-12-06-m5-random-onset/PROTOCOL.md",
+      "bytes": 2730,
+      "sha256": "96c1c406590f7d0924c65e51818c42e73836d5266855b60877b7f4f370d659c0"
+    },
+    {
+      "file": "experiments/2026-12-06-m5-random-onset/README.md",
+      "bytes": 4793,
+      "sha256": "f6f6935e99ee5c2592ffdd2aa3237e5bb37b909e15f02459fb0cc34394fea817"
+    },
+    {
+      "file": "experiments/2026-12-06-m5-random-onset/dose_check.json",
+      "bytes": 1309,
+      "sha256": "e4c310dc2a313d5e7e44ab75867e9967f8685c788ef9b46e40cc938b3232f64a"
+    },
+    {
+      "file": "experiments/2026-12-06-m5-random-onset/final_replay.json",
+      "bytes": 1580,
+      "sha256": "d6b6719da060eec803a9262ab32b55eda3fcf140ffd3123423850fece7c7bda4"
+    },
+    {
+      "file": "experiments/2026-12-06-m5-random-onset/inference_check.json",
+      "bytes": 1792,
+      "sha256": "31f1359e7076fd9c966c83ec4c24cc3833e4e42f53a4b7de74b3f35065ccc694"
+    },
+    {
+      "file": "experiments/2026-12-06-m5-random-onset/new_cohort.json",
+      "bytes": 85,
+      "sha256": "bccf9b4243460ee06c06f8be532b77bea0e28079c971b4f93d7d86e8911608a7"
+    },
+    {
+      "file": "experiments/2026-12-06-m5-random-onset/results.json",
+      "bytes": 43047,
+      "sha256": "7f002edf4a75942dace334d6e60b0633c49b2a0d1c8aa05b7610d6e674194d94"
+    },
+    {
+      "file": "experiments/2026-12-06-world-clinical/README.md",
+      "bytes": 8257,
+      "sha256": "7aba76aedf70ed66e34ab53deca413ab017ac5990e9a4a1eda12b5a8cf85e26e"
+    },
+    {
+      "file": "experiments/2026-12-06-world-clinical/checks.json",
+      "bytes": 440,
+      "sha256": "3d02990544ea3b3bfdc2cc1744c03eec2ed2f7cfbe9f04df5f50428ed87ed1b2"
+    },
+    {
+      "file": "experiments/2026-12-06-world-clinical/m5_results.json",
+      "bytes": 23492,
+      "sha256": "3a98cef8fa5953b04c961a6711672e129706e87470463cc34e01acde12f169b8"
+    },
+    {
+      "file": "experiments/2026-12-06-world-clinical/results.json",
+      "bytes": 22711,
+      "sha256": "6f28981436b4cfe11aebcfe170d5a72e5f0d893d942fb79ca1f7dba2c46dfb4e"
+    }
+  ]
+}

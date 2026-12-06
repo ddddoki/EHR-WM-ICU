@@ -1,0 +1,304 @@
+{
+  "patients": 81,
+  "cal_patients": 87,
+  "rows_each_family": 972,
+  "seeds": [
+    1203,
+    1204,
+    1205
+  ],
+  "fixed": {
+    "E": {
+      "threshold": 0.8,
+      "correct": 38,
+      "wrong": 11,
+      "total": 49,
+      "equivalent": 34,
+      "equivalent_twin_discordance": 0,
+      "wrong_true_recovery": 8
+    },
+    "modified": {
+      "threshold": 0.8,
+      "correct": 40,
+      "wrong": 11,
+      "total": 51,
+      "equivalent": 38,
+      "equivalent_twin_discordance": 0,
+      "wrong_true_recovery": 9
+    },
+    "EHR-WM": {
+      "threshold": 0.8,
+      "correct": 22,
+      "wrong": 1,
+      "total": 23,
+      "equivalent": 6,
+      "equivalent_twin_discordance": 0,
+      "wrong_true_recovery": 0
+    }
+  },
+  "eight_cases": {
+    "retained_high_wrong": 7,
+    "wrong_lower_conf": 1,
+    "correct_lower_conf": 0,
+    "correct_high": 0,
+    "p_recovery_median_before": 0.18844358623027802,
+    "p_recovery_median_after": 0.18670597142751227
+  },
+  "fixed_turnover": {
+    "wrong": {
+      "added": 2,
+      "lost": 2
+    },
+    "correct": {
+      "added": 7,
+      "lost": 5
+    }
+  },
+  "ordinary_AUROC": {
+    "E": 0.6944529119883487,
+    "modified": 0.696434317261935,
+    "EHR-WM": 0.6926874290843197
+  },
+  "matched_panel": {
+    "48": {
+      "rows": {
+        "E": {
+          "threshold": 0.7948206067085266,
+          "correct": 44,
+          "wrong": 12,
+          "total": 56,
+          "equivalent": 48,
+          "equivalent_twin_discordance": 0,
+          "wrong_true_recovery": 9
+        },
+        "modified": {
+          "threshold": 0.7927512979817545,
+          "correct": 47,
+          "wrong": 12,
+          "total": 59,
+          "equivalent": 48,
+          "equivalent_twin_discordance": 0,
+          "wrong_true_recovery": 10
+        },
+        "EHR-WM": {
+          "threshold": 0.7734880149364471,
+          "correct": 52,
+          "wrong": 5,
+          "total": 57,
+          "equivalent": 48,
+          "equivalent_twin_discordance": 0,
+          "wrong_true_recovery": 2
+        }
+      },
+      "fit_equiv": [
+        48,
+        48,
+        48
+      ],
+      "modified_minus_EHR_CI_counts": [
+        -32.0,
+        16.0
+      ],
+      "modified_minus_E_CI_counts": [
+        -8.0,
+        13.0
+      ]
+    },
+    "34": {
+      "rows": {
+        "E": {
+          "threshold": 0.7997844815254211,
+          "correct": 38,
+          "wrong": 11,
+          "total": 49,
+          "equivalent": 34,
+          "equivalent_twin_discordance": 0,
+          "wrong_true_recovery": 8
+        },
+        "modified": {
+          "threshold": 0.8028561589787518,
+          "correct": 39,
+          "wrong": 10,
+          "total": 49,
+          "equivalent": 34,
+          "equivalent_twin_discordance": 0,
+          "wrong_true_recovery": 8
+        },
+        "EHR-WM": {
+          "threshold": 0.7818118929862976,
+          "correct": 41,
+          "wrong": 4,
+          "total": 45,
+          "equivalent": 34,
+          "equivalent_twin_discordance": 0,
+          "wrong_true_recovery": 1
+        }
+      },
+      "fit_equiv": [
+        34,
+        34,
+        34
+      ],
+      "modified_minus_EHR_CI_counts": [
+        -30.0,
+        17.0
+      ],
+      "modified_minus_E_CI_counts": [
+        -10.0,
+        11.0
+      ]
+    },
+    "6": {
+      "rows": {
+        "E": {
+          "threshold": 0.8710713088512421,
+          "correct": 6,
+          "wrong": 2,
+          "total": 8,
+          "equivalent": 6,
+          "equivalent_twin_discordance": 0,
+          "wrong_true_recovery": 2
+        },
+        "modified": {
+          "threshold": 0.8706218881765742,
+          "correct": 6,
+          "wrong": 2,
+          "total": 8,
+          "equivalent": 6,
+          "equivalent_twin_discordance": 0,
+          "wrong_true_recovery": 2
+        },
+        "EHR-WM": {
+          "threshold": 0.8019576668739319,
+          "correct": 19,
+          "wrong": 1,
+          "total": 20,
+          "equivalent": 6,
+          "equivalent_twin_discordance": 0,
+          "wrong_true_recovery": 0
+        }
+      },
+      "fit_equiv": [
+        6,
+        6,
+        6
+      ],
+      "modified_minus_EHR_CI_counts": [
+        -28.0,
+        6.0
+      ],
+      "modified_minus_E_CI_counts": [
+        -6.0,
+        2.0
+      ]
+    }
+  },
+  "locked_cal": {
+    "rows": {
+      "E": {
+        "threshold": 0.7795871794223785,
+        "correct": 59,
+        "wrong": 17,
+        "total": 76,
+        "equivalent": 70,
+        "equivalent_twin_discordance": 0,
+        "wrong_true_recovery": 12
+      },
+      "modified": {
+        "threshold": 0.7828013822155369,
+        "correct": 57,
+        "wrong": 15,
+        "total": 72,
+        "equivalent": 64,
+        "equivalent_twin_discordance": 0,
+        "wrong_true_recovery": 13
+      },
+      "EHR-WM": {
+        "threshold": 0.7759795784950256,
+        "correct": 48,
+        "wrong": 4,
+        "total": 52,
+        "equivalent": 40,
+        "equivalent_twin_discordance": 0,
+        "wrong_true_recovery": 1
+      }
+    },
+    "fit_equiv": [
+      52,
+      52,
+      52
+    ],
+    "modified_minus_EHR_CI_counts": [
+      -21.0,
+      35.0
+    ],
+    "modified_minus_E_CI_counts": [
+      -19.0,
+      8.0
+    ]
+  },
+  "fits": {
+    "1203": {
+      "seed": 1203,
+      "strength": 0.75,
+      "dev_scores": {
+        "0.0": 0.8490512683321171,
+        "0.25": 0.8482177177208327,
+        "0.5": 0.8476660669181636,
+        "0.75": 0.8473963914950843,
+        "1.0": 0.8474106830228038
+      },
+      "dev_pair_center_r": 0.11086203300684025,
+      "temp": 1.0982740753673024,
+      "calibration_feasible": true,
+      "train_pairs": 9000
+    },
+    "1204": {
+      "seed": 1204,
+      "strength": 0.5,
+      "dev_scores": {
+        "0.0": 0.8484337317802876,
+        "0.25": 0.8477522345677108,
+        "0.5": 0.8475382874276766,
+        "0.75": 0.847800371041877,
+        "1.0": 0.8485459090844409
+      },
+      "dev_pair_center_r": 0.1164462603057413,
+      "temp": 1.2961526396796583,
+      "calibration_feasible": true,
+      "train_pairs": 9000
+    },
+    "1205": {
+      "seed": 1205,
+      "strength": 0.75,
+      "dev_scores": {
+        "0.0": 0.8460638727005674,
+        "0.25": 0.8453194919397466,
+        "0.5": 0.844844709141056,
+        "0.75": 0.8446389312133782,
+        "1.0": 0.8447023785945448
+      },
+      "dev_pair_center_r": 0.13814154041318985,
+      "temp": 0.95665692275075,
+      "calibration_feasible": true,
+      "train_pairs": 9000
+    }
+  },
+  "inputs": {
+    "1203": {
+      "original_E": "0c0ef2f15bf6c5905bcd7e09d6f91e52ca1a45b0735e0ec953c64b3cde64a91b",
+      "adapter": "6ae081cb6f4ae87288865a82812bb8be894d4b07d59ffdceb8d67c4063d861ae",
+      "frozen_EHR_blind": "8a00508c83ba077b0cdc8f3108bd1322ae5afe0e91fb8d4b76375587cd8bf784"
+    },
+    "1204": {
+      "original_E": "0285b8a065eb86e5bc72404a4a40616653cc7e8d3bf1526c315e0439c2a0869a",
+      "adapter": "890ad018ccfa1fe8e97e27f074f0220c4179e73569514f6b124a82de13c75522",
+      "frozen_EHR_blind": "71dd6fe0a8ee7341aad22ef68c446604b9e54547b2eee1f4943ca1c6503352d5"
+    },
+    "1205": {
+      "original_E": "38483ca5a15275dcb28518d438ba61e6c19684960dd7b09c57c91168ff94eff5",
+      "adapter": "ae84317337f549c379266f9ffa30a182aeff78f1d04bcbe75624b9c59fcc84ea",
+      "frozen_EHR_blind": "ade2705631c6da7b08916f97d41793bcfcfe4c66fae4ea5cb4d64977704f1ea7"
+    }
+  }
+}

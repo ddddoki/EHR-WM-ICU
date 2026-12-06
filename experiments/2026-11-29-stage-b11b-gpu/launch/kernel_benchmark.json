@@ -1,0 +1,104 @@
+{
+  "validation": {
+    "passed": true,
+    "cases": 4096,
+    "max_absolute_nll_error": 1.7075763025786728e-10,
+    "invalid_classification_agrees": true,
+    "cpu_seconds": 0.14207262312993407
+  },
+  "cpu_single_evaluations_per_second": 28830.325714856117,
+  "cpu_48thread_evaluations_per_second": 28407.671856363366,
+  "gpu": [
+    {
+      "batch": 32,
+      "block": 32,
+      "median_seconds": 0.04424225399270654,
+      "evaluations_per_second": 723.2904545341495
+    },
+    {
+      "batch": 32,
+      "block": 64,
+      "median_seconds": 0.025270218960940838,
+      "evaluations_per_second": 1266.312731577875
+    },
+    {
+      "batch": 32,
+      "block": 128,
+      "median_seconds": 0.025423178914934397,
+      "evaluations_per_second": 1258.6938913922431
+    },
+    {
+      "batch": 128,
+      "block": 32,
+      "median_seconds": 0.02596877934411168,
+      "evaluations_per_second": 4928.995633713662
+    },
+    {
+      "batch": 128,
+      "block": 64,
+      "median_seconds": 0.025877798907458782,
+      "evaluations_per_second": 4946.324857756988
+    },
+    {
+      "batch": 128,
+      "block": 128,
+      "median_seconds": 0.027630087919533253,
+      "evaluations_per_second": 4632.630933812905
+    },
+    {
+      "batch": 512,
+      "block": 32,
+      "median_seconds": 0.041938056237995625,
+      "evaluations_per_second": 12208.481888012042
+    },
+    {
+      "batch": 512,
+      "block": 64,
+      "median_seconds": 0.027067548129707575,
+      "evaluations_per_second": 18915.640143928005
+    },
+    {
+      "batch": 512,
+      "block": 128,
+      "median_seconds": 0.0277663366869092,
+      "evaluations_per_second": 18439.59488690451
+    },
+    {
+      "batch": 2048,
+      "block": 32,
+      "median_seconds": 0.02809214685112238,
+      "evaluations_per_second": 72902.936569911
+    },
+    {
+      "batch": 2048,
+      "block": 64,
+      "median_seconds": 0.028245536144822836,
+      "evaluations_per_second": 72507.0322439385
+    },
+    {
+      "batch": 2048,
+      "block": 128,
+      "median_seconds": 0.02879648609086871,
+      "evaluations_per_second": 71119.788488687
+    },
+    {
+      "batch": 4096,
+      "block": 32,
+      "median_seconds": 0.028379937168210745,
+      "evaluations_per_second": 144327.31037149925
+    },
+    {
+      "batch": 4096,
+      "block": 64,
+      "median_seconds": 0.028363065794110298,
+      "evaluations_per_second": 144413.1614591026
+    },
+    {
+      "batch": 4096,
+      "block": 128,
+      "median_seconds": 0.03031229507178068,
+      "evaluations_per_second": 135126.6867223519
+    }
+  ],
+  "note": "Kernel benchmark only; end-to-end profile and parameter-interval checks required before any migration"
+}

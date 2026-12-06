@@ -1,0 +1,148 @@
+{
+  "reserved": {
+    "patients": 1937,
+    "origins": 2682,
+    "positive": 812,
+    "models": {
+      "clinical": {
+        "Brier": 0.20885612635163675,
+        "AUPRC": 0.4084391131679634,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.2113431261155634,
+          "joint_intercept": -0.17637359353646365,
+          "slope": 0.5488970321272496
+        }
+      },
+      "GRUD": {
+        "Brier": 0.20277326386877,
+        "AUPRC": 0.41337417415322697,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.2093734368669806,
+          "joint_intercept": 0.02810339623367386,
+          "slope": 0.7793428680015686
+        }
+      },
+      "w96": {
+        "Brier": 0.20590129428026777,
+        "AUPRC": 0.4054996597920354,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.16835810989260563,
+          "joint_intercept": 0.14491219473318995,
+          "slope": 0.9723448099812995
+        }
+      },
+      "w192": {
+        "Brier": 0.2084882250256971,
+        "AUPRC": 0.4007761147858958,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": 0.15587411075799584,
+          "joint_intercept": 0.1079113740598735,
+          "slope": 0.9445695215899415
+        }
+      }
+    },
+    "Brier_differences": {
+      "w96_minus_clinical": {
+        "delta": -0.0029548320713690145,
+        "ci": [
+          -0.007551697045598615,
+          0.001580302788544093
+        ]
+      },
+      "w96_minus_GRUD": {
+        "delta": 0.0031280304114977334,
+        "ci": [
+          -1.598393344902661e-05,
+          0.006456407269383243
+        ]
+      },
+      "w192_minus_clinical": {
+        "delta": -0.0003679013259396697,
+        "ci": [
+          -0.005390399280163552,
+          0.004748933377794924
+        ]
+      },
+      "w192_minus_GRUD": {
+        "delta": 0.005714961156927078,
+        "ci": [
+          0.0019144746904193194,
+          0.00968992467375135
+        ]
+      }
+    }
+  },
+  "eicu": {
+    "patients": 20,
+    "origins": 33,
+    "positive": 1,
+    "models": {
+      "clinical": {
+        "Brier": 0.44278158620953906,
+        "AUPRC": 0.06666666666666667,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": -17.16492913405685,
+          "joint_intercept": -2.942468471889586,
+          "slope": -0.03582586691743853
+        }
+      },
+      "GRUD": {
+        "Brier": 0.0978259636104056,
+        "AUPRC": 0.06896551724137931,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": -1.523901641368523,
+          "joint_intercept": -3.3589527215638304,
+          "slope": -0.15090491960475277
+        }
+      },
+      "w96": {
+        "Brier": 0.08572725255721707,
+        "AUPRC": 0.09523809523809523,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": -1.645605981350459,
+          "joint_intercept": -2.3587396737341835,
+          "slope": 0.3693668903019476
+        }
+      },
+      "w192": {
+        "Brier": 0.09749840844451682,
+        "AUPRC": 0.07407407407407407,
+        "calibration": {
+          "calibration_in_the_large_logit_intercept": -1.8482187390328904,
+          "joint_intercept": -3.04350390882688,
+          "slope": -0.07446309489936875
+        }
+      }
+    },
+    "Brier_differences": {
+      "w96_minus_clinical": {
+        "delta": -0.35705433365232203,
+        "ci": [
+          -0.5383253217809689,
+          -0.1914396776316408
+        ]
+      },
+      "w96_minus_GRUD": {
+        "delta": -0.012098711053188538,
+        "ci": [
+          -0.05364878445343436,
+          0.023270574589143538
+        ]
+      },
+      "w192_minus_clinical": {
+        "delta": -0.34528317776502226,
+        "ci": [
+          -0.5199103432917784,
+          -0.18507766288067007
+        ]
+      },
+      "w192_minus_GRUD": {
+        "delta": -0.0003275551658887821,
+        "ci": [
+          -0.04025972139665353,
+          0.0306309653045008
+        ]
+      }
+    }
+  }
+}

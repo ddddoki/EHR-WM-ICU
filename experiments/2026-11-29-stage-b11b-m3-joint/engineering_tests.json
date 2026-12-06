@@ -1,0 +1,9 @@
+{
+  "shared_gain_global_scalar_max_error": 2.0463630789890885e-12,
+  "independent_dense_max_error": 1.432744056728552e-07,
+  "shared_dense_max_error": 1.578201818119851e-07,
+  "cascade_pole_exchange_max_error": 2.2737367544323206e-13,
+  "mechanism_equivalence_generator_preserved": true,
+  "passed": true,
+  "seconds": 0.29371769772842526
+}

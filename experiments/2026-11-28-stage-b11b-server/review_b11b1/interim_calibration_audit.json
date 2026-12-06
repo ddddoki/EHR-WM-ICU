@@ -1,0 +1,247 @@
+{
+  "completed_records": 2880,
+  "model_errors": {
+    "C60|ValueError('`x0` violates bound constraints.')": 17,
+    "C60|ValueError('An upper bound is less than the corresponding lower bound.')": 1
+  },
+  "affected_paths": 18,
+  "error_strata": [
+    {
+      "model": "C60",
+      "variable": "hr",
+      "tau": 1.0,
+      "regime": "strong_input",
+      "event": "co",
+      "n": 3
+    },
+    {
+      "model": "C60",
+      "variable": "map",
+      "tau": 0.5,
+      "regime": "combined",
+      "event": "co",
+      "n": 1
+    },
+    {
+      "model": "C60",
+      "variable": "hr",
+      "tau": 0.5,
+      "regime": "combined",
+      "event": "true",
+      "n": 1
+    },
+    {
+      "model": "C60",
+      "variable": "map",
+      "tau": 0.5,
+      "regime": "combined",
+      "event": "driver",
+      "n": 1
+    },
+    {
+      "model": "C60",
+      "variable": "map",
+      "tau": 0.5,
+      "regime": "strong_input",
+      "event": "true",
+      "n": 1
+    },
+    {
+      "model": "C60",
+      "variable": "map",
+      "tau": 0.5,
+      "regime": "strong_input",
+      "event": "driver",
+      "n": 3
+    },
+    {
+      "model": "C60",
+      "variable": "hr",
+      "tau": 0.5,
+      "regime": "closed",
+      "event": "true",
+      "n": 2
+    },
+    {
+      "model": "C60",
+      "variable": "hr",
+      "tau": 0.5,
+      "regime": "closed",
+      "event": "true_delay",
+      "n": 1
+    },
+    {
+      "model": "C60",
+      "variable": "hr",
+      "tau": 1.0,
+      "regime": "combined",
+      "event": "true",
+      "n": 1
+    },
+    {
+      "model": "C60",
+      "variable": "map",
+      "tau": 0.5,
+      "regime": "closed",
+      "event": "co",
+      "n": 1
+    },
+    {
+      "model": "C60",
+      "variable": "hr",
+      "tau": 1.0,
+      "regime": "combined",
+      "event": "driver",
+      "n": 1
+    },
+    {
+      "model": "C60",
+      "variable": "map",
+      "tau": 0.5,
+      "regime": "combined",
+      "event": "cascade_null",
+      "n": 1
+    },
+    {
+      "model": "C60",
+      "variable": "map",
+      "tau": 0.5,
+      "regime": "combined",
+      "event": "feedback",
+      "n": 1
+    }
+  ],
+  "numerical_flags": [
+    {
+      "model": "C60",
+      "variable": "hr",
+      "tau": 0.5,
+      "regime": "combined",
+      "event": "true_delay",
+      "flag": "incomplete_clock_branch"
+    }
+  ],
+  "missing_calibration": [
+    {
+      "cell": "hr|strong_input",
+      "model": "D30",
+      "unavailable": [
+        "gap"
+      ],
+      "failed_cells": [
+        {
+          "tau": 1.0,
+          "event": "co",
+          "kind": "gap",
+          "side": "quality",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 37,
+          "q95": null,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cell": "hr|strong_input",
+      "model": "D60",
+      "unavailable": [
+        "gap"
+      ],
+      "failed_cells": [
+        {
+          "tau": 1.0,
+          "event": "co",
+          "kind": "gap",
+          "side": "quality",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 37,
+          "q95": null,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cell": "hr|closed",
+      "model": "D30",
+      "unavailable": [
+        "gap"
+      ],
+      "failed_cells": [
+        {
+          "tau": 0.5,
+          "event": "true",
+          "kind": "gap",
+          "side": "quality",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 38,
+          "q95": null,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cell": "hr|closed",
+      "model": "D60",
+      "unavailable": [
+        "gap"
+      ],
+      "failed_cells": [
+        {
+          "tau": 0.5,
+          "event": "true",
+          "kind": "gap",
+          "side": "quality",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 38,
+          "q95": null,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cell": "map|strong_input",
+      "model": "D30",
+      "unavailable": [
+        "gap"
+      ],
+      "failed_cells": [
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "kind": "gap",
+          "side": "quality",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 37,
+          "q95": null,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "cell": "map|strong_input",
+      "model": "D60",
+      "unavailable": [
+        "gap"
+      ],
+      "failed_cells": [
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "kind": "gap",
+          "side": "quality",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 37,
+          "q95": null,
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "interpretation": "Interim calibration audit only; no final discrimination comparison"
+}

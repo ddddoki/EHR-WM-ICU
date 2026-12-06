@@ -1,0 +1,223 @@
+{
+  "stage": "M3-v3 joint-gain development",
+  "version": "1.0",
+  "scope": "Targeted exploratory clock/mechanism diagnostics on previously used development templates; NOT formal new-patient validation",
+  "patient_selection": "20 hash-selected B10 development patients with both HR/MAP input templates; source_manifest.json",
+  "patient_counts": {
+    "interval_calibration": 8,
+    "rule_calibration": 6,
+    "diagnostic": 6
+  },
+  "replicates": {
+    "interval_calibration": 5,
+    "rule_calibration": 10,
+    "diagnostic": 5
+  },
+  "targets_minutes": {
+    "hr": [
+      30,
+      60
+    ],
+    "map": [
+      30
+    ]
+  },
+  "regimes": {
+    "closed": {
+      "beta": 2,
+      "feedback": 0.5,
+      "gamma": 1,
+      "hidden": false,
+      "missing_co": false,
+      "delay": 0
+    },
+    "combined": {
+      "beta": 2,
+      "feedback": 1.5,
+      "gamma": 1,
+      "hidden": true,
+      "missing_co": true,
+      "delay": 30
+    }
+  },
+  "events": [
+    "null",
+    "true",
+    "driver",
+    "feedback",
+    "co",
+    "delay",
+    "true_delay",
+    "gain_up",
+    "gain_down"
+  ],
+  "primary_pilot_target": "HR30 ordinary closed-loop; paired M1-60 vs M1-30 and M3-60 vs M1-60",
+  "methods": [
+    "M3-v3"
+  ],
+  "minimum_interval_attempts": 30,
+  "minimum_rule_eligible_attempts": 30,
+  "minimum_rule_eligible_patients": 5,
+  "independent_patient_requirement": "Pilot only: 5 eligible patients is insufficient for formal claims; B11-C counts must be locked after supply/variance audit",
+  "marginal_calibration": "D30/D60: max cellwise 95th higher LR over ordinary interval cells/sides. C60: auxiliary cascade-null cells only. Invalid=infinity, min30 attempts, floor3.8414588, no cap.",
+  "delta_calibration": "D30/D60: max cellwise 95th higher LR over ordinary interval cells/sides. C60: auxiliary cascade-null cells only. Invalid=infinity, min30 attempts, floor3.8414588, no cap. Delta calibrated separately at both fixed knots 0 and log2; only known-truth LR used. Full-profile diagnostic failures remain failures.",
+  "alarm_calibration": "M1: max cellwise 95th score quantile floor0. M3: ascending 0 and positive candidate lower endpoints; choose smallest threshold meeting EACH false cell post-consensus min30 attempts/min5 patients and all/conditional empirical FPR <= .05. If none, null. No outcomes from diagnostic phase used.",
+  "precision": {
+    "M1-30": "single closed connected delta support width <= 2 log3; point/halfwidth score",
+    "M1-60": "same precision rule, expanded clock range",
+    "M3-60": "quality-retained candidate union; abstain when both delta0 and log2 remain supported; closed connected union width <= 2log3; unanimous lower-bound-vs-threshold decision"
+  },
+  "model": {
+    "likelihood": "sum of two 24h Gaussian working log-likelihoods (composite across boundary)",
+    "nuisance": "All intercept/trend/NE effect/co effect/unknown-co effect/initial effect, driver tau, noise ratio and residual scales are window-specific. No tied nuisance or learned shared parameters.",
+    "recovery_range_hours": [
+      0.01,
+      8
+    ],
+    "driver_range_hours": [
+      0.01,
+      8
+    ],
+    "noise_ratio_range": [
+      1e-05,
+      100
+    ],
+    "clock_pairs": {
+      "D30": 25,
+      "D60": 81,
+      "C60": 81
+    },
+    "delta_grid_points": 41,
+    "delta_range": "[-log(800),log(800)] plus all clock-branch MLE contrasts and fixed truth knots 0/log2",
+    "delta_endpoint_tolerance": 0.005,
+    "absolute_endpoint_ratio": 1.005,
+    "profile_optimization": "All clock pairs at each delta; three starts plus five near support. No tied nuisance across windows; failures retained.",
+    "failure": "Any unresolved clock branch/endpoint or profile better than independent optimum by >0.002 NLL makes delta inference unavailable; failures retained",
+    "finite_grid_limit": "Finite search cannot exclude every narrow undiscovered mode; all detected components and open endpoints retained",
+    "clock_grids": {
+      "D30": [
+        -30,
+        -15,
+        0,
+        15,
+        30
+      ],
+      "D60": [
+        -60,
+        -45,
+        -30,
+        -15,
+        0,
+        15,
+        30,
+        45,
+        60
+      ],
+      "C60": [
+        -60,
+        -45,
+        -30,
+        -15,
+        0,
+        15,
+        30,
+        45,
+        60
+      ]
+    },
+    "mechanisms": {
+      "D": "Treatment enters observed recovery state directly; inherited B7 model",
+      "C": "Treatment enters upstream drive; two-pole cascade, symmetric covariance, two initial modes"
+    }
+  },
+  "simulation": {
+    "generator": "B7 causal continuous generator with expanded chart offsets; exact second-order generator for auxiliary cascade-null and observational-equivalence controls",
+    "reference": "repeat each real 24h treatment/timestamp shape; NOT two real 24h windows",
+    "clinical_response_used": false,
+    "ordinary_events": [
+      "null",
+      "true",
+      "driver",
+      "feedback",
+      "co",
+      "delay",
+      "true_delay"
+    ],
+    "auxiliary_calibration": "cascade_null, 40 paths/cell on interval patients only",
+    "diagnostic_stress": [
+      "varying_delay (sinusoidal 0..60 minutes)",
+      "equivalence (same record, recovery-doubled vs unchanged worlds)"
+    ],
+    "equivalence_assumption": "Observed X and velocity continuous; derived latent drive coordinate may jump at switch; two labels give bitwise-identical records and controller actions",
+    "recording_delay_revision": "B11-B1 assigns delay to source record then holds latest arrived record. At increasing delay the chart contains an explicit gap. This fixes B11-A retroactive boundary remapping. All new methods use the same revised data; B11-A numerical results are not pooled."
+  },
+  "information_cutoff": "Retrospective sensitivity only. Recorded input indexed from -65 through window end+60 minutes for shifts +/-60; delayed generator initialized with24h warmup. Actual/oracle input never passed to estimator. No online claim.",
+  "science_requirements": {
+    "false_all_max": 0.1,
+    "false_conditional_max": 0.1,
+    "false_eligible_min": 0.8,
+    "true_detection_min": 0.7,
+    "marginal_coverage_min": 0.9,
+    "delta_coverage_min": 0.9
+  },
+  "unavailable_calibration": "Record method/regime unavailable, produce numerical/coverage diagnostics only; no default alarm threshold; NO B11-C test starts",
+  "stop_after": "B11-B1 diagnostic summaries; no automatic M2/M4/new patients/clinical holdout",
+  "deferred": [
+    "Constrained neural M2 and M4 after B1 mechanism/clock analysis",
+    "Formal mechanism-held-out B11-C",
+    "Clinical holdout B11-D",
+    "Online forecasting and prospective availability"
+  ],
+  "patient_bootstrap_reps": 2000,
+  "workers": 64,
+  "nice": 10,
+  "blas_threads": 1,
+  "design_document_sha256": "508cae5029fefdccdd411ed05bd11d2f50d35cb52c0a1fd50fb4de49d314b5d3",
+  "false_events": [
+    "null",
+    "driver",
+    "feedback",
+    "co",
+    "delay",
+    "gain_up",
+    "gain_down"
+  ],
+  "total_paths": 8100,
+  "quality_calibration": "For known-correct family only: pair max residual-index Q(1..6), summed AIC gap to best D60/C60; cellwise worst 95th higher quantile, invalid infinity, no cap. Both Q and AIC-gap must pass. Finite competitor library; Q has no chi-square guarantee.",
+  "equivalence_evaluation": "Exempt from ordinary eligibility/TPR targets. Separately count support of both truths and pre-threshold mechanism ambiguity. Missing calibration abstention is NOT a successful identification of ambiguity; no_alarm is not proof of normal recovery.",
+  "regime_scope": "Separate calibrations condition on known simulation regimes. This is NOT an implementable real-patient rule for discovering hidden feedback or choosing a regime.",
+  "created": "2026-11-29T12:48:02.609640+00:00",
+  "cascade_calibration_events": [
+    "cascade_null",
+    "cascade_gain_up",
+    "cascade_gain_down"
+  ],
+  "purpose": "Reduce weak-input/feedback abstention through shared two-window NE effect; unchanged scientific gates",
+  "formal_validation": false,
+  "development_only": true,
+  "diagnostic_previously_seen": true,
+  "new_patients": false,
+  "baseline": "Frozen M3-v2, paired reused paths only",
+  "assumptions": [
+    "Direct NE forcing beta/tau shared across two windows",
+    "Cascade NE DC gain shared; pole-label symmetry preserved",
+    "Co-treatment coefficients, covariance drivers, noise, trends, initial states and all 81 clock pairs remain free"
+  ],
+  "safeguards": [
+    "NE effect times 2 and times 0.5 included in interval/rule calibration AND diagnostics",
+    "Unchanged-recovery cascade gain shocks included in mechanism quality calibration",
+    "Equivalence negatives still require abstention, not no_alarm",
+    "No default threshold and no excluded failed paths",
+    "Missing/failed calibration cannot be reported as zero FPR"
+  ],
+  "stopping_rule": "If all rule thresholds unavailable, stop before diagnostic phase and report scientific calibration failure",
+  "interval_method": "Absolute intervals use unrestricted separate-window likelihood; delta uses common-NE joint likelihood",
+  "computation": "Native float64 CPU sufficient statistics and exact scalar gain profiling; up to 64 workers, BLAS=1",
+  "phase_jobs": {
+    "interval_calibration": 2880,
+    "rule_calibration": 3240,
+    "diagnostic": 1980
+  },
+  "reused_development_paths": 6060,
+  "new_gain_stress_paths": 2040
+}

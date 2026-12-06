@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "windows": 63,
+  "grid_fits": 1638,
+  "grid_and_summary_checks": 2288,
+  "condition_failures": {
+    "ValueError:unknown_primary_input": 30,
+    "ValueError:insufficient_after_quality_sensitivity": 2
+  },
+  "numerical_fits": 103,
+  "selected_templates": 4,
+  "max_dense_error": 1.2505552149377763e-12,
+  "max_extra_gain": 8.231040737882722e-09,
+  "max_powell_gain": 2.1813661987835076e-10,
+  "seconds": 31.38837519986555,
+  "checks": []
+}

@@ -1,0 +1,138 @@
+{
+  "groups": {
+    "equivalent_native": {
+      "statistics": {
+        "auc": 0.5,
+        "high_conf_80": 0.0,
+        "max_twin_diff": 0.0
+      },
+      "GRU": {
+        "auc": 0.5,
+        "high_conf_80": 0.0,
+        "max_twin_diff": 0.0
+      },
+      "GRU_eq": {
+        "auc": 0.5,
+        "high_conf_80": 0.0,
+        "max_twin_diff": 0.0
+      },
+      "GRU_eq_M2": {
+        "auc": 0.5,
+        "high_conf_80": 0.0,
+        "max_twin_diff": 0.0
+      }
+    },
+    "feedback_native": {
+      "statistics": {
+        "auc": 0.6163091715976331,
+        "high_conf_80": 0.019230769230769232
+      },
+      "GRU": {
+        "auc": 0.501248150887574,
+        "high_conf_80": 0.0
+      },
+      "GRU_eq": {
+        "auc": 0.5025425295857988,
+        "high_conf_80": 0.0
+      },
+      "GRU_eq_M2": {
+        "auc": 0.4990754437869822,
+        "high_conf_80": 0.0
+      }
+    },
+    "lag_shift_native": {
+      "statistics": {
+        "auc": 0.6112241124260356,
+        "high_conf_80": 0.02403846153846154
+      },
+      "GRU": {
+        "auc": 0.5018491124260356,
+        "high_conf_80": 0.0
+      },
+      "GRU_eq": {
+        "auc": 0.4996301775147929,
+        "high_conf_80": 0.0
+      },
+      "GRU_eq_M2": {
+        "auc": 0.4964866863905325,
+        "high_conf_80": 0.0
+      }
+    },
+    "ordinary_30": {
+      "statistics": {
+        "auc": 0.647651627218935,
+        "high_conf_80": 0.14903846153846156
+      },
+      "GRU": {
+        "auc": 0.49926035502958577,
+        "high_conf_80": 0.0
+      },
+      "GRU_eq": {
+        "auc": 0.502450073964497,
+        "high_conf_80": 0.0
+      },
+      "GRU_eq_M2": {
+        "auc": 0.531666050295858,
+        "high_conf_80": 0.0
+      }
+    },
+    "ordinary_60": {
+      "statistics": {
+        "auc": 0.6529215976331361,
+        "high_conf_80": 0.014423076923076924
+      },
+      "GRU": {
+        "auc": 0.5000924556213018,
+        "high_conf_80": 0.0
+      },
+      "GRU_eq": {
+        "auc": 0.501617973372781,
+        "high_conf_80": 0.0
+      },
+      "GRU_eq_M2": {
+        "auc": 0.5216346153846154,
+        "high_conf_80": 0.0
+      }
+    },
+    "ordinary_native": {
+      "statistics": {
+        "auc": 0.618435650887574,
+        "high_conf_80": 0.02403846153846154,
+        "delta_auc_vs_stat_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "GRU": {
+        "auc": 0.5015717455621301,
+        "high_conf_80": 0.0,
+        "delta_auc_vs_stat_ci": [
+          -0.14918523483727814,
+          -0.09277921597633143
+        ]
+      },
+      "GRU_eq": {
+        "auc": 0.5004160502958579,
+        "high_conf_80": 0.0,
+        "delta_auc_vs_stat_ci": [
+          -0.15144577477810658,
+          -0.09393375554733724
+        ]
+      },
+      "GRU_eq_M2": {
+        "auc": 0.49759615384615385,
+        "high_conf_80": 0.0,
+        "delta_auc_vs_stat_ci": [
+          -0.1594859467455621,
+          -0.09291558801775146
+        ]
+      }
+    }
+  },
+  "template_patients": [
+    91,
+    16,
+    17,
+    52
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "kind": "independent_b2_aggregate_verification",
+  "passed": true,
+  "calibration_only": false,
+  "summary": {
+    "static_calibration_cells": 8,
+    "static_calibration_records": 4800,
+    "paired_calibration_cells": 4,
+    "paired_calibration_records": 2400,
+    "static_cells": 56,
+    "primary_static_cells": 24,
+    "diagnostic_static_cells": 32,
+    "pair_cells": 84,
+    "heldout_static_records": 18400,
+    "heldout_pair_records": 25200,
+    "passing_primary_cells": 3
+  },
+  "n_checks": 298507,
+  "error_count": 0,
+  "errors": [],
+  "independent_methods": "Standard-library profile segment intersections in logT, higher order statistics, Wilson intervals, independent counts and gate/threshold replay; no analysis/statistical helper imports.",
+  "clinical_values_used": false,
+  "new_simulations_or_fits": false,
+  "verifier_sha256": "54e21e6b389c2555067979b42a8436ef8463aa60ac883117726546245a387847",
+  "elapsed_seconds": 33.05429170001298
+}

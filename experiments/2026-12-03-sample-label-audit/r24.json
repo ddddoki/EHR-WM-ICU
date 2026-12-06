@@ -1,0 +1,38 @@
+{
+  "patients": 1199,
+  "origins": 1671,
+  "categories": {
+    "no_attempt_24h": 512,
+    "sustained": 522,
+    "restart": 340,
+    "attempt_confirmation_incomplete": 256,
+    "exit_before_any_stop": 41
+  },
+  "category_patients": {
+    "no_attempt_24h": 372,
+    "sustained": 393,
+    "restart": 259,
+    "attempt_confirmation_incomplete": 196,
+    "exit_before_any_stop": 32
+  },
+  "auxiliary": {
+    "no_attempt": 512,
+    "attempt": 1115,
+    "competing_exit": 41,
+    "unknown_transfer_or_exit_at_stop": 3
+  },
+  "cross": {
+    "no_attempt/R0": 512,
+    "attempt/R1": 522,
+    "attempt/R0": 593,
+    "competing_exit/R0": 41,
+    "unknown_transfer_or_exit_at_stop/R0": 3
+  },
+  "mismatches": {},
+  "unique_cross_drug_ties": 140,
+  "all_attempts_restarted_within_minutes": {
+    "30": 45,
+    "15": 24,
+    "5": 13
+  }
+}

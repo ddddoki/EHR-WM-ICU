@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "grid_checks": 22686,
+  "aggregate_checks": 2436,
+  "unique_seeds": 8862,
+  "phase_counts": {
+    "calibration": 798,
+    "static_test": 4608,
+    "paired_test": 3456
+  },
+  "errors": {
+    "calibration": 0,
+    "static_test": 0,
+    "paired_test": 0
+  },
+  "summary_sha256": "296c79b765c300402308acf73d06a99ad57c6f5dd7bde63678f5a361a89ccaa3",
+  "frozen_sha256": "72edb5685a5f1c888a28755fabf28f225f86742130f701f4b2408402617956ce"
+}

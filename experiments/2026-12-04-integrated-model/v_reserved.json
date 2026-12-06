@@ -1,0 +1,148 @@
+{
+  "stage1_2_to_4h_MAP": {
+    "all": {
+      "final_MAP_MAE_patients_episodes": [
+        8.11460072386251,
+        1707,
+        22789
+      ],
+      "paired_final_last_MAP_MAE": [
+        8.11460072386251,
+        10.469086686534972
+      ],
+      "delta_95ci": [
+        -2.5638759672641753,
+        -2.154617875814438
+      ]
+    },
+    "increase": {
+      "final_MAP_MAE_patients_episodes": [
+        7.9193690577693605,
+        1410,
+        9507
+      ],
+      "paired_final_last_MAP_MAE": [
+        7.9193690577693605,
+        10.502354194054261
+      ],
+      "delta_95ci": [
+        -2.8822701394557955,
+        -2.315797156095505
+      ]
+    },
+    "decrease": {
+      "final_MAP_MAE_patients_episodes": [
+        7.839670049540831,
+        1498,
+        11282
+      ],
+      "paired_final_last_MAP_MAE": [
+        7.839670049540831,
+        10.103017333190127
+      ],
+      "delta_95ci": [
+        -2.4934167325496674,
+        -2.0490847527980804
+      ]
+    },
+    "stop": {
+      "final_MAP_MAE_patients_episodes": [
+        9.158991632078305,
+        1036,
+        2000
+      ],
+      "paired_final_last_MAP_MAE": [
+        9.158991632078305,
+        11.163314898278795
+      ],
+      "delta_95ci": [
+        -2.3602515518665315,
+        -1.6697230756282808
+      ]
+    }
+  },
+  "R24": {
+    "30": {
+      "origins": 2682,
+      "matched_origins": 1016,
+      "matched_patients": 771,
+      "match_fraction": 0.3788217747949292,
+      "MAE": 6.983884868300224,
+      "RMSE": 9.923990251954875,
+      "coverage90": 0.8365758754863813,
+      "width90": 24.29980597885666,
+      "paired_last": {
+        "matched": 1016,
+        "final_MAE": 6.983884868300224,
+        "baseline_MAE": 8.193904020752269
+      },
+      "paired_trend": {
+        "matched": 1016,
+        "final_MAE": 6.983884868300224,
+        "baseline_MAE": 10.065688579772079
+      }
+    },
+    "60": {
+      "origins": 2682,
+      "matched_origins": 1421,
+      "matched_patients": 1068,
+      "match_fraction": 0.5298284862043251,
+      "MAE": 7.195975178636415,
+      "RMSE": 9.943619497015202,
+      "coverage90": 0.8946629213483146,
+      "width90": 28.719404549187935,
+      "paired_last": {
+        "matched": 1421,
+        "final_MAE": 7.195975178636415,
+        "baseline_MAE": 8.658941947565543
+      },
+      "paired_trend": {
+        "matched": 1421,
+        "final_MAE": 7.195975178636415,
+        "baseline_MAE": 12.547402940885851
+      }
+    }
+  },
+  "D6": {
+    "30": {
+      "origins": 347967,
+      "matched_origins": 110779,
+      "matched_patients": 7701,
+      "match_fraction": 0.31836064914201634,
+      "MAE": 8.571957841691617,
+      "RMSE": 12.304571563963451,
+      "coverage90": 0.8247433337458723,
+      "width90": 28.017242182169518,
+      "paired_last": {
+        "matched": 110779,
+        "final_MAE": 8.571957841691617,
+        "baseline_MAE": 9.731645763038548
+      },
+      "paired_trend": {
+        "matched": 110779,
+        "final_MAE": 8.571957841691617,
+        "baseline_MAE": 11.007155438535637
+      }
+    },
+    "60": {
+      "origins": 347967,
+      "matched_origins": 157865,
+      "matched_patients": 9508,
+      "match_fraction": 0.45367807866837945,
+      "MAE": 8.4892510747973,
+      "RMSE": 12.223650717736218,
+      "coverage90": 0.8720874106966017,
+      "width90": 31.690245710548226,
+      "paired_last": {
+        "matched": 157865,
+        "final_MAE": 8.4892510747973,
+        "baseline_MAE": 9.885855183817258
+      },
+      "paired_trend": {
+        "matched": 157865,
+        "final_MAE": 8.4892510747973,
+        "baseline_MAE": 12.789422074329307
+      }
+    }
+  }
+}

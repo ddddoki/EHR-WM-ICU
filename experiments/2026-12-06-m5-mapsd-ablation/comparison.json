@@ -1,0 +1,1274 @@
+{
+  "n": 81,
+  "cal_n": 87,
+  "per_family": 972,
+  "seeds": [
+    1203,
+    1204,
+    1205
+  ],
+  "details": {
+    "half": [
+      {
+        "name": "half",
+        "weight": 0.5,
+        "seed": 1203,
+        "epochs": 50,
+        "best_epoch": 24,
+        "temp": 1.408084950651094,
+        "cal_feasible": false,
+        "replay": {
+          "dev": 0.0,
+          "cal": 0.0,
+          "blind": 0.0
+        },
+        "raw_record_probability_gap": 0.0010770857334136963,
+        "model_sha256": "08268ce2491188d2e12a5ba866bc27687663658385fb06757da5ee00bae63821",
+        "blind_sha256": "cfaa1f397dfa18e57de8754e0dc5a5828eb405ad4aac1e41e6e07315b4c30e6f",
+        "cal_sha256": "90656213ea2a2193f84a9d2ddd82406625a7178098c6ee4a64e4f1c2fbfa8c7f"
+      },
+      {
+        "name": "half",
+        "weight": 0.5,
+        "seed": 1204,
+        "epochs": 50,
+        "best_epoch": 41,
+        "temp": 1.2783821479747266,
+        "cal_feasible": true,
+        "replay": {
+          "dev": 0.0,
+          "cal": 0.0,
+          "blind": 0.0
+        },
+        "raw_record_probability_gap": 0.0007344186305999756,
+        "model_sha256": "c88af3cc1f7bc7ac3c06c88ace79ceced8cf2916260d4b81106d59761acaa788",
+        "blind_sha256": "0614d7348267d3b4a607f0868c3a96ac5352ae857509971e153b506476405b70",
+        "cal_sha256": "f6e5986f3acc24a4dd77ed5c04f8e1fbc051ae862434bc2d9bdb072ab47f6648"
+      },
+      {
+        "name": "half",
+        "weight": 0.5,
+        "seed": 1205,
+        "epochs": 50,
+        "best_epoch": 8,
+        "temp": 0.9052622556624463,
+        "cal_feasible": true,
+        "replay": {
+          "dev": 0.0,
+          "cal": 0.0,
+          "blind": 0.0
+        },
+        "raw_record_probability_gap": 0.0009153485298156738,
+        "model_sha256": "57e79fc8ddb01982be64f9bb5aa7f2cf7b709bf14a7dead14448a19c398519fa",
+        "blind_sha256": "ad13812f425edd6529d7fc7f6c68387580bf07d537674cedf0e87978ab5c67fe",
+        "cal_sha256": "1bf98a1eb07fc6254d7008964dd843445081bf368f5cc9ad2ce2e2499e19cc43"
+      }
+    ],
+    "zero": [
+      {
+        "name": "zero",
+        "weight": 0.0,
+        "seed": 1203,
+        "epochs": 50,
+        "best_epoch": 38,
+        "temp": 1.260855292988008,
+        "cal_feasible": true,
+        "replay": {
+          "dev": 0.0,
+          "cal": 0.0,
+          "blind": 0.0
+        },
+        "raw_record_probability_gap": 0.0009669661521911621,
+        "model_sha256": "54208e883763c1e8eadac1b555b73a70565a3ca952478ac96d5e02e8352e070f",
+        "blind_sha256": "9e89e7a3f45bfd3285654b4daed262a69bc5cc59bdd801e6c04d59a4e2b7208e",
+        "cal_sha256": "07a9645448a6da5249fd55d377ffa56d6a0d5425044eb8cdbe6f7c2553e6bda8"
+      },
+      {
+        "name": "zero",
+        "weight": 0.0,
+        "seed": 1204,
+        "epochs": 50,
+        "best_epoch": 40,
+        "temp": 1.1931181173207726,
+        "cal_feasible": true,
+        "replay": {
+          "dev": 0.0,
+          "cal": 0.0,
+          "blind": 0.0
+        },
+        "raw_record_probability_gap": 0.0014224052429199219,
+        "model_sha256": "23c749104c499edad43f75b604f2c82ec8b5421e0cb37eb81078d649e2d6d5aa",
+        "blind_sha256": "b1eff7d5114be067152e59ef0ad755f091b414e9c048d14b5f3afb87332af678",
+        "cal_sha256": "d65fdd56eda3832c8a6b82d14222c8ee8aa474add45863462a220e588245a3bb"
+      },
+      {
+        "name": "zero",
+        "weight": 0.0,
+        "seed": 1205,
+        "epochs": 50,
+        "best_epoch": 44,
+        "temp": 1.4276584107271961,
+        "cal_feasible": false,
+        "replay": {
+          "dev": 0.0,
+          "cal": 0.0,
+          "blind": 0.0
+        },
+        "raw_record_probability_gap": 0.0011716485023498535,
+        "model_sha256": "d129037fe1055dd944f085f3685358b0eb1cbbcacbfec095d0c15e30d240b5d1",
+        "blind_sha256": "9bb841f5a4175807ba9f642235fdddb6c1572c35ba2e8234771f25bd339220f4",
+        "cal_sha256": "8f2d5bde5d00e8e01e6d9077d6a33ec005461d11554339929531bc5e24da5991"
+      }
+    ]
+  },
+  "fixed80": {
+    "E": {
+      "threshold": 0.8,
+      "high": 49,
+      "high_correct": 38,
+      "high_wrong": 11,
+      "wrong_true_recovery": 8,
+      "eq_high": 34,
+      "eq_discordant_pairs": 0
+    },
+    "half": {
+      "threshold": 0.8,
+      "high": 26,
+      "high_correct": 20,
+      "high_wrong": 6,
+      "wrong_true_recovery": 3,
+      "eq_high": 14,
+      "eq_discordant_pairs": 0
+    },
+    "zero": {
+      "threshold": 0.8,
+      "high": 29,
+      "high_correct": 24,
+      "high_wrong": 5,
+      "wrong_true_recovery": 0,
+      "eq_high": 6,
+      "eq_discordant_pairs": 0
+    },
+    "EHR-WM": {
+      "threshold": 0.8,
+      "high": 23,
+      "high_correct": 22,
+      "high_wrong": 1,
+      "wrong_true_recovery": 0,
+      "eq_high": 6,
+      "eq_discordant_pairs": 0
+    }
+  },
+  "fixed80_individual": {
+    "E": {
+      "eight": {
+        "n": 8,
+        "correct_high": 0,
+        "correct_low": 0,
+        "wrong_low": 0,
+        "wrong_high": 8
+      },
+      "original_high_correct": {
+        "n": 38,
+        "correct_high": 38,
+        "correct_low": 0,
+        "wrong_low": 0,
+        "wrong_high": 0
+      },
+      "original_all_correct_count": 632,
+      "all_correct_to_wrong": 0,
+      "all_wrong_to_correct": 0,
+      "original_high_correct_exited": 0,
+      "new_high_correct": 0
+    },
+    "half": {
+      "eight": {
+        "n": 8,
+        "correct_high": 0,
+        "correct_low": 0,
+        "wrong_low": 5,
+        "wrong_high": 3
+      },
+      "original_high_correct": {
+        "n": 38,
+        "correct_high": 19,
+        "correct_low": 19,
+        "wrong_low": 0,
+        "wrong_high": 0
+      },
+      "original_all_correct_count": 632,
+      "all_correct_to_wrong": 24,
+      "all_wrong_to_correct": 21,
+      "original_high_correct_exited": 19,
+      "new_high_correct": 1
+    },
+    "zero": {
+      "eight": {
+        "n": 8,
+        "correct_high": 0,
+        "correct_low": 0,
+        "wrong_low": 8,
+        "wrong_high": 0
+      },
+      "original_high_correct": {
+        "n": 38,
+        "correct_high": 14,
+        "correct_low": 24,
+        "wrong_low": 0,
+        "wrong_high": 0
+      },
+      "original_all_correct_count": 632,
+      "all_correct_to_wrong": 58,
+      "all_wrong_to_correct": 48,
+      "original_high_correct_exited": 24,
+      "new_high_correct": 10
+    },
+    "EHR-WM": {
+      "eight": {
+        "n": 8,
+        "correct_high": 0,
+        "correct_low": 0,
+        "wrong_low": 8,
+        "wrong_high": 0
+      },
+      "original_high_correct": {
+        "n": 38,
+        "correct_high": 11,
+        "correct_low": 27,
+        "wrong_low": 0,
+        "wrong_high": 0
+      },
+      "original_all_correct_count": 632,
+      "all_correct_to_wrong": 72,
+      "all_wrong_to_correct": 61,
+      "original_high_correct_exited": 27,
+      "new_high_correct": 11
+    }
+  },
+  "AUROC": {
+    "E": 0.6944529119883487,
+    "half": 0.7005347253975512,
+    "zero": 0.6997832308760521,
+    "EHR-WM": 0.6926874290843197
+  },
+  "panel": {
+    "48": {
+      "rows": {
+        "E": {
+          "threshold": 0.7948206067085266,
+          "high": 56,
+          "high_correct": 44,
+          "high_wrong": 12,
+          "wrong_true_recovery": 9,
+          "eq_high": 48,
+          "eq_discordant_pairs": 0
+        },
+        "half": {
+          "threshold": 0.7699894309043884,
+          "high": 62,
+          "high_correct": 51,
+          "high_wrong": 11,
+          "wrong_true_recovery": 4,
+          "eq_high": 48,
+          "eq_discordant_pairs": 0
+        },
+        "zero": {
+          "threshold": 0.766191840171814,
+          "high": 86,
+          "high_correct": 73,
+          "high_wrong": 13,
+          "wrong_true_recovery": 2,
+          "eq_high": 48,
+          "eq_discordant_pairs": 0
+        },
+        "EHR-WM": {
+          "threshold": 0.7734880149364471,
+          "high": 57,
+          "high_correct": 52,
+          "high_wrong": 5,
+          "wrong_true_recovery": 2,
+          "eq_high": 48,
+          "eq_discordant_pairs": 0
+        }
+      },
+      "fit_eq_counts": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "differences": {
+        "half minus E": {
+          "value": 7,
+          "ci": [
+            -8.0,
+            30.0
+          ]
+        },
+        "half minus EHR-WM": {
+          "value": -1,
+          "ci": [
+            -27.0,
+            26.0
+          ]
+        },
+        "zero minus E": {
+          "value": 29,
+          "ci": [
+            3.0,
+            54.0
+          ]
+        },
+        "zero minus EHR-WM": {
+          "value": 21,
+          "ci": [
+            -7.0,
+            46.0
+          ]
+        },
+        "zero minus half": {
+          "value": 22,
+          "ci": [
+            -6.0,
+            44.0
+          ]
+        }
+      },
+      "individual": {
+        "E": {
+          "eight": {
+            "n": 8,
+            "correct_high": 0,
+            "correct_low": 0,
+            "wrong_low": 0,
+            "wrong_high": 8
+          },
+          "original_high_correct": {
+            "n": 44,
+            "correct_high": 44,
+            "correct_low": 0,
+            "wrong_low": 0,
+            "wrong_high": 0
+          },
+          "original_all_correct_count": 632,
+          "all_correct_to_wrong": 0,
+          "all_wrong_to_correct": 0,
+          "original_high_correct_exited": 0,
+          "new_high_correct": 0
+        },
+        "half": {
+          "eight": {
+            "n": 8,
+            "correct_high": 0,
+            "correct_low": 0,
+            "wrong_low": 5,
+            "wrong_high": 3
+          },
+          "original_high_correct": {
+            "n": 44,
+            "correct_high": 32,
+            "correct_low": 12,
+            "wrong_low": 0,
+            "wrong_high": 0
+          },
+          "original_all_correct_count": 632,
+          "all_correct_to_wrong": 24,
+          "all_wrong_to_correct": 21,
+          "original_high_correct_exited": 12,
+          "new_high_correct": 19
+        },
+        "zero": {
+          "eight": {
+            "n": 8,
+            "correct_high": 0,
+            "correct_low": 0,
+            "wrong_low": 7,
+            "wrong_high": 1
+          },
+          "original_high_correct": {
+            "n": 44,
+            "correct_high": 25,
+            "correct_low": 19,
+            "wrong_low": 0,
+            "wrong_high": 0
+          },
+          "original_all_correct_count": 632,
+          "all_correct_to_wrong": 58,
+          "all_wrong_to_correct": 48,
+          "original_high_correct_exited": 19,
+          "new_high_correct": 48
+        },
+        "EHR-WM": {
+          "eight": {
+            "n": 8,
+            "correct_high": 0,
+            "correct_low": 0,
+            "wrong_low": 7,
+            "wrong_high": 1
+          },
+          "original_high_correct": {
+            "n": 44,
+            "correct_high": 17,
+            "correct_low": 27,
+            "wrong_low": 0,
+            "wrong_high": 0
+          },
+          "original_all_correct_count": 632,
+          "all_correct_to_wrong": 72,
+          "all_wrong_to_correct": 61,
+          "original_high_correct_exited": 27,
+          "new_high_correct": 35
+        }
+      }
+    },
+    "34": {
+      "rows": {
+        "E": {
+          "threshold": 0.7997844815254211,
+          "high": 49,
+          "high_correct": 38,
+          "high_wrong": 11,
+          "wrong_true_recovery": 8,
+          "eq_high": 34,
+          "eq_discordant_pairs": 0
+        },
+        "half": {
+          "threshold": 0.7759822607040405,
+          "high": 48,
+          "high_correct": 41,
+          "high_wrong": 7,
+          "wrong_true_recovery": 3,
+          "eq_high": 34,
+          "eq_discordant_pairs": 0
+        },
+        "zero": {
+          "threshold": 0.7750889658927917,
+          "high": 69,
+          "high_correct": 58,
+          "high_wrong": 11,
+          "wrong_true_recovery": 1,
+          "eq_high": 34,
+          "eq_discordant_pairs": 0
+        },
+        "EHR-WM": {
+          "threshold": 0.7818118929862976,
+          "high": 45,
+          "high_correct": 41,
+          "high_wrong": 4,
+          "wrong_true_recovery": 1,
+          "eq_high": 34,
+          "eq_discordant_pairs": 0
+        }
+      },
+      "fit_eq_counts": [
+        34,
+        34,
+        34,
+        34
+      ],
+      "differences": {
+        "half minus E": {
+          "value": 3,
+          "ci": [
+            -9.0,
+            20.0
+          ]
+        },
+        "half minus EHR-WM": {
+          "value": 0,
+          "ci": [
+            -24.02499999999999,
+            20.0
+          ]
+        },
+        "zero minus E": {
+          "value": 20,
+          "ci": [
+            -3.0,
+            48.0
+          ]
+        },
+        "zero minus EHR-WM": {
+          "value": 17,
+          "ci": [
+            -12.0,
+            43.0
+          ]
+        },
+        "zero minus half": {
+          "value": 17,
+          "ci": [
+            -5.0,
+            41.0
+          ]
+        }
+      },
+      "individual": {
+        "E": {
+          "eight": {
+            "n": 8,
+            "correct_high": 0,
+            "correct_low": 0,
+            "wrong_low": 0,
+            "wrong_high": 8
+          },
+          "original_high_correct": {
+            "n": 38,
+            "correct_high": 38,
+            "correct_low": 0,
+            "wrong_low": 0,
+            "wrong_high": 0
+          },
+          "original_all_correct_count": 632,
+          "all_correct_to_wrong": 0,
+          "all_wrong_to_correct": 0,
+          "original_high_correct_exited": 0,
+          "new_high_correct": 0
+        },
+        "half": {
+          "eight": {
+            "n": 8,
+            "correct_high": 0,
+            "correct_low": 0,
+            "wrong_low": 5,
+            "wrong_high": 3
+          },
+          "original_high_correct": {
+            "n": 38,
+            "correct_high": 28,
+            "correct_low": 10,
+            "wrong_low": 0,
+            "wrong_high": 0
+          },
+          "original_all_correct_count": 632,
+          "all_correct_to_wrong": 24,
+          "all_wrong_to_correct": 21,
+          "original_high_correct_exited": 10,
+          "new_high_correct": 13
+        },
+        "zero": {
+          "eight": {
+            "n": 8,
+            "correct_high": 0,
+            "correct_low": 0,
+            "wrong_low": 7,
+            "wrong_high": 1
+          },
+          "original_high_correct": {
+            "n": 38,
+            "correct_high": 19,
+            "correct_low": 19,
+            "wrong_low": 0,
+            "wrong_high": 0
+          },
+          "original_all_correct_count": 632,
+          "all_correct_to_wrong": 58,
+          "all_wrong_to_correct": 48,
+          "original_high_correct_exited": 19,
+          "new_high_correct": 39
+        },
+        "EHR-WM": {
+          "eight": {
+            "n": 8,
+            "correct_high": 0,
+            "correct_low": 0,
+            "wrong_low": 7,
+            "wrong_high": 1
+          },
+          "original_high_correct": {
+            "n": 38,
+            "correct_high": 14,
+            "correct_low": 24,
+            "wrong_low": 0,
+            "wrong_high": 0
+          },
+          "original_all_correct_count": 632,
+          "all_correct_to_wrong": 72,
+          "all_wrong_to_correct": 61,
+          "original_high_correct_exited": 24,
+          "new_high_correct": 27
+        }
+      }
+    },
+    "6": {
+      "rows": {
+        "E": {
+          "threshold": 0.8710713088512421,
+          "high": 8,
+          "high_correct": 6,
+          "high_wrong": 2,
+          "wrong_true_recovery": 2,
+          "eq_high": 6,
+          "eq_discordant_pairs": 0
+        },
+        "half": {
+          "threshold": 0.8075014650821686,
+          "high": 20,
+          "high_correct": 16,
+          "high_wrong": 4,
+          "wrong_true_recovery": 3,
+          "eq_high": 6,
+          "eq_discordant_pairs": 0
+        },
+        "zero": {
+          "threshold": 0.8005734384059906,
+          "high": 27,
+          "high_correct": 22,
+          "high_wrong": 5,
+          "wrong_true_recovery": 0,
+          "eq_high": 6,
+          "eq_discordant_pairs": 0
+        },
+        "EHR-WM": {
+          "threshold": 0.8019576668739319,
+          "high": 20,
+          "high_correct": 19,
+          "high_wrong": 1,
+          "wrong_true_recovery": 0,
+          "eq_high": 6,
+          "eq_discordant_pairs": 0
+        }
+      },
+      "fit_eq_counts": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "differences": {
+        "half minus E": {
+          "value": 10,
+          "ci": [
+            -2.0,
+            17.0
+          ]
+        },
+        "half minus EHR-WM": {
+          "value": -3,
+          "ci": [
+            -19.0,
+            15.0
+          ]
+        },
+        "zero minus E": {
+          "value": 16,
+          "ci": [
+            -2.0,
+            38.0
+          ]
+        },
+        "zero minus EHR-WM": {
+          "value": 3,
+          "ci": [
+            -17.0,
+            30.0
+          ]
+        },
+        "zero minus half": {
+          "value": 6,
+          "ci": [
+            -8.0,
+            28.0
+          ]
+        }
+      },
+      "individual": {
+        "E": {
+          "eight": {
+            "n": 8,
+            "correct_high": 0,
+            "correct_low": 0,
+            "wrong_low": 6,
+            "wrong_high": 2
+          },
+          "original_high_correct": {
+            "n": 6,
+            "correct_high": 6,
+            "correct_low": 0,
+            "wrong_low": 0,
+            "wrong_high": 0
+          },
+          "original_all_correct_count": 632,
+          "all_correct_to_wrong": 0,
+          "all_wrong_to_correct": 0,
+          "original_high_correct_exited": 0,
+          "new_high_correct": 0
+        },
+        "half": {
+          "eight": {
+            "n": 8,
+            "correct_high": 0,
+            "correct_low": 0,
+            "wrong_low": 5,
+            "wrong_high": 3
+          },
+          "original_high_correct": {
+            "n": 6,
+            "correct_high": 6,
+            "correct_low": 0,
+            "wrong_low": 0,
+            "wrong_high": 0
+          },
+          "original_all_correct_count": 632,
+          "all_correct_to_wrong": 24,
+          "all_wrong_to_correct": 21,
+          "original_high_correct_exited": 0,
+          "new_high_correct": 10
+        },
+        "zero": {
+          "eight": {
+            "n": 8,
+            "correct_high": 0,
+            "correct_low": 0,
+            "wrong_low": 8,
+            "wrong_high": 0
+          },
+          "original_high_correct": {
+            "n": 6,
+            "correct_high": 2,
+            "correct_low": 4,
+            "wrong_low": 0,
+            "wrong_high": 0
+          },
+          "original_all_correct_count": 632,
+          "all_correct_to_wrong": 58,
+          "all_wrong_to_correct": 48,
+          "original_high_correct_exited": 4,
+          "new_high_correct": 20
+        },
+        "EHR-WM": {
+          "eight": {
+            "n": 8,
+            "correct_high": 0,
+            "correct_low": 0,
+            "wrong_low": 8,
+            "wrong_high": 0
+          },
+          "original_high_correct": {
+            "n": 6,
+            "correct_high": 2,
+            "correct_low": 4,
+            "wrong_low": 0,
+            "wrong_high": 0
+          },
+          "original_all_correct_count": 632,
+          "all_correct_to_wrong": 72,
+          "all_wrong_to_correct": 61,
+          "original_high_correct_exited": 4,
+          "new_high_correct": 17
+        }
+      }
+    }
+  },
+  "locked_cal": {
+    "rows": {
+      "E": {
+        "threshold": 0.7795871794223785,
+        "high": 76,
+        "high_correct": 59,
+        "high_wrong": 17,
+        "wrong_true_recovery": 12,
+        "eq_high": 70,
+        "eq_discordant_pairs": 0
+      },
+      "half": {
+        "threshold": 0.7650931179523468,
+        "high": 72,
+        "high_correct": 59,
+        "high_wrong": 13,
+        "wrong_true_recovery": 5,
+        "eq_high": 56,
+        "eq_discordant_pairs": 0
+      },
+      "zero": {
+        "threshold": 0.7628481388092041,
+        "high": 92,
+        "high_correct": 78,
+        "high_wrong": 14,
+        "wrong_true_recovery": 3,
+        "eq_high": 62,
+        "eq_discordant_pairs": 0
+      },
+      "EHR-WM": {
+        "threshold": 0.7759795784950256,
+        "high": 52,
+        "high_correct": 48,
+        "high_wrong": 4,
+        "wrong_true_recovery": 1,
+        "eq_high": 40,
+        "eq_discordant_pairs": 0
+      }
+    },
+    "fit_eq_counts": [
+      52,
+      52,
+      52,
+      52
+    ],
+    "differences": {
+      "half minus E": {
+        "value": 0,
+        "ci": [
+          -22.0,
+          27.0
+        ]
+      },
+      "half minus EHR-WM": {
+        "value": 11,
+        "ci": [
+          -14.0,
+          39.0
+        ]
+      },
+      "zero minus E": {
+        "value": 19,
+        "ci": [
+          -21.0,
+          50.0
+        ]
+      },
+      "zero minus EHR-WM": {
+        "value": 30,
+        "ci": [
+          -7.0,
+          58.0
+        ]
+      },
+      "zero minus half": {
+        "value": 19,
+        "ci": [
+          -14.0,
+          41.0
+        ]
+      }
+    },
+    "individual": {
+      "E": {
+        "eight": {
+          "n": 8,
+          "correct_high": 0,
+          "correct_low": 0,
+          "wrong_low": 0,
+          "wrong_high": 8
+        },
+        "original_high_correct": {
+          "n": 59,
+          "correct_high": 59,
+          "correct_low": 0,
+          "wrong_low": 0,
+          "wrong_high": 0
+        },
+        "original_all_correct_count": 632,
+        "all_correct_to_wrong": 0,
+        "all_wrong_to_correct": 0,
+        "original_high_correct_exited": 0,
+        "new_high_correct": 0
+      },
+      "half": {
+        "eight": {
+          "n": 8,
+          "correct_high": 0,
+          "correct_low": 0,
+          "wrong_low": 4,
+          "wrong_high": 4
+        },
+        "original_high_correct": {
+          "n": 59,
+          "correct_high": 42,
+          "correct_low": 17,
+          "wrong_low": 0,
+          "wrong_high": 0
+        },
+        "original_all_correct_count": 632,
+        "all_correct_to_wrong": 24,
+        "all_wrong_to_correct": 21,
+        "original_high_correct_exited": 17,
+        "new_high_correct": 17
+      },
+      "zero": {
+        "eight": {
+          "n": 8,
+          "correct_high": 0,
+          "correct_low": 0,
+          "wrong_low": 7,
+          "wrong_high": 1
+        },
+        "original_high_correct": {
+          "n": 59,
+          "correct_high": 32,
+          "correct_low": 27,
+          "wrong_low": 0,
+          "wrong_high": 0
+        },
+        "original_all_correct_count": 632,
+        "all_correct_to_wrong": 58,
+        "all_wrong_to_correct": 48,
+        "original_high_correct_exited": 27,
+        "new_high_correct": 46
+      },
+      "EHR-WM": {
+        "eight": {
+          "n": 8,
+          "correct_high": 0,
+          "correct_low": 0,
+          "wrong_low": 7,
+          "wrong_high": 1
+        },
+        "original_high_correct": {
+          "n": 59,
+          "correct_high": 23,
+          "correct_low": 36,
+          "wrong_low": 0,
+          "wrong_high": 0
+        },
+        "original_all_correct_count": 632,
+        "all_correct_to_wrong": 72,
+        "all_wrong_to_correct": 61,
+        "original_high_correct_exited": 36,
+        "new_high_correct": 25
+      }
+    }
+  },
+  "per_seed": {
+    "1203": {
+      "fixed80": {
+        "E": {
+          "threshold": 0.8,
+          "high": 56,
+          "high_correct": 41,
+          "high_wrong": 15,
+          "wrong_true_recovery": 14,
+          "eq_high": 44,
+          "eq_discordant_pairs": 0
+        },
+        "half": {
+          "threshold": 0.8,
+          "high": 7,
+          "high_correct": 7,
+          "high_wrong": 0,
+          "wrong_true_recovery": 0,
+          "eq_high": 2,
+          "eq_discordant_pairs": 0
+        },
+        "zero": {
+          "threshold": 0.8,
+          "high": 47,
+          "high_correct": 37,
+          "high_wrong": 10,
+          "wrong_true_recovery": 1,
+          "eq_high": 18,
+          "eq_discordant_pairs": 0
+        },
+        "EHR-WM": {
+          "threshold": 0.8,
+          "high": 9,
+          "high_correct": 9,
+          "high_wrong": 0,
+          "wrong_true_recovery": 0,
+          "eq_high": 14,
+          "eq_discordant_pairs": 0
+        }
+      },
+      "matched48": {
+        "E": {
+          "threshold": 0.7979258000850677,
+          "high": 60,
+          "high_correct": 44,
+          "high_wrong": 16,
+          "wrong_true_recovery": 14,
+          "eq_high": 48,
+          "eq_discordant_pairs": 0
+        },
+        "half": {
+          "threshold": 0.7465087175369263,
+          "high": 67,
+          "high_correct": 56,
+          "high_wrong": 11,
+          "wrong_true_recovery": 4,
+          "eq_high": 48,
+          "eq_discordant_pairs": 0
+        },
+        "zero": {
+          "threshold": 0.7799162864685059,
+          "high": 91,
+          "high_correct": 77,
+          "high_wrong": 14,
+          "wrong_true_recovery": 2,
+          "eq_high": 48,
+          "eq_discordant_pairs": 0
+        },
+        "EHR-WM": {
+          "threshold": 0.7742719650268555,
+          "high": 39,
+          "high_correct": 33,
+          "high_wrong": 6,
+          "wrong_true_recovery": 5,
+          "eq_high": 48,
+          "eq_discordant_pairs": 0
+        }
+      },
+      "eight": {
+        "E": {
+          "n": 8,
+          "correct_high": 0,
+          "correct_low": 0,
+          "wrong_low": 0,
+          "wrong_high": 8
+        },
+        "half": {
+          "n": 8,
+          "correct_high": 0,
+          "correct_low": 0,
+          "wrong_low": 8,
+          "wrong_high": 0
+        },
+        "zero": {
+          "n": 8,
+          "correct_high": 0,
+          "correct_low": 0,
+          "wrong_low": 8,
+          "wrong_high": 0
+        },
+        "EHR-WM": {
+          "n": 8,
+          "correct_high": 0,
+          "correct_low": 0,
+          "wrong_low": 8,
+          "wrong_high": 0
+        }
+      }
+    },
+    "1204": {
+      "fixed80": {
+        "E": {
+          "threshold": 0.8,
+          "high": 56,
+          "high_correct": 46,
+          "high_wrong": 10,
+          "wrong_true_recovery": 3,
+          "eq_high": 40,
+          "eq_discordant_pairs": 0
+        },
+        "half": {
+          "threshold": 0.8,
+          "high": 48,
+          "high_correct": 39,
+          "high_wrong": 9,
+          "wrong_true_recovery": 2,
+          "eq_high": 26,
+          "eq_discordant_pairs": 0
+        },
+        "zero": {
+          "threshold": 0.8,
+          "high": 61,
+          "high_correct": 51,
+          "high_wrong": 10,
+          "wrong_true_recovery": 1,
+          "eq_high": 28,
+          "eq_discordant_pairs": 0
+        },
+        "EHR-WM": {
+          "threshold": 0.8,
+          "high": 43,
+          "high_correct": 39,
+          "high_wrong": 4,
+          "wrong_true_recovery": 0,
+          "eq_high": 22,
+          "eq_discordant_pairs": 0
+        }
+      },
+      "matched48": {
+        "E": {
+          "threshold": 0.7905997335910797,
+          "high": 77,
+          "high_correct": 62,
+          "high_wrong": 15,
+          "wrong_true_recovery": 4,
+          "eq_high": 48,
+          "eq_discordant_pairs": 0
+        },
+        "half": {
+          "threshold": 0.7868453562259674,
+          "high": 71,
+          "high_correct": 57,
+          "high_wrong": 14,
+          "wrong_true_recovery": 3,
+          "eq_high": 48,
+          "eq_discordant_pairs": 0
+        },
+        "zero": {
+          "threshold": 0.788300633430481,
+          "high": 83,
+          "high_correct": 69,
+          "high_wrong": 14,
+          "wrong_true_recovery": 1,
+          "eq_high": 48,
+          "eq_discordant_pairs": 0
+        },
+        "EHR-WM": {
+          "threshold": 0.7816800773143768,
+          "high": 81,
+          "high_correct": 72,
+          "high_wrong": 9,
+          "wrong_true_recovery": 2,
+          "eq_high": 48,
+          "eq_discordant_pairs": 0
+        }
+      },
+      "eight": {
+        "E": {
+          "n": 8,
+          "correct_high": 0,
+          "correct_low": 0,
+          "wrong_low": 5,
+          "wrong_high": 3
+        },
+        "half": {
+          "n": 8,
+          "correct_high": 0,
+          "correct_low": 0,
+          "wrong_low": 6,
+          "wrong_high": 2
+        },
+        "zero": {
+          "n": 8,
+          "correct_high": 0,
+          "correct_low": 0,
+          "wrong_low": 7,
+          "wrong_high": 1
+        },
+        "EHR-WM": {
+          "n": 8,
+          "correct_high": 0,
+          "correct_low": 0,
+          "wrong_low": 8,
+          "wrong_high": 0
+        }
+      }
+    },
+    "1205": {
+      "fixed80": {
+        "E": {
+          "threshold": 0.8,
+          "high": 54,
+          "high_correct": 44,
+          "high_wrong": 10,
+          "wrong_true_recovery": 9,
+          "eq_high": 58,
+          "eq_discordant_pairs": 0
+        },
+        "half": {
+          "threshold": 0.8,
+          "high": 51,
+          "high_correct": 38,
+          "high_wrong": 13,
+          "wrong_true_recovery": 6,
+          "eq_high": 32,
+          "eq_discordant_pairs": 0
+        },
+        "zero": {
+          "threshold": 0.8,
+          "high": 16,
+          "high_correct": 13,
+          "high_wrong": 3,
+          "wrong_true_recovery": 0,
+          "eq_high": 6,
+          "eq_discordant_pairs": 0
+        },
+        "EHR-WM": {
+          "threshold": 0.8,
+          "high": 47,
+          "high_correct": 45,
+          "high_wrong": 2,
+          "wrong_true_recovery": 0,
+          "eq_high": 24,
+          "eq_discordant_pairs": 0
+        }
+      },
+      "matched48": {
+        "E": {
+          "threshold": 0.806311160326004,
+          "high": 45,
+          "high_correct": 35,
+          "high_wrong": 10,
+          "wrong_true_recovery": 9,
+          "eq_high": 48,
+          "eq_discordant_pairs": 0
+        },
+        "half": {
+          "threshold": 0.7956773638725281,
+          "high": 56,
+          "high_correct": 41,
+          "high_wrong": 15,
+          "wrong_true_recovery": 7,
+          "eq_high": 48,
+          "eq_discordant_pairs": 0
+        },
+        "zero": {
+          "threshold": 0.7536831200122833,
+          "high": 79,
+          "high_correct": 69,
+          "high_wrong": 10,
+          "wrong_true_recovery": 3,
+          "eq_high": 48,
+          "eq_discordant_pairs": 0
+        },
+        "EHR-WM": {
+          "threshold": 0.7857905328273773,
+          "high": 80,
+          "high_correct": 69,
+          "high_wrong": 11,
+          "wrong_true_recovery": 1,
+          "eq_high": 48,
+          "eq_discordant_pairs": 0
+        }
+      },
+      "eight": {
+        "E": {
+          "n": 8,
+          "correct_high": 0,
+          "correct_low": 0,
+          "wrong_low": 0,
+          "wrong_high": 8
+        },
+        "half": {
+          "n": 8,
+          "correct_high": 0,
+          "correct_low": 0,
+          "wrong_low": 4,
+          "wrong_high": 4
+        },
+        "zero": {
+          "n": 8,
+          "correct_high": 0,
+          "correct_low": 0,
+          "wrong_low": 8,
+          "wrong_high": 0
+        },
+        "EHR-WM": {
+          "n": 8,
+          "correct_high": 0,
+          "correct_low": 0,
+          "wrong_low": 8,
+          "wrong_high": 0
+        }
+      }
+    }
+  },
+  "frozen_readout_eight": {
+    "half": {
+      "n": 8,
+      "correct_high": 0,
+      "correct_low": 0,
+      "wrong_low": 6,
+      "wrong_high": 2
+    },
+    "zero": {
+      "n": 8,
+      "correct_high": 0,
+      "correct_low": 2,
+      "wrong_low": 6,
+      "wrong_high": 0
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "scratch": {
+    "epochs": [
+      12,
+      31,
+      12
+    ],
+    "calibration_offset": -0.20665906057505046
+  },
+  "pretrained": {
+    "epochs": [
+      5,
+      4,
+      5
+    ],
+    "calibration_offset": -0.09405761208700178
+  }
+}

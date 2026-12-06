@@ -1,0 +1,16 @@
+{
+  "origins": [
+    1671,
+    416,
+    847
+  ],
+  "pretraining_overlap_cal_test": [
+    0,
+    0
+  ],
+  "patients": [
+    1199,
+    300,
+    599
+  ]
+}

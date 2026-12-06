@@ -1,0 +1,35 @@
+{
+  "created": "2026-11-29T13:49:30.297983+00:00",
+  "stage": "M3-v3 24-path feasibility pilot",
+  "workers": 8,
+  "targets": [
+    "HR30",
+    "HR60",
+    "MAP30"
+  ],
+  "regimes": [
+    "closed",
+    "combined"
+  ],
+  "events": [
+    "true",
+    "driver",
+    "gain_up",
+    "equivalence"
+  ],
+  "selection": "One fixed template/replicate per cell, chosen by template ID then replicate, before fitting; not random population inference",
+  "uses_previously_seen_development_templates": true,
+  "new_patients": false,
+  "clinical_holdout_used": false,
+  "independent_validation": false,
+  "shared_model_and_scientific_requirements_unchanged": true,
+  "calibration_limit": "Some interval/quality thresholds unavailable; no substitutes. Alarm rules were not calibrated before the large run stopped.",
+  "scientific_claims_allowed": false,
+  "alarm_decisions": "Not issued: insufficient rule calibration. Only profile/quality eligibility and known-truth descriptive checks.",
+  "engineering_change": "Exact byte-key caching of per-window sufficient statistics; original likelihood, starts, clocks and tolerances unchanged",
+  "progress": "Per-path stage, mechanism, profile-point count and optimizer calls, updated every 5 seconds; controller every 10 seconds",
+  "original_large_run_stopped": true,
+  "automatic_scale_up": false,
+  "automatic_resume_large_run": false,
+  "limits": "One path per cell; cannot establish <=10% FPR, >=90% coverage, or stable clinical discrimination"
+}

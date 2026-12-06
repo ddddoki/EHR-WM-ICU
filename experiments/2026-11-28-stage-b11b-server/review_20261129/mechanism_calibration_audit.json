@@ -1,0 +1,984 @@
+{
+  "unavailable_gap_cells": [
+    {
+      "cell": "hr|strong_input",
+      "bundle": "D30",
+      "tau": 1.0,
+      "event": "co",
+      "attempts": 40,
+      "valid": 37,
+      "gap_missing": 3,
+      "missing_causes": {
+        "C60: ValueError('`x0` violates bound constraints.')": 3
+      }
+    },
+    {
+      "cell": "hr|strong_input",
+      "bundle": "D60",
+      "tau": 1.0,
+      "event": "co",
+      "attempts": 40,
+      "valid": 37,
+      "gap_missing": 3,
+      "missing_causes": {
+        "C60: ValueError('`x0` violates bound constraints.')": 3
+      }
+    },
+    {
+      "cell": "hr|closed",
+      "bundle": "D30",
+      "tau": 0.5,
+      "event": "true",
+      "attempts": 40,
+      "valid": 38,
+      "gap_missing": 2,
+      "missing_causes": {
+        "C60: ValueError('`x0` violates bound constraints.')": 2
+      }
+    },
+    {
+      "cell": "hr|closed",
+      "bundle": "D60",
+      "tau": 0.5,
+      "event": "true",
+      "attempts": 40,
+      "valid": 38,
+      "gap_missing": 2,
+      "missing_causes": {
+        "C60: ValueError('`x0` violates bound constraints.')": 2
+      }
+    },
+    {
+      "cell": "map|strong_input",
+      "bundle": "D30",
+      "tau": 0.5,
+      "event": "driver",
+      "attempts": 40,
+      "valid": 37,
+      "gap_missing": 3,
+      "missing_causes": {
+        "C60: ValueError('`x0` violates bound constraints.')": 3
+      }
+    },
+    {
+      "cell": "map|strong_input",
+      "bundle": "D60",
+      "tau": 0.5,
+      "event": "driver",
+      "attempts": 40,
+      "valid": 37,
+      "gap_missing": 3,
+      "missing_causes": {
+        "C60: ValueError('`x0` violates bound constraints.')": 3
+      }
+    }
+  ],
+  "interval_availability": {
+    "hr|strong_input": {
+      "D30": {
+        "marginal": true,
+        "delta": true,
+        "Q": true,
+        "gap": false
+      },
+      "D60": {
+        "marginal": true,
+        "delta": true,
+        "Q": true,
+        "gap": false
+      },
+      "C60": {
+        "marginal": true,
+        "delta": true,
+        "Q": true,
+        "gap": true
+      }
+    },
+    "hr|closed": {
+      "D30": {
+        "marginal": true,
+        "delta": true,
+        "Q": true,
+        "gap": false
+      },
+      "D60": {
+        "marginal": true,
+        "delta": true,
+        "Q": true,
+        "gap": false
+      },
+      "C60": {
+        "marginal": true,
+        "delta": true,
+        "Q": true,
+        "gap": true
+      }
+    },
+    "hr|combined": {
+      "D30": {
+        "marginal": true,
+        "delta": true,
+        "Q": true,
+        "gap": true
+      },
+      "D60": {
+        "marginal": true,
+        "delta": true,
+        "Q": true,
+        "gap": true
+      },
+      "C60": {
+        "marginal": true,
+        "delta": true,
+        "Q": true,
+        "gap": true
+      }
+    },
+    "map|strong_input": {
+      "D30": {
+        "marginal": true,
+        "delta": true,
+        "Q": true,
+        "gap": false
+      },
+      "D60": {
+        "marginal": true,
+        "delta": true,
+        "Q": true,
+        "gap": false
+      },
+      "C60": {
+        "marginal": true,
+        "delta": true,
+        "Q": true,
+        "gap": true
+      }
+    },
+    "map|closed": {
+      "D30": {
+        "marginal": true,
+        "delta": true,
+        "Q": true,
+        "gap": true
+      },
+      "D60": {
+        "marginal": true,
+        "delta": true,
+        "Q": true,
+        "gap": true
+      },
+      "C60": {
+        "marginal": true,
+        "delta": true,
+        "Q": true,
+        "gap": true
+      }
+    },
+    "map|combined": {
+      "D30": {
+        "marginal": true,
+        "delta": true,
+        "Q": true,
+        "gap": true
+      },
+      "D60": {
+        "marginal": true,
+        "delta": true,
+        "Q": true,
+        "gap": true
+      },
+      "C60": {
+        "marginal": true,
+        "delta": true,
+        "Q": true,
+        "gap": true
+      }
+    }
+  },
+  "rule_availability": {
+    "hr|strong_input|M1-30": {
+      "available": true,
+      "threshold": 0.7067417719853316,
+      "failed_cells": []
+    },
+    "hr|strong_input|M1-60": {
+      "available": true,
+      "threshold": 0.7092269347678657,
+      "failed_cells": []
+    },
+    "hr|strong_input|M3-60": {
+      "available": false,
+      "threshold": null,
+      "failed_cells": [
+        {
+          "cell": "30|null",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|driver",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|co",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|delay",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|null",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|driver",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|co",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|delay",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        }
+      ]
+    },
+    "hr|closed|M1-30": {
+      "available": false,
+      "threshold": null,
+      "failed_cells": [
+        {
+          "cell": "30|null",
+          "attempts": 60,
+          "eligible": 1,
+          "eligible_patients": 1,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|driver",
+          "attempts": 60,
+          "eligible": 2,
+          "eligible_patients": 2,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|feedback",
+          "attempts": 60,
+          "eligible": 2,
+          "eligible_patients": 1,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|co",
+          "attempts": 60,
+          "eligible": 8,
+          "eligible_patients": 4,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|delay",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|null",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|driver",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|co",
+          "attempts": 60,
+          "eligible": 3,
+          "eligible_patients": 1,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|delay",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        }
+      ]
+    },
+    "hr|closed|M1-60": {
+      "available": false,
+      "threshold": null,
+      "failed_cells": [
+        {
+          "cell": "30|null",
+          "attempts": 60,
+          "eligible": 1,
+          "eligible_patients": 1,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|driver",
+          "attempts": 60,
+          "eligible": 2,
+          "eligible_patients": 2,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|feedback",
+          "attempts": 60,
+          "eligible": 2,
+          "eligible_patients": 1,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|co",
+          "attempts": 60,
+          "eligible": 7,
+          "eligible_patients": 4,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|delay",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|null",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|driver",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|co",
+          "attempts": 60,
+          "eligible": 3,
+          "eligible_patients": 1,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|delay",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        }
+      ]
+    },
+    "hr|closed|M3-60": {
+      "available": false,
+      "threshold": null,
+      "failed_cells": [
+        {
+          "cell": "30|null",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|driver",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|co",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|delay",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|null",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|driver",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|co",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|delay",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        }
+      ]
+    },
+    "hr|combined|M1-30": {
+      "available": false,
+      "threshold": null,
+      "failed_cells": [
+        {
+          "cell": "30|feedback",
+          "attempts": 60,
+          "eligible": 3,
+          "eligible_patients": 3,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|co",
+          "attempts": 60,
+          "eligible": 28,
+          "eligible_patients": 4,
+          "alarms": 1,
+          "passed": false
+        },
+        {
+          "cell": "30|delay",
+          "attempts": 60,
+          "eligible": 1,
+          "eligible_patients": 1,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|null",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|driver",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|co",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|delay",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        }
+      ]
+    },
+    "hr|combined|M1-60": {
+      "available": false,
+      "threshold": null,
+      "failed_cells": [
+        {
+          "cell": "30|feedback",
+          "attempts": 60,
+          "eligible": 10,
+          "eligible_patients": 4,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|co",
+          "attempts": 60,
+          "eligible": 32,
+          "eligible_patients": 4,
+          "alarms": 1,
+          "passed": false
+        },
+        {
+          "cell": "60|null",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|driver",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|co",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|delay",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        }
+      ]
+    },
+    "hr|combined|M3-60": {
+      "available": false,
+      "threshold": null,
+      "failed_cells": [
+        {
+          "cell": "30|null",
+          "attempts": 60,
+          "eligible": 6,
+          "eligible_patients": 2,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|driver",
+          "attempts": 60,
+          "eligible": 21,
+          "eligible_patients": 4,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|co",
+          "attempts": 60,
+          "eligible": 9,
+          "eligible_patients": 3,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|delay",
+          "attempts": 60,
+          "eligible": 6,
+          "eligible_patients": 4,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|null",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|driver",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|co",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "60|delay",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        }
+      ]
+    },
+    "map|strong_input|M1-30": {
+      "available": true,
+      "threshold": 0.9755846538015469,
+      "failed_cells": []
+    },
+    "map|strong_input|M1-60": {
+      "available": true,
+      "threshold": 0.975859713736308,
+      "failed_cells": []
+    },
+    "map|strong_input|M3-60": {
+      "available": false,
+      "threshold": null,
+      "failed_cells": [
+        {
+          "cell": "30|null",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|driver",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|co",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|delay",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        }
+      ]
+    },
+    "map|closed|M1-30": {
+      "available": false,
+      "threshold": null,
+      "failed_cells": [
+        {
+          "cell": "30|driver",
+          "attempts": 60,
+          "eligible": 23,
+          "eligible_patients": 6,
+          "alarms": 1,
+          "passed": false
+        }
+      ]
+    },
+    "map|closed|M1-60": {
+      "available": false,
+      "threshold": null,
+      "failed_cells": [
+        {
+          "cell": "30|driver",
+          "attempts": 60,
+          "eligible": 23,
+          "eligible_patients": 6,
+          "alarms": 1,
+          "passed": false
+        }
+      ]
+    },
+    "map|closed|M3-60": {
+      "available": false,
+      "threshold": null,
+      "failed_cells": [
+        {
+          "cell": "30|null",
+          "attempts": 60,
+          "eligible": 6,
+          "eligible_patients": 3,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|driver",
+          "attempts": 60,
+          "eligible": 4,
+          "eligible_patients": 3,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|feedback",
+          "attempts": 60,
+          "eligible": 7,
+          "eligible_patients": 3,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|co",
+          "attempts": 60,
+          "eligible": 7,
+          "eligible_patients": 4,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|delay",
+          "attempts": 60,
+          "eligible": 5,
+          "eligible_patients": 4,
+          "alarms": 0,
+          "passed": false
+        }
+      ]
+    },
+    "map|combined|M1-30": {
+      "available": false,
+      "threshold": null,
+      "failed_cells": [
+        {
+          "cell": "30|feedback",
+          "attempts": 60,
+          "eligible": 12,
+          "eligible_patients": 5,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|delay",
+          "attempts": 60,
+          "eligible": 2,
+          "eligible_patients": 1,
+          "alarms": 0,
+          "passed": false
+        }
+      ]
+    },
+    "map|combined|M1-60": {
+      "available": false,
+      "threshold": null,
+      "failed_cells": [
+        {
+          "cell": "30|feedback",
+          "attempts": 60,
+          "eligible": 13,
+          "eligible_patients": 6,
+          "alarms": 0,
+          "passed": false
+        }
+      ]
+    },
+    "map|combined|M3-60": {
+      "available": false,
+      "threshold": null,
+      "failed_cells": [
+        {
+          "cell": "30|null",
+          "attempts": 60,
+          "eligible": 6,
+          "eligible_patients": 3,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|driver",
+          "attempts": 60,
+          "eligible": 25,
+          "eligible_patients": 6,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|co",
+          "attempts": 60,
+          "eligible": 11,
+          "eligible_patients": 5,
+          "alarms": 0,
+          "passed": false
+        },
+        {
+          "cell": "30|delay",
+          "attempts": 60,
+          "eligible": 7,
+          "eligible_patients": 3,
+          "alarms": 0,
+          "passed": false
+        }
+      ]
+    }
+  }
+}

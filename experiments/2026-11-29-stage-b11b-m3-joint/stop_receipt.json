@@ -1,0 +1,15 @@
+{
+  "stopped": true,
+  "stopped_utc": "2026-11-29T13:46:50.598295+00:00",
+  "reason": "user_requested_stop_large_run",
+  "processes_stopped": 65,
+  "forced_after_term": [],
+  "active_remaining": [],
+  "preserved_completed_records": {
+    "interval_calibration": 2880,
+    "rule_calibration": 0,
+    "diagnostic": 0
+  },
+  "inflight_results_not_saved": 64,
+  "automatic_resume": false
+}

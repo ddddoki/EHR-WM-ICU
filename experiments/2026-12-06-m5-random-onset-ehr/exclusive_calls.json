@@ -1,0 +1,132 @@
+{
+  "patients": 81,
+  "ordinary_rows": 972,
+  "cutoff": 0.8,
+  "bootstrap_unit": "patient",
+  "bootstrap_draws": 5000,
+  "groups": {
+    "only_E": {
+      "rows": 37,
+      "patients": 22,
+      "E": {
+        "correct": 27,
+        "accuracy": 0.7297297297297297,
+        "ci": [
+          0.631578947368421,
+          0.8709677419354839
+        ],
+        "by_true_mechanism": {
+          "0": [
+            21,
+            23
+          ],
+          "1": [
+            6,
+            14
+          ]
+        }
+      },
+      "EHR-WM": {
+        "correct": 27,
+        "accuracy": 0.7297297297297297,
+        "ci": [
+          0.631578947368421,
+          0.8709677419354839
+        ],
+        "by_true_mechanism": {
+          "0": [
+            21,
+            23
+          ],
+          "1": [
+            6,
+            14
+          ]
+        }
+      },
+      "discordant_classes": 0
+    },
+    "only_EHR_WM": {
+      "rows": 11,
+      "patients": 10,
+      "E": {
+        "correct": 11,
+        "accuracy": 1.0,
+        "ci": [
+          1.0,
+          1.0
+        ],
+        "by_true_mechanism": {
+          "0": [
+            4,
+            4
+          ],
+          "1": [
+            7,
+            7
+          ]
+        }
+      },
+      "EHR-WM": {
+        "correct": 11,
+        "accuracy": 1.0,
+        "ci": [
+          1.0,
+          1.0
+        ],
+        "by_true_mechanism": {
+          "0": [
+            4,
+            4
+          ],
+          "1": [
+            7,
+            7
+          ]
+        }
+      },
+      "discordant_classes": 0
+    },
+    "both": {
+      "rows": 12,
+      "patients": 12,
+      "E": {
+        "correct": 11,
+        "accuracy": 0.9166666666666666,
+        "ci": [
+          0.7272727272727273,
+          1.0
+        ],
+        "by_true_mechanism": {
+          "0": [
+            3,
+            4
+          ],
+          "1": [
+            8,
+            8
+          ]
+        }
+      },
+      "EHR-WM": {
+        "correct": 11,
+        "accuracy": 0.9166666666666666,
+        "ci": [
+          0.7272727272727273,
+          1.0
+        ],
+        "by_true_mechanism": {
+          "0": [
+            3,
+            4
+          ],
+          "1": [
+            8,
+            8
+          ]
+        }
+      },
+      "discordant_classes": 0
+    }
+  }
+}

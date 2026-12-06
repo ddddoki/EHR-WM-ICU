@@ -1,0 +1,26 @@
+{
+  "train": {
+    "rows": 36000,
+    "patients": 3000,
+    "reconstruction_max": 4.440892098500626e-16,
+    "meta_sha256": "aa1f238cde4e299ad9afc5b5b9ac8511af8c161b5f6ce371768f211440784e41"
+  },
+  "dev": {
+    "rows": 2064,
+    "patients": 86,
+    "reconstruction_max": 8.881784197001252e-16,
+    "meta_sha256": "215960b82b2fd2a6519a993decb2eb2df3c20c4efc776d48023d4ab0e63ef197"
+  },
+  "cal": {
+    "rows": 2088,
+    "patients": 87,
+    "reconstruction_max": 2.220446049250313e-16,
+    "meta_sha256": "e549dc216bf913f548fad5492a07f091c5f6df154262233e0d5b6bd21909edd5"
+  },
+  "blind": {
+    "rows": 1944,
+    "patients": 81,
+    "reconstruction_max": 4.440892098500626e-16,
+    "meta_sha256": "e513c33e8784b4253fd895f2657260d86bb592a9f4f303c08aa33fab074ab1ca"
+  }
+}

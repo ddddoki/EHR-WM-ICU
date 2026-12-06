@@ -1,0 +1,397 @@
+{
+  "review_complete": true,
+  "created": "2026-11-27T19:44:04.060872+08:00",
+  "scientific_primary_passed": false,
+  "clinical_holdout_used": false,
+  "scope": "Descriptive post-run review; no thresholds changed and no new experiment launched",
+  "calibration": [
+    {
+      "variable": "hr",
+      "stratum": "low",
+      "minimum_n": 66,
+      "maximum_n": 82,
+      "insufficient_cells": 0,
+      "cells": 24,
+      "cutoff": 6.380438531812558
+    },
+    {
+      "variable": "hr",
+      "stratum": "high",
+      "minimum_n": 14,
+      "maximum_n": 30,
+      "insufficient_cells": 18,
+      "cells": 24,
+      "cutoff": null
+    },
+    {
+      "variable": "map",
+      "stratum": "low",
+      "minimum_n": 59,
+      "maximum_n": 67,
+      "insufficient_cells": 0,
+      "cells": 12,
+      "cutoff": 6.383351986092748
+    },
+    {
+      "variable": "map",
+      "stratum": "high",
+      "minimum_n": 17,
+      "maximum_n": 25,
+      "insufficient_cells": 12,
+      "cells": 12,
+      "cutoff": null
+    }
+  ],
+  "b8_fixed_aggregates": [
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "patients": 50,
+      "true_alarms": 136,
+      "true_n": 150,
+      "true_detection": 0.9066666666666666,
+      "false_abstention_count": 41,
+      "false_n": 750,
+      "max_conditional_false_alarm": 0.013986013986013986,
+      "conditional_false_defined_events": 5,
+      "min_false_eligibility": 0.8666666666666667,
+      "minimum_marginal_coverage": 0.9466666666666667,
+      "false_abstention": 0.05466666666666667,
+      "patient_cluster_true_detection95": [
+        0.84,
+        0.96
+      ],
+      "patient_cluster_false_abstention95": [
+        0.02266666666666667,
+        0.10133333333333333
+      ]
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "patients": 50,
+      "true_alarms": 0,
+      "true_n": 50,
+      "true_detection": 0.0,
+      "false_abstention_count": 250,
+      "false_n": 250,
+      "max_conditional_false_alarm": null,
+      "conditional_false_defined_events": 0,
+      "min_false_eligibility": 0.0,
+      "minimum_marginal_coverage": 0.88,
+      "false_abstention": 1.0,
+      "patient_cluster_true_detection95": [
+        0.0,
+        0.0
+      ],
+      "patient_cluster_false_abstention95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "patients": 50,
+      "true_alarms": 16,
+      "true_n": 50,
+      "true_detection": 0.32,
+      "false_abstention_count": 185,
+      "false_n": 250,
+      "max_conditional_false_alarm": 0.0,
+      "conditional_false_defined_events": 4,
+      "min_false_eligibility": 0.0,
+      "minimum_marginal_coverage": 0.86,
+      "false_abstention": 0.74,
+      "patient_cluster_true_detection95": [
+        0.2,
+        0.46
+      ],
+      "patient_cluster_false_abstention95": [
+        0.66,
+        0.8160999999999994
+      ]
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "strong_input",
+      "patients": 50,
+      "true_alarms": 84,
+      "true_n": 150,
+      "true_detection": 0.56,
+      "false_abstention_count": 119,
+      "false_n": 750,
+      "max_conditional_false_alarm": 0.0234375,
+      "conditional_false_defined_events": 5,
+      "min_false_eligibility": 0.76,
+      "minimum_marginal_coverage": 0.9,
+      "false_abstention": 0.15866666666666668,
+      "patient_cluster_true_detection95": [
+        0.44666666666666666,
+        0.6666666666666666
+      ],
+      "patient_cluster_false_abstention95": [
+        0.09596666666666667,
+        0.23066666666666666
+      ]
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "closed",
+      "patients": 50,
+      "true_alarms": 0,
+      "true_n": 50,
+      "true_detection": 0.0,
+      "false_abstention_count": 250,
+      "false_n": 250,
+      "max_conditional_false_alarm": null,
+      "conditional_false_defined_events": 0,
+      "min_false_eligibility": 0.0,
+      "minimum_marginal_coverage": 0.9,
+      "false_abstention": 1.0,
+      "patient_cluster_true_detection95": [
+        0.0,
+        0.0
+      ],
+      "patient_cluster_false_abstention95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "combined",
+      "patients": 50,
+      "true_alarms": 0,
+      "true_n": 50,
+      "true_detection": 0.0,
+      "false_abstention_count": 250,
+      "false_n": 250,
+      "max_conditional_false_alarm": null,
+      "conditional_false_defined_events": 0,
+      "min_false_eligibility": 0.0,
+      "minimum_marginal_coverage": 0.52,
+      "false_abstention": 1.0,
+      "patient_cluster_true_detection95": [
+        0.0,
+        0.0
+      ],
+      "patient_cluster_false_abstention95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "patients": 15,
+      "true_alarms": 132,
+      "true_n": 150,
+      "true_detection": 0.88,
+      "false_abstention_count": 62,
+      "false_n": 750,
+      "max_conditional_false_alarm": 0.05,
+      "conditional_false_defined_events": 5,
+      "min_false_eligibility": 0.8866666666666667,
+      "minimum_marginal_coverage": 0.9066666666666666,
+      "false_abstention": 0.08266666666666667,
+      "patient_cluster_true_detection95": [
+        0.72,
+        1.0
+      ],
+      "patient_cluster_false_abstention95": [
+        0.004,
+        0.224
+      ]
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "patients": 15,
+      "true_alarms": 0,
+      "true_n": 30,
+      "true_detection": 0.0,
+      "false_abstention_count": 150,
+      "false_n": 150,
+      "max_conditional_false_alarm": null,
+      "conditional_false_defined_events": 0,
+      "min_false_eligibility": 0.0,
+      "minimum_marginal_coverage": 0.8666666666666667,
+      "false_abstention": 1.0,
+      "patient_cluster_true_detection95": [
+        0.0,
+        0.0
+      ],
+      "patient_cluster_false_abstention95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "patients": 15,
+      "true_alarms": 9,
+      "true_n": 30,
+      "true_detection": 0.3,
+      "false_abstention_count": 114,
+      "false_n": 150,
+      "max_conditional_false_alarm": 0.1111111111111111,
+      "conditional_false_defined_events": 4,
+      "min_false_eligibility": 0.0,
+      "minimum_marginal_coverage": 0.8666666666666667,
+      "false_abstention": 0.76,
+      "patient_cluster_true_detection95": [
+        0.13333333333333333,
+        0.5
+      ],
+      "patient_cluster_false_abstention95": [
+        0.6333333333333333,
+        0.8933333333333333
+      ]
+    }
+  ],
+  "high_domain": [
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "retention_range": [
+        0.26666666666666666,
+        0.2866666666666667
+      ],
+      "patient_range": [
+        14,
+        15
+      ],
+      "attempt_range": [
+        40,
+        43
+      ]
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "retention_range": [
+        0.2866666666666667,
+        0.32
+      ],
+      "patient_range": [
+        15,
+        17
+      ],
+      "attempt_range": [
+        43,
+        48
+      ]
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "retention_range": [
+        0.31333333333333335,
+        0.3333333333333333
+      ],
+      "patient_range": [
+        5,
+        5
+      ],
+      "attempt_range": [
+        47,
+        50
+      ]
+    }
+  ],
+  "new_method_status": {
+    "hr": {
+      "ROBUST_ALL_W2": {
+        "cutoff": null,
+        "qualified": false,
+        "reason": "insufficient_eligible_cell_calibration"
+      },
+      "ROBUST_HIGH_W2": {
+        "cutoff": null,
+        "qualified": false,
+        "reason": "insufficient_eligible_cell_calibration"
+      },
+      "ROBUST_HIGH_W3": {
+        "cutoff": null,
+        "qualified": false,
+        "reason": "insufficient_eligible_cell_calibration"
+      },
+      "ROBUST_HIGH_W4": {
+        "cutoff": null,
+        "qualified": false,
+        "reason": "insufficient_eligible_cell_calibration"
+      },
+      "POINT_ALL": {
+        "cutoff": null,
+        "qualified": false,
+        "reason": "insufficient_eligible_cell_calibration"
+      }
+    },
+    "map": {
+      "ROBUST_ALL_W2": {
+        "cutoff": null,
+        "qualified": false,
+        "reason": "insufficient_eligible_cell_calibration"
+      },
+      "ROBUST_HIGH_W2": {
+        "cutoff": null,
+        "qualified": false,
+        "reason": "insufficient_eligible_cell_calibration"
+      },
+      "ROBUST_HIGH_W3": {
+        "cutoff": null,
+        "qualified": false,
+        "reason": "insufficient_eligible_cell_calibration"
+      },
+      "ROBUST_HIGH_W4": {
+        "cutoff": null,
+        "qualified": false,
+        "reason": "insufficient_eligible_cell_calibration"
+      },
+      "POINT_ALL": {
+        "cutoff": null,
+        "qualified": false,
+        "reason": "insufficient_eligible_cell_calibration"
+      }
+    }
+  },
+  "primary_gate": {
+    "variable": "hr",
+    "tau": 0.5,
+    "regime": "strong_input",
+    "domain": "high",
+    "method": "ROBUST_HIGH_W2",
+    "classification_gate": false,
+    "coverage_gate": false,
+    "retention_and_patients_gate": false,
+    "strict_mc_gate": false,
+    "primary": true,
+    "failed_checks": [
+      "calibration_qualified",
+      "null_eligible",
+      "null_conditional_false",
+      "driver_eligible",
+      "driver_conditional_false",
+      "feedback_eligible",
+      "feedback_conditional_false",
+      "co_eligible",
+      "co_conditional_false",
+      "delay_eligible",
+      "delay_conditional_false",
+      "true_detection"
+    ]
+  },
+  "coverage_note": "High-stratum robust intervals are unavailable: empirical coverage is not estimable. Mechanical summary counts missing intervals as failures; 0% is not estimated coverage of an existing interval.",
+  "uncertainty_note": "Added 2000-resample patient-cluster percentile intervals are post hoc descriptive; frozen Wilson MC gates describe replicate-level proportions and do not certify new-patient generalization."
+}

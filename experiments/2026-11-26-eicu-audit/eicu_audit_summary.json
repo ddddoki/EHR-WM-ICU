@@ -1,0 +1,3099 @@
+{
+  "schema_version": 1,
+  "kind": "eicu_sampling_audit",
+  "complete": true,
+  "protocol": {
+    "purpose": "Adult ICU HR/invasive-MAP sampling and dense-window availability audit before B2 simulations",
+    "clinical_endpoints_analyzed": false,
+    "predictor_trained": false,
+    "sources": [
+      "patient.csv.gz",
+      "hospital.csv.gz",
+      "vitalPeriodic.csv.gz"
+    ],
+    "cohort": {
+      "minimum_age": 18,
+      "over89": "adult, age band 90+; no exact age imputed",
+      "unknown_age": "exclude and count",
+      "valid_exit": "unitdischargeoffset > 0",
+      "first_selection_before_age_and_exit_qc": true,
+      "representative_selection": "among first-hospital units, minimal sha256(seed:patientunitstayid) per uniquepid before age/LOS/vital filtering",
+      "groups": [
+        "all_adult",
+        "first_hospital",
+        "patient_representative"
+      ],
+      "unit_types": [
+        "Med-Surg ICU",
+        "MICU",
+        "CCU-CTICU",
+        "Neuro ICU",
+        "Cardiac ICU",
+        "SICU",
+        "CSICU",
+        "CTICU"
+      ],
+      "no_first_ever_claim": true
+    },
+    "observations": {
+      "hr": {
+        "column": "heartrate",
+        "lower_exclusive": 0,
+        "upper_inclusive": 300
+      },
+      "map": {
+        "column": "systemicmean",
+        "lower_exclusive": 0,
+        "upper_inclusive": 250
+      },
+      "time_range": "0 <= observationoffset < unitdischargeoffset",
+      "duplicates": "median of valid values per stay and exact offset; preserve raw count, valid count, sum, min/max and disagreements",
+      "aggregation": "source is nominal 1-minute averages archived as 5-minute medians; bucket-edge convention not independently recoverable",
+      "availability": "observationoffset only; no independent storetime or acquisition/availability delay reconstruction"
+    },
+    "windows": {
+      "length_hours": [
+        24,
+        48
+      ],
+      "first_anchor_minutes": 1440,
+      "step_minutes": 60,
+      "anchor_exit": "strictly before unitdischargeoffset",
+      "interval": "(anchor-window, anchor]",
+      "anchor_sets": [
+        "hourly",
+        "at24h",
+        "at48h"
+      ],
+      "keep_empty_and_incomplete": true,
+      "full_history": "anchor >= window length",
+      "max_gap_includes_both_window_edges": true,
+      "bin_width_minutes": 5,
+      "right_closed_bin": "floor((integer_observationoffset - 1)/5)",
+      "bin_denominator": "window_minutes / 5, fixed at 288 or 576",
+      "joint": "both variable rules plus common occupied 5-minute-bin fraction; report exact co-observed timestamp count separately"
+    },
+    "density_rules": {
+      "primary": {
+        "min_bin_fraction": 0.95,
+        "max_gap_minutes": 15,
+        "max_edge_gap_minutes": 5
+      },
+      "relaxed": {
+        "min_bin_fraction": 0.9,
+        "max_gap_minutes": 30,
+        "max_edge_gap_minutes": 10
+      },
+      "strict": {
+        "min_bin_fraction": 0.98,
+        "max_gap_minutes": 10,
+        "max_edge_gap_minutes": 5
+      }
+    },
+    "constant_value_audit": {
+      "maximum_interobservation_gap_minutes": 10,
+      "long_run_flag_minutes": 60,
+      "exclude": false
+    },
+    "interpretation": "Prespecified engineering density thresholds, not independent observations or OU identifiability proof. Hourly any-pass counts are candidate supply, distinct from fixed-anchor representativeness.",
+    "official_sources": []
+  },
+  "cohort": {
+    "source": {
+      "stays": 200859,
+      "patients": 139367,
+      "hospitalizations": 166355,
+      "hospitals": 208
+    },
+    "age_groups": [
+      {
+        "age_group": "90+",
+        "stays": 7081
+      },
+      {
+        "age_group": "adult_numeric",
+        "stays": 193153
+      },
+      {
+        "age_group": "under18",
+        "stays": 530
+      },
+      {
+        "age_group": "missing_or_invalid",
+        "stays": 95
+      }
+    ],
+    "unit_types": [
+      {
+        "unit_type": "Med-Surg ICU",
+        "stays": 113222
+      },
+      {
+        "unit_type": "MICU",
+        "stays": 17465
+      },
+      {
+        "unit_type": "CCU-CTICU",
+        "stays": 15290
+      },
+      {
+        "unit_type": "Neuro ICU",
+        "stays": 14451
+      },
+      {
+        "unit_type": "Cardiac ICU",
+        "stays": 12467
+      },
+      {
+        "unit_type": "SICU",
+        "stays": 12181
+      },
+      {
+        "unit_type": "CSICU",
+        "stays": 9625
+      },
+      {
+        "unit_type": "CTICU",
+        "stays": 6158
+      }
+    ],
+    "groups": [
+      {
+        "cohort_group": "all_adult",
+        "stays": 199028,
+        "patients": 138811,
+        "hospitalizations": 165726,
+        "hospitals": 208,
+        "stays_without_hourly_anchor": 66533
+      },
+      {
+        "cohort_group": "first_hospital",
+        "stays": 165290,
+        "patients": 138485,
+        "hospitalizations": 165290,
+        "hospitals": 208,
+        "stays_without_hourly_anchor": 49349
+      },
+      {
+        "cohort_group": "patient_representative",
+        "stays": 138434,
+        "patients": 138434,
+        "hospitalizations": 138434,
+        "hospitals": 208,
+        "stays_without_hourly_anchor": 41905
+      }
+    ],
+    "selection_quality": {
+      "nonadult_or_unknown": 625,
+      "adult_invalid_exit": 1206,
+      "first_hospital_offset_ties": 290,
+      "first_hospital_visit_number_not_one": 7913,
+      "first_selected_excluded_no_replacement": 1065
+    }
+  },
+  "source_quality": {
+    "source_rows": 146671642,
+    "invalid_source_offsets": 0,
+    "orphan_rows": 0,
+    "cohort_rows": 146357003,
+    "inside_icu_rows": 145698568,
+    "outside_icu_rows": 658435,
+    "variables": {
+      "hr": [
+        {
+          "reason": "missing",
+          "rows": 659296
+        },
+        {
+          "reason": "zero",
+          "rows": 26793
+        },
+        {
+          "reason": "valid",
+          "rows": 145012479
+        }
+      ],
+      "map": [
+        {
+          "reason": "negative",
+          "rows": 16833
+        },
+        {
+          "reason": "missing",
+          "rows": 117738518
+        },
+        {
+          "reason": "above_upper",
+          "rows": 73561
+        },
+        {
+          "reason": "zero",
+          "rows": 5352
+        },
+        {
+          "reason": "valid",
+          "rows": 27864304
+        }
+      ]
+    },
+    "deduplication": {
+      "unique_stay_offsets": 145698514,
+      "contributing_rows": 145698568,
+      "duplicate_stay_offsets": 54,
+      "hr_unique_valid_offsets": 145012425,
+      "map_unique_valid_offsets": 27864294,
+      "exact_joint_valid_offsets": 27814861,
+      "hr_disagreement_offsets": 21,
+      "map_disagreement_offsets": 5,
+      "map_range_over10_offsets": 0
+    },
+    "any_valid_measurement": [
+      {
+        "cohort_group": "all_adult",
+        "variable": "hr",
+        "stays": 190999,
+        "patients": 136375,
+        "hospitalizations": 162618,
+        "hospitals": 206
+      },
+      {
+        "cohort_group": "all_adult",
+        "variable": "map",
+        "stays": 46592,
+        "patients": 41599,
+        "hospitalizations": 43988,
+        "hospitals": 189
+      },
+      {
+        "cohort_group": "first_hospital",
+        "variable": "hr",
+        "stays": 160921,
+        "patients": 135086,
+        "hospitalizations": 160921,
+        "hospitals": 206
+      },
+      {
+        "cohort_group": "first_hospital",
+        "variable": "map",
+        "stays": 41233,
+        "patients": 39128,
+        "hospitalizations": 41233,
+        "hospitals": 188
+      },
+      {
+        "cohort_group": "patient_representative",
+        "variable": "hr",
+        "stays": 134669,
+        "patients": 134669,
+        "hospitalizations": 134669,
+        "hospitals": 206
+      },
+      {
+        "cohort_group": "patient_representative",
+        "variable": "map",
+        "stays": 36144,
+        "patients": 36144,
+        "hospitalizations": 36144,
+        "hospitals": 187
+      }
+    ]
+  },
+  "window_summaries": [
+    {
+      "anchor_set": "at24h",
+      "window_hours": 24,
+      "n_windows": 132495,
+      "patients_with_windows": 104251,
+      "stays_with_windows": 132495,
+      "hospitalizations_with_windows": 121071,
+      "hospitals": 208,
+      "full_windows": 132495,
+      "patients_with_full_windows": 104251,
+      "hr_empty_windows": 2494,
+      "hr_n_obs_quantiles": [
+        245.0,
+        284.0,
+        288.0,
+        288.0
+      ],
+      "hr_span_minutes_quantiles": [
+        1330.0,
+        1430.0,
+        1435.0,
+        1435.0
+      ],
+      "hr_max_gap_minutes_quantiles": [
+        5.0,
+        20.0,
+        179.0,
+        347.0
+      ],
+      "hr_bin_fraction_quantiles": [
+        0.8506944444444444,
+        0.9861111111111112,
+        1.0,
+        1.0
+      ],
+      "map_empty_windows": 99356,
+      "map_n_obs_quantiles": [
+        0.0,
+        0.0,
+        263.0,
+        284.0
+      ],
+      "map_span_minutes_quantiles": [
+        0.0,
+        0.0,
+        1360.0,
+        1430.0
+      ],
+      "map_max_gap_minutes_quantiles": [
+        104.0,
+        1440.0,
+        1440.0,
+        1440.0
+      ],
+      "map_bin_fraction_quantiles": [
+        0.0,
+        0.0,
+        0.9131944444444444,
+        0.9861111111111112
+      ],
+      "exact_coobserved_timestamps_sum_over_overlapping_windows": 7114529,
+      "cohort_group": "all_adult",
+      "rules": {
+        "primary": {
+          "hr": {
+            "windows": 23606,
+            "stays": 23606,
+            "patients": 20847,
+            "fraction_all_windows": 0.17816521378165215,
+            "fraction_full_windows": 0.17816521378165215
+          },
+          "map": {
+            "windows": 2274,
+            "stays": 2274,
+            "patients": 2246,
+            "fraction_all_windows": 0.017162911807992755,
+            "fraction_full_windows": 0.017162911807992755
+          },
+          "joint": {
+            "windows": 2213,
+            "stays": 2213,
+            "patients": 2187,
+            "fraction_all_windows": 0.01670251707611608,
+            "fraction_full_windows": 0.01670251707611608
+          }
+        },
+        "relaxed": {
+          "hr": {
+            "windows": 63152,
+            "stays": 63152,
+            "patients": 54138,
+            "fraction_all_windows": 0.476636854220914,
+            "fraction_full_windows": 0.476636854220914
+          },
+          "map": {
+            "windows": 5943,
+            "stays": 5943,
+            "patients": 5844,
+            "fraction_all_windows": 0.044854522812181594,
+            "fraction_full_windows": 0.044854522812181594
+          },
+          "joint": {
+            "windows": 5875,
+            "stays": 5875,
+            "patients": 5782,
+            "fraction_all_windows": 0.04434129589795841,
+            "fraction_full_windows": 0.04434129589795841
+          }
+        },
+        "strict": {
+          "hr": {
+            "windows": 21864,
+            "stays": 21864,
+            "patients": 19405,
+            "fraction_all_windows": 0.16501754783199366,
+            "fraction_full_windows": 0.16501754783199366
+          },
+          "map": {
+            "windows": 2139,
+            "stays": 2139,
+            "patients": 2114,
+            "fraction_all_windows": 0.016144005434167327,
+            "fraction_full_windows": 0.016144005434167327
+          },
+          "joint": {
+            "windows": 2054,
+            "stays": 2054,
+            "patients": 2032,
+            "fraction_all_windows": 0.015502471791388354,
+            "fraction_full_windows": 0.015502471791388354
+          }
+        }
+      }
+    },
+    {
+      "anchor_set": "at24h",
+      "window_hours": 48,
+      "n_windows": 132495,
+      "patients_with_windows": 104251,
+      "stays_with_windows": 132495,
+      "hospitalizations_with_windows": 121071,
+      "hospitals": 208,
+      "full_windows": 0,
+      "patients_with_full_windows": 0,
+      "hr_empty_windows": 2494,
+      "hr_n_obs_quantiles": [
+        245.0,
+        284.0,
+        288.0,
+        288.0
+      ],
+      "hr_span_minutes_quantiles": [
+        1330.0,
+        1430.0,
+        1435.0,
+        1440.0
+      ],
+      "hr_max_gap_minutes_quantiles": [
+        1442.0,
+        1447.0,
+        1521.0,
+        1656.0
+      ],
+      "hr_bin_fraction_quantiles": [
+        0.4253472222222222,
+        0.4930555555555556,
+        0.5,
+        0.5
+      ],
+      "map_empty_windows": 99355,
+      "map_n_obs_quantiles": [
+        0.0,
+        0.0,
+        263.0,
+        284.0
+      ],
+      "map_span_minutes_quantiles": [
+        0.0,
+        0.0,
+        1360.0,
+        1430.0
+      ],
+      "map_max_gap_minutes_quantiles": [
+        1450.0,
+        2880.0,
+        2880.0,
+        2880.0
+      ],
+      "map_bin_fraction_quantiles": [
+        0.0,
+        0.0,
+        0.4565972222222222,
+        0.4930555555555556
+      ],
+      "exact_coobserved_timestamps_sum_over_overlapping_windows": 7115968,
+      "cohort_group": "all_adult",
+      "rules": {
+        "primary": {
+          "hr": {
+            "windows": 0,
+            "stays": 0,
+            "patients": 0,
+            "fraction_all_windows": 0.0,
+            "fraction_full_windows": null
+          },
+          "map": {
+            "windows": 0,
+            "stays": 0,
+            "patients": 0,
+            "fraction_all_windows": 0.0,
+            "fraction_full_windows": null
+          },
+          "joint": {
+            "windows": 0,
+            "stays": 0,
+            "patients": 0,
+            "fraction_all_windows": 0.0,
+            "fraction_full_windows": null
+          }
+        },
+        "relaxed": {
+          "hr": {
+            "windows": 0,
+            "stays": 0,
+            "patients": 0,
+            "fraction_all_windows": 0.0,
+            "fraction_full_windows": null
+          },
+          "map": {
+            "windows": 0,
+            "stays": 0,
+            "patients": 0,
+            "fraction_all_windows": 0.0,
+            "fraction_full_windows": null
+          },
+          "joint": {
+            "windows": 0,
+            "stays": 0,
+            "patients": 0,
+            "fraction_all_windows": 0.0,
+            "fraction_full_windows": null
+          }
+        },
+        "strict": {
+          "hr": {
+            "windows": 0,
+            "stays": 0,
+            "patients": 0,
+            "fraction_all_windows": 0.0,
+            "fraction_full_windows": null
+          },
+          "map": {
+            "windows": 0,
+            "stays": 0,
+            "patients": 0,
+            "fraction_all_windows": 0.0,
+            "fraction_full_windows": null
+          },
+          "joint": {
+            "windows": 0,
+            "stays": 0,
+            "patients": 0,
+            "fraction_all_windows": 0.0,
+            "fraction_full_windows": null
+          }
+        }
+      }
+    },
+    {
+      "anchor_set": "at48h",
+      "window_hours": 24,
+      "n_windows": 77668,
+      "patients_with_windows": 64242,
+      "stays_with_windows": 77668,
+      "hospitalizations_with_windows": 72255,
+      "hospitals": 206,
+      "full_windows": 77668,
+      "patients_with_full_windows": 64242,
+      "hr_empty_windows": 1506,
+      "hr_n_obs_quantiles": [
+        262.0,
+        288.0,
+        288.0,
+        288.0
+      ],
+      "hr_span_minutes_quantiles": [
+        1435.0,
+        1435.0,
+        1435.0,
+        1435.0
+      ],
+      "hr_max_gap_minutes_quantiles": [
+        5.0,
+        5.0,
+        115.0,
+        244.0
+      ],
+      "hr_bin_fraction_quantiles": [
+        0.9097222222222221,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "map_empty_windows": 58704,
+      "map_n_obs_quantiles": [
+        0.0,
+        0.0,
+        286.0,
+        288.0
+      ],
+      "map_span_minutes_quantiles": [
+        0.0,
+        0.0,
+        1435.0,
+        1435.0
+      ],
+      "map_max_gap_minutes_quantiles": [
+        14.0,
+        1440.0,
+        1440.0,
+        1440.0
+      ],
+      "map_bin_fraction_quantiles": [
+        0.0,
+        0.0,
+        0.9930555555555556,
+        1.0
+      ],
+      "exact_coobserved_timestamps_sum_over_overlapping_windows": 4364068,
+      "cohort_group": "all_adult",
+      "rules": {
+        "primary": {
+          "hr": {
+            "windows": 50799,
+            "stays": 50799,
+            "patients": 43702,
+            "fraction_all_windows": 0.6540531493021579,
+            "fraction_full_windows": 0.6540531493021579
+          },
+          "map": {
+            "windows": 8212,
+            "stays": 8212,
+            "patients": 7846,
+            "fraction_all_windows": 0.10573209043621569,
+            "fraction_full_windows": 0.10573209043621569
+          },
+          "joint": {
+            "windows": 7989,
+            "stays": 7989,
+            "patients": 7640,
+            "fraction_all_windows": 0.10286089509192975,
+            "fraction_full_windows": 0.10286089509192975
+          }
+        },
+        "relaxed": {
+          "hr": {
+            "windows": 58450,
+            "stays": 58450,
+            "patients": 49768,
+            "fraction_all_windows": 0.7525621877736004,
+            "fraction_full_windows": 0.7525621877736004
+          },
+          "map": {
+            "windows": 9189,
+            "stays": 9189,
+            "patients": 8758,
+            "fraction_all_windows": 0.11831127362620385,
+            "fraction_full_windows": 0.11831127362620385
+          },
+          "joint": {
+            "windows": 9095,
+            "stays": 9095,
+            "patients": 8673,
+            "fraction_all_windows": 0.11710099397435238,
+            "fraction_full_windows": 0.11710099397435238
+          }
+        },
+        "strict": {
+          "hr": {
+            "windows": 46437,
+            "stays": 46437,
+            "patients": 40180,
+            "fraction_all_windows": 0.5978910233300716,
+            "fraction_full_windows": 0.5978910233300716
+          },
+          "map": {
+            "windows": 7647,
+            "stays": 7647,
+            "patients": 7329,
+            "fraction_all_windows": 0.09845753720966163,
+            "fraction_full_windows": 0.09845753720966163
+          },
+          "joint": {
+            "windows": 7288,
+            "stays": 7288,
+            "patients": 6996,
+            "fraction_all_windows": 0.09383529896482463,
+            "fraction_full_windows": 0.09383529896482463
+          }
+        }
+      }
+    },
+    {
+      "anchor_set": "at48h",
+      "window_hours": 48,
+      "n_windows": 77668,
+      "patients_with_windows": 64242,
+      "stays_with_windows": 77668,
+      "hospitalizations_with_windows": 72255,
+      "hospitals": 206,
+      "full_windows": 77668,
+      "patients_with_full_windows": 64242,
+      "hr_empty_windows": 1210,
+      "hr_n_obs_quantiles": [
+        513.0,
+        568.0,
+        576.0,
+        576.0
+      ],
+      "hr_span_minutes_quantiles": [
+        2765.0,
+        2870.0,
+        2875.0,
+        2875.0
+      ],
+      "hr_max_gap_minutes_quantiles": [
+        5.0,
+        31.0,
+        240.0,
+        440.0
+      ],
+      "hr_bin_fraction_quantiles": [
+        0.890625,
+        0.9861111111111112,
+        1.0,
+        1.0
+      ],
+      "map_empty_windows": 54108,
+      "map_n_obs_quantiles": [
+        0.0,
+        0.0,
+        526.0,
+        562.0
+      ],
+      "map_span_minutes_quantiles": [
+        0.0,
+        0.0,
+        2730.0,
+        2860.0
+      ],
+      "map_max_gap_minutes_quantiles": [
+        195.0,
+        2880.0,
+        2880.0,
+        2880.0
+      ],
+      "map_bin_fraction_quantiles": [
+        0.0,
+        0.0,
+        0.9131944444444444,
+        0.9756944444444444
+      ],
+      "exact_coobserved_timestamps_sum_over_overlapping_windows": 9179942,
+      "cohort_group": "all_adult",
+      "rules": {
+        "primary": {
+          "hr": {
+            "windows": 10868,
+            "stays": 10868,
+            "patients": 9939,
+            "fraction_all_windows": 0.13992892825874234,
+            "fraction_full_windows": 0.13992892825874234
+          },
+          "map": {
+            "windows": 724,
+            "stays": 724,
+            "patients": 718,
+            "fraction_all_windows": 0.009321728382345367,
+            "fraction_full_windows": 0.009321728382345367
+          },
+          "joint": {
+            "windows": 695,
+            "stays": 695,
+            "patients": 689,
+            "fraction_all_windows": 0.008948344234433744,
+            "fraction_full_windows": 0.008948344234433744
+          }
+        },
+        "relaxed": {
+          "hr": {
+            "windows": 30642,
+            "stays": 30642,
+            "patients": 27427,
+            "fraction_all_windows": 0.39452541587268886,
+            "fraction_full_windows": 0.39452541587268886
+          },
+          "map": {
+            "windows": 2061,
+            "stays": 2061,
+            "patients": 2034,
+            "fraction_all_windows": 0.02653602513261575,
+            "fraction_full_windows": 0.02653602513261575
+          },
+          "joint": {
+            "windows": 2022,
+            "stays": 2022,
+            "patients": 1997,
+            "fraction_all_windows": 0.02603388783025184,
+            "fraction_full_windows": 0.02603388783025184
+          }
+        },
+        "strict": {
+          "hr": {
+            "windows": 9636,
+            "stays": 9636,
+            "patients": 8841,
+            "fraction_all_windows": 0.12406653963022093,
+            "fraction_full_windows": 0.12406653963022093
+          },
+          "map": {
+            "windows": 649,
+            "stays": 649,
+            "patients": 645,
+            "fraction_all_windows": 0.008356079723953237,
+            "fraction_full_windows": 0.008356079723953237
+          },
+          "joint": {
+            "windows": 610,
+            "stays": 610,
+            "patients": 608,
+            "fraction_all_windows": 0.007853942421589329,
+            "fraction_full_windows": 0.007853942421589329
+          }
+        }
+      }
+    },
+    {
+      "anchor_set": "hourly",
+      "window_hours": 24,
+      "n_windows": 8883848,
+      "patients_with_windows": 104251,
+      "stays_with_windows": 132495,
+      "hospitalizations_with_windows": 121071,
+      "hospitals": 208,
+      "full_windows": 8883848,
+      "patients_with_full_windows": 104251,
+      "hr_empty_windows": 186727,
+      "hr_n_obs_quantiles": [
+        265.0,
+        288.0,
+        288.0,
+        288.0
+      ],
+      "hr_span_minutes_quantiles": [
+        1435.0,
+        1435.0,
+        1435.0,
+        1435.0
+      ],
+      "hr_max_gap_minutes_quantiles": [
+        5.0,
+        5.0,
+        105.0,
+        225.0
+      ],
+      "hr_bin_fraction_quantiles": [
+        0.9201388888888888,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "map_empty_windows": 6699120,
+      "map_n_obs_quantiles": [
+        0.0,
+        0.0,
+        287.0,
+        288.0
+      ],
+      "map_span_minutes_quantiles": [
+        0.0,
+        0.0,
+        1435.0,
+        1435.0
+      ],
+      "map_max_gap_minutes_quantiles": [
+        10.0,
+        1440.0,
+        1440.0,
+        1440.0
+      ],
+      "map_bin_fraction_quantiles": [
+        0.0,
+        0.0,
+        0.9965277777777778,
+        1.0
+      ],
+      "exact_coobserved_timestamps_sum_over_overlapping_windows": 518328914,
+      "cohort_group": "all_adult",
+      "rules": {
+        "primary": {
+          "hr": {
+            "windows": 6036689,
+            "stays": 107260,
+            "patients": 86269,
+            "fraction_all_windows": 0.6795128642453135,
+            "fraction_full_windows": 0.6795128642453135
+          },
+          "map": {
+            "windows": 1076176,
+            "stays": 19969,
+            "patients": 18633,
+            "fraction_all_windows": 0.12113849764201279,
+            "fraction_full_windows": 0.12113849764201279
+          },
+          "joint": {
+            "windows": 1046680,
+            "stays": 19797,
+            "patients": 18483,
+            "fraction_all_windows": 0.11781831476630397,
+            "fraction_full_windows": 0.11781831476630397
+          }
+        },
+        "relaxed": {
+          "hr": {
+            "windows": 6867359,
+            "stays": 115196,
+            "patients": 92191,
+            "fraction_all_windows": 0.7730162650238951,
+            "fraction_full_windows": 0.7730162650238951
+          },
+          "map": {
+            "windows": 1187709,
+            "stays": 21287,
+            "patients": 19854,
+            "fraction_all_windows": 0.13369307984558043,
+            "fraction_full_windows": 0.13369307984558043
+          },
+          "joint": {
+            "windows": 1176388,
+            "stays": 21230,
+            "patients": 19806,
+            "fraction_all_windows": 0.13241874467010242,
+            "fraction_full_windows": 0.13241874467010242
+          }
+        },
+        "strict": {
+          "hr": {
+            "windows": 5585565,
+            "stays": 102310,
+            "patients": 82595,
+            "fraction_all_windows": 0.6287326167669686,
+            "fraction_full_windows": 0.6287326167669686
+          },
+          "map": {
+            "windows": 1004379,
+            "stays": 19255,
+            "patients": 17972,
+            "fraction_all_windows": 0.11305675198405016,
+            "fraction_full_windows": 0.11305675198405016
+          },
+          "joint": {
+            "windows": 956656,
+            "stays": 18941,
+            "patients": 17686,
+            "fraction_all_windows": 0.1076848680886931,
+            "fraction_full_windows": 0.1076848680886931
+          }
+        }
+      }
+    },
+    {
+      "anchor_set": "hourly",
+      "window_hours": 48,
+      "n_windows": 8883848,
+      "patients_with_windows": 104251,
+      "stays_with_windows": 132495,
+      "hospitalizations_with_windows": 121071,
+      "hospitals": 208,
+      "full_windows": 6377990,
+      "patients_with_full_windows": 64242,
+      "hr_empty_windows": 165727,
+      "hr_n_obs_quantiles": [
+        333.0,
+        567.0,
+        576.0,
+        576.0
+      ],
+      "hr_span_minutes_quantiles": [
+        1710.0,
+        2875.0,
+        2875.0,
+        2875.0
+      ],
+      "hr_max_gap_minutes_quantiles": [
+        5.0,
+        35.0,
+        1158.0,
+        1386.0
+      ],
+      "hr_bin_fraction_quantiles": [
+        0.578125,
+        0.984375,
+        1.0,
+        1.0
+      ],
+      "map_empty_windows": 6346619,
+      "map_n_obs_quantiles": [
+        0.0,
+        0.0,
+        555.0,
+        575.0
+      ],
+      "map_span_minutes_quantiles": [
+        0.0,
+        0.0,
+        2875.0,
+        2875.0
+      ],
+      "map_max_gap_minutes_quantiles": [
+        85.0,
+        2880.0,
+        2880.0,
+        2880.0
+      ],
+      "map_bin_fraction_quantiles": [
+        0.0,
+        0.0,
+        0.9635416666666666,
+        0.9982638888888888
+      ],
+      "exact_coobserved_timestamps_sum_over_overlapping_windows": 1015543031,
+      "cohort_group": "all_adult",
+      "rules": {
+        "primary": {
+          "hr": {
+            "windows": 3528067,
+            "stays": 53932,
+            "patients": 45762,
+            "fraction_all_windows": 0.39713275148336624,
+            "fraction_full_windows": 0.5531628302960651
+          },
+          "map": {
+            "windows": 599015,
+            "stays": 10066,
+            "patients": 9510,
+            "fraction_all_windows": 0.06742742559305383,
+            "fraction_full_windows": 0.09391908736137874
+          },
+          "joint": {
+            "windows": 572113,
+            "stays": 9845,
+            "patients": 9312,
+            "fraction_all_windows": 0.06439923330520739,
+            "fraction_full_windows": 0.08970114409084994
+          }
+        },
+        "relaxed": {
+          "hr": {
+            "windows": 4284990,
+            "stays": 61334,
+            "patients": 51618,
+            "fraction_all_windows": 0.48233490712583105,
+            "fraction_full_windows": 0.6718401878961867
+          },
+          "map": {
+            "windows": 698804,
+            "stays": 11017,
+            "patients": 10380,
+            "fraction_all_windows": 0.07866005811895926,
+            "fraction_full_windows": 0.10956492562703923
+          },
+          "joint": {
+            "windows": 687869,
+            "stays": 10938,
+            "patients": 10314,
+            "fraction_all_windows": 0.07742917258377226,
+            "fraction_full_windows": 0.10785043563881411
+          }
+        },
+        "strict": {
+          "hr": {
+            "windows": 3159568,
+            "stays": 49713,
+            "patients": 42341,
+            "fraction_all_windows": 0.35565309086783115,
+            "fraction_full_windows": 0.495386163979561
+          },
+          "map": {
+            "windows": 534641,
+            "stays": 9514,
+            "patients": 9000,
+            "fraction_all_windows": 0.06018124128193098,
+            "fraction_full_windows": 0.08382593889297411
+          },
+          "joint": {
+            "windows": 493193,
+            "stays": 9135,
+            "patients": 8653,
+            "fraction_all_windows": 0.0555156954508902,
+            "fraction_full_windows": 0.07732733980454658
+          }
+        }
+      }
+    },
+    {
+      "anchor_set": "at24h",
+      "window_hours": 24,
+      "n_windows": 115941,
+      "patients_with_windows": 100269,
+      "stays_with_windows": 115941,
+      "hospitalizations_with_windows": 115941,
+      "hospitals": 208,
+      "full_windows": 115941,
+      "patients_with_full_windows": 100269,
+      "hr_empty_windows": 1676,
+      "hr_n_obs_quantiles": [
+        250.0,
+        284.0,
+        288.0,
+        288.0
+      ],
+      "hr_span_minutes_quantiles": [
+        1350.0,
+        1430.0,
+        1435.0,
+        1435.0
+      ],
+      "hr_max_gap_minutes_quantiles": [
+        5.0,
+        20.0,
+        157.0,
+        280.0
+      ],
+      "hr_bin_fraction_quantiles": [
+        0.8680555555555556,
+        0.9861111111111112,
+        1.0,
+        1.0
+      ],
+      "map_empty_windows": 86340,
+      "map_n_obs_quantiles": [
+        0.0,
+        0.0,
+        264.0,
+        284.0
+      ],
+      "map_span_minutes_quantiles": [
+        0.0,
+        0.0,
+        1360.0,
+        1430.0
+      ],
+      "map_max_gap_minutes_quantiles": [
+        101.0,
+        1440.0,
+        1440.0,
+        1440.0
+      ],
+      "map_bin_fraction_quantiles": [
+        0.0,
+        0.0,
+        0.9166666666666666,
+        0.9861111111111112
+      ],
+      "exact_coobserved_timestamps_sum_over_overlapping_windows": 6342997,
+      "cohort_group": "first_hospital",
+      "rules": {
+        "primary": {
+          "hr": {
+            "windows": 20445,
+            "stays": 20445,
+            "patients": 18726,
+            "fraction_all_windows": 0.1763396900147489,
+            "fraction_full_windows": 0.1763396900147489
+          },
+          "map": {
+            "windows": 1931,
+            "stays": 1931,
+            "patients": 1919,
+            "fraction_all_windows": 0.01665502281332747,
+            "fraction_full_windows": 0.01665502281332747
+          },
+          "joint": {
+            "windows": 1880,
+            "stays": 1880,
+            "patients": 1869,
+            "fraction_all_windows": 0.016215143909402197,
+            "fraction_full_windows": 0.016215143909402197
+          }
+        },
+        "relaxed": {
+          "hr": {
+            "windows": 55716,
+            "stays": 55716,
+            "patients": 50443,
+            "fraction_all_windows": 0.4805547649235387,
+            "fraction_full_windows": 0.4805547649235387
+          },
+          "map": {
+            "windows": 5152,
+            "stays": 5152,
+            "patients": 5116,
+            "fraction_all_windows": 0.04443639437300006,
+            "fraction_full_windows": 0.04443639437300006
+          },
+          "joint": {
+            "windows": 5098,
+            "stays": 5098,
+            "patients": 5064,
+            "fraction_all_windows": 0.043970640239432125,
+            "fraction_full_windows": 0.043970640239432125
+          }
+        },
+        "strict": {
+          "hr": {
+            "windows": 18981,
+            "stays": 18981,
+            "patients": 17460,
+            "fraction_all_windows": 0.1637125779491293,
+            "fraction_full_windows": 0.1637125779491293
+          },
+          "map": {
+            "windows": 1812,
+            "stays": 1812,
+            "patients": 1802,
+            "fraction_all_windows": 0.015628638704168498,
+            "fraction_full_windows": 0.015628638704168498
+          },
+          "joint": {
+            "windows": 1742,
+            "stays": 1742,
+            "patients": 1734,
+            "fraction_all_windows": 0.015024883345839695,
+            "fraction_full_windows": 0.015024883345839695
+          }
+        }
+      }
+    },
+    {
+      "anchor_set": "at24h",
+      "window_hours": 48,
+      "n_windows": 115941,
+      "patients_with_windows": 100269,
+      "stays_with_windows": 115941,
+      "hospitalizations_with_windows": 115941,
+      "hospitals": 208,
+      "full_windows": 0,
+      "patients_with_full_windows": 0,
+      "hr_empty_windows": 1676,
+      "hr_n_obs_quantiles": [
+        250.0,
+        284.0,
+        288.0,
+        288.0
+      ],
+      "hr_span_minutes_quantiles": [
+        1350.0,
+        1430.0,
+        1435.0,
+        1440.0
+      ],
+      "hr_max_gap_minutes_quantiles": [
+        1442.0,
+        1447.0,
+        1507.0,
+        1594.0
+      ],
+      "hr_bin_fraction_quantiles": [
+        0.4340277777777778,
+        0.4930555555555556,
+        0.5,
+        0.5
+      ],
+      "map_empty_windows": 86339,
+      "map_n_obs_quantiles": [
+        0.0,
+        0.0,
+        264.0,
+        284.0
+      ],
+      "map_span_minutes_quantiles": [
+        0.0,
+        0.0,
+        1360.0,
+        1430.0
+      ],
+      "map_max_gap_minutes_quantiles": [
+        1449.0,
+        2880.0,
+        2880.0,
+        2880.0
+      ],
+      "map_bin_fraction_quantiles": [
+        0.0,
+        0.0,
+        0.4583333333333333,
+        0.4930555555555556
+      ],
+      "exact_coobserved_timestamps_sum_over_overlapping_windows": 6344274,
+      "cohort_group": "first_hospital",
+      "rules": {
+        "primary": {
+          "hr": {
+            "windows": 0,
+            "stays": 0,
+            "patients": 0,
+            "fraction_all_windows": 0.0,
+            "fraction_full_windows": null
+          },
+          "map": {
+            "windows": 0,
+            "stays": 0,
+            "patients": 0,
+            "fraction_all_windows": 0.0,
+            "fraction_full_windows": null
+          },
+          "joint": {
+            "windows": 0,
+            "stays": 0,
+            "patients": 0,
+            "fraction_all_windows": 0.0,
+            "fraction_full_windows": null
+          }
+        },
+        "relaxed": {
+          "hr": {
+            "windows": 0,
+            "stays": 0,
+            "patients": 0,
+            "fraction_all_windows": 0.0,
+            "fraction_full_windows": null
+          },
+          "map": {
+            "windows": 0,
+            "stays": 0,
+            "patients": 0,
+            "fraction_all_windows": 0.0,
+            "fraction_full_windows": null
+          },
+          "joint": {
+            "windows": 0,
+            "stays": 0,
+            "patients": 0,
+            "fraction_all_windows": 0.0,
+            "fraction_full_windows": null
+          }
+        },
+        "strict": {
+          "hr": {
+            "windows": 0,
+            "stays": 0,
+            "patients": 0,
+            "fraction_all_windows": 0.0,
+            "fraction_full_windows": null
+          },
+          "map": {
+            "windows": 0,
+            "stays": 0,
+            "patients": 0,
+            "fraction_all_windows": 0.0,
+            "fraction_full_windows": null
+          },
+          "joint": {
+            "windows": 0,
+            "stays": 0,
+            "patients": 0,
+            "fraction_all_windows": 0.0,
+            "fraction_full_windows": null
+          }
+        }
+      }
+    },
+    {
+      "anchor_set": "at48h",
+      "window_hours": 24,
+      "n_windows": 67154,
+      "patients_with_windows": 60041,
+      "stays_with_windows": 67154,
+      "hospitalizations_with_windows": 67154,
+      "hospitals": 206,
+      "full_windows": 67154,
+      "patients_with_full_windows": 60041,
+      "hr_empty_windows": 964,
+      "hr_n_obs_quantiles": [
+        263.0,
+        288.0,
+        288.0,
+        288.0
+      ],
+      "hr_span_minutes_quantiles": [
+        1435.0,
+        1435.0,
+        1435.0,
+        1435.0
+      ],
+      "hr_max_gap_minutes_quantiles": [
+        5.0,
+        5.0,
+        110.0,
+        215.0
+      ],
+      "hr_bin_fraction_quantiles": [
+        0.9131944444444444,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "map_empty_windows": 50492,
+      "map_n_obs_quantiles": [
+        0.0,
+        0.0,
+        286.0,
+        288.0
+      ],
+      "map_span_minutes_quantiles": [
+        0.0,
+        0.0,
+        1435.0,
+        1435.0
+      ],
+      "map_max_gap_minutes_quantiles": [
+        15.0,
+        1440.0,
+        1440.0,
+        1440.0
+      ],
+      "map_bin_fraction_quantiles": [
+        0.0,
+        0.0,
+        0.9930555555555556,
+        1.0
+      ],
+      "exact_coobserved_timestamps_sum_over_overlapping_windows": 3813068,
+      "cohort_group": "first_hospital",
+      "rules": {
+        "primary": {
+          "hr": {
+            "windows": 44019,
+            "stays": 44019,
+            "patients": 40262,
+            "fraction_all_windows": 0.655493343657861,
+            "fraction_full_windows": 0.655493343657861
+          },
+          "map": {
+            "windows": 7082,
+            "stays": 7082,
+            "patients": 6943,
+            "fraction_all_windows": 0.1054590940226941,
+            "fraction_full_windows": 0.1054590940226941
+          },
+          "joint": {
+            "windows": 6903,
+            "stays": 6903,
+            "patients": 6771,
+            "fraction_all_windows": 0.10279357893796348,
+            "fraction_full_windows": 0.10279357893796348
+          }
+        },
+        "relaxed": {
+          "hr": {
+            "windows": 50674,
+            "stays": 50674,
+            "patients": 46046,
+            "fraction_all_windows": 0.754593918456086,
+            "fraction_full_windows": 0.754593918456086
+          },
+          "map": {
+            "windows": 7950,
+            "stays": 7950,
+            "patients": 7783,
+            "fraction_all_windows": 0.1183846085117789,
+            "fraction_full_windows": 0.1183846085117789
+          },
+          "joint": {
+            "windows": 7876,
+            "stays": 7876,
+            "patients": 7711,
+            "fraction_all_windows": 0.11728266372814725,
+            "fraction_full_windows": 0.11728266372814725
+          }
+        },
+        "strict": {
+          "hr": {
+            "windows": 40201,
+            "stays": 40201,
+            "patients": 36921,
+            "fraction_all_windows": 0.5986389492807577,
+            "fraction_full_windows": 0.5986389492807577
+          },
+          "map": {
+            "windows": 6607,
+            "stays": 6607,
+            "patients": 6486,
+            "fraction_all_windows": 0.09838579980343688,
+            "fraction_full_windows": 0.09838579980343688
+          },
+          "joint": {
+            "windows": 6308,
+            "stays": 6308,
+            "patients": 6196,
+            "fraction_all_windows": 0.093933347231736,
+            "fraction_full_windows": 0.093933347231736
+          }
+        }
+      }
+    },
+    {
+      "anchor_set": "at48h",
+      "window_hours": 48,
+      "n_windows": 67154,
+      "patients_with_windows": 60041,
+      "stays_with_windows": 67154,
+      "hospitalizations_with_windows": 67154,
+      "hospitals": 206,
+      "full_windows": 67154,
+      "patients_with_full_windows": 60041,
+      "hr_empty_windows": 787,
+      "hr_n_obs_quantiles": [
+        517.0,
+        568.0,
+        575.0,
+        576.0
+      ],
+      "hr_span_minutes_quantiles": [
+        2785.0,
+        2870.0,
+        2875.0,
+        2875.0
+      ],
+      "hr_max_gap_minutes_quantiles": [
+        6.0,
+        30.0,
+        220.0,
+        379.0
+      ],
+      "hr_bin_fraction_quantiles": [
+        0.8975694444444444,
+        0.9861111111111112,
+        0.9982638888888888,
+        1.0
+      ],
+      "map_empty_windows": 46392,
+      "map_n_obs_quantiles": [
+        0.0,
+        0.0,
+        525.0,
+        561.0
+      ],
+      "map_span_minutes_quantiles": [
+        0.0,
+        0.0,
+        2730.0,
+        2860.0
+      ],
+      "map_max_gap_minutes_quantiles": [
+        198.0,
+        2880.0,
+        2880.0,
+        2880.0
+      ],
+      "map_bin_fraction_quantiles": [
+        0.0,
+        0.0,
+        0.9114583333333334,
+        0.9739583333333334
+      ],
+      "exact_coobserved_timestamps_sum_over_overlapping_windows": 8042447,
+      "cohort_group": "first_hospital",
+      "rules": {
+        "primary": {
+          "hr": {
+            "windows": 9260,
+            "stays": 9260,
+            "patients": 8718,
+            "fraction_all_windows": 0.1378920094112041,
+            "fraction_full_windows": 0.1378920094112041
+          },
+          "map": {
+            "windows": 579,
+            "stays": 579,
+            "patients": 577,
+            "fraction_all_windows": 0.008621973374631444,
+            "fraction_full_windows": 0.008621973374631444
+          },
+          "joint": {
+            "windows": 557,
+            "stays": 557,
+            "patients": 555,
+            "fraction_all_windows": 0.0082943681686869,
+            "fraction_full_windows": 0.0082943681686869
+          }
+        },
+        "relaxed": {
+          "hr": {
+            "windows": 26473,
+            "stays": 26473,
+            "patients": 24719,
+            "fraction_all_windows": 0.39421330077136135,
+            "fraction_full_windows": 0.39421330077136135
+          },
+          "map": {
+            "windows": 1680,
+            "stays": 1680,
+            "patients": 1669,
+            "fraction_all_windows": 0.025017124817583464,
+            "fraction_full_windows": 0.025017124817583464
+          },
+          "joint": {
+            "windows": 1653,
+            "stays": 1653,
+            "patients": 1642,
+            "fraction_all_windows": 0.02461506388301516,
+            "fraction_full_windows": 0.02461506388301516
+          }
+        },
+        "strict": {
+          "hr": {
+            "windows": 8192,
+            "stays": 8192,
+            "patients": 7732,
+            "fraction_all_windows": 0.1219882657771689,
+            "fraction_full_windows": 0.1219882657771689
+          },
+          "map": {
+            "windows": 523,
+            "stays": 523,
+            "patients": 522,
+            "fraction_all_windows": 0.007788069214045328,
+            "fraction_full_windows": 0.007788069214045328
+          },
+          "joint": {
+            "windows": 494,
+            "stays": 494,
+            "patients": 494,
+            "fraction_all_windows": 0.007356225988027519,
+            "fraction_full_windows": 0.007356225988027519
+          }
+        }
+      }
+    },
+    {
+      "anchor_set": "hourly",
+      "window_hours": 24,
+      "n_windows": 7631724,
+      "patients_with_windows": 100269,
+      "stays_with_windows": 115941,
+      "hospitalizations_with_windows": 115941,
+      "hospitals": 208,
+      "full_windows": 7631724,
+      "patients_with_full_windows": 100269,
+      "hr_empty_windows": 138113,
+      "hr_n_obs_quantiles": [
+        265.0,
+        288.0,
+        288.0,
+        288.0
+      ],
+      "hr_span_minutes_quantiles": [
+        1435.0,
+        1435.0,
+        1435.0,
+        1435.0
+      ],
+      "hr_max_gap_minutes_quantiles": [
+        5.0,
+        5.0,
+        100.0,
+        205.0
+      ],
+      "hr_bin_fraction_quantiles": [
+        0.9201388888888888,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "map_empty_windows": 5740613,
+      "map_n_obs_quantiles": [
+        0.0,
+        0.0,
+        287.0,
+        288.0
+      ],
+      "map_span_minutes_quantiles": [
+        0.0,
+        0.0,
+        1435.0,
+        1435.0
+      ],
+      "map_max_gap_minutes_quantiles": [
+        10.0,
+        1440.0,
+        1440.0,
+        1440.0
+      ],
+      "map_bin_fraction_quantiles": [
+        0.0,
+        0.0,
+        0.9965277777777778,
+        1.0
+      ],
+      "exact_coobserved_timestamps_sum_over_overlapping_windows": 446884582,
+      "cohort_group": "first_hospital",
+      "rules": {
+        "primary": {
+          "hr": {
+            "windows": 5182173,
+            "stays": 94435,
+            "patients": 82538,
+            "fraction_all_windows": 0.6790304523591262,
+            "fraction_full_windows": 0.6790304523591262
+          },
+          "map": {
+            "windows": 917398,
+            "stays": 17486,
+            "patients": 16929,
+            "fraction_all_windows": 0.12020848762350421,
+            "fraction_full_windows": 0.12020848762350421
+          },
+          "joint": {
+            "windows": 892186,
+            "stays": 17327,
+            "patients": 16786,
+            "fraction_all_windows": 0.11690490903497035,
+            "fraction_full_windows": 0.11690490903497035
+          }
+        },
+        "relaxed": {
+          "hr": {
+            "windows": 5903688,
+            "stays": 101517,
+            "patients": 88457,
+            "fraction_all_windows": 0.7735720002452919,
+            "fraction_full_windows": 0.7735720002452919
+          },
+          "map": {
+            "windows": 1014407,
+            "stays": 18686,
+            "patients": 18081,
+            "fraction_all_windows": 0.13291977015940304,
+            "fraction_full_windows": 0.13291977015940304
+          },
+          "joint": {
+            "windows": 1004689,
+            "stays": 18633,
+            "patients": 18036,
+            "fraction_all_windows": 0.13164640125874574,
+            "fraction_full_windows": 0.13164640125874574
+          }
+        },
+        "strict": {
+          "hr": {
+            "windows": 4793919,
+            "stays": 90078,
+            "patients": 78936,
+            "fraction_all_windows": 0.628156757241221,
+            "fraction_full_windows": 0.628156757241221
+          },
+          "map": {
+            "windows": 857340,
+            "stays": 16844,
+            "patients": 16312,
+            "fraction_all_windows": 0.11233896823312793,
+            "fraction_full_windows": 0.11233896823312793
+          },
+          "joint": {
+            "windows": 816731,
+            "stays": 16560,
+            "patients": 16044,
+            "fraction_all_windows": 0.10701789005996548,
+            "fraction_full_windows": 0.10701789005996548
+          }
+        }
+      }
+    },
+    {
+      "anchor_set": "hourly",
+      "window_hours": 48,
+      "n_windows": 7631724,
+      "patients_with_windows": 100269,
+      "stays_with_windows": 115941,
+      "hospitalizations_with_windows": 115941,
+      "hospitals": 208,
+      "full_windows": 5445465,
+      "patients_with_full_windows": 60041,
+      "hr_empty_windows": 122354,
+      "hr_n_obs_quantiles": [
+        335.0,
+        567.0,
+        576.0,
+        576.0
+      ],
+      "hr_span_minutes_quantiles": [
+        1725.0,
+        2875.0,
+        2875.0,
+        2875.0
+      ],
+      "hr_max_gap_minutes_quantiles": [
+        5.0,
+        35.0,
+        1149.0,
+        1385.0
+      ],
+      "hr_bin_fraction_quantiles": [
+        0.5815972222222222,
+        0.984375,
+        1.0,
+        1.0
+      ],
+      "map_empty_windows": 5431760,
+      "map_n_obs_quantiles": [
+        0.0,
+        0.0,
+        554.0,
+        575.0
+      ],
+      "map_span_minutes_quantiles": [
+        0.0,
+        0.0,
+        2875.0,
+        2875.0
+      ],
+      "map_max_gap_minutes_quantiles": [
+        88.0,
+        2880.0,
+        2880.0,
+        2880.0
+      ],
+      "map_bin_fraction_quantiles": [
+        0.0,
+        0.0,
+        0.9618055555555556,
+        0.9982638888888888
+      ],
+      "exact_coobserved_timestamps_sum_over_overlapping_windows": 874561104,
+      "cohort_group": "first_hospital",
+      "rules": {
+        "primary": {
+          "hr": {
+            "windows": 3002208,
+            "stays": 46655,
+            "patients": 42401,
+            "fraction_all_windows": 0.39338529538017886,
+            "fraction_full_windows": 0.5513226143221929
+          },
+          "map": {
+            "windows": 505591,
+            "stays": 8624,
+            "patients": 8401,
+            "fraction_all_windows": 0.06624859599220308,
+            "fraction_full_windows": 0.09284624912656679
+          },
+          "joint": {
+            "windows": 482717,
+            "stays": 8437,
+            "patients": 8225,
+            "fraction_all_windows": 0.06325137020154292,
+            "fraction_full_windows": 0.08864568957839229
+          }
+        },
+        "relaxed": {
+          "hr": {
+            "windows": 3653669,
+            "stays": 53096,
+            "patients": 47988,
+            "fraction_all_windows": 0.47874752808146626,
+            "fraction_full_windows": 0.6709562911523625
+          },
+          "map": {
+            "windows": 591208,
+            "stays": 9461,
+            "patients": 9205,
+            "fraction_all_windows": 0.07746716207242295,
+            "fraction_full_windows": 0.10856887336526816
+          },
+          "joint": {
+            "windows": 581817,
+            "stays": 9400,
+            "patients": 9150,
+            "fraction_all_windows": 0.07623664063323045,
+            "fraction_full_windows": 0.10684431908018874
+          }
+        },
+        "strict": {
+          "hr": {
+            "windows": 2688482,
+            "stays": 42932,
+            "patients": 39146,
+            "fraction_all_windows": 0.35227715258046544,
+            "fraction_full_windows": 0.49371027084004765
+          },
+          "map": {
+            "windows": 452615,
+            "stays": 8167,
+            "patients": 7962,
+            "fraction_all_windows": 0.05930704517092075,
+            "fraction_full_windows": 0.08311778700257921
+          },
+          "joint": {
+            "windows": 417919,
+            "stays": 7842,
+            "patients": 7651,
+            "fraction_all_windows": 0.0547607591679154,
+            "fraction_full_windows": 0.07674624664743966
+          }
+        }
+      }
+    },
+    {
+      "anchor_set": "at24h",
+      "window_hours": 24,
+      "n_windows": 96529,
+      "patients_with_windows": 96529,
+      "stays_with_windows": 96529,
+      "hospitalizations_with_windows": 96529,
+      "hospitals": 208,
+      "full_windows": 96529,
+      "patients_with_full_windows": 96529,
+      "hr_empty_windows": 1436,
+      "hr_n_obs_quantiles": [
+        249.0,
+        284.0,
+        288.0,
+        288.0
+      ],
+      "hr_span_minutes_quantiles": [
+        1345.0,
+        1430.0,
+        1435.0,
+        1435.0
+      ],
+      "hr_max_gap_minutes_quantiles": [
+        5.0,
+        20.0,
+        160.0,
+        285.0
+      ],
+      "hr_bin_fraction_quantiles": [
+        0.8645833333333335,
+        0.9861111111111112,
+        1.0,
+        1.0
+      ],
+      "map_empty_windows": 70592,
+      "map_n_obs_quantiles": [
+        0.0,
+        0.0,
+        267.0,
+        284.0
+      ],
+      "map_span_minutes_quantiles": [
+        0.0,
+        0.0,
+        1375.0,
+        1430.0
+      ],
+      "map_max_gap_minutes_quantiles": [
+        90.0,
+        1440.0,
+        1440.0,
+        1440.0
+      ],
+      "map_bin_fraction_quantiles": [
+        0.0,
+        0.0,
+        0.9270833333333334,
+        0.9861111111111112
+      ],
+      "exact_coobserved_timestamps_sum_over_overlapping_windows": 5571051,
+      "cohort_group": "patient_representative",
+      "rules": {
+        "primary": {
+          "hr": {
+            "windows": 16600,
+            "stays": 16600,
+            "patients": 16600,
+            "fraction_all_windows": 0.17196904557179707,
+            "fraction_full_windows": 0.17196904557179707
+          },
+          "map": {
+            "windows": 1691,
+            "stays": 1691,
+            "patients": 1691,
+            "fraction_all_windows": 0.01751805156999451,
+            "fraction_full_windows": 0.01751805156999451
+          },
+          "joint": {
+            "windows": 1645,
+            "stays": 1645,
+            "patients": 1645,
+            "fraction_all_windows": 0.017041510841301576,
+            "fraction_full_windows": 0.017041510841301576
+          }
+        },
+        "relaxed": {
+          "hr": {
+            "windows": 45839,
+            "stays": 45839,
+            "patients": 45839,
+            "fraction_all_windows": 0.4748728361425064,
+            "fraction_full_windows": 0.4748728361425064
+          },
+          "map": {
+            "windows": 4551,
+            "stays": 4551,
+            "patients": 4551,
+            "fraction_all_windows": 0.047146453397424605,
+            "fraction_full_windows": 0.047146453397424605
+          },
+          "joint": {
+            "windows": 4504,
+            "stays": 4504,
+            "patients": 4504,
+            "fraction_all_windows": 0.04665955308767313,
+            "fraction_full_windows": 0.04665955308767313
+          }
+        },
+        "strict": {
+          "hr": {
+            "windows": 15429,
+            "stays": 15429,
+            "patients": 15429,
+            "fraction_all_windows": 0.1598379761522444,
+            "fraction_full_windows": 0.1598379761522444
+          },
+          "map": {
+            "windows": 1592,
+            "stays": 1592,
+            "patients": 1592,
+            "fraction_all_windows": 0.016492453045198852,
+            "fraction_full_windows": 0.016492453045198852
+          },
+          "joint": {
+            "windows": 1530,
+            "stays": 1530,
+            "patients": 1530,
+            "fraction_all_windows": 0.015850159019569248,
+            "fraction_full_windows": 0.015850159019569248
+          }
+        }
+      }
+    },
+    {
+      "anchor_set": "at24h",
+      "window_hours": 48,
+      "n_windows": 96529,
+      "patients_with_windows": 96529,
+      "stays_with_windows": 96529,
+      "hospitalizations_with_windows": 96529,
+      "hospitals": 208,
+      "full_windows": 0,
+      "patients_with_full_windows": 0,
+      "hr_empty_windows": 1436,
+      "hr_n_obs_quantiles": [
+        249.0,
+        284.0,
+        288.0,
+        288.0
+      ],
+      "hr_span_minutes_quantiles": [
+        1345.0,
+        1430.0,
+        1435.0,
+        1440.0
+      ],
+      "hr_max_gap_minutes_quantiles": [
+        1442.0,
+        1447.0,
+        1509.0,
+        1597.0
+      ],
+      "hr_bin_fraction_quantiles": [
+        0.43229166666666674,
+        0.4930555555555556,
+        0.5,
+        0.5
+      ],
+      "map_empty_windows": 70591,
+      "map_n_obs_quantiles": [
+        0.0,
+        0.0,
+        267.0,
+        284.0
+      ],
+      "map_span_minutes_quantiles": [
+        0.0,
+        0.0,
+        1375.0,
+        1430.0
+      ],
+      "map_max_gap_minutes_quantiles": [
+        1448.0,
+        2880.0,
+        2880.0,
+        2880.0
+      ],
+      "map_bin_fraction_quantiles": [
+        0.0,
+        0.0,
+        0.4635416666666667,
+        0.4930555555555556
+      ],
+      "exact_coobserved_timestamps_sum_over_overlapping_windows": 5572186,
+      "cohort_group": "patient_representative",
+      "rules": {
+        "primary": {
+          "hr": {
+            "windows": 0,
+            "stays": 0,
+            "patients": 0,
+            "fraction_all_windows": 0.0,
+            "fraction_full_windows": null
+          },
+          "map": {
+            "windows": 0,
+            "stays": 0,
+            "patients": 0,
+            "fraction_all_windows": 0.0,
+            "fraction_full_windows": null
+          },
+          "joint": {
+            "windows": 0,
+            "stays": 0,
+            "patients": 0,
+            "fraction_all_windows": 0.0,
+            "fraction_full_windows": null
+          }
+        },
+        "relaxed": {
+          "hr": {
+            "windows": 0,
+            "stays": 0,
+            "patients": 0,
+            "fraction_all_windows": 0.0,
+            "fraction_full_windows": null
+          },
+          "map": {
+            "windows": 0,
+            "stays": 0,
+            "patients": 0,
+            "fraction_all_windows": 0.0,
+            "fraction_full_windows": null
+          },
+          "joint": {
+            "windows": 0,
+            "stays": 0,
+            "patients": 0,
+            "fraction_all_windows": 0.0,
+            "fraction_full_windows": null
+          }
+        },
+        "strict": {
+          "hr": {
+            "windows": 0,
+            "stays": 0,
+            "patients": 0,
+            "fraction_all_windows": 0.0,
+            "fraction_full_windows": null
+          },
+          "map": {
+            "windows": 0,
+            "stays": 0,
+            "patients": 0,
+            "fraction_all_windows": 0.0,
+            "fraction_full_windows": null
+          },
+          "joint": {
+            "windows": 0,
+            "stays": 0,
+            "patients": 0,
+            "fraction_all_windows": 0.0,
+            "fraction_full_windows": null
+          }
+        }
+      }
+    },
+    {
+      "anchor_set": "at48h",
+      "window_hours": 24,
+      "n_windows": 55336,
+      "patients_with_windows": 55336,
+      "stays_with_windows": 55336,
+      "hospitalizations_with_windows": 55336,
+      "hospitals": 206,
+      "full_windows": 55336,
+      "patients_with_full_windows": 55336,
+      "hr_empty_windows": 808,
+      "hr_n_obs_quantiles": [
+        262.0,
+        288.0,
+        288.0,
+        288.0
+      ],
+      "hr_span_minutes_quantiles": [
+        1435.0,
+        1435.0,
+        1435.0,
+        1435.0
+      ],
+      "hr_max_gap_minutes_quantiles": [
+        5.0,
+        5.0,
+        115.0,
+        220.0
+      ],
+      "hr_bin_fraction_quantiles": [
+        0.9097222222222222,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "map_empty_windows": 41038,
+      "map_n_obs_quantiles": [
+        0.0,
+        0.0,
+        286.0,
+        288.0
+      ],
+      "map_span_minutes_quantiles": [
+        0.0,
+        0.0,
+        1435.0,
+        1435.0
+      ],
+      "map_max_gap_minutes_quantiles": [
+        10.0,
+        1440.0,
+        1440.0,
+        1440.0
+      ],
+      "map_bin_fraction_quantiles": [
+        0.0,
+        0.0,
+        0.9930555555555556,
+        1.0
+      ],
+      "exact_coobserved_timestamps_sum_over_overlapping_windows": 3262140,
+      "cohort_group": "patient_representative",
+      "rules": {
+        "primary": {
+          "hr": {
+            "windows": 35968,
+            "stays": 35968,
+            "patients": 35968,
+            "fraction_all_windows": 0.6499927714327021,
+            "fraction_full_windows": 0.6499927714327021
+          },
+          "map": {
+            "windows": 5967,
+            "stays": 5967,
+            "patients": 5967,
+            "fraction_all_windows": 0.10783215266734134,
+            "fraction_full_windows": 0.10783215266734134
+          },
+          "joint": {
+            "windows": 5825,
+            "stays": 5825,
+            "patients": 5825,
+            "fraction_all_windows": 0.10526601127656499,
+            "fraction_full_windows": 0.10526601127656499
+          }
+        },
+        "relaxed": {
+          "hr": {
+            "windows": 41528,
+            "stays": 41528,
+            "patients": 41528,
+            "fraction_all_windows": 0.7504698568743675,
+            "fraction_full_windows": 0.7504698568743675
+          },
+          "map": {
+            "windows": 6728,
+            "stays": 6728,
+            "patients": 6728,
+            "fraction_all_windows": 0.12158450195171316,
+            "fraction_full_windows": 0.12158450195171316
+          },
+          "joint": {
+            "windows": 6668,
+            "stays": 6668,
+            "patients": 6668,
+            "fraction_all_windows": 0.12050021685701894,
+            "fraction_full_windows": 0.12050021685701894
+          }
+        },
+        "strict": {
+          "hr": {
+            "windows": 32846,
+            "stays": 32846,
+            "patients": 32846,
+            "fraction_all_windows": 0.5935738036721122,
+            "fraction_full_windows": 0.5935738036721122
+          },
+          "map": {
+            "windows": 5570,
+            "stays": 5570,
+            "patients": 5570,
+            "fraction_all_windows": 0.1006577996241145,
+            "fraction_full_windows": 0.1006577996241145
+          },
+          "joint": {
+            "windows": 5329,
+            "stays": 5329,
+            "patients": 5329,
+            "fraction_all_windows": 0.09630258782709267,
+            "fraction_full_windows": 0.09630258782709267
+          }
+        }
+      }
+    },
+    {
+      "anchor_set": "at48h",
+      "window_hours": 48,
+      "n_windows": 55336,
+      "patients_with_windows": 55336,
+      "stays_with_windows": 55336,
+      "hospitalizations_with_windows": 55336,
+      "hospitals": 206,
+      "full_windows": 55336,
+      "patients_with_full_windows": 55336,
+      "hr_empty_windows": 664,
+      "hr_n_obs_quantiles": [
+        516.0,
+        567.0,
+        575.0,
+        576.0
+      ],
+      "hr_span_minutes_quantiles": [
+        2780.0,
+        2870.0,
+        2875.0,
+        2875.0
+      ],
+      "hr_max_gap_minutes_quantiles": [
+        6.0,
+        33.0,
+        225.0,
+        389.0
+      ],
+      "hr_bin_fraction_quantiles": [
+        0.8958333333333334,
+        0.984375,
+        0.9982638888888888,
+        1.0
+      ],
+      "map_empty_windows": 37390,
+      "map_n_obs_quantiles": [
+        0.0,
+        0.0,
+        529.0,
+        562.0
+      ],
+      "map_span_minutes_quantiles": [
+        0.0,
+        0.0,
+        2745.0,
+        2865.0
+      ],
+      "map_max_gap_minutes_quantiles": [
+        182.0,
+        2880.0,
+        2880.0,
+        2880.0
+      ],
+      "map_bin_fraction_quantiles": [
+        0.0,
+        0.0,
+        0.9184027777777778,
+        0.9756944444444444
+      ],
+      "exact_coobserved_timestamps_sum_over_overlapping_windows": 6936767,
+      "cohort_group": "patient_representative",
+      "rules": {
+        "primary": {
+          "hr": {
+            "windows": 7411,
+            "stays": 7411,
+            "patients": 7411,
+            "fraction_all_windows": 0.1339272806129825,
+            "fraction_full_windows": 0.1339272806129825
+          },
+          "map": {
+            "windows": 498,
+            "stays": 498,
+            "patients": 498,
+            "fraction_all_windows": 0.008999566285962123,
+            "fraction_full_windows": 0.008999566285962123
+          },
+          "joint": {
+            "windows": 477,
+            "stays": 477,
+            "patients": 477,
+            "fraction_all_windows": 0.008620066502819141,
+            "fraction_full_windows": 0.008620066502819141
+          }
+        },
+        "relaxed": {
+          "hr": {
+            "windows": 21459,
+            "stays": 21459,
+            "patients": 21459,
+            "fraction_all_windows": 0.38779456411739194,
+            "fraction_full_windows": 0.38779456411739194
+          },
+          "map": {
+            "windows": 1446,
+            "stays": 1446,
+            "patients": 1446,
+            "fraction_all_windows": 0.026131270782130983,
+            "fraction_full_windows": 0.026131270782130983
+          },
+          "joint": {
+            "windows": 1423,
+            "stays": 1423,
+            "patients": 1423,
+            "fraction_all_windows": 0.025715628162498193,
+            "fraction_full_windows": 0.025715628162498193
+          }
+        },
+        "strict": {
+          "hr": {
+            "windows": 6552,
+            "stays": 6552,
+            "patients": 6552,
+            "fraction_all_windows": 0.11840393234061009,
+            "fraction_full_windows": 0.11840393234061009
+          },
+          "map": {
+            "windows": 453,
+            "stays": 453,
+            "patients": 453,
+            "fraction_all_windows": 0.008186352464941449,
+            "fraction_full_windows": 0.008186352464941449
+          },
+          "joint": {
+            "windows": 426,
+            "stays": 426,
+            "patients": 426,
+            "fraction_all_windows": 0.007698424172329044,
+            "fraction_full_windows": 0.007698424172329044
+          }
+        }
+      }
+    },
+    {
+      "anchor_set": "hourly",
+      "window_hours": 24,
+      "n_windows": 6235405,
+      "patients_with_windows": 96529,
+      "stays_with_windows": 96529,
+      "hospitalizations_with_windows": 96529,
+      "hospitals": 208,
+      "full_windows": 6235405,
+      "patients_with_full_windows": 96529,
+      "hr_empty_windows": 103852,
+      "hr_n_obs_quantiles": [
+        265.0,
+        288.0,
+        288.0,
+        288.0
+      ],
+      "hr_span_minutes_quantiles": [
+        1435.0,
+        1435.0,
+        1435.0,
+        1435.0
+      ],
+      "hr_max_gap_minutes_quantiles": [
+        5.0,
+        5.0,
+        100.0,
+        200.0
+      ],
+      "hr_bin_fraction_quantiles": [
+        0.9201388888888888,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "map_empty_windows": 4628021,
+      "map_n_obs_quantiles": [
+        0.0,
+        0.0,
+        287.0,
+        288.0
+      ],
+      "map_span_minutes_quantiles": [
+        0.0,
+        0.0,
+        1435.0,
+        1435.0
+      ],
+      "map_max_gap_minutes_quantiles": [
+        10.0,
+        1440.0,
+        1440.0,
+        1440.0
+      ],
+      "map_bin_fraction_quantiles": [
+        0.0,
+        0.0,
+        0.9965277777777779,
+        1.0
+      ],
+      "exact_coobserved_timestamps_sum_over_overlapping_windows": 379104726,
+      "cohort_group": "patient_representative",
+      "rules": {
+        "primary": {
+          "hr": {
+            "windows": 4214733,
+            "stays": 78079,
+            "patients": 78079,
+            "fraction_all_windows": 0.6759357251052658,
+            "fraction_full_windows": 0.6759357251052658
+          },
+          "map": {
+            "windows": 772500,
+            "stays": 15034,
+            "patients": 15034,
+            "fraction_all_windows": 0.12388930630809065,
+            "fraction_full_windows": 0.12388930630809065
+          },
+          "joint": {
+            "windows": 751751,
+            "stays": 14899,
+            "patients": 14899,
+            "fraction_all_windows": 0.12056169567173262,
+            "fraction_full_windows": 0.12056169567173262
+          }
+        },
+        "relaxed": {
+          "hr": {
+            "windows": 4811215,
+            "stays": 84173,
+            "patients": 84173,
+            "fraction_all_windows": 0.7715962315198451,
+            "fraction_full_windows": 0.7715962315198451
+          },
+          "map": {
+            "windows": 855726,
+            "stays": 16112,
+            "patients": 16112,
+            "fraction_all_windows": 0.13723663499002872,
+            "fraction_full_windows": 0.13723663499002872
+          },
+          "joint": {
+            "windows": 847653,
+            "stays": 16071,
+            "patients": 16071,
+            "fraction_all_windows": 0.1359419315986692,
+            "fraction_full_windows": 0.1359419315986692
+          }
+        },
+        "strict": {
+          "hr": {
+            "windows": 3898945,
+            "stays": 74405,
+            "patients": 74405,
+            "fraction_all_windows": 0.6252913804315838,
+            "fraction_full_windows": 0.6252913804315838
+          },
+          "map": {
+            "windows": 722002,
+            "stays": 14465,
+            "patients": 14465,
+            "fraction_all_windows": 0.1157907144764454,
+            "fraction_full_windows": 0.1157907144764454
+          },
+          "joint": {
+            "windows": 688704,
+            "stays": 14219,
+            "patients": 14219,
+            "fraction_all_windows": 0.11045056415742041,
+            "fraction_full_windows": 0.11045056415742041
+          }
+        }
+      }
+    },
+    {
+      "anchor_set": "hourly",
+      "window_hours": 48,
+      "n_windows": 6235405,
+      "patients_with_windows": 96529,
+      "stays_with_windows": 96529,
+      "hospitalizations_with_windows": 96529,
+      "hospitals": 208,
+      "full_windows": 4424123,
+      "patients_with_full_windows": 55336,
+      "hr_empty_windows": 91370,
+      "hr_n_obs_quantiles": [
+        335.0,
+        566.0,
+        576.0,
+        576.0
+      ],
+      "hr_span_minutes_quantiles": [
+        1725.0,
+        2875.0,
+        2875.0,
+        2875.0
+      ],
+      "hr_max_gap_minutes_quantiles": [
+        5.0,
+        40.0,
+        1149.0,
+        1384.0
+      ],
+      "hr_bin_fraction_quantiles": [
+        0.5815972222222222,
+        0.9826388888888888,
+        1.0,
+        1.0
+      ],
+      "map_empty_windows": 4362787,
+      "map_n_obs_quantiles": [
+        0.0,
+        0.0,
+        556.0,
+        575.0
+      ],
+      "map_span_minutes_quantiles": [
+        0.0,
+        0.0,
+        2875.0,
+        2875.0
+      ],
+      "map_max_gap_minutes_quantiles": [
+        80.0,
+        2880.0,
+        2880.0,
+        2880.0
+      ],
+      "map_bin_fraction_quantiles": [
+        0.0,
+        0.0,
+        0.9652777777777779,
+        0.9982638888888888
+      ],
+      "exact_coobserved_timestamps_sum_over_overlapping_windows": 741626548,
+      "cohort_group": "patient_representative",
+      "rules": {
+        "primary": {
+          "hr": {
+            "windows": 2426764,
+            "stays": 38161,
+            "patients": 38161,
+            "fraction_all_windows": 0.3891910790076988,
+            "fraction_full_windows": 0.5485299572367224
+          },
+          "map": {
+            "windows": 421897,
+            "stays": 7311,
+            "patients": 7311,
+            "fraction_all_windows": 0.06766152318895084,
+            "fraction_full_windows": 0.09536285496583165
+          },
+          "joint": {
+            "windows": 403427,
+            "stays": 7157,
+            "patients": 7157,
+            "fraction_all_windows": 0.064699406053015,
+            "fraction_full_windows": 0.09118801624638374
+          }
+        },
+        "relaxed": {
+          "hr": {
+            "windows": 2957616,
+            "stays": 43567,
+            "patients": 43567,
+            "fraction_all_windows": 0.4743262065575532,
+            "fraction_full_windows": 0.6685202920443215
+          },
+          "map": {
+            "windows": 494538,
+            "stays": 8036,
+            "patients": 8036,
+            "fraction_all_windows": 0.0793112877190816,
+            "fraction_full_windows": 0.11178215433883733
+          },
+          "joint": {
+            "windows": 486831,
+            "stays": 7986,
+            "patients": 7986,
+            "fraction_all_windows": 0.07807528139711856,
+            "fraction_full_windows": 0.11004011416499948
+          }
+        },
+        "strict": {
+          "hr": {
+            "windows": 2174846,
+            "stays": 35091,
+            "patients": 35091,
+            "fraction_all_windows": 0.34878985406721774,
+            "fraction_full_windows": 0.49158805033223535
+          },
+          "map": {
+            "windows": 377772,
+            "stays": 6926,
+            "patients": 6926,
+            "fraction_all_windows": 0.06058499808753401,
+            "fraction_full_windows": 0.08538912683937584
+          },
+          "joint": {
+            "windows": 349852,
+            "stays": 6658,
+            "patients": 6658,
+            "fraction_all_windows": 0.0561073418647225,
+            "fraction_full_windows": 0.07907827155800144
+          }
+        }
+      }
+    }
+  ],
+  "interval_summaries": [
+    {
+      "cohort_group": "all_adult",
+      "variable": "hr",
+      "n_intervals": 144821426,
+      "quantiles_minutes": {
+        "0.1": 5.0,
+        "0.5": 5.0,
+        "0.9": 5.0,
+        "0.95": 5.0,
+        "0.99": 5.0
+      },
+      "minimum_minutes": 5,
+      "maximum_minutes": 61160,
+      "exactly_five_minutes": 144387260,
+      "histogram": [
+        {
+          "lower_exclusive": 0,
+          "upper_inclusive": 5,
+          "count": 144387260
+        },
+        {
+          "lower_exclusive": 5,
+          "upper_inclusive": 10,
+          "count": 162330
+        },
+        {
+          "lower_exclusive": 10,
+          "upper_inclusive": 15,
+          "count": 69225
+        },
+        {
+          "lower_exclusive": 15,
+          "upper_inclusive": 30,
+          "count": 87091
+        },
+        {
+          "lower_exclusive": 30,
+          "upper_inclusive": 60,
+          "count": 48352
+        },
+        {
+          "lower_exclusive": 60,
+          "upper_inclusive": null,
+          "count": 67168
+        }
+      ]
+    },
+    {
+      "cohort_group": "all_adult",
+      "variable": "map",
+      "n_intervals": 27817702,
+      "quantiles_minutes": {
+        "0.1": 5.0,
+        "0.5": 5.0,
+        "0.9": 5.0,
+        "0.95": 5.0,
+        "0.99": 5.0
+      },
+      "minimum_minutes": 5,
+      "maximum_minutes": 87730,
+      "exactly_five_minutes": 27703295,
+      "histogram": [
+        {
+          "lower_exclusive": 0,
+          "upper_inclusive": 5,
+          "count": 27703295
+        },
+        {
+          "lower_exclusive": 5,
+          "upper_inclusive": 10,
+          "count": 54374
+        },
+        {
+          "lower_exclusive": 10,
+          "upper_inclusive": 15,
+          "count": 16298
+        },
+        {
+          "lower_exclusive": 15,
+          "upper_inclusive": 30,
+          "count": 17298
+        },
+        {
+          "lower_exclusive": 30,
+          "upper_inclusive": 60,
+          "count": 10559
+        },
+        {
+          "lower_exclusive": 60,
+          "upper_inclusive": null,
+          "count": 15878
+        }
+      ]
+    },
+    {
+      "cohort_group": "first_hospital",
+      "variable": "hr",
+      "n_intervals": 125569896,
+      "quantiles_minutes": {
+        "0.1": 5.0,
+        "0.5": 5.0,
+        "0.9": 5.0,
+        "0.95": 5.0,
+        "0.99": 5.0
+      },
+      "minimum_minutes": 5,
+      "maximum_minutes": 61160,
+      "exactly_five_minutes": 125193460,
+      "histogram": [
+        {
+          "lower_exclusive": 0,
+          "upper_inclusive": 5,
+          "count": 125193460
+        },
+        {
+          "lower_exclusive": 5,
+          "upper_inclusive": 10,
+          "count": 140184
+        },
+        {
+          "lower_exclusive": 10,
+          "upper_inclusive": 15,
+          "count": 59580
+        },
+        {
+          "lower_exclusive": 15,
+          "upper_inclusive": 30,
+          "count": 75718
+        },
+        {
+          "lower_exclusive": 30,
+          "upper_inclusive": 60,
+          "count": 42310
+        },
+        {
+          "lower_exclusive": 60,
+          "upper_inclusive": null,
+          "count": 58644
+        }
+      ]
+    },
+    {
+      "cohort_group": "first_hospital",
+      "variable": "map",
+      "n_intervals": 24199977,
+      "quantiles_minutes": {
+        "0.1": 5.0,
+        "0.5": 5.0,
+        "0.9": 5.0,
+        "0.95": 5.0,
+        "0.99": 5.0
+      },
+      "minimum_minutes": 5,
+      "maximum_minutes": 87730,
+      "exactly_five_minutes": 24100195,
+      "histogram": [
+        {
+          "lower_exclusive": 0,
+          "upper_inclusive": 5,
+          "count": 24100195
+        },
+        {
+          "lower_exclusive": 5,
+          "upper_inclusive": 10,
+          "count": 47269
+        },
+        {
+          "lower_exclusive": 10,
+          "upper_inclusive": 15,
+          "count": 14145
+        },
+        {
+          "lower_exclusive": 15,
+          "upper_inclusive": 30,
+          "count": 15174
+        },
+        {
+          "lower_exclusive": 30,
+          "upper_inclusive": 60,
+          "count": 9304
+        },
+        {
+          "lower_exclusive": 60,
+          "upper_inclusive": null,
+          "count": 13890
+        }
+      ]
+    },
+    {
+      "cohort_group": "patient_representative",
+      "variable": "hr",
+      "n_intervals": 103358064,
+      "quantiles_minutes": {
+        "0.1": 5.0,
+        "0.5": 5.0,
+        "0.9": 5.0,
+        "0.95": 5.0,
+        "0.99": 5.0
+      },
+      "minimum_minutes": 5,
+      "maximum_minutes": 49795,
+      "exactly_five_minutes": 103045425,
+      "histogram": [
+        {
+          "lower_exclusive": 0,
+          "upper_inclusive": 5,
+          "count": 103045425
+        },
+        {
+          "lower_exclusive": 5,
+          "upper_inclusive": 10,
+          "count": 115390
+        },
+        {
+          "lower_exclusive": 10,
+          "upper_inclusive": 15,
+          "count": 49464
+        },
+        {
+          "lower_exclusive": 15,
+          "upper_inclusive": 30,
+          "count": 63285
+        },
+        {
+          "lower_exclusive": 30,
+          "upper_inclusive": 60,
+          "count": 35282
+        },
+        {
+          "lower_exclusive": 60,
+          "upper_inclusive": null,
+          "count": 49218
+        }
+      ]
+    },
+    {
+      "cohort_group": "patient_representative",
+      "variable": "map",
+      "n_intervals": 20722561,
+      "quantiles_minutes": {
+        "0.1": 5.0,
+        "0.5": 5.0,
+        "0.9": 5.0,
+        "0.95": 5.0,
+        "0.99": 5.0
+      },
+      "minimum_minutes": 5,
+      "maximum_minutes": 87730,
+      "exactly_five_minutes": 20636733,
+      "histogram": [
+        {
+          "lower_exclusive": 0,
+          "upper_inclusive": 5,
+          "count": 20636733
+        },
+        {
+          "lower_exclusive": 5,
+          "upper_inclusive": 10,
+          "count": 40682
+        },
+        {
+          "lower_exclusive": 10,
+          "upper_inclusive": 15,
+          "count": 12135
+        },
+        {
+          "lower_exclusive": 15,
+          "upper_inclusive": 30,
+          "count": 13108
+        },
+        {
+          "lower_exclusive": 30,
+          "upper_inclusive": 60,
+          "count": 7970
+        },
+        {
+          "lower_exclusive": 60,
+          "upper_inclusive": null,
+          "count": 11933
+        }
+      ]
+    }
+  ],
+  "unchanged_value_summaries": [
+    {
+      "cohort_group": "all_adult",
+      "variable": "hr",
+      "stays": 199028,
+      "measured_stays": 190999,
+      "stays_with_unchanged_run_ge60min": 27088,
+      "longest_unchanged_minutes_quantiles": [
+        25.0,
+        70.0,
+        110.0,
+        598.6500000000524
+      ],
+      "nearby_pairs": 144549590,
+      "unchanged_nearby_pairs": 42446067
+    },
+    {
+      "cohort_group": "all_adult",
+      "variable": "map",
+      "stays": 199028,
+      "measured_stays": 46592,
+      "stays_with_unchanged_run_ge60min": 1327,
+      "longest_unchanged_minutes_quantiles": [
+        0.0,
+        20.0,
+        30.0,
+        50.0
+      ],
+      "nearby_pairs": 27757669,
+      "unchanged_nearby_pairs": 5844845
+    },
+    {
+      "cohort_group": "first_hospital",
+      "variable": "hr",
+      "stays": 165290,
+      "measured_stays": 160921,
+      "stays_with_unchanged_run_ge60min": 23577,
+      "longest_unchanged_minutes_quantiles": [
+        25.0,
+        70.0,
+        110.0,
+        625.0
+      ],
+      "nearby_pairs": 125333644,
+      "unchanged_nearby_pairs": 36675156
+    },
+    {
+      "cohort_group": "first_hospital",
+      "variable": "map",
+      "stays": 165290,
+      "measured_stays": 41233,
+      "stays_with_unchanged_run_ge60min": 1147,
+      "longest_unchanged_minutes_quantiles": [
+        0.0,
+        20.0,
+        30.0,
+        50.0
+      ],
+      "nearby_pairs": 24147464,
+      "unchanged_nearby_pairs": 5083375
+    },
+    {
+      "cohort_group": "patient_representative",
+      "variable": "hr",
+      "stays": 138434,
+      "measured_stays": 134669,
+      "stays_with_unchanged_run_ge60min": 19488,
+      "longest_unchanged_minutes_quantiles": [
+        25.0,
+        70.0,
+        110.0,
+        630.0
+      ],
+      "nearby_pairs": 103160815,
+      "unchanged_nearby_pairs": 30018602
+    },
+    {
+      "cohort_group": "patient_representative",
+      "variable": "map",
+      "stays": 138434,
+      "measured_stays": 36144,
+      "stays_with_unchanged_run_ge60min": 991,
+      "longest_unchanged_minutes_quantiles": [
+        0.0,
+        20.0,
+        30.0,
+        50.0
+      ],
+      "nearby_pairs": 20677415,
+      "unchanged_nearby_pairs": 4346768
+    }
+  ],
+  "total_window_rows": 17767696,
+  "quantile_order": [
+    0.1,
+    0.5,
+    0.9,
+    0.95
+  ],
+  "conclusion_scope": "Sampling supply and data quality only; no endpoint evaluation or OU identifiability validation"
+}

@@ -1,0 +1,1793 @@
+{
+  "analytic/native": {
+    "patients": 47,
+    "rows": 188,
+    "models": {
+      "clinical": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.43707559981892236,
+        "brier": 0.279228467242121,
+        "log_loss": 0.7580708188236536,
+        "calibration_bins": [
+          {
+            "weight": 0.015957446808510637,
+            "probability": 0.17578731036914075,
+            "positive": 0.6666666666666667
+          },
+          {
+            "weight": 0.11170212765957444,
+            "probability": 0.254662230826006,
+            "positive": 0.7142857142857143
+          },
+          {
+            "weight": 0.16489361702127664,
+            "probability": 0.3531933663295325,
+            "positive": 0.4838709677419352
+          },
+          {
+            "weight": 0.24468085106382984,
+            "probability": 0.45603942427529776,
+            "positive": 0.45652173913043453
+          },
+          {
+            "weight": 0.4095744680851063,
+            "probability": 0.5469684592984929,
+            "positive": 0.4805194805194807
+          },
+          {
+            "weight": 0.047872340425531915,
+            "probability": 0.6314911325371146,
+            "positive": 0.4444444444444444
+          },
+          {
+            "weight": 0.005319148936170213,
+            "probability": 0.7066501786480811,
+            "positive": 0.0
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.7127659574468083,
+          "accuracy": 0.47014925373134336
+        },
+        "coverage_target_0.8": {
+          "actual": 0.835106382978723,
+          "accuracy": 0.46496815286624216
+        }
+      },
+      "1203": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.49535989135355335,
+        "brier": 0.25000139527807014,
+        "log_loss": 0.693149971000421,
+        "calibration_bins": [
+          {
+            "weight": 0.4361702127659574,
+            "probability": 0.49949000594092585,
+            "positive": 0.5121951219512195
+          },
+          {
+            "weight": 0.5638297872340425,
+            "probability": 0.5006496715095807,
+            "positive": 0.4905660377358491
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.42021276595744683,
+          "accuracy": 0.4936708860759496
+        },
+        "coverage_target_0.8": {
+          "actual": 0.9734042553191484,
+          "accuracy": 0.4918032786885246
+        }
+      },
+      "1204": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.5009619737437752,
+        "brier": 0.2500003752079809,
+        "log_loss": 0.6931479309765263,
+        "calibration_bins": [
+          {
+            "weight": 0.32446808510638286,
+            "probability": 0.4998505276734713,
+            "positive": 0.5081967213114756
+          },
+          {
+            "weight": 0.6755319148936171,
+            "probability": 0.5001500610291488,
+            "positive": 0.49606299212598404
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.5851063829787233,
+          "accuracy": 0.4999999999999997
+        },
+        "coverage_target_0.8": {
+          "actual": 0.7127659574468082,
+          "accuracy": 0.5000000000000001
+        }
+      },
+      "1205": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.49207786328655484,
+        "brier": 0.2500084860280468,
+        "log_loss": 0.6931641526570534,
+        "calibration_bins": [
+          {
+            "weight": 0.5425531914893619,
+            "probability": 0.49945870480116666,
+            "positive": 0.5098039215686271
+          },
+          {
+            "weight": 0.4574468085106382,
+            "probability": 0.5003249153148298,
+            "positive": 0.48837209302325596
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.2712765957446809,
+          "accuracy": 0.4901960784313727
+        },
+        "coverage_target_0.8": {
+          "actual": 0.6968085106382976,
+          "accuracy": 0.5038167938931298
+        }
+      },
+      "dynamics": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.9811000452693515,
+        "brier": 0.22878073389880282,
+        "log_loss": 0.6506148708435873,
+        "calibration_bins": [
+          {
+            "weight": 0.5212765957446809,
+            "probability": 0.4851471852285222,
+            "positive": 0.07142857142857142
+          },
+          {
+            "weight": 0.4787234042553191,
+            "probability": 0.531262337249645,
+            "positive": 0.9666666666666667
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.31382978723404253,
+          "accuracy": 1.0
+        },
+        "coverage_target_0.8": {
+          "actual": 0.7234042553191486,
+          "accuracy": 0.9852941176470589
+        }
+      },
+      "known_generator": {
+        "high_confidence_fraction": 0.7819148936170209,
+        "auc": 0.9811000452693515,
+        "brier": 0.049492688006021315,
+        "log_loss": 0.16925972526688804,
+        "calibration_bins": [
+          {
+            "weight": 0.3882978723404255,
+            "probability": 0.033333355345071584,
+            "positive": 0.0410958904109589
+          },
+          {
+            "weight": 0.047872340425531915,
+            "probability": 0.16012360049943644,
+            "positive": 0.0
+          },
+          {
+            "weight": 0.026595744680851064,
+            "probability": 0.25113797155495104,
+            "positive": 0.19999999999999998
+          },
+          {
+            "weight": 0.03723404255319149,
+            "probability": 0.34199026535678806,
+            "positive": 0.14285714285714285
+          },
+          {
+            "weight": 0.02127659574468085,
+            "probability": 0.45691631067531924,
+            "positive": 0.5
+          },
+          {
+            "weight": 0.031914893617021274,
+            "probability": 0.5567942380921409,
+            "positive": 0.8333333333333334
+          },
+          {
+            "weight": 0.026595744680851064,
+            "probability": 0.6819082741013245,
+            "positive": 0.7999999999999999
+          },
+          {
+            "weight": 0.005319148936170213,
+            "probability": 0.7470469246623125,
+            "positive": 1.0
+          },
+          {
+            "weight": 0.02127659574468085,
+            "probability": 0.8699638817324608,
+            "positive": 1.0
+          },
+          {
+            "weight": 0.3936170212765957,
+            "probability": 0.9899612226438448,
+            "positive": 0.9864864864864864
+          }
+        ]
+      }
+    }
+  },
+  "both/native": {
+    "patients": 47,
+    "rows": 188,
+    "models": {
+      "clinical": {
+        "high_confidence_fraction": 0.0
+      },
+      "1203": {
+        "high_confidence_fraction": 0.0
+      },
+      "1204": {
+        "high_confidence_fraction": 0.0
+      },
+      "1205": {
+        "high_confidence_fraction": 0.0
+      },
+      "dynamics": {
+        "high_confidence_fraction": 0.0
+      }
+    }
+  },
+  "clock/native": {
+    "patients": 47,
+    "rows": 188,
+    "models": {
+      "clinical": {
+        "high_confidence_fraction": 0.0
+      },
+      "1203": {
+        "high_confidence_fraction": 0.0
+      },
+      "1204": {
+        "high_confidence_fraction": 0.0
+      },
+      "1205": {
+        "high_confidence_fraction": 0.0
+      },
+      "dynamics": {
+        "high_confidence_fraction": 0.0
+      }
+    }
+  },
+  "driver/native": {
+    "patients": 47,
+    "rows": 188,
+    "models": {
+      "clinical": {
+        "high_confidence_fraction": 0.0
+      },
+      "1203": {
+        "high_confidence_fraction": 0.0
+      },
+      "1204": {
+        "high_confidence_fraction": 0.0
+      },
+      "1205": {
+        "high_confidence_fraction": 0.0
+      },
+      "dynamics": {
+        "high_confidence_fraction": 0.0
+      }
+    }
+  },
+  "equivalent/native": {
+    "patients": 47,
+    "rows": 188,
+    "models": {
+      "clinical": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.4999999999999998,
+        "brier": 0.25869311436870557,
+        "log_loss": 0.712339831816081,
+        "calibration_bins": [
+          {
+            "weight": 0.02127659574468085,
+            "probability": 0.1896575923874265,
+            "positive": 0.5
+          },
+          {
+            "weight": 0.02127659574468085,
+            "probability": 0.2591449480677718,
+            "positive": 0.5
+          },
+          {
+            "weight": 0.1276595744680851,
+            "probability": 0.361151467904915,
+            "positive": 0.5
+          },
+          {
+            "weight": 0.32978723404255306,
+            "probability": 0.46034345147995803,
+            "positive": 0.5000000000000002
+          },
+          {
+            "weight": 0.4361702127659574,
+            "probability": 0.5375472780722267,
+            "positive": 0.5000000000000001
+          },
+          {
+            "weight": 0.06382978723404255,
+            "probability": 0.6386870323540463,
+            "positive": 0.5
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.5957446808510637,
+          "accuracy": 0.5000000000000001
+        },
+        "coverage_target_0.8": {
+          "actual": 0.7659574468085103,
+          "accuracy": 0.5
+        },
+        "max_twin_difference": 0.0,
+        "gate_pass": true
+      },
+      "1203": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.49988682661837897,
+        "brier": 0.2500008942423678,
+        "log_loss": 0.6931489690658528,
+        "calibration_bins": [
+          {
+            "weight": 0.4468085106382978,
+            "probability": 0.49943531269118896,
+            "positive": 0.5000000000000001
+          },
+          {
+            "weight": 0.553191489361702,
+            "probability": 0.5007341893819663,
+            "positive": 0.5
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.5212765957446808,
+          "accuracy": 0.4999999999999999
+        },
+        "coverage_target_0.8": {
+          "actual": 0.9468085106382974,
+          "accuracy": 0.5000000000000001
+        },
+        "max_twin_difference": 5.960464477539063e-08,
+        "gate_pass": false
+      },
+      "1204": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.4999999999999998,
+        "brier": 0.2500000358684695,
+        "log_loss": 0.6931472522968997,
+        "calibration_bins": [
+          {
+            "weight": 0.31914893617021267,
+            "probability": 0.49985140164693215,
+            "positive": 0.5000000000000002
+          },
+          {
+            "weight": 0.680851063829787,
+            "probability": 0.5001641176640989,
+            "positive": 0.5
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.6702127659574466,
+          "accuracy": 0.49999999999999994
+        },
+        "coverage_target_0.8": {
+          "actual": 0.8404255319148932,
+          "accuracy": 0.5000000000000001
+        },
+        "max_twin_difference": 0.0,
+        "gate_pass": true
+      },
+      "1205": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.4999999999999998,
+        "brier": 0.25000037946124476,
+        "log_loss": 0.6931479394840248,
+        "calibration_bins": [
+          {
+            "weight": 0.4787234042553191,
+            "probability": 0.4994378533628251,
+            "positive": 0.5000000000000001
+          },
+          {
+            "weight": 0.5212765957446809,
+            "probability": 0.5004214449804657,
+            "positive": 0.4999999999999999
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.3085106382978723,
+          "accuracy": 0.5000000000000001
+        },
+        "coverage_target_0.8": {
+          "actual": 0.7446808510638294,
+          "accuracy": 0.5000000000000001
+        },
+        "max_twin_difference": 0.0,
+        "gate_pass": true
+      },
+      "dynamics": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.4999999999999998,
+        "brier": 0.251399527021407,
+        "log_loss": 0.6959880813905283,
+        "calibration_bins": [
+          {
+            "weight": 0.553191489361702,
+            "probability": 0.4779754861526767,
+            "positive": 0.5
+          },
+          {
+            "weight": 0.4148936170212765,
+            "probability": 0.5303742642284188,
+            "positive": 0.5000000000000002
+          },
+          {
+            "weight": 0.031914893617021274,
+            "probability": 0.6238877447198677,
+            "positive": 0.5
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.42553191489361697,
+          "accuracy": 0.49999999999999994
+        },
+        "coverage_target_0.8": {
+          "actual": 0.7978723404255315,
+          "accuracy": 0.5000000000000001
+        },
+        "max_twin_difference": 0.0,
+        "gate_pass": true
+      }
+    }
+  },
+  "feedback/native": {
+    "patients": 47,
+    "rows": 188,
+    "models": {
+      "clinical": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.6098913535536438,
+        "brier": 0.2425109318408246,
+        "log_loss": 0.6786438099692211,
+        "calibration_bins": [
+          {
+            "weight": 0.02127659574468085,
+            "probability": 0.19034834560357342,
+            "positive": 0.5
+          },
+          {
+            "weight": 0.015957446808510637,
+            "probability": 0.2684473880297288,
+            "positive": 0.0
+          },
+          {
+            "weight": 0.09574468085106382,
+            "probability": 0.35999566110098696,
+            "positive": 0.33333333333333337
+          },
+          {
+            "weight": 0.3404255319148936,
+            "probability": 0.4601742115078434,
+            "positive": 0.484375
+          },
+          {
+            "weight": 0.4574468085106382,
+            "probability": 0.5419562329382824,
+            "positive": 0.558139534883721
+          },
+          {
+            "weight": 0.06914893617021275,
+            "probability": 0.6384902479015534,
+            "positive": 0.5384615384615385
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.553191489361702,
+          "accuracy": 0.625
+        },
+        "coverage_target_0.8": {
+          "actual": 0.8031914893617018,
+          "accuracy": 0.5894039735099338
+        },
+        "primary_baseline": "clinical",
+        "auc_minus_baseline": 0.0,
+        "paired_ci95": {
+          "auc": [
+            0.5891806247170664,
+            0.6394409234947939
+          ],
+          "difference": [
+            0.0,
+            0.0
+          ],
+          "replicates": 2000
+        }
+      },
+      "1203": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.5015844273426888,
+        "brier": 0.2500001447027556,
+        "log_loss": 0.6931474699474747,
+        "calibration_bins": [
+          {
+            "weight": 0.4787234042553191,
+            "probability": 0.49938138425350187,
+            "positive": 0.5000000000000001
+          },
+          {
+            "weight": 0.5212765957446809,
+            "probability": 0.5006541129277677,
+            "positive": 0.4999999999999999
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.4787234042553191,
+          "accuracy": 0.5111111111111112
+        },
+        "coverage_target_0.8": {
+          "actual": 0.9787234042553186,
+          "accuracy": 0.5
+        },
+        "primary_baseline": "clinical",
+        "auc_minus_baseline": -0.10830692621095495,
+        "paired_ci95": {
+          "auc": [
+            0.49615210502489815,
+            0.5080381394296061
+          ],
+          "difference": [
+            -0.13750848800362145,
+            -0.0879328881846989
+          ],
+          "replicates": 2000
+        }
+      },
+      "1204": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.49932095971027585,
+        "brier": 0.24999967037507792,
+        "log_loss": 0.6931465213099568,
+        "calibration_bins": [
+          {
+            "weight": 0.31914893617021267,
+            "probability": 0.49985306710004823,
+            "positive": 0.5000000000000002
+          },
+          {
+            "weight": 0.680851063829787,
+            "probability": 0.5001570051535966,
+            "positive": 0.5
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.6276595744680848,
+          "accuracy": 0.49999999999999983
+        },
+        "coverage_target_0.8": {
+          "actual": 0.8244680851063826,
+          "accuracy": 0.5096774193548388
+        },
+        "primary_baseline": "clinical",
+        "auc_minus_baseline": -0.11057039384336792,
+        "paired_ci95": {
+          "auc": [
+            0.49411356948845625,
+            0.5050928021729291
+          ],
+          "difference": [
+            -0.14174966047985493,
+            -0.08855675645088297
+          ],
+          "replicates": 2000
+        }
+      },
+      "1205": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.49852874603893127,
+        "brier": 0.25000095874331707,
+        "log_loss": 0.6931490980566861,
+        "calibration_bins": [
+          {
+            "weight": 0.5106382978723404,
+            "probability": 0.49946091044694185,
+            "positive": 0.5
+          },
+          {
+            "weight": 0.4893617021276595,
+            "probability": 0.5004146727530854,
+            "positive": 0.5000000000000001
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.31382978723404253,
+          "accuracy": 0.4915254237288137
+        },
+        "coverage_target_0.8": {
+          "actual": 0.7446808510638295,
+          "accuracy": 0.5000000000000001
+        },
+        "primary_baseline": "clinical",
+        "auc_minus_baseline": -0.1113626075147125,
+        "paired_ci95": {
+          "auc": [
+            0.49173834314169296,
+            0.5041902444545043
+          ],
+          "difference": [
+            -0.14169873245812598,
+            -0.09076505205975549
+          ],
+          "replicates": 2000
+        }
+      },
+      "dynamics": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.49983023992756875,
+        "brier": 0.2516383822870282,
+        "log_loss": 0.6964709639750304,
+        "calibration_bins": [
+          {
+            "weight": 0.553191489361702,
+            "probability": 0.47808509733790333,
+            "positive": 0.5
+          },
+          {
+            "weight": 0.4148936170212765,
+            "probability": 0.5247054346054325,
+            "positive": 0.5000000000000002
+          },
+          {
+            "weight": 0.031914893617021274,
+            "probability": 0.6238877447198677,
+            "positive": 0.5
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.35638297872340424,
+          "accuracy": 0.46268656716417916
+        },
+        "coverage_target_0.8": {
+          "actual": 0.7925531914893613,
+          "accuracy": 0.5302013422818793
+        },
+        "primary_baseline": "clinical",
+        "auc_minus_baseline": -0.11006111362607501,
+        "paired_ci95": {
+          "auc": [
+            0.46559529198732463,
+            0.530000848800362
+          ],
+          "difference": [
+            -0.14854147804436404,
+            -0.08391240380262563
+          ],
+          "replicates": 2000
+        }
+      }
+    }
+  },
+  "lag_shift/native": {
+    "patients": 47,
+    "rows": 188,
+    "models": {
+      "clinical": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.6086464463558167,
+        "brier": 0.2429015321165337,
+        "log_loss": 0.679518494254379,
+        "calibration_bins": [
+          {
+            "weight": 0.02127659574468085,
+            "probability": 0.19164497312258097,
+            "positive": 0.5
+          },
+          {
+            "weight": 0.010638297872340425,
+            "probability": 0.2603327202258244,
+            "positive": 0.0
+          },
+          {
+            "weight": 0.0851063829787234,
+            "probability": 0.3591689834767534,
+            "positive": 0.25
+          },
+          {
+            "weight": 0.3085106382978723,
+            "probability": 0.4611510129471838,
+            "positive": 0.5000000000000001
+          },
+          {
+            "weight": 0.4999999999999999,
+            "probability": 0.5443264565491117,
+            "positive": 0.5425531914893617
+          },
+          {
+            "weight": 0.06914893617021275,
+            "probability": 0.6366438174402311,
+            "positive": 0.5384615384615385
+          },
+          {
+            "weight": 0.005319148936170213,
+            "probability": 0.7188891755636125,
+            "positive": 1.0
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.5904255319148934,
+          "accuracy": 0.6306306306306303
+        },
+        "coverage_target_0.8": {
+          "actual": 0.8031914893617017,
+          "accuracy": 0.5960264900662252
+        },
+        "primary_baseline": "clinical",
+        "auc_minus_baseline": 0.0,
+        "paired_ci95": {
+          "auc": [
+            0.5860117700316885,
+            0.6395456088727932
+          ],
+          "difference": [
+            0.0,
+            0.0
+          ],
+          "replicates": 2000
+        }
+      },
+      "1203": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.4990946129470346,
+        "brier": 0.2500013374422376,
+        "log_loss": 0.6931498553973325,
+        "calibration_bins": [
+          {
+            "weight": 0.4361702127659574,
+            "probability": 0.4994517215868322,
+            "positive": 0.5000000000000001
+          },
+          {
+            "weight": 0.5638297872340425,
+            "probability": 0.5007291694857039,
+            "positive": 0.4999999999999999
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.49468085106382975,
+          "accuracy": 0.5053763440860216
+        },
+        "coverage_target_0.8": {
+          "actual": 0.9414893617021272,
+          "accuracy": 0.5028248587570621
+        },
+        "primary_baseline": "clinical",
+        "auc_minus_baseline": -0.10955183340878205,
+        "paired_ci95": {
+          "auc": [
+            0.49354911724762324,
+            0.5045297645993664
+          ],
+          "difference": [
+            -0.13999547306473503,
+            -0.08838841104572225
+          ],
+          "replicates": 2000
+        }
+      },
+      "1204": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.501980534178361,
+        "brier": 0.24999967655348102,
+        "log_loss": 0.6931465336667831,
+        "calibration_bins": [
+          {
+            "weight": 0.31914893617021267,
+            "probability": 0.4998526379466059,
+            "positive": 0.5000000000000002
+          },
+          {
+            "weight": 0.680851063829787,
+            "probability": 0.5001659416593612,
+            "positive": 0.5
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.6329787234042551,
+          "accuracy": 0.4957983193277309
+        },
+        "coverage_target_0.8": {
+          "actual": 0.8510638297872336,
+          "accuracy": 0.5125
+        },
+        "primary_baseline": "clinical",
+        "auc_minus_baseline": -0.10666591217745569,
+        "paired_ci95": {
+          "auc": [
+            0.49609410366681733,
+            0.5087709370755996
+          ],
+          "difference": [
+            -0.13937584880036222,
+            -0.08278632865550029
+          ],
+          "replicates": 2000
+        }
+      },
+      "1205": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.49988682661837913,
+        "brier": 0.2500006839972982,
+        "log_loss": 0.6931485485635601,
+        "calibration_bins": [
+          {
+            "weight": 0.4734042553191489,
+            "probability": 0.49943461310997433,
+            "positive": 0.49438202247191015
+          },
+          {
+            "weight": 0.5265957446808511,
+            "probability": 0.5004202151539349,
+            "positive": 0.5050505050505049
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.3031914893617021,
+          "accuracy": 0.5087719298245614
+        },
+        "coverage_target_0.8": {
+          "actual": 0.7446808510638294,
+          "accuracy": 0.49285714285714294
+        },
+        "primary_baseline": "clinical",
+        "auc_minus_baseline": -0.10875961973743753,
+        "paired_ci95": {
+          "auc": [
+            0.4945648483476683,
+            0.5057718424626526
+          ],
+          "difference": [
+            -0.1398879583521958,
+            -0.08612494341330934
+          ],
+          "replicates": 2000
+        }
+      },
+      "dynamics": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.4997170665459481,
+        "brier": 0.25181682597940247,
+        "log_loss": 0.6968369501617276,
+        "calibration_bins": [
+          {
+            "weight": 0.5478723404255321,
+            "probability": 0.47850096867428743,
+            "positive": 0.4854368932038832
+          },
+          {
+            "weight": 0.42021276595744667,
+            "probability": 0.5274371633423807,
+            "positive": 0.5189873417721521
+          },
+          {
+            "weight": 0.031914893617021274,
+            "probability": 0.6238877447198677,
+            "positive": 0.5
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.3936170212765957,
+          "accuracy": 0.4729729729729731
+        },
+        "coverage_target_0.8": {
+          "actual": 0.7499999999999997,
+          "accuracy": 0.5106382978723405
+        },
+        "primary_baseline": "clinical",
+        "auc_minus_baseline": -0.10892937980986855,
+        "paired_ci95": {
+          "auc": [
+            0.4694389429606155,
+            0.5284135921231325
+          ],
+          "difference": [
+            -0.15120529651425996,
+            -0.07746717971933004
+          ],
+          "replicates": 2000
+        }
+      }
+    }
+  },
+  "null/native": {
+    "patients": 47,
+    "rows": 188,
+    "models": {
+      "clinical": {
+        "high_confidence_fraction": 0.0
+      },
+      "1203": {
+        "high_confidence_fraction": 0.0
+      },
+      "1204": {
+        "high_confidence_fraction": 0.0
+      },
+      "1205": {
+        "high_confidence_fraction": 0.0
+      },
+      "dynamics": {
+        "high_confidence_fraction": 0.0
+      }
+    }
+  },
+  "ordinary/30": {
+    "patients": 47,
+    "rows": 188,
+    "models": {
+      "clinical": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.6793798098687182,
+        "brier": 0.23161946889282145,
+        "log_loss": 0.6561036841224255,
+        "calibration_bins": [
+          {
+            "weight": 0.005319148936170213,
+            "probability": 0.19759567365246666,
+            "positive": 0.0
+          },
+          {
+            "weight": 0.026595744680851064,
+            "probability": 0.2364722359228608,
+            "positive": 0.39999999999999997
+          },
+          {
+            "weight": 0.07446808510638296,
+            "probability": 0.3584727293781979,
+            "positive": 0.07142857142857144
+          },
+          {
+            "weight": 0.24468085106382984,
+            "probability": 0.45955466006675627,
+            "positive": 0.3913043478260868
+          },
+          {
+            "weight": 0.4308510638297872,
+            "probability": 0.548252997442099,
+            "positive": 0.5802469135802469
+          },
+          {
+            "weight": 0.20212765957446813,
+            "probability": 0.6304922624640963,
+            "positive": 0.6315789473684207
+          },
+          {
+            "weight": 0.015957446808510637,
+            "probability": 0.707351959799263,
+            "positive": 0.6666666666666667
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.6595744680851061,
+          "accuracy": 0.6854838709677419
+        },
+        "coverage_target_0.8": {
+          "actual": 0.808510638297872,
+          "accuracy": 0.6315789473684209
+        }
+      },
+      "1203": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.5015844273426887,
+        "brier": 0.25000005460429253,
+        "log_loss": 0.693147289772703,
+        "calibration_bins": [
+          {
+            "weight": 0.4840425531914893,
+            "probability": 0.4994356612582784,
+            "positive": 0.5164835164835165
+          },
+          {
+            "weight": 0.5159574468085106,
+            "probability": 0.5006996725023407,
+            "positive": 0.4845360824742268
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.49999999999999994,
+          "accuracy": 0.5212765957446809
+        },
+        "coverage_target_0.8": {
+          "actual": 0.914893617021276,
+          "accuracy": 0.48837209302325585
+        }
+      },
+      "1204": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.5006224535989132,
+        "brier": 0.25000016889641735,
+        "log_loss": 0.6931475183529585,
+        "calibration_bins": [
+          {
+            "weight": 0.06382978723404255,
+            "probability": 0.4997562865416209,
+            "positive": 0.5
+          },
+          {
+            "weight": 0.9361702127659575,
+            "probability": 0.500424267554825,
+            "positive": 0.5
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.8723404255319145,
+          "accuracy": 0.5000000000000001
+        },
+        "coverage_target_0.8": {
+          "actual": 0.9361702127659569,
+          "accuracy": 0.5
+        }
+      },
+      "1205": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.5006790402897235,
+        "brier": 0.2500007452544523,
+        "log_loss": 0.6931486710799726,
+        "calibration_bins": [
+          {
+            "weight": 0.5957446808510637,
+            "probability": 0.49928849190473557,
+            "positive": 0.4910714285714287
+          },
+          {
+            "weight": 0.4042553191489361,
+            "probability": 0.5003104821631784,
+            "positive": 0.5131578947368421
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.37765957446808507,
+          "accuracy": 0.49295774647887347
+        },
+        "coverage_target_0.8": {
+          "actual": 0.6861702127659572,
+          "accuracy": 0.503875968992248
+        }
+      },
+      "dynamics": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.489135355364418,
+        "brier": 0.2541972769818255,
+        "log_loss": 0.7017070014261346,
+        "calibration_bins": [
+          {
+            "weight": 0.3457446808510638,
+            "probability": 0.4712557090109976,
+            "positive": 0.4615384615384616
+          },
+          {
+            "weight": 0.5319148936170214,
+            "probability": 0.5397586893874009,
+            "positive": 0.5299999999999999
+          },
+          {
+            "weight": 0.12234042553191485,
+            "probability": 0.6195488582783373,
+            "positive": 0.4782608695652176
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.6755319148936167,
+          "accuracy": 0.4881889763779526
+        },
+        "coverage_target_0.8": {
+          "actual": 0.8510638297872336,
+          "accuracy": 0.49375
+        }
+      }
+    }
+  },
+  "ordinary/5": {
+    "patients": 47,
+    "rows": 188,
+    "models": {
+      "clinical": {
+        "high_confidence_fraction": 0.9787234042553186,
+        "auc": 0.6816432775011311,
+        "brier": 0.4670400767083015,
+        "log_loss": 1.7576757842373134,
+        "calibration_bins": [
+          {
+            "weight": 0.02127659574468085,
+            "probability": 0.24948348053873204,
+            "positive": 0.5
+          },
+          {
+            "weight": 0.9787234042553191,
+            "probability": 0.9721913335916202,
+            "positive": 0.5
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.9999999999999994,
+          "accuracy": 0.49999999999999994
+        },
+        "coverage_target_0.8": {
+          "actual": 0.9999999999999994,
+          "accuracy": 0.49999999999999994
+        }
+      },
+      "1203": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.5018107741059299,
+        "brier": 0.25000022856643483,
+        "log_loss": 0.6931476376976711,
+        "calibration_bins": [
+          {
+            "weight": 0.6755319148936171,
+            "probability": 0.4993019282348512,
+            "positive": 0.5039370078740154
+          },
+          {
+            "weight": 0.32446808510638286,
+            "probability": 0.5007359092352821,
+            "positive": 0.4918032786885248
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.5851063829787233,
+          "accuracy": 0.49999999999999983
+        },
+        "coverage_target_0.8": {
+          "actual": 0.9255319148936165,
+          "accuracy": 0.5057471264367817
+        }
+      },
+      "1204": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.5014146672702576,
+        "brier": 0.25000050906125615,
+        "log_loss": 0.6931481986838609,
+        "calibration_bins": [
+          {
+            "weight": 0.06382978723404255,
+            "probability": 0.49978081136941915,
+            "positive": 0.5
+          },
+          {
+            "weight": 0.9361702127659575,
+            "probability": 0.500653337687254,
+            "positive": 0.5
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.936170212765957,
+          "accuracy": 0.5
+        },
+        "coverage_target_0.8": {
+          "actual": 0.9574468085106378,
+          "accuracy": 0.5000000000000001
+        }
+      },
+      "1205": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.5006790402897237,
+        "brier": 0.25000040335216756,
+        "log_loss": 0.6931479872721831,
+        "calibration_bins": [
+          {
+            "weight": 0.7553191489361701,
+            "probability": 0.4993634322579478,
+            "positive": 0.5000000000000001
+          },
+          {
+            "weight": 0.24468085106382984,
+            "probability": 0.5002928816753884,
+            "positive": 0.4999999999999998
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.4148936170212766,
+          "accuracy": 0.5000000000000002
+        },
+        "coverage_target_0.8": {
+          "actual": 0.734042553191489,
+          "accuracy": 0.5
+        }
+      },
+      "dynamics": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.45461747397012203,
+        "brier": 0.2596466873053498,
+        "log_loss": 0.7129047893559429,
+        "calibration_bins": [
+          {
+            "weight": 0.2553191489361702,
+            "probability": 0.4713258742029782,
+            "positive": 0.5208333333333334
+          },
+          {
+            "weight": 0.4999999999999999,
+            "probability": 0.5496343832826229,
+            "positive": 0.5106382978723405
+          },
+          {
+            "weight": 0.24468085106382984,
+            "probability": 0.6210561576108081,
+            "positive": 0.4565217391304346
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.7499999999999997,
+          "accuracy": 0.5106382978723405
+        },
+        "coverage_target_0.8": {
+          "actual": 0.9095744680851059,
+          "accuracy": 0.5029239766081871
+        }
+      }
+    }
+  },
+  "ordinary/60": {
+    "patients": 47,
+    "rows": 188,
+    "models": {
+      "clinical": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.6390900860117695,
+        "brier": 0.23993643844467052,
+        "log_loss": 0.6734119517127031,
+        "calibration_bins": [
+          {
+            "weight": 0.005319148936170213,
+            "probability": 0.1940074401170004,
+            "positive": 0.0
+          },
+          {
+            "weight": 0.0425531914893617,
+            "probability": 0.23738715143723918,
+            "positive": 0.375
+          },
+          {
+            "weight": 0.12234042553191485,
+            "probability": 0.3609509991989578,
+            "positive": 0.3043478260869566
+          },
+          {
+            "weight": 0.4308510638297872,
+            "probability": 0.4525464423724171,
+            "positive": 0.4814814814814815
+          },
+          {
+            "weight": 0.3936170212765957,
+            "probability": 0.5390339765227425,
+            "positive": 0.5945945945945946
+          },
+          {
+            "weight": 0.005319148936170213,
+            "probability": 0.601452113936904,
+            "positive": 1.0
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.5744680851063828,
+          "accuracy": 0.6388888888888887
+        },
+        "coverage_target_0.8": {
+          "actual": 0.7765957446808507,
+          "accuracy": 0.6164383561643836
+        }
+      },
+      "1203": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.5010185604345855,
+        "brier": 0.2500001272526853,
+        "log_loss": 0.693147435073564,
+        "calibration_bins": [
+          {
+            "weight": 0.1914893617021277,
+            "probability": 0.4995786580774519,
+            "positive": 0.5277777777777776
+          },
+          {
+            "weight": 0.8085106382978724,
+            "probability": 0.5008578516150776,
+            "positive": 0.4934210526315789
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.6702127659574466,
+          "accuracy": 0.4999999999999998
+        },
+        "coverage_target_0.8": {
+          "actual": 0.9414893617021272,
+          "accuracy": 0.5028248587570622
+        }
+      },
+      "1204": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.4994341330918964,
+        "brier": 0.25000000989978977,
+        "log_loss": 0.6931472003593572,
+        "calibration_bins": [
+          {
+            "weight": 0.1276595744680851,
+            "probability": 0.49985615164041525,
+            "positive": 0.5
+          },
+          {
+            "weight": 0.8723404255319148,
+            "probability": 0.5002467134376851,
+            "positive": 0.5000000000000001
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.7765957446808507,
+          "accuracy": 0.5000000000000001
+        },
+        "coverage_target_0.8": {
+          "actual": 0.8882978723404251,
+          "accuracy": 0.5029940119760481
+        }
+      },
+      "1205": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.5010185604345855,
+        "brier": 0.2500008107428312,
+        "log_loss": 0.693148802057451,
+        "calibration_bins": [
+          {
+            "weight": 0.5106382978723404,
+            "probability": 0.49932471849024296,
+            "positive": 0.5
+          },
+          {
+            "weight": 0.4893617021276595,
+            "probability": 0.5003746501777483,
+            "positive": 0.5000000000000001
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.31382978723404253,
+          "accuracy": 0.5084745762711866
+        },
+        "coverage_target_0.8": {
+          "actual": 0.7234042553191486,
+          "accuracy": 0.5
+        }
+      },
+      "dynamics": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.5033386147578086,
+        "brier": 0.25142362363068577,
+        "log_loss": 0.6960570617874734,
+        "calibration_bins": [
+          {
+            "weight": 0.5691489361702128,
+            "probability": 0.47753665828290803,
+            "positive": 0.4766355140186914
+          },
+          {
+            "weight": 0.3936170212765957,
+            "probability": 0.52843647827824,
+            "positive": 0.5405405405405406
+          },
+          {
+            "weight": 0.03723404255319149,
+            "probability": 0.6218444844307421,
+            "positive": 0.42857142857142855
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.4414893617021276,
+          "accuracy": 0.4698795180722893
+        },
+        "coverage_target_0.8": {
+          "actual": 0.734042553191489,
+          "accuracy": 0.5217391304347826
+        }
+      }
+    }
+  },
+  "ordinary/native": {
+    "patients": 47,
+    "rows": 188,
+    "models": {
+      "clinical": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.6077410593028515,
+        "brier": 0.24261447076547954,
+        "log_loss": 0.6788810681058848,
+        "paired_label_shuffle_auc": 0.47713897691263,
+        "calibration_bins": [
+          {
+            "weight": 0.02127659574468085,
+            "probability": 0.1915841661451683,
+            "positive": 0.5
+          },
+          {
+            "weight": 0.010638297872340425,
+            "probability": 0.2591449480677718,
+            "positive": 0.0
+          },
+          {
+            "weight": 0.0851063829787234,
+            "probability": 0.3580989048432322,
+            "positive": 0.25
+          },
+          {
+            "weight": 0.32978723404255306,
+            "probability": 0.46094734740279325,
+            "positive": 0.5000000000000002
+          },
+          {
+            "weight": 0.4734042553191489,
+            "probability": 0.544224353286528,
+            "positive": 0.5393258426966292
+          },
+          {
+            "weight": 0.07446808510638296,
+            "probability": 0.6365111068098592,
+            "positive": 0.5714285714285715
+          },
+          {
+            "weight": 0.005319148936170213,
+            "probability": 0.708515351956175,
+            "positive": 1.0
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.6010638297872339,
+          "accuracy": 0.6106194690265487
+        },
+        "coverage_target_0.8": {
+          "actual": 0.7978723404255316,
+          "accuracy": 0.6000000000000001
+        },
+        "primary_baseline": "clinical",
+        "auc_minus_baseline": 0.0,
+        "paired_ci95": {
+          "auc": [
+            0.5860089406971478,
+            0.6380743549117247
+          ],
+          "difference": [
+            0.0,
+            0.0
+          ],
+          "replicates": 2000
+        }
+      },
+      "1203": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.5015844273426886,
+        "brier": 0.2500004265579119,
+        "log_loss": 0.6931480336822964,
+        "paired_label_shuffle_auc": 0.5016410140334989,
+        "calibration_bins": [
+          {
+            "weight": 0.4468085106382978,
+            "probability": 0.49943595095759347,
+            "positive": 0.5000000000000001
+          },
+          {
+            "weight": 0.553191489361702,
+            "probability": 0.5007345200731205,
+            "positive": 0.5
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.5106382978723404,
+          "accuracy": 0.5
+        },
+        "coverage_target_0.8": {
+          "actual": 0.9521276595744677,
+          "accuracy": 0.5083798882681564
+        },
+        "primary_baseline": "clinical",
+        "auc_minus_baseline": -0.1061566319601629,
+        "paired_ci95": {
+          "auc": [
+            0.49637845178813916,
+            0.5080353100950655
+          ],
+          "difference": [
+            -0.13546853779990942,
+            -0.08544307378904496
+          ],
+          "replicates": 2000
+        }
+      },
+      "1204": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.5011883205070166,
+        "brier": 0.24999957623920654,
+        "log_loss": 0.6931463330381692,
+        "paired_label_shuffle_auc": 0.4999434133091894,
+        "calibration_bins": [
+          {
+            "weight": 0.3138297872340425,
+            "probability": 0.4998493406732205,
+            "positive": 0.4915254237288137
+          },
+          {
+            "weight": 0.6861702127659575,
+            "probability": 0.5001633060994999,
+            "positive": 0.503875968992248
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.6489361702127658,
+          "accuracy": 0.4836065573770492
+        },
+        "coverage_target_0.8": {
+          "actual": 0.8404255319148932,
+          "accuracy": 0.5126582278481013
+        },
+        "primary_baseline": "clinical",
+        "auc_minus_baseline": -0.10655273879583493,
+        "paired_ci95": {
+          "auc": [
+            0.49603893164327756,
+            0.5079235513807152
+          ],
+          "difference": [
+            -0.13695535310095075,
+            -0.0829518447261205
+          ],
+          "replicates": 2000
+        }
+      },
+      "1205": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.5000565866908101,
+        "brier": 0.2500003724457541,
+        "log_loss": 0.6931479254593427,
+        "paired_label_shuffle_auc": 0.4999434133091893,
+        "calibration_bins": [
+          {
+            "weight": 0.4787234042553191,
+            "probability": 0.49943690631124704,
+            "positive": 0.5000000000000001
+          },
+          {
+            "weight": 0.5212765957446809,
+            "probability": 0.5004223317516093,
+            "positive": 0.4999999999999999
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.3085106382978723,
+          "accuracy": 0.5000000000000001
+        },
+        "coverage_target_0.8": {
+          "actual": 0.7499999999999997,
+          "accuracy": 0.49645390070921996
+        },
+        "primary_baseline": "clinical",
+        "auc_minus_baseline": -0.1076844726120414,
+        "paired_ci95": {
+          "auc": [
+            0.49400181077410577,
+            0.5062245359891351
+          ],
+          "difference": [
+            -0.13818752829334532,
+            -0.08657480760525116
+          ],
+          "replicates": 2000
+        }
+      },
+      "dynamics": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.49790629244001783,
+        "brier": 0.25184875570056264,
+        "log_loss": 0.6968982776023971,
+        "paired_label_shuffle_auc": 0.4688207333635127,
+        "calibration_bins": [
+          {
+            "weight": 0.553191489361702,
+            "probability": 0.4782675250303677,
+            "positive": 0.5000000000000001
+          },
+          {
+            "weight": 0.4148936170212765,
+            "probability": 0.5287943408880205,
+            "positive": 0.5000000000000002
+          },
+          {
+            "weight": 0.031914893617021274,
+            "probability": 0.6238877447198677,
+            "positive": 0.5
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.40425531914893614,
+          "accuracy": 0.4736842105263159
+        },
+        "coverage_target_0.8": {
+          "actual": 0.7712765957446805,
+          "accuracy": 0.5103448275862069
+        },
+        "primary_baseline": "clinical",
+        "auc_minus_baseline": -0.10983476686283367,
+        "paired_ci95": {
+          "auc": [
+            0.4665572657311,
+            0.5260411951109099
+          ],
+          "difference": [
+            -0.15227902897238565,
+            -0.08175928021729276
+          ],
+          "replicates": 2000
+        }
+      }
+    }
+  },
+  "weak_link/native": {
+    "patients": 47,
+    "rows": 188,
+    "models": {
+      "clinical": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.5061113626075145,
+        "brier": 0.2577618382021599,
+        "log_loss": 0.7099127362377469,
+        "calibration_bins": [
+          {
+            "weight": 0.010638297872340425,
+            "probability": 0.19423774100198624,
+            "positive": 0.5
+          },
+          {
+            "weight": 0.010638297872340425,
+            "probability": 0.20178849400994867,
+            "positive": 0.5
+          },
+          {
+            "weight": 0.09574468085106382,
+            "probability": 0.4817503824972945,
+            "positive": 0.5000000000000001
+          },
+          {
+            "weight": 0.6436170212765956,
+            "probability": 0.5580020336527175,
+            "positive": 0.4958677685950413
+          },
+          {
+            "weight": 0.23936170212765961,
+            "probability": 0.6224160021936478,
+            "positive": 0.511111111111111
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.707446808510638,
+          "accuracy": 0.5037593984962407
+        },
+        "coverage_target_0.8": {
+          "actual": 0.8829787234042549,
+          "accuracy": 0.5060240963855422
+        }
+      },
+      "1203": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.5014712539610682,
+        "brier": 0.2500006435708673,
+        "log_loss": 0.693148467723669,
+        "calibration_bins": [
+          {
+            "weight": 0.46808510638297873,
+            "probability": 0.49947562847625127,
+            "positive": 0.5
+          },
+          {
+            "weight": 0.5319148936170214,
+            "probability": 0.5007132655382156,
+            "positive": 0.4999999999999998
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.44680851063829785,
+          "accuracy": 0.5000000000000001
+        },
+        "coverage_target_0.8": {
+          "actual": 0.9468085106382973,
+          "accuracy": 0.5000000000000001
+        }
+      },
+      "1204": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.49960389316432746,
+        "brier": 0.25000003679188637,
+        "log_loss": 0.6931472541437232,
+        "calibration_bins": [
+          {
+            "weight": 0.3085106382978723,
+            "probability": 0.49984815357060275,
+            "positive": 0.5000000000000001
+          },
+          {
+            "weight": 0.6914893617021276,
+            "probability": 0.5001660039791694,
+            "positive": 0.5
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.627659574468085,
+          "accuracy": 0.49999999999999983
+        },
+        "coverage_target_0.8": {
+          "actual": 0.8351063829787231,
+          "accuracy": 0.5031847133757963
+        }
+      },
+      "1205": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.500396106835672,
+        "brier": 0.2500004253121376,
+        "log_loss": 0.6931480311858417,
+        "calibration_bins": [
+          {
+            "weight": 0.4787234042553191,
+            "probability": 0.4994381020466487,
+            "positive": 0.5000000000000001
+          },
+          {
+            "weight": 0.5212765957446809,
+            "probability": 0.500422843256775,
+            "positive": 0.4999999999999999
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.2978723404255319,
+          "accuracy": 0.5
+        },
+        "coverage_target_0.8": {
+          "actual": 0.7340425531914891,
+          "accuracy": 0.5
+        }
+      },
+      "dynamics": {
+        "high_confidence_fraction": 0.0,
+        "auc": 0.4965482118605701,
+        "brier": 0.25193349742982185,
+        "log_loss": 0.6970773687320433,
+        "calibration_bins": [
+          {
+            "weight": 0.7553191489361701,
+            "probability": 0.47175905541525,
+            "positive": 0.5000000000000001
+          },
+          {
+            "weight": 0.1702127659574468,
+            "probability": 0.5248144203281819,
+            "positive": 0.5
+          },
+          {
+            "weight": 0.07446808510638296,
+            "probability": 0.6159223784405211,
+            "positive": 0.5000000000000001
+          }
+        ],
+        "coverage_target_0.5": {
+          "actual": 0.5797872340425532,
+          "accuracy": 0.49541284403669705
+        },
+        "coverage_target_0.8": {
+          "actual": 0.8829787234042549,
+          "accuracy": 0.5060240963855422
+        }
+      }
+    }
+  }
+}

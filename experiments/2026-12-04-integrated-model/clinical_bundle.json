@@ -1,0 +1,17 @@
+{
+  "1203": {
+    "unique_clinical_parameters": 109514,
+    "shared_weights_verified": true,
+    "sha256": "70b34b281c875fc9c3a03f470f9eddaf183238daae601405f541006e8d5a3d97"
+  },
+  "1204": {
+    "unique_clinical_parameters": 109514,
+    "shared_weights_verified": true,
+    "sha256": "23a21b6136e1aaff0ea7af78204a75be61da9a4ed1245fd9d94810e9a47abd47"
+  },
+  "1205": {
+    "unique_clinical_parameters": 109514,
+    "shared_weights_verified": true,
+    "sha256": "c164f67ccd64c5cf290ae0ea0cc880bfd3d7e5d57ba3afee05e3423b37d00919"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "windows": 40,
+  "patients": 5,
+  "cells": [
+    "nonlinear_null",
+    "nonlinear_true"
+  ],
+  "linear_residual_fraction_quantiles": [
+    0.015243598742027976,
+    0.05063854633787584,
+    0.06616338743001916,
+    0.09092035370001447,
+    0.12227057960144523
+  ],
+  "M2_residual_fraction_quantiles": [
+    0.0060484751845282046,
+    0.010457913576126507,
+    0.01691036020814416,
+    0.09257036244994007,
+    0.11952721617557344
+  ],
+  "unique_doses_quantiles": [
+    25.0,
+    30.0,
+    45.0
+  ],
+  "M2_improved": 30,
+  "metric": "RMS discrepancy after window-specific intercept and slope divided by within-window SD of true instantaneous treatment function; 1440 recorded minutes, zero true recording delay. Descriptive oracle evaluation only."
+}

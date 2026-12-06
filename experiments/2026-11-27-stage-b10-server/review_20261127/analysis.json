@@ -1,0 +1,1145 @@
+{
+  "review_complete": true,
+  "created": "2026-11-27T21:22:33.965004+08:00",
+  "completion_time_beijing": "2026-11-27 21:03:03",
+  "scientific_conclusion": "W3 reduces abstention and passes unchanged classification/coverage/MC gates for all three targets in strong-input simulation; none passes classification in ordinary-input or combined stress regimes.",
+  "clinical_validation": false,
+  "calibration": [
+    {
+      "variable": "hr",
+      "lr_cutoff": 6.614309227419085,
+      "common_alarm_threshold": 0.5662589477554573,
+      "minimum_interval_attempts": 126,
+      "minimum_eligible_attempts": 70,
+      "minimum_eligible_patients": 43,
+      "qualified_by_width": {
+        "W2": {
+          "0.5": false,
+          "1.0": false
+        },
+        "W3": {
+          "0.5": true,
+          "1.0": true
+        }
+      }
+    },
+    {
+      "variable": "map",
+      "lr_cutoff": 6.3786876937969055,
+      "common_alarm_threshold": 0.7047658688597659,
+      "minimum_interval_attempts": 133,
+      "minimum_eligible_attempts": 96,
+      "minimum_eligible_patients": 18,
+      "qualified_by_width": {
+        "W2": {
+          "0.5": false
+        },
+        "W3": {
+          "0.5": true
+        }
+      }
+    }
+  ],
+  "aggregates": [
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "method": "W2",
+      "patients": 64,
+      "true_detection": {
+        "count": 156,
+        "denominator": 192,
+        "rate": 0.8125,
+        "wilson95": [
+          0.7513628261115768,
+          0.861377707596702
+        ]
+      },
+      "true_eligible": {
+        "count": 158,
+        "denominator": 192,
+        "rate": 0.8229166666666666,
+        "wilson95": [
+          0.7627445738226889,
+          0.8704206443425323
+        ]
+      },
+      "false_abstention": {
+        "count": 152,
+        "denominator": 960,
+        "rate": 0.15833333333333333,
+        "wilson95": [
+          0.13660855781530795,
+          0.18278158254797627
+        ]
+      },
+      "false_alarm_all": {
+        "count": 19,
+        "denominator": 960,
+        "rate": 0.019791666666666666,
+        "wilson95": [
+          0.01270651902319936,
+          0.03070462337763609
+        ]
+      },
+      "maximum_conditional_false_alarm": 0.04,
+      "defined_false_event_cells": 5,
+      "minimum_false_eligibility": 0.6770833333333334,
+      "minimum_marginal_coverage": 0.9635416666666666,
+      "minimum_accepted_coverage": 0.96,
+      "classification_gate": false,
+      "coverage_gate": true,
+      "strict_mc_gate": false
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "method": "W3",
+      "patients": 64,
+      "true_detection": {
+        "count": 188,
+        "denominator": 192,
+        "rate": 0.9791666666666666,
+        "wilson95": [
+          0.947666268951536,
+          0.9918692160678246
+        ]
+      },
+      "true_eligible": {
+        "count": 191,
+        "denominator": 192,
+        "rate": 0.9947916666666666,
+        "wilson95": [
+          0.9710925028432594,
+          0.9990800088615152
+        ]
+      },
+      "false_abstention": {
+        "count": 13,
+        "denominator": 960,
+        "rate": 0.013541666666666667,
+        "wilson95": [
+          0.007930685157714439,
+          0.023030276883912792
+        ]
+      },
+      "false_alarm_all": {
+        "count": 19,
+        "denominator": 960,
+        "rate": 0.019791666666666666,
+        "wilson95": [
+          0.01270651902319936,
+          0.03070462337763609
+        ]
+      },
+      "maximum_conditional_false_alarm": 0.03684210526315789,
+      "defined_false_event_cells": 5,
+      "minimum_false_eligibility": 0.9739583333333334,
+      "minimum_marginal_coverage": 0.9635416666666666,
+      "minimum_accepted_coverage": 0.9631578947368421,
+      "classification_gate": true,
+      "coverage_gate": true,
+      "strict_mc_gate": true
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "method": "W2",
+      "patients": 64,
+      "true_detection": {
+        "count": 0,
+        "denominator": 64,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.05662405979280534
+        ]
+      },
+      "true_eligible": {
+        "count": 0,
+        "denominator": 64,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.05662405979280534
+        ]
+      },
+      "false_abstention": {
+        "count": 320,
+        "denominator": 320,
+        "rate": 1.0,
+        "wilson95": [
+          0.9881378411686904,
+          1.0
+        ]
+      },
+      "false_alarm_all": {
+        "count": 0,
+        "denominator": 320,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.011862158831309737
+        ]
+      },
+      "maximum_conditional_false_alarm": null,
+      "defined_false_event_cells": 0,
+      "minimum_false_eligibility": 0.0,
+      "minimum_marginal_coverage": 0.921875,
+      "minimum_accepted_coverage": null,
+      "classification_gate": false,
+      "coverage_gate": true,
+      "strict_mc_gate": null
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "method": "W3",
+      "patients": 64,
+      "true_detection": {
+        "count": 1,
+        "denominator": 64,
+        "rate": 0.015625,
+        "wilson95": [
+          0.002763541923337505,
+          0.08334101600094265
+        ]
+      },
+      "true_eligible": {
+        "count": 2,
+        "denominator": 64,
+        "rate": 0.03125,
+        "wilson95": [
+          0.008612138346171874,
+          0.10697291770958313
+        ]
+      },
+      "false_abstention": {
+        "count": 307,
+        "denominator": 320,
+        "rate": 0.959375,
+        "wilson95": [
+          0.9317443744658684,
+          0.9761072671078657
+        ]
+      },
+      "false_alarm_all": {
+        "count": 0,
+        "denominator": 320,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.011862158831309737
+        ]
+      },
+      "maximum_conditional_false_alarm": 0.0,
+      "defined_false_event_cells": 5,
+      "minimum_false_eligibility": 0.015625,
+      "minimum_marginal_coverage": 0.921875,
+      "minimum_accepted_coverage": 1.0,
+      "classification_gate": false,
+      "coverage_gate": true,
+      "strict_mc_gate": null
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "method": "W2",
+      "patients": 64,
+      "true_detection": {
+        "count": 9,
+        "denominator": 64,
+        "rate": 0.140625,
+        "wilson95": [
+          0.0757857255603086,
+          0.24616281741577023
+        ]
+      },
+      "true_eligible": {
+        "count": 10,
+        "denominator": 64,
+        "rate": 0.15625,
+        "wilson95": [
+          0.08714842338206585,
+          0.2642806177254878
+        ]
+      },
+      "false_abstention": {
+        "count": 281,
+        "denominator": 320,
+        "rate": 0.878125,
+        "wilson95": [
+          0.8377282794031274,
+          0.9095509629806947
+        ]
+      },
+      "false_alarm_all": {
+        "count": 0,
+        "denominator": 320,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.011862158831309737
+        ]
+      },
+      "maximum_conditional_false_alarm": 0.0,
+      "defined_false_event_cells": 4,
+      "minimum_false_eligibility": 0.0,
+      "minimum_marginal_coverage": 0.921875,
+      "minimum_accepted_coverage": 1.0,
+      "classification_gate": false,
+      "coverage_gate": true,
+      "strict_mc_gate": null
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "method": "W3",
+      "patients": 64,
+      "true_detection": {
+        "count": 29,
+        "denominator": 64,
+        "rate": 0.453125,
+        "wilson95": [
+          0.3372944778061167,
+          0.5742640277994588
+        ]
+      },
+      "true_eligible": {
+        "count": 31,
+        "denominator": 64,
+        "rate": 0.484375,
+        "wilson95": [
+          0.3663355166543264,
+          0.6041839852141988
+        ]
+      },
+      "false_abstention": {
+        "count": 213,
+        "denominator": 320,
+        "rate": 0.665625,
+        "wilson95": [
+          0.6122404781530261,
+          0.7150801817341027
+        ]
+      },
+      "false_alarm_all": {
+        "count": 0,
+        "denominator": 320,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.011862158831309737
+        ]
+      },
+      "maximum_conditional_false_alarm": 0.0,
+      "defined_false_event_cells": 5,
+      "minimum_false_eligibility": 0.03125,
+      "minimum_marginal_coverage": 0.921875,
+      "minimum_accepted_coverage": 0.967741935483871,
+      "classification_gate": false,
+      "coverage_gate": true,
+      "strict_mc_gate": null
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "strong_input",
+      "method": "W2",
+      "patients": 64,
+      "true_detection": {
+        "count": 90,
+        "denominator": 192,
+        "rate": 0.46875,
+        "wilson95": [
+          0.3994701493847139,
+          0.5392557972444582
+        ]
+      },
+      "true_eligible": {
+        "count": 92,
+        "denominator": 192,
+        "rate": 0.4791666666666667,
+        "wilson95": [
+          0.40960789460777813,
+          0.5495427364783367
+        ]
+      },
+      "false_abstention": {
+        "count": 321,
+        "denominator": 960,
+        "rate": 0.334375,
+        "wilson95": [
+          0.3052442088982365,
+          0.3648260115827457
+        ]
+      },
+      "false_alarm_all": {
+        "count": 26,
+        "denominator": 960,
+        "rate": 0.027083333333333334,
+        "wilson95": [
+          0.018548399815752015,
+          0.03938795300415969
+        ]
+      },
+      "maximum_conditional_false_alarm": 0.05555555555555555,
+      "defined_false_event_cells": 5,
+      "minimum_false_eligibility": 0.5625,
+      "minimum_marginal_coverage": 0.953125,
+      "minimum_accepted_coverage": 0.9537037037037037,
+      "classification_gate": false,
+      "coverage_gate": true,
+      "strict_mc_gate": false
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "strong_input",
+      "method": "W3",
+      "patients": 64,
+      "true_detection": {
+        "count": 167,
+        "denominator": 192,
+        "rate": 0.8697916666666666,
+        "wilson95": [
+          0.8148505229649732,
+          0.91022577525649
+        ]
+      },
+      "true_eligible": {
+        "count": 181,
+        "denominator": 192,
+        "rate": 0.9427083333333334,
+        "wilson95": [
+          0.9003376167838831,
+          0.9677114726361785
+        ]
+      },
+      "false_abstention": {
+        "count": 19,
+        "denominator": 960,
+        "rate": 0.019791666666666666,
+        "wilson95": [
+          0.01270651902319936,
+          0.03070462337763609
+        ]
+      },
+      "false_alarm_all": {
+        "count": 33,
+        "denominator": 960,
+        "rate": 0.034375,
+        "wilson95": [
+          0.024580098176963206,
+          0.04788146506202476
+        ]
+      },
+      "maximum_conditional_false_alarm": 0.04864864864864865,
+      "defined_false_event_cells": 5,
+      "minimum_false_eligibility": 0.9635416666666666,
+      "minimum_marginal_coverage": 0.953125,
+      "minimum_accepted_coverage": 0.9513513513513514,
+      "classification_gate": true,
+      "coverage_gate": true,
+      "strict_mc_gate": true
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "closed",
+      "method": "W2",
+      "patients": 64,
+      "true_detection": {
+        "count": 0,
+        "denominator": 64,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.05662405979280534
+        ]
+      },
+      "true_eligible": {
+        "count": 0,
+        "denominator": 64,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.05662405979280534
+        ]
+      },
+      "false_abstention": {
+        "count": 320,
+        "denominator": 320,
+        "rate": 1.0,
+        "wilson95": [
+          0.9881378411686904,
+          1.0
+        ]
+      },
+      "false_alarm_all": {
+        "count": 0,
+        "denominator": 320,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.011862158831309737
+        ]
+      },
+      "maximum_conditional_false_alarm": null,
+      "defined_false_event_cells": 0,
+      "minimum_false_eligibility": 0.0,
+      "minimum_marginal_coverage": 0.9375,
+      "minimum_accepted_coverage": null,
+      "classification_gate": false,
+      "coverage_gate": true,
+      "strict_mc_gate": null
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "closed",
+      "method": "W3",
+      "patients": 64,
+      "true_detection": {
+        "count": 0,
+        "denominator": 64,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.05662405979280534
+        ]
+      },
+      "true_eligible": {
+        "count": 0,
+        "denominator": 64,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.05662405979280534
+        ]
+      },
+      "false_abstention": {
+        "count": 319,
+        "denominator": 320,
+        "rate": 0.996875,
+        "wilson95": [
+          0.9825138320532035,
+          0.9994481476081826
+        ]
+      },
+      "false_alarm_all": {
+        "count": 0,
+        "denominator": 320,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.011862158831309737
+        ]
+      },
+      "maximum_conditional_false_alarm": 0.0,
+      "defined_false_event_cells": 1,
+      "minimum_false_eligibility": 0.0,
+      "minimum_marginal_coverage": 0.9375,
+      "minimum_accepted_coverage": 1.0,
+      "classification_gate": false,
+      "coverage_gate": true,
+      "strict_mc_gate": null
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "combined",
+      "method": "W2",
+      "patients": 64,
+      "true_detection": {
+        "count": 0,
+        "denominator": 64,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.05662405979280534
+        ]
+      },
+      "true_eligible": {
+        "count": 0,
+        "denominator": 64,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.05662405979280534
+        ]
+      },
+      "false_abstention": {
+        "count": 320,
+        "denominator": 320,
+        "rate": 1.0,
+        "wilson95": [
+          0.9881378411686904,
+          1.0
+        ]
+      },
+      "false_alarm_all": {
+        "count": 0,
+        "denominator": 320,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.011862158831309737
+        ]
+      },
+      "maximum_conditional_false_alarm": null,
+      "defined_false_event_cells": 0,
+      "minimum_false_eligibility": 0.0,
+      "minimum_marginal_coverage": 0.53125,
+      "minimum_accepted_coverage": null,
+      "classification_gate": false,
+      "coverage_gate": false,
+      "strict_mc_gate": null
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "combined",
+      "method": "W3",
+      "patients": 64,
+      "true_detection": {
+        "count": 0,
+        "denominator": 64,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.05662405979280534
+        ]
+      },
+      "true_eligible": {
+        "count": 0,
+        "denominator": 64,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.05662405979280534
+        ]
+      },
+      "false_abstention": {
+        "count": 319,
+        "denominator": 320,
+        "rate": 0.996875,
+        "wilson95": [
+          0.9825138320532035,
+          0.9994481476081826
+        ]
+      },
+      "false_alarm_all": {
+        "count": 0,
+        "denominator": 320,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.011862158831309737
+        ]
+      },
+      "maximum_conditional_false_alarm": 0.0,
+      "defined_false_event_cells": 1,
+      "minimum_false_eligibility": 0.0,
+      "minimum_marginal_coverage": 0.53125,
+      "minimum_accepted_coverage": 1.0,
+      "classification_gate": false,
+      "coverage_gate": false,
+      "strict_mc_gate": null
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "method": "W2",
+      "patients": 20,
+      "true_detection": {
+        "count": 164,
+        "denominator": 180,
+        "rate": 0.9111111111111111,
+        "wilson95": [
+          0.860496082186412,
+          0.9445453973002615
+        ]
+      },
+      "true_eligible": {
+        "count": 165,
+        "denominator": 180,
+        "rate": 0.9166666666666666,
+        "wilson95": [
+          0.867070280480355,
+          0.9488501379183008
+        ]
+      },
+      "false_abstention": {
+        "count": 92,
+        "denominator": 900,
+        "rate": 0.10222222222222223,
+        "wilson95": [
+          0.08409097424413936,
+          0.1237346980433259
+        ]
+      },
+      "false_alarm_all": {
+        "count": 3,
+        "denominator": 900,
+        "rate": 0.0033333333333333335,
+        "wilson95": [
+          0.0011342677400658025,
+          0.009754211345121295
+        ]
+      },
+      "maximum_conditional_false_alarm": 0.007633587786259542,
+      "defined_false_event_cells": 5,
+      "minimum_false_eligibility": 0.7277777777777777,
+      "minimum_marginal_coverage": 0.9611111111111111,
+      "minimum_accepted_coverage": 0.9541984732824428,
+      "classification_gate": false,
+      "coverage_gate": true,
+      "strict_mc_gate": false
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "method": "W3",
+      "patients": 20,
+      "true_detection": {
+        "count": 175,
+        "denominator": 180,
+        "rate": 0.9722222222222222,
+        "wilson95": [
+          0.936631929551566,
+          0.9880778779669105
+        ]
+      },
+      "true_eligible": {
+        "count": 180,
+        "denominator": 180,
+        "rate": 1.0,
+        "wilson95": [
+          0.9791045020783868,
+          1.0
+        ]
+      },
+      "false_abstention": {
+        "count": 0,
+        "denominator": 900,
+        "rate": 0.0,
+        "wilson95": [
+          4.336808689942018e-19,
+          0.004250146730054126
+        ]
+      },
+      "false_alarm_all": {
+        "count": 4,
+        "denominator": 900,
+        "rate": 0.0044444444444444444,
+        "wilson95": [
+          0.0017296742334777472,
+          0.011371582303420343
+        ]
+      },
+      "maximum_conditional_false_alarm": 0.011111111111111112,
+      "defined_false_event_cells": 5,
+      "minimum_false_eligibility": 1.0,
+      "minimum_marginal_coverage": 0.9611111111111111,
+      "minimum_accepted_coverage": 0.9611111111111111,
+      "classification_gate": true,
+      "coverage_gate": true,
+      "strict_mc_gate": true
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "method": "W2",
+      "patients": 20,
+      "true_detection": {
+        "count": 0,
+        "denominator": 60,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.06017185214208986
+        ]
+      },
+      "true_eligible": {
+        "count": 0,
+        "denominator": 60,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.06017185214208986
+        ]
+      },
+      "false_abstention": {
+        "count": 300,
+        "denominator": 300,
+        "rate": 1.0,
+        "wilson95": [
+          0.9873570287754538,
+          0.9999999999999998
+        ]
+      },
+      "false_alarm_all": {
+        "count": 0,
+        "denominator": 300,
+        "rate": 0.0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.012642971224546034
+        ]
+      },
+      "maximum_conditional_false_alarm": null,
+      "defined_false_event_cells": 0,
+      "minimum_false_eligibility": 0.0,
+      "minimum_marginal_coverage": 0.95,
+      "minimum_accepted_coverage": null,
+      "classification_gate": false,
+      "coverage_gate": true,
+      "strict_mc_gate": null
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "method": "W3",
+      "patients": 20,
+      "true_detection": {
+        "count": 0,
+        "denominator": 60,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.06017185214208986
+        ]
+      },
+      "true_eligible": {
+        "count": 0,
+        "denominator": 60,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.06017185214208986
+        ]
+      },
+      "false_abstention": {
+        "count": 285,
+        "denominator": 300,
+        "rate": 0.95,
+        "wilson95": [
+          0.9191529665272558,
+          0.9694683593706526
+        ]
+      },
+      "false_alarm_all": {
+        "count": 0,
+        "denominator": 300,
+        "rate": 0.0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.012642971224546034
+        ]
+      },
+      "maximum_conditional_false_alarm": 0.0,
+      "defined_false_event_cells": 5,
+      "minimum_false_eligibility": 0.016666666666666666,
+      "minimum_marginal_coverage": 0.95,
+      "minimum_accepted_coverage": 0.8,
+      "classification_gate": false,
+      "coverage_gate": true,
+      "strict_mc_gate": null
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "method": "W2",
+      "patients": 20,
+      "true_detection": {
+        "count": 4,
+        "denominator": 60,
+        "rate": 0.06666666666666667,
+        "wilson95": [
+          0.026228698724506214,
+          0.1592535731319717
+        ]
+      },
+      "true_eligible": {
+        "count": 4,
+        "denominator": 60,
+        "rate": 0.06666666666666667,
+        "wilson95": [
+          0.026228698724506214,
+          0.1592535731319717
+        ]
+      },
+      "false_abstention": {
+        "count": 272,
+        "denominator": 300,
+        "rate": 0.9066666666666666,
+        "wilson95": [
+          0.8684146029829267,
+          0.934635780421109
+        ]
+      },
+      "false_alarm_all": {
+        "count": 0,
+        "denominator": 300,
+        "rate": 0.0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.012642971224546034
+        ]
+      },
+      "maximum_conditional_false_alarm": 0.0,
+      "defined_false_event_cells": 4,
+      "minimum_false_eligibility": 0.0,
+      "minimum_marginal_coverage": 0.95,
+      "minimum_accepted_coverage": 1.0,
+      "classification_gate": false,
+      "coverage_gate": true,
+      "strict_mc_gate": null
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "method": "W3",
+      "patients": 20,
+      "true_detection": {
+        "count": 20,
+        "denominator": 60,
+        "rate": 0.3333333333333333,
+        "wilson95": [
+          0.2272926152352268,
+          0.4594313354788031
+        ]
+      },
+      "true_eligible": {
+        "count": 27,
+        "denominator": 60,
+        "rate": 0.45,
+        "wilson95": [
+          0.3309365440675524,
+          0.5750806411466566
+        ]
+      },
+      "false_abstention": {
+        "count": 211,
+        "denominator": 300,
+        "rate": 0.7033333333333334,
+        "wilson95": [
+          0.6493365822398648,
+          0.7521886094621532
+        ]
+      },
+      "false_alarm_all": {
+        "count": 0,
+        "denominator": 300,
+        "rate": 0.0,
+        "wilson95": [
+          8.673617379884035e-19,
+          0.012642971224546034
+        ]
+      },
+      "maximum_conditional_false_alarm": 0.0,
+      "defined_false_event_cells": 5,
+      "minimum_false_eligibility": 0.05,
+      "minimum_marginal_coverage": 0.95,
+      "minimum_accepted_coverage": 0.6666666666666666,
+      "classification_gate": false,
+      "coverage_gate": true,
+      "strict_mc_gate": null
+    }
+  ],
+  "paired_strong_false_events": [
+    {
+      "variable": "hr",
+      "tau": 0.5,
+      "regime": "strong_input",
+      "n": 960,
+      "patients": 64,
+      "abstention": {
+        "W2": {
+          "count": 152,
+          "denominator": 960,
+          "rate": 0.15833333333333333,
+          "wilson95": [
+            0.13660855781530795,
+            0.18278158254797627
+          ]
+        },
+        "W3": {
+          "count": 13,
+          "denominator": 960,
+          "rate": 0.013541666666666667,
+          "wilson95": [
+            0.007930685157714439,
+            0.023030276883912792
+          ]
+        }
+      },
+      "all_false_alarm": {
+        "W2": {
+          "count": 19,
+          "denominator": 960,
+          "rate": 0.019791666666666666,
+          "wilson95": [
+            0.01270651902319936,
+            0.03070462337763609
+          ]
+        },
+        "W3": {
+          "count": 19,
+          "denominator": 960,
+          "rate": 0.019791666666666666,
+          "wilson95": [
+            0.01270651902319936,
+            0.03070462337763609
+          ]
+        }
+      },
+      "eligibility_gain": 0.14479166666666668,
+      "eligibility_gain_patient_bootstrap95": [
+        0.096875,
+        0.19791666666666666
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient_bootstrap95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variable": "hr",
+      "tau": 1.0,
+      "regime": "strong_input",
+      "n": 960,
+      "patients": 64,
+      "abstention": {
+        "W2": {
+          "count": 321,
+          "denominator": 960,
+          "rate": 0.334375,
+          "wilson95": [
+            0.3052442088982365,
+            0.3648260115827457
+          ]
+        },
+        "W3": {
+          "count": 19,
+          "denominator": 960,
+          "rate": 0.019791666666666666,
+          "wilson95": [
+            0.01270651902319936,
+            0.03070462337763609
+          ]
+        }
+      },
+      "all_false_alarm": {
+        "W2": {
+          "count": 26,
+          "denominator": 960,
+          "rate": 0.027083333333333334,
+          "wilson95": [
+            0.018548399815752015,
+            0.03938795300415969
+          ]
+        },
+        "W3": {
+          "count": 33,
+          "denominator": 960,
+          "rate": 0.034375,
+          "wilson95": [
+            0.024580098176963206,
+            0.04788146506202476
+          ]
+        }
+      },
+      "eligibility_gain": 0.3145833333333333,
+      "eligibility_gain_patient_bootstrap95": [
+        0.241640625,
+        0.4
+      ],
+      "alarm_difference": 0.007291666666666667,
+      "alarm_difference_patient_bootstrap95": [
+        0.003125,
+        0.0125
+      ]
+    },
+    {
+      "variable": "map",
+      "tau": 0.5,
+      "regime": "strong_input",
+      "n": 900,
+      "patients": 20,
+      "abstention": {
+        "W2": {
+          "count": 92,
+          "denominator": 900,
+          "rate": 0.10222222222222223,
+          "wilson95": [
+            0.08409097424413936,
+            0.1237346980433259
+          ]
+        },
+        "W3": {
+          "count": 0,
+          "denominator": 900,
+          "rate": 0.0,
+          "wilson95": [
+            4.336808689942018e-19,
+            0.004250146730054126
+          ]
+        }
+      },
+      "all_false_alarm": {
+        "W2": {
+          "count": 3,
+          "denominator": 900,
+          "rate": 0.0033333333333333335,
+          "wilson95": [
+            0.0011342677400658025,
+            0.009754211345121295
+          ]
+        },
+        "W3": {
+          "count": 4,
+          "denominator": 900,
+          "rate": 0.0044444444444444444,
+          "wilson95": [
+            0.0017296742334777472,
+            0.011371582303420343
+          ]
+        }
+      },
+      "eligibility_gain": 0.10222222222222223,
+      "eligibility_gain_patient_bootstrap95": [
+        0.035555555555555556,
+        0.19674999999999954
+      ],
+      "alarm_difference": 0.0011111111111111111,
+      "alarm_difference_patient_bootstrap95": [
+        0.0,
+        0.0033333333333333335
+      ]
+    }
+  ],
+  "numerical_flags": [],
+  "limitations": [
+    "HR validation has 64 distinct patients, MAP20; repeated paths are not extra patients.",
+    "Coverage is marginal per before/after window, not simultaneous coverage of both windows.",
+    "W2/W3 share the same intervals; relaxing the acceptance cap does not narrow intervals or itself improve all-population coverage.",
+    "Strict Wilson MC gates are descriptive at the simulation-record level; paired patient-bootstrap intervals address template clustering but do not prove clinical transport.",
+    "Both windows repeat a real reference input shape; strong beta8 is a simulated standardized gain, not verified clinical SNR.",
+    "New cohort, later source anchors and new LR/alarm calibration differ from B8/B9; compare W2/W3 within B10 only."
+  ]
+}

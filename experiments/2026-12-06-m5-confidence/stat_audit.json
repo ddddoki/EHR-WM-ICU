@@ -1,0 +1,230 @@
+{
+  "blind": {
+    "cases": {
+      "MAP_std": {
+        "median_raw_logit": -1.5008851539738695,
+        "negative": 8
+      },
+      "HR_std": {
+        "median_raw_logit": -0.14399192922276555,
+        "negative": 6
+      },
+      "MAP_autocorrelation": {
+        "median_raw_logit": -0.0008186597320504129,
+        "negative": 4
+      },
+      "HR_autocorrelation": {
+        "median_raw_logit": -0.00013874806084648904,
+        "negative": 6
+      },
+      "MAP_mean_or_change": {
+        "median_raw_logit": 0.11403029096069134,
+        "negative": 2
+      },
+      "HR_mean_or_change": {
+        "median_raw_logit": -0.012454464974930805,
+        "negative": 7
+      },
+      "dose_level_or_change": {
+        "median_raw_logit": 0.011365949430571825,
+        "negative": 2
+      },
+      "count_features": {
+        "median_raw_logit": 0.23449216187586125,
+        "negative": 0
+      }
+    },
+    "other_recovery": {
+      "MAP_std": {
+        "median_raw_logit": 0.03562613050612857,
+        "negative": 221
+      },
+      "HR_std": {
+        "median_raw_logit": 0.013058613265371003,
+        "negative": 203
+      },
+      "MAP_autocorrelation": {
+        "median_raw_logit": 0.0004162493813582384,
+        "negative": 197
+      },
+      "HR_autocorrelation": {
+        "median_raw_logit": -0.00013874806084648904,
+        "negative": 300
+      },
+      "MAP_mean_or_change": {
+        "median_raw_logit": -0.009028375891372955,
+        "negative": 273
+      },
+      "HR_mean_or_change": {
+        "median_raw_logit": 0.0029459642470737657,
+        "negative": 191
+      },
+      "dose_level_or_change": {
+        "median_raw_logit": -0.011771809039868915,
+        "negative": 316
+      },
+      "count_features": {
+        "median_raw_logit": 0.0771001825534221,
+        "negative": 175
+      }
+    },
+    "center_MAP_sd_only": {
+      "n": 8,
+      "still_wrong_high": 0,
+      "recovery_direction": 2,
+      "median_p_recovery": 0.4188222929201786
+    }
+  },
+  "dev": {
+    "cases": {
+      "MAP_std": {
+        "median_raw_logit": -1.6587859713944113,
+        "negative": 7
+      },
+      "HR_std": {
+        "median_raw_logit": -0.10127123108260495,
+        "negative": 6
+      },
+      "MAP_autocorrelation": {
+        "median_raw_logit": -0.0017401860204003707,
+        "negative": 4
+      },
+      "HR_autocorrelation": {
+        "median_raw_logit": -0.008997051214209927,
+        "negative": 6
+      },
+      "MAP_mean_or_change": {
+        "median_raw_logit": 0.01548280500361553,
+        "negative": 2
+      },
+      "HR_mean_or_change": {
+        "median_raw_logit": -0.005791015915580048,
+        "negative": 7
+      },
+      "dose_level_or_change": {
+        "median_raw_logit": 0.008673204956926838,
+        "negative": 3
+      },
+      "count_features": {
+        "median_raw_logit": 0.5025145321783517,
+        "negative": 0
+      }
+    },
+    "other_recovery": {
+      "MAP_std": {
+        "median_raw_logit": 0.08979099599900811,
+        "negative": 199
+      },
+      "HR_std": {
+        "median_raw_logit": 0.016708149716145933,
+        "negative": 224
+      },
+      "MAP_autocorrelation": {
+        "median_raw_logit": 0.0004162493813582384,
+        "negative": 219
+      },
+      "HR_autocorrelation": {
+        "median_raw_logit": -0.00013874806084648904,
+        "negative": 289
+      },
+      "MAP_mean_or_change": {
+        "median_raw_logit": -0.0031869164574758182,
+        "negative": 270
+      },
+      "HR_mean_or_change": {
+        "median_raw_logit": 0.00042146831277872993,
+        "negative": 251
+      },
+      "dose_level_or_change": {
+        "median_raw_logit": -0.011913353311892416,
+        "negative": 304
+      },
+      "count_features": {
+        "median_raw_logit": 0.029540229122648448,
+        "negative": 227
+      }
+    },
+    "center_MAP_sd_only": {
+      "n": 7,
+      "still_wrong_high": 0,
+      "recovery_direction": 1,
+      "median_p_recovery": 0.4412196550829286
+    }
+  },
+  "cal": {
+    "cases": {
+      "MAP_std": {
+        "median_raw_logit": -0.9913071299224371,
+        "negative": 4
+      },
+      "HR_std": {
+        "median_raw_logit": -0.13939615994854995,
+        "negative": 4
+      },
+      "MAP_autocorrelation": {
+        "median_raw_logit": 0.005137898290025042,
+        "negative": 0
+      },
+      "HR_autocorrelation": {
+        "median_raw_logit": 0.005227467509242222,
+        "negative": 1
+      },
+      "MAP_mean_or_change": {
+        "median_raw_logit": -0.0012341959930074558,
+        "negative": 2
+      },
+      "HR_mean_or_change": {
+        "median_raw_logit": -0.00021177068191838202,
+        "negative": 2
+      },
+      "dose_level_or_change": {
+        "median_raw_logit": -0.005142006688779488,
+        "negative": 3
+      },
+      "count_features": {
+        "median_raw_logit": 0.2532604759460083,
+        "negative": 1
+      }
+    },
+    "other_recovery": {
+      "MAP_std": {
+        "median_raw_logit": 0.10536647840298621,
+        "negative": 200
+      },
+      "HR_std": {
+        "median_raw_logit": 0.012447822575515244,
+        "negative": 232
+      },
+      "MAP_autocorrelation": {
+        "median_raw_logit": 0.0004162493813582384,
+        "negative": 221
+      },
+      "HR_autocorrelation": {
+        "median_raw_logit": -0.00013874806084648904,
+        "negative": 313
+      },
+      "MAP_mean_or_change": {
+        "median_raw_logit": -8.530264081355561e-05,
+        "negative": 260
+      },
+      "HR_mean_or_change": {
+        "median_raw_logit": 0.0003194660188925592,
+        "negative": 257
+      },
+      "dose_level_or_change": {
+        "median_raw_logit": -0.004581794831797556,
+        "negative": 303
+      },
+      "count_features": {
+        "median_raw_logit": 0.057965683322166305,
+        "negative": 212
+      }
+    },
+    "center_MAP_sd_only": {
+      "n": 4,
+      "still_wrong_high": 0,
+      "recovery_direction": 0,
+      "median_p_recovery": 0.3407330677880461
+    }
+  }
+}

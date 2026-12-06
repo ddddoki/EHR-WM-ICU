@@ -1,0 +1,466 @@
+{
+  "complete": true,
+  "sources": {
+    "infusionDrug.csv.gz": {
+      "sha256": "f1c958b92a676b932626638f52d0cd5bb13fa53bf5a0ec25606ff4beefc9fc3b",
+      "bytes": 48940171,
+      "zip_crc32": 565982944,
+      "embedded_sha256_verified": true
+    },
+    "treatment.csv.gz": {
+      "sha256": "115ce152107aeab0f89f4c50c9b4b03a127a2d80618f70584d39e4b3fca4bd6b",
+      "bytes": 42775816,
+      "zip_crc32": 2365913221,
+      "embedded_sha256_verified": true
+    }
+  },
+  "totals": {
+    "infusion_rows": 4803719,
+    "infusion_stays": 73547,
+    "treatment_rows": 3688745,
+    "treatment_stays": 152429,
+    "drug_groups": [
+      {
+        "family": "norepinephrine",
+        "unit": "ml/hr",
+        "rows": 285983,
+        "valid_numeric": 285981,
+        "distinct_stays": 9402
+      },
+      {
+        "family": "norepinephrine",
+        "unit": "mcg/min",
+        "rows": 199223,
+        "valid_numeric": 199221,
+        "distinct_stays": 7081
+      },
+      {
+        "family": "norepinephrine",
+        "unit": "mcg/kg/min",
+        "rows": 68923,
+        "valid_numeric": 68923,
+        "distinct_stays": 1661
+      },
+      {
+        "family": "vasopressin",
+        "unit": "ml/hr",
+        "rows": 65563,
+        "valid_numeric": 65563,
+        "distinct_stays": 2219
+      },
+      {
+        "family": "vasopressin",
+        "unit": "units/min",
+        "rows": 62037,
+        "valid_numeric": 62035,
+        "distinct_stays": 2077
+      },
+      {
+        "family": "phenylephrine",
+        "unit": "ml/hr",
+        "rows": 60465,
+        "valid_numeric": 60464,
+        "distinct_stays": 3068
+      },
+      {
+        "family": "dopamine",
+        "unit": "ml/hr",
+        "rows": 56077,
+        "valid_numeric": 56074,
+        "distinct_stays": 2225
+      },
+      {
+        "family": "phenylephrine",
+        "unit": "mcg/min",
+        "rows": 50804,
+        "valid_numeric": 50804,
+        "distinct_stays": 1936
+      },
+      {
+        "family": "dobutamine",
+        "unit": "ml/hr",
+        "rows": 35607,
+        "valid_numeric": 35607,
+        "distinct_stays": 1206
+      },
+      {
+        "family": "epinephrine",
+        "unit": "ml/hr",
+        "rows": 33272,
+        "valid_numeric": 33272,
+        "distinct_stays": 1728
+      },
+      {
+        "family": "dopamine",
+        "unit": "mcg/kg/min",
+        "rows": 29864,
+        "valid_numeric": 29861,
+        "distinct_stays": 1636
+      },
+      {
+        "family": "norepinephrine",
+        "unit": "",
+        "rows": 26447,
+        "valid_numeric": 24793,
+        "distinct_stays": 2259
+      },
+      {
+        "family": "dobutamine",
+        "unit": "mcg/kg/min",
+        "rows": 23762,
+        "valid_numeric": 23762,
+        "distinct_stays": 1200
+      },
+      {
+        "family": "phenylephrine",
+        "unit": "mcg/kg/min",
+        "rows": 16738,
+        "valid_numeric": 16738,
+        "distinct_stays": 649
+      },
+      {
+        "family": "epinephrine",
+        "unit": "mcg/min",
+        "rows": 15242,
+        "valid_numeric": 15237,
+        "distinct_stays": 900
+      },
+      {
+        "family": "phenylephrine",
+        "unit": "",
+        "rows": 13160,
+        "valid_numeric": 12514,
+        "distinct_stays": 1048
+      },
+      {
+        "family": "vasopressin",
+        "unit": "",
+        "rows": 7629,
+        "valid_numeric": 7327,
+        "distinct_stays": 516
+      },
+      {
+        "family": "dopamine",
+        "unit": "",
+        "rows": 5403,
+        "valid_numeric": 5020,
+        "distinct_stays": 579
+      },
+      {
+        "family": "dobutamine",
+        "unit": "",
+        "rows": 4595,
+        "valid_numeric": 4419,
+        "distinct_stays": 289
+      },
+      {
+        "family": "epinephrine",
+        "unit": "mcg/kg/min",
+        "rows": 3101,
+        "valid_numeric": 3101,
+        "distinct_stays": 175
+      },
+      {
+        "family": "epinephrine",
+        "unit": "",
+        "rows": 2113,
+        "valid_numeric": 1879,
+        "distinct_stays": 304
+      },
+      {
+        "family": "vasopressin",
+        "unit": "units/hr",
+        "rows": 1006,
+        "valid_numeric": 1006,
+        "distinct_stays": 149
+      },
+      {
+        "family": "epinephrine",
+        "unit": "mg/kg/min",
+        "rows": 341,
+        "valid_numeric": 341,
+        "distinct_stays": 61
+      },
+      {
+        "family": "phenylephrine",
+        "unit": "mcg/hr",
+        "rows": 121,
+        "valid_numeric": 121,
+        "distinct_stays": 3
+      },
+      {
+        "family": "norepinephrine",
+        "unit": "ml",
+        "rows": 95,
+        "valid_numeric": 0,
+        "distinct_stays": 60
+      },
+      {
+        "family": "norepinephrine",
+        "unit": "mg/hr",
+        "rows": 82,
+        "valid_numeric": 82,
+        "distinct_stays": 11
+      },
+      {
+        "family": "norepinephrine",
+        "unit": "mcg/kg/hr",
+        "rows": 58,
+        "valid_numeric": 58,
+        "distinct_stays": 7
+      },
+      {
+        "family": "vasopressin",
+        "unit": "mg/min",
+        "rows": 55,
+        "valid_numeric": 55,
+        "distinct_stays": 2
+      },
+      {
+        "family": "vasopressin",
+        "unit": "unknown",
+        "rows": 22,
+        "valid_numeric": 0,
+        "distinct_stays": 8
+      },
+      {
+        "family": "norepinephrine",
+        "unit": "mcg/hr",
+        "rows": 21,
+        "valid_numeric": 21,
+        "distinct_stays": 7
+      },
+      {
+        "family": "vasopressin",
+        "unit": "mcg/min",
+        "rows": 13,
+        "valid_numeric": 13,
+        "distinct_stays": 5
+      },
+      {
+        "family": "dopamine",
+        "unit": "unknown",
+        "rows": 10,
+        "valid_numeric": 0,
+        "distinct_stays": 1
+      },
+      {
+        "family": "epinephrine",
+        "unit": "mg/hr",
+        "rows": 9,
+        "valid_numeric": 9,
+        "distinct_stays": 1
+      },
+      {
+        "family": "norepinephrine",
+        "unit": "mg/kg/min",
+        "rows": 9,
+        "valid_numeric": 9,
+        "distinct_stays": 2
+      },
+      {
+        "family": "dopamine",
+        "unit": "mcg/hr",
+        "rows": 8,
+        "valid_numeric": 8,
+        "distinct_stays": 1
+      },
+      {
+        "family": "norepinephrine",
+        "unit": "mg/min",
+        "rows": 8,
+        "valid_numeric": 8,
+        "distinct_stays": 3
+      },
+      {
+        "family": "vasopressin",
+        "unit": "units/kg/hr",
+        "rows": 7,
+        "valid_numeric": 7,
+        "distinct_stays": 4
+      },
+      {
+        "family": "norepinephrine",
+        "unit": "unknown",
+        "rows": 5,
+        "valid_numeric": 0,
+        "distinct_stays": 3
+      },
+      {
+        "family": "dopamine",
+        "unit": "mcg/kg/hr",
+        "rows": 4,
+        "valid_numeric": 4,
+        "distinct_stays": 2
+      },
+      {
+        "family": "phenylephrine",
+        "unit": "mg/kg/min",
+        "rows": 4,
+        "valid_numeric": 4,
+        "distinct_stays": 1
+      },
+      {
+        "family": "vasopressin",
+        "unit": "mcg/kg/min",
+        "rows": 3,
+        "valid_numeric": 3,
+        "distinct_stays": 2
+      },
+      {
+        "family": "epinephrine",
+        "unit": "mcg/hr",
+        "rows": 3,
+        "valid_numeric": 3,
+        "distinct_stays": 1
+      },
+      {
+        "family": "dopamine",
+        "unit": "mcg/min",
+        "rows": 3,
+        "valid_numeric": 3,
+        "distinct_stays": 2
+      },
+      {
+        "family": "phenylephrine",
+        "unit": "mg/hr",
+        "rows": 3,
+        "valid_numeric": 3,
+        "distinct_stays": 1
+      },
+      {
+        "family": "norepinephrine",
+        "unit": "units/min",
+        "rows": 2,
+        "valid_numeric": 2,
+        "distinct_stays": 1
+      },
+      {
+        "family": "dopamine",
+        "unit": "mg/hr",
+        "rows": 2,
+        "valid_numeric": 2,
+        "distinct_stays": 1
+      },
+      {
+        "family": "dobutamine",
+        "unit": "mcg/min",
+        "rows": 1,
+        "valid_numeric": 1,
+        "distinct_stays": 1
+      },
+      {
+        "family": "vasopressin",
+        "unit": "mg/hr",
+        "rows": 1,
+        "valid_numeric": 1,
+        "distinct_stays": 1
+      },
+      {
+        "family": "dobutamine",
+        "unit": "mcg/kg/hr",
+        "rows": 1,
+        "valid_numeric": 1,
+        "distinct_stays": 1
+      },
+      {
+        "family": "dopamine",
+        "unit": "nanograms/kg/min",
+        "rows": 1,
+        "valid_numeric": 1,
+        "distinct_stays": 1
+      },
+      {
+        "family": "vasopressin",
+        "unit": "units/kg/min",
+        "rows": 1,
+        "valid_numeric": 1,
+        "distinct_stays": 1
+      },
+      {
+        "family": "dobutamine",
+        "unit": "units/min",
+        "rows": 1,
+        "valid_numeric": 1,
+        "distinct_stays": 1
+      }
+    ]
+  },
+  "representative_patients": 138434,
+  "excluded_B2_B3_patients": 4095,
+  "source_unique_time_stream_groups": 185295,
+  "candidate_patient_anchors": 470,
+  "cells": [
+    {
+      "partition": "calibration",
+      "variable": "hr",
+      "anchor": 24.0,
+      "dense_window_denominator": 8387,
+      "complete_excited_input_candidates": 37,
+      "strict60_candidates": 23
+    },
+    {
+      "partition": "calibration",
+      "variable": "hr",
+      "anchor": 48.0,
+      "dense_window_denominator": 17970,
+      "complete_excited_input_candidates": 136,
+      "strict60_candidates": 95
+    },
+    {
+      "partition": "calibration",
+      "variable": "map",
+      "anchor": 24.0,
+      "dense_window_denominator": 824,
+      "complete_excited_input_candidates": 5,
+      "strict60_candidates": 3
+    },
+    {
+      "partition": "calibration",
+      "variable": "map",
+      "anchor": 48.0,
+      "dense_window_denominator": 2961,
+      "complete_excited_input_candidates": 62,
+      "strict60_candidates": 39
+    },
+    {
+      "partition": "heldout_simulation_templates",
+      "variable": "hr",
+      "anchor": 24.0,
+      "dense_window_denominator": 8213,
+      "complete_excited_input_candidates": 31,
+      "strict60_candidates": 16
+    },
+    {
+      "partition": "heldout_simulation_templates",
+      "variable": "hr",
+      "anchor": 48.0,
+      "dense_window_denominator": 17998,
+      "complete_excited_input_candidates": 121,
+      "strict60_candidates": 73
+    },
+    {
+      "partition": "heldout_simulation_templates",
+      "variable": "map",
+      "anchor": 24.0,
+      "dense_window_denominator": 867,
+      "complete_excited_input_candidates": 1,
+      "strict60_candidates": 0
+    },
+    {
+      "partition": "heldout_simulation_templates",
+      "variable": "map",
+      "anchor": 48.0,
+      "dense_window_denominator": 3006,
+      "complete_excited_input_candidates": 54,
+      "strict60_candidates": 34
+    }
+  ],
+  "semantics": {
+    "time": "infusionOffset is entry offset; not an independently verified administration clock",
+    "missing": "unknown, never untreated/zero",
+    "carry": "causal forward fill only; expires after120min,60min separately audited",
+    "qualification": "100% known under120min carry; >=12 records,>=6 changes; single explicit unit per family; no prior B2/B3 fitted patients",
+    "profiles": "recorded shape only; not a recovered drug exposure or clinical dose-response"
+  }
+}

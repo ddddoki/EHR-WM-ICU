@@ -1,0 +1,42 @@
+{
+  "test": {
+    "new": {
+      "templates": 52,
+      "high_confidence": 0.08653846153846154,
+      "high_confidence_ci": [
+        0.038461538461538464,
+        0.14423076923076922
+      ],
+      "max_within_twin_probability_difference": 0.0004282693068186627
+    },
+    "statistic": {
+      "templates": 52,
+      "high_confidence": 0.0,
+      "high_confidence_ci": [
+        0.0,
+        0.0
+      ],
+      "max_within_twin_probability_difference": 0.0
+    }
+  },
+  "fresh": {
+    "new": {
+      "templates": 213,
+      "high_confidence": 0.08450704225352113,
+      "high_confidence_ci": [
+        0.05868544600938967,
+        0.11267605633802817
+      ],
+      "max_within_twin_probability_difference": 0.00018003831307092377
+    },
+    "statistic": {
+      "templates": 213,
+      "high_confidence": 0.01643192488262911,
+      "high_confidence_ci": [
+        0.004694835680751174,
+        0.028169014084507043
+      ],
+      "max_within_twin_probability_difference": 0.0
+    }
+  }
+}

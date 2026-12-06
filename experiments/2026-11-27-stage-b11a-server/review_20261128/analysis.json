@@ -1,0 +1,5905 @@
+{
+  "created": "2026-11-28T10:23:42.920020+08:00",
+  "complete": true,
+  "server_finished_beijing": "2026-11-28 02:54:59",
+  "primary_conclusion": "Ordinary-input alarm calibration unavailable for M0-R/M1/M1-W3; no successful primary classification comparison. Strong-input M1 improves HR feasibility; same-W3 control does not change any of 540 decisions.",
+  "aggregates": [
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "method": "M0",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 3,
+      "false_alarms": 1,
+      "true_detected": 30,
+      "true_n": 30,
+      "maximum_conditional_fpr": 0.03333333333333333,
+      "minimum_marginal_coverage": 0.9666666666666667,
+      "minimum_delta_coverage": 0.9666666666666667,
+      "pre_eligible_all": 177,
+      "pre_n_all": 180,
+      "pre_eligible_false": 147,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "wide_absolute_support": 2,
+        "multiple_supports": 1
+      },
+      "median_delta_hull_width": 0.9794665788922567,
+      "delta_open": 0,
+      "delta_multicomponent": 1,
+      "calibration_available": true,
+      "classification_gate": true,
+      "coverage_gate": true
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "method": "M0-R",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 6,
+      "false_alarms": 1,
+      "true_detected": 27,
+      "true_n": 30,
+      "maximum_conditional_fpr": 0.034482758620689655,
+      "minimum_marginal_coverage": 1.0,
+      "minimum_delta_coverage": 1.0,
+      "pre_eligible_all": 171,
+      "pre_n_all": 180,
+      "pre_eligible_false": 144,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "wide_absolute_support": 8,
+        "multiple_supports": 1
+      },
+      "median_delta_hull_width": 1.2899264663247179,
+      "delta_open": 0,
+      "delta_multicomponent": 1,
+      "calibration_available": true,
+      "classification_gate": true,
+      "coverage_gate": true
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "method": "M1",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 0,
+      "false_alarms": 1,
+      "true_detected": 30,
+      "true_n": 30,
+      "maximum_conditional_fpr": 0.03333333333333333,
+      "minimum_marginal_coverage": 1.0,
+      "minimum_delta_coverage": 0.9666666666666667,
+      "pre_eligible_all": 180,
+      "pre_n_all": 180,
+      "pre_eligible_false": 150,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {},
+      "median_delta_hull_width": 0.7668539967673385,
+      "delta_open": 0,
+      "delta_multicomponent": 0,
+      "calibration_available": true,
+      "classification_gate": true,
+      "coverage_gate": true
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "method": "M1-W3",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 6,
+      "false_alarms": 1,
+      "true_detected": 27,
+      "true_n": 30,
+      "maximum_conditional_fpr": 0.034482758620689655,
+      "minimum_marginal_coverage": 1.0,
+      "minimum_delta_coverage": 0.9666666666666667,
+      "pre_eligible_all": 171,
+      "pre_n_all": 180,
+      "pre_eligible_false": 144,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "matched_w3_screen": 9
+      },
+      "median_delta_hull_width": 0.7668539967673385,
+      "delta_open": 0,
+      "delta_multicomponent": 0,
+      "calibration_available": true,
+      "classification_gate": true,
+      "coverage_gate": true
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "method": "M0",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 147,
+      "false_alarms": 0,
+      "true_detected": 0,
+      "true_n": 30,
+      "maximum_conditional_fpr": 0.0,
+      "minimum_marginal_coverage": 0.9333333333333333,
+      "minimum_delta_coverage": 0.9666666666666667,
+      "pre_eligible_all": 3,
+      "pre_n_all": 180,
+      "pre_eligible_false": 3,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "open_support": 14,
+        "wide_absolute_support": 161,
+        "numeric_eligibility": 1,
+        "multiple_supports": 1
+      },
+      "median_delta_hull_width": 3.410365520526133,
+      "delta_open": 15,
+      "delta_multicomponent": 2,
+      "calibration_available": true,
+      "classification_gate": false,
+      "coverage_gate": true
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "method": "M0-R",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 150,
+      "false_alarms": 0,
+      "true_detected": 0,
+      "true_n": 30,
+      "maximum_conditional_fpr": null,
+      "minimum_marginal_coverage": 1.0,
+      "minimum_delta_coverage": 1.0,
+      "pre_eligible_all": 0,
+      "pre_n_all": 180,
+      "pre_eligible_false": 0,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "open_support": 80,
+        "wide_absolute_support": 95,
+        "multiple_supports": 4,
+        "numeric_eligibility": 1
+      },
+      "median_delta_hull_width": 7.0458244707645665,
+      "delta_open": 84,
+      "delta_multicomponent": 5,
+      "calibration_available": false,
+      "classification_gate": false,
+      "coverage_gate": true
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "method": "M1",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 150,
+      "false_alarms": 0,
+      "true_detected": 0,
+      "true_n": 30,
+      "maximum_conditional_fpr": null,
+      "minimum_marginal_coverage": 1.0,
+      "minimum_delta_coverage": 0.9666666666666667,
+      "pre_eligible_all": 29,
+      "pre_n_all": 180,
+      "pre_eligible_false": 27,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "wide_delta_support": 148,
+        "missing_or_disconnected_delta_support": 2,
+        "numeric_eligibility": 1
+      },
+      "median_delta_hull_width": 2.8164831152746164,
+      "delta_open": 0,
+      "delta_multicomponent": 3,
+      "calibration_available": false,
+      "classification_gate": false,
+      "coverage_gate": true
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "method": "M1-W3",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 150,
+      "false_alarms": 0,
+      "true_detected": 0,
+      "true_n": 30,
+      "maximum_conditional_fpr": null,
+      "minimum_marginal_coverage": 1.0,
+      "minimum_delta_coverage": 0.9666666666666667,
+      "pre_eligible_all": 0,
+      "pre_n_all": 180,
+      "pre_eligible_false": 0,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "matched_w3_screen": 177,
+        "missing_or_disconnected_delta_support": 2,
+        "numeric_eligibility": 1
+      },
+      "median_delta_hull_width": 2.8164831152746164,
+      "delta_open": 0,
+      "delta_multicomponent": 3,
+      "calibration_available": false,
+      "classification_gate": false,
+      "coverage_gate": true
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "method": "M0",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 132,
+      "false_alarms": 1,
+      "true_detected": 5,
+      "true_n": 30,
+      "maximum_conditional_fpr": 0.16666666666666666,
+      "minimum_marginal_coverage": 0.8333333333333334,
+      "minimum_delta_coverage": 0.9333333333333333,
+      "pre_eligible_all": 25,
+      "pre_n_all": 180,
+      "pre_eligible_false": 18,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "wide_absolute_support": 126,
+        "open_support": 24,
+        "multiple_supports": 4,
+        "numeric_eligibility": 1
+      },
+      "median_delta_hull_width": 3.4435436685957295,
+      "delta_open": 28,
+      "delta_multicomponent": 4,
+      "calibration_available": true,
+      "classification_gate": false,
+      "coverage_gate": false
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "method": "M0-R",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 150,
+      "false_alarms": 0,
+      "true_detected": 0,
+      "true_n": 30,
+      "maximum_conditional_fpr": null,
+      "minimum_marginal_coverage": 0.9666666666666667,
+      "minimum_delta_coverage": 1.0,
+      "pre_eligible_all": 11,
+      "pre_n_all": 180,
+      "pre_eligible_false": 9,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "wide_absolute_support": 104,
+        "open_support": 60,
+        "multiple_supports": 4,
+        "numeric_eligibility": 1
+      },
+      "median_delta_hull_width": 5.229961683551665,
+      "delta_open": 65,
+      "delta_multicomponent": 4,
+      "calibration_available": false,
+      "classification_gate": false,
+      "coverage_gate": true
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "method": "M1",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 150,
+      "false_alarms": 0,
+      "true_detected": 0,
+      "true_n": 30,
+      "maximum_conditional_fpr": null,
+      "minimum_marginal_coverage": 0.9666666666666667,
+      "minimum_delta_coverage": 0.9333333333333333,
+      "pre_eligible_all": 43,
+      "pre_n_all": 180,
+      "pre_eligible_false": 32,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "wide_delta_support": 134,
+        "missing_or_disconnected_delta_support": 2,
+        "numeric_eligibility": 1
+      },
+      "median_delta_hull_width": 3.437613804482354,
+      "delta_open": 0,
+      "delta_multicomponent": 2,
+      "calibration_available": false,
+      "classification_gate": false,
+      "coverage_gate": true
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "method": "M1-W3",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 150,
+      "false_alarms": 0,
+      "true_detected": 0,
+      "true_n": 30,
+      "maximum_conditional_fpr": null,
+      "minimum_marginal_coverage": 0.9666666666666667,
+      "minimum_delta_coverage": 0.9333333333333333,
+      "pre_eligible_all": 11,
+      "pre_n_all": 180,
+      "pre_eligible_false": 9,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "matched_w3_screen": 166,
+        "missing_or_disconnected_delta_support": 2,
+        "numeric_eligibility": 1
+      },
+      "median_delta_hull_width": 3.437613804482354,
+      "delta_open": 0,
+      "delta_multicomponent": 2,
+      "calibration_available": false,
+      "classification_gate": false,
+      "coverage_gate": true
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "strong_input",
+      "method": "M0",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 5,
+      "false_alarms": 2,
+      "true_detected": 25,
+      "true_n": 30,
+      "maximum_conditional_fpr": 0.034482758620689655,
+      "minimum_marginal_coverage": 0.8666666666666667,
+      "minimum_delta_coverage": 0.9666666666666667,
+      "pre_eligible_all": 171,
+      "pre_n_all": 180,
+      "pre_eligible_false": 145,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "wide_absolute_support": 8,
+        "multiple_supports": 1
+      },
+      "median_delta_hull_width": 1.170420734535734,
+      "delta_open": 0,
+      "delta_multicomponent": 1,
+      "calibration_available": true,
+      "classification_gate": true,
+      "coverage_gate": false
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "strong_input",
+      "method": "M0-R",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 20,
+      "false_alarms": 0,
+      "true_detected": 15,
+      "true_n": 30,
+      "maximum_conditional_fpr": 0.0,
+      "minimum_marginal_coverage": 0.9666666666666667,
+      "minimum_delta_coverage": 1.0,
+      "pre_eligible_all": 148,
+      "pre_n_all": 180,
+      "pre_eligible_false": 130,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "wide_absolute_support": 31,
+        "multiple_supports": 1
+      },
+      "median_delta_hull_width": 1.5947911483617745,
+      "delta_open": 0,
+      "delta_multicomponent": 1,
+      "calibration_available": true,
+      "classification_gate": false,
+      "coverage_gate": true
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "strong_input",
+      "method": "M1",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 0,
+      "false_alarms": 0,
+      "true_detected": 22,
+      "true_n": 30,
+      "maximum_conditional_fpr": 0.0,
+      "minimum_marginal_coverage": 0.9666666666666667,
+      "minimum_delta_coverage": 0.9666666666666667,
+      "pre_eligible_all": 180,
+      "pre_n_all": 180,
+      "pre_eligible_false": 150,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {},
+      "median_delta_hull_width": 0.9192640901387912,
+      "delta_open": 0,
+      "delta_multicomponent": 0,
+      "calibration_available": true,
+      "classification_gate": true,
+      "coverage_gate": true
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "strong_input",
+      "method": "M1-W3",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 20,
+      "false_alarms": 0,
+      "true_detected": 15,
+      "true_n": 30,
+      "maximum_conditional_fpr": 0.0,
+      "minimum_marginal_coverage": 0.9666666666666667,
+      "minimum_delta_coverage": 0.9666666666666667,
+      "pre_eligible_all": 148,
+      "pre_n_all": 180,
+      "pre_eligible_false": 130,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "matched_w3_screen": 32
+      },
+      "median_delta_hull_width": 0.9192640901387912,
+      "delta_open": 0,
+      "delta_multicomponent": 0,
+      "calibration_available": true,
+      "classification_gate": false,
+      "coverage_gate": true
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "closed",
+      "method": "M0",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 150,
+      "false_alarms": 0,
+      "true_detected": 0,
+      "true_n": 30,
+      "maximum_conditional_fpr": null,
+      "minimum_marginal_coverage": 0.9,
+      "minimum_delta_coverage": 0.9666666666666667,
+      "pre_eligible_all": 0,
+      "pre_n_all": 180,
+      "pre_eligible_false": 0,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "wide_absolute_support": 129,
+        "open_support": 48,
+        "multiple_supports": 3
+      },
+      "median_delta_hull_width": 4.419046312611652,
+      "delta_open": 49,
+      "delta_multicomponent": 3,
+      "calibration_available": true,
+      "classification_gate": false,
+      "coverage_gate": true
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "closed",
+      "method": "M0-R",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 150,
+      "false_alarms": 0,
+      "true_detected": 0,
+      "true_n": 30,
+      "maximum_conditional_fpr": null,
+      "minimum_marginal_coverage": 1.0,
+      "minimum_delta_coverage": 1.0,
+      "pre_eligible_all": 0,
+      "pre_n_all": 180,
+      "pre_eligible_false": 0,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "open_support": 163,
+        "wide_absolute_support": 14,
+        "multiple_supports": 3
+      },
+      "median_delta_hull_width": 8.812720539405959,
+      "delta_open": 166,
+      "delta_multicomponent": 5,
+      "calibration_available": false,
+      "classification_gate": false,
+      "coverage_gate": true
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "closed",
+      "method": "M1",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 150,
+      "false_alarms": 0,
+      "true_detected": 0,
+      "true_n": 30,
+      "maximum_conditional_fpr": null,
+      "minimum_marginal_coverage": 1.0,
+      "minimum_delta_coverage": 0.9666666666666667,
+      "pre_eligible_all": 2,
+      "pre_n_all": 180,
+      "pre_eligible_false": 2,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "wide_delta_support": 173,
+        "missing_or_disconnected_delta_support": 4,
+        "open_delta_support": 1
+      },
+      "median_delta_hull_width": 3.816234390619795,
+      "delta_open": 1,
+      "delta_multicomponent": 4,
+      "calibration_available": false,
+      "classification_gate": false,
+      "coverage_gate": true
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "closed",
+      "method": "M1-W3",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 150,
+      "false_alarms": 0,
+      "true_detected": 0,
+      "true_n": 30,
+      "maximum_conditional_fpr": null,
+      "minimum_marginal_coverage": 1.0,
+      "minimum_delta_coverage": 0.9666666666666667,
+      "pre_eligible_all": 0,
+      "pre_n_all": 180,
+      "pre_eligible_false": 0,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "matched_w3_screen": 175,
+        "missing_or_disconnected_delta_support": 4,
+        "open_delta_support": 1
+      },
+      "median_delta_hull_width": 3.816234390619795,
+      "delta_open": 1,
+      "delta_multicomponent": 4,
+      "calibration_available": false,
+      "classification_gate": false,
+      "coverage_gate": true
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "combined",
+      "method": "M0",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 150,
+      "false_alarms": 0,
+      "true_detected": 0,
+      "true_n": 30,
+      "maximum_conditional_fpr": null,
+      "minimum_marginal_coverage": 0.5,
+      "minimum_delta_coverage": 0.9666666666666667,
+      "pre_eligible_all": 0,
+      "pre_n_all": 180,
+      "pre_eligible_false": 0,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "open_support": 128,
+        "wide_absolute_support": 46,
+        "multiple_supports": 5,
+        "numeric_eligibility": 1
+      },
+      "median_delta_hull_width": 6.036169574398057,
+      "delta_open": 133,
+      "delta_multicomponent": 6,
+      "calibration_available": true,
+      "classification_gate": false,
+      "coverage_gate": false
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "combined",
+      "method": "M0-R",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 150,
+      "false_alarms": 0,
+      "true_detected": 0,
+      "true_n": 30,
+      "maximum_conditional_fpr": null,
+      "minimum_marginal_coverage": 0.6666666666666666,
+      "minimum_delta_coverage": 1.0,
+      "pre_eligible_all": 0,
+      "pre_n_all": 180,
+      "pre_eligible_false": 0,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "open_support": 166,
+        "wide_absolute_support": 10,
+        "numeric_eligibility": 1,
+        "multiple_supports": 3
+      },
+      "median_delta_hull_width": 8.619999369064816,
+      "delta_open": 170,
+      "delta_multicomponent": 7,
+      "calibration_available": false,
+      "classification_gate": false,
+      "coverage_gate": false
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "combined",
+      "method": "M1",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 150,
+      "false_alarms": 0,
+      "true_detected": 0,
+      "true_n": 30,
+      "maximum_conditional_fpr": null,
+      "minimum_marginal_coverage": 0.6666666666666666,
+      "minimum_delta_coverage": 0.9666666666666667,
+      "pre_eligible_all": 0,
+      "pre_n_all": 180,
+      "pre_eligible_false": 0,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "wide_delta_support": 159,
+        "open_delta_support": 17,
+        "missing_or_disconnected_delta_support": 3,
+        "numeric_eligibility": 1
+      },
+      "median_delta_hull_width": 6.384326435214094,
+      "delta_open": 17,
+      "delta_multicomponent": 3,
+      "calibration_available": false,
+      "classification_gate": false,
+      "coverage_gate": false
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "combined",
+      "method": "M1-W3",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 150,
+      "false_alarms": 0,
+      "true_detected": 0,
+      "true_n": 30,
+      "maximum_conditional_fpr": null,
+      "minimum_marginal_coverage": 0.6666666666666666,
+      "minimum_delta_coverage": 0.9666666666666667,
+      "pre_eligible_all": 0,
+      "pre_n_all": 180,
+      "pre_eligible_false": 0,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "matched_w3_screen": 159,
+        "open_delta_support": 17,
+        "missing_or_disconnected_delta_support": 3,
+        "numeric_eligibility": 1
+      },
+      "median_delta_hull_width": 6.384326435214094,
+      "delta_open": 17,
+      "delta_multicomponent": 3,
+      "calibration_available": false,
+      "classification_gate": false,
+      "coverage_gate": false
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "method": "M0",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 1,
+      "false_alarms": 0,
+      "true_detected": 29,
+      "true_n": 30,
+      "maximum_conditional_fpr": 0.0,
+      "minimum_marginal_coverage": 0.9666666666666667,
+      "minimum_delta_coverage": 1.0,
+      "pre_eligible_all": 179,
+      "pre_n_all": 180,
+      "pre_eligible_false": 149,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "multiple_supports": 1
+      },
+      "median_delta_hull_width": 0.92168700904696,
+      "delta_open": 0,
+      "delta_multicomponent": 1,
+      "calibration_available": true,
+      "classification_gate": true,
+      "coverage_gate": true
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "method": "M0-R",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 0,
+      "false_alarms": 0,
+      "true_detected": 29,
+      "true_n": 30,
+      "maximum_conditional_fpr": 0.0,
+      "minimum_marginal_coverage": 0.9333333333333333,
+      "minimum_delta_coverage": 1.0,
+      "pre_eligible_all": 180,
+      "pre_n_all": 180,
+      "pre_eligible_false": 150,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {},
+      "median_delta_hull_width": 0.8104171172123412,
+      "delta_open": 0,
+      "delta_multicomponent": 0,
+      "calibration_available": true,
+      "classification_gate": true,
+      "coverage_gate": true
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "method": "M1",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 0,
+      "false_alarms": 0,
+      "true_detected": 29,
+      "true_n": 30,
+      "maximum_conditional_fpr": 0.0,
+      "minimum_marginal_coverage": 0.9333333333333333,
+      "minimum_delta_coverage": 1.0,
+      "pre_eligible_all": 180,
+      "pre_n_all": 180,
+      "pre_eligible_false": 150,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {},
+      "median_delta_hull_width": 0.7089598595172064,
+      "delta_open": 0,
+      "delta_multicomponent": 0,
+      "calibration_available": true,
+      "classification_gate": true,
+      "coverage_gate": true
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "method": "M1-W3",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 0,
+      "false_alarms": 0,
+      "true_detected": 29,
+      "true_n": 30,
+      "maximum_conditional_fpr": 0.0,
+      "minimum_marginal_coverage": 0.9333333333333333,
+      "minimum_delta_coverage": 1.0,
+      "pre_eligible_all": 180,
+      "pre_n_all": 180,
+      "pre_eligible_false": 150,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {},
+      "median_delta_hull_width": 0.7089598595172064,
+      "delta_open": 0,
+      "delta_multicomponent": 0,
+      "calibration_available": true,
+      "classification_gate": true,
+      "coverage_gate": true
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "method": "M0",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 149,
+      "false_alarms": 0,
+      "true_detected": 0,
+      "true_n": 30,
+      "maximum_conditional_fpr": 0.0,
+      "minimum_marginal_coverage": 0.9,
+      "minimum_delta_coverage": 1.0,
+      "pre_eligible_all": 1,
+      "pre_n_all": 180,
+      "pre_eligible_false": 1,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "wide_absolute_support": 163,
+        "multiple_supports": 9,
+        "open_support": 7
+      },
+      "median_delta_hull_width": 3.2038431500507114,
+      "delta_open": 10,
+      "delta_multicomponent": 9,
+      "calibration_available": true,
+      "classification_gate": false,
+      "coverage_gate": true
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "method": "M0-R",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 150,
+      "false_alarms": 0,
+      "true_detected": 0,
+      "true_n": 30,
+      "maximum_conditional_fpr": null,
+      "minimum_marginal_coverage": 0.9666666666666667,
+      "minimum_delta_coverage": 1.0,
+      "pre_eligible_all": 0,
+      "pre_n_all": 180,
+      "pre_eligible_false": 0,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "wide_absolute_support": 157,
+        "open_support": 18,
+        "multiple_supports": 5
+      },
+      "median_delta_hull_width": 3.874830385450146,
+      "delta_open": 20,
+      "delta_multicomponent": 5,
+      "calibration_available": false,
+      "classification_gate": false,
+      "coverage_gate": true
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "method": "M1",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 150,
+      "false_alarms": 0,
+      "true_detected": 0,
+      "true_n": 30,
+      "maximum_conditional_fpr": null,
+      "minimum_marginal_coverage": 0.9666666666666667,
+      "minimum_delta_coverage": 1.0,
+      "pre_eligible_all": 32,
+      "pre_n_all": 180,
+      "pre_eligible_false": 31,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "wide_delta_support": 145,
+        "missing_or_disconnected_delta_support": 3
+      },
+      "median_delta_hull_width": 2.672192676735811,
+      "delta_open": 0,
+      "delta_multicomponent": 3,
+      "calibration_available": false,
+      "classification_gate": false,
+      "coverage_gate": true
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "method": "M1-W3",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 150,
+      "false_alarms": 0,
+      "true_detected": 0,
+      "true_n": 30,
+      "maximum_conditional_fpr": null,
+      "minimum_marginal_coverage": 0.9666666666666667,
+      "minimum_delta_coverage": 1.0,
+      "pre_eligible_all": 0,
+      "pre_n_all": 180,
+      "pre_eligible_false": 0,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "matched_w3_screen": 177,
+        "missing_or_disconnected_delta_support": 3
+      },
+      "median_delta_hull_width": 2.672192676735811,
+      "delta_open": 0,
+      "delta_multicomponent": 3,
+      "calibration_available": false,
+      "classification_gate": false,
+      "coverage_gate": true
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "method": "M0",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 125,
+      "false_alarms": 0,
+      "true_detected": 3,
+      "true_n": 30,
+      "maximum_conditional_fpr": 0.0,
+      "minimum_marginal_coverage": 0.8,
+      "minimum_delta_coverage": 0.9666666666666667,
+      "pre_eligible_all": 31,
+      "pre_n_all": 180,
+      "pre_eligible_false": 25,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "wide_absolute_support": 128,
+        "open_support": 18,
+        "multiple_supports": 2,
+        "numeric_eligibility": 1
+      },
+      "median_delta_hull_width": 3.2517335072082494,
+      "delta_open": 21,
+      "delta_multicomponent": 2,
+      "calibration_available": true,
+      "classification_gate": false,
+      "coverage_gate": false
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "method": "M0-R",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 150,
+      "false_alarms": 0,
+      "true_detected": 0,
+      "true_n": 30,
+      "maximum_conditional_fpr": null,
+      "minimum_marginal_coverage": 0.9666666666666667,
+      "minimum_delta_coverage": 1.0,
+      "pre_eligible_all": 18,
+      "pre_n_all": 180,
+      "pre_eligible_false": 14,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "wide_absolute_support": 121,
+        "open_support": 37,
+        "multiple_supports": 3,
+        "numeric_eligibility": 1
+      },
+      "median_delta_hull_width": 4.333353478251727,
+      "delta_open": 40,
+      "delta_multicomponent": 3,
+      "calibration_available": false,
+      "classification_gate": false,
+      "coverage_gate": true
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "method": "M1",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 150,
+      "false_alarms": 0,
+      "true_detected": 0,
+      "true_n": 30,
+      "maximum_conditional_fpr": null,
+      "minimum_marginal_coverage": 0.9666666666666667,
+      "minimum_delta_coverage": 1.0,
+      "pre_eligible_all": 49,
+      "pre_n_all": 180,
+      "pre_eligible_false": 39,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "wide_delta_support": 130,
+        "numeric_eligibility": 1
+      },
+      "median_delta_hull_width": 3.2212266147289954,
+      "delta_open": 0,
+      "delta_multicomponent": 0,
+      "calibration_available": false,
+      "classification_gate": false,
+      "coverage_gate": true
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "method": "M1-W3",
+      "patients": 6,
+      "false_n": 150,
+      "false_abstention": 150,
+      "false_alarms": 0,
+      "true_detected": 0,
+      "true_n": 30,
+      "maximum_conditional_fpr": null,
+      "minimum_marginal_coverage": 0.9666666666666667,
+      "minimum_delta_coverage": 1.0,
+      "pre_eligible_all": 18,
+      "pre_n_all": 180,
+      "pre_eligible_false": 14,
+      "pre_n_false": 150,
+      "pre_failure_reasons": {
+        "matched_w3_screen": 161,
+        "numeric_eligibility": 1
+      },
+      "median_delta_hull_width": 3.2212266147289954,
+      "delta_open": 0,
+      "delta_multicomponent": 0,
+      "calibration_available": false,
+      "classification_gate": false,
+      "coverage_gate": true
+    }
+  ],
+  "point_error_diagnostics": [
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "event": "null",
+      "n": 30,
+      "delta_bias": 0.006400724221662107,
+      "delta_rmse": 0.15405617838152058,
+      "median_absolute_delta_error": 0.08148389479669532,
+      "median_log_tau_error": {
+        "before": -0.06559886263705146,
+        "after": -0.033924480385969104
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "event": "true",
+      "n": 30,
+      "delta_bias": 0.04350809278807637,
+      "delta_rmse": 0.16121399959646218,
+      "median_absolute_delta_error": 0.09961928980474832,
+      "median_log_tau_error": {
+        "before": 0.005864689604563194,
+        "after": 0.016001943473434463
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "event": "driver",
+      "n": 30,
+      "delta_bias": 0.08122478391504083,
+      "delta_rmse": 0.17620120227532493,
+      "median_absolute_delta_error": 0.1390344930789752,
+      "median_log_tau_error": {
+        "before": -0.015202842501662301,
+        "after": 0.05070104755599988
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "event": "feedback",
+      "n": 30,
+      "delta_bias": 0.01663506043079254,
+      "delta_rmse": 0.12366719610183852,
+      "median_absolute_delta_error": 0.08301951968607157,
+      "median_log_tau_error": {
+        "before": -0.026875957625922608,
+        "after": -0.01266768092236123
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "event": "co",
+      "n": 30,
+      "delta_bias": -0.030074784418867784,
+      "delta_rmse": 0.15957897641673402,
+      "median_absolute_delta_error": 0.05981598103793663,
+      "median_log_tau_error": {
+        "before": -0.015563828079880316,
+        "after": -0.018281269774521377
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "event": "delay",
+      "n": 30,
+      "delta_bias": -0.011198991800160074,
+      "delta_rmse": 0.14463342267181434,
+      "median_absolute_delta_error": 0.08707508650167559,
+      "median_log_tau_error": {
+        "before": -0.014497028409416392,
+        "after": -0.008487506012492978
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "event": "null",
+      "n": 30,
+      "delta_bias": -0.07921614810133663,
+      "delta_rmse": 0.606680355660293,
+      "median_absolute_delta_error": 0.2223582637757618,
+      "median_log_tau_error": {
+        "before": -0.13342012131788245,
+        "after": -0.08476846418718958
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "event": "true",
+      "n": 30,
+      "delta_bias": -0.05756795128098431,
+      "delta_rmse": 0.5840514763939063,
+      "median_absolute_delta_error": 0.29302115062148676,
+      "median_log_tau_error": {
+        "before": -0.09961727514603275,
+        "after": -0.1430093751879456
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "event": "driver",
+      "n": 30,
+      "delta_bias": 0.21459703128163174,
+      "delta_rmse": 0.5679187376916137,
+      "median_absolute_delta_error": 0.2344499025004601,
+      "median_log_tau_error": {
+        "before": -0.15511667538031262,
+        "after": 0.05351310267924937
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "event": "feedback",
+      "n": 30,
+      "delta_bias": 0.12267499472467808,
+      "delta_rmse": 0.7937989187183596,
+      "median_absolute_delta_error": 0.319221732251943,
+      "median_log_tau_error": {
+        "before": -0.10721765776662792,
+        "after": -0.1898821969130941
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "event": "co",
+      "n": 30,
+      "delta_bias": -0.11309209104677989,
+      "delta_rmse": 0.44162953172135294,
+      "median_absolute_delta_error": 0.2209894897127142,
+      "median_log_tau_error": {
+        "before": -0.01684977668331395,
+        "after": -0.0862279564920749
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "event": "delay",
+      "n": 30,
+      "delta_bias": -0.13470570356062542,
+      "delta_rmse": 0.6500937303953788,
+      "median_absolute_delta_error": 0.2737901046841911,
+      "median_log_tau_error": {
+        "before": -0.19389557312765962,
+        "after": -0.1824754986286128
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "event": "null",
+      "n": 30,
+      "delta_bias": 0.08766488246456604,
+      "delta_rmse": 0.6267672089346996,
+      "median_absolute_delta_error": 0.33479765323336697,
+      "median_log_tau_error": {
+        "before": -0.049095144182147485,
+        "after": 0.012563100175537089
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "event": "true",
+      "n": 30,
+      "delta_bias": -0.10727628959658815,
+      "delta_rmse": 0.5581723816200236,
+      "median_absolute_delta_error": 0.26622348311708094,
+      "median_log_tau_error": {
+        "before": 0.015785653088835443,
+        "after": -0.10091729656671536
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "event": "driver",
+      "n": 30,
+      "delta_bias": -0.007498395086544323,
+      "delta_rmse": 0.44670965376024635,
+      "median_absolute_delta_error": 0.23550933207018937,
+      "median_log_tau_error": {
+        "before": 0.08671154254568261,
+        "after": 0.03667107642990345
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "event": "feedback",
+      "n": 30,
+      "delta_bias": -0.13028261250184356,
+      "delta_rmse": 0.47457890941797454,
+      "median_absolute_delta_error": 0.363207618674303,
+      "median_log_tau_error": {
+        "before": -0.06770625479140938,
+        "after": -0.1279204378924511
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "event": "co",
+      "n": 30,
+      "delta_bias": 0.11452177015844735,
+      "delta_rmse": 0.6475818099269887,
+      "median_absolute_delta_error": 0.14222894188646978,
+      "median_log_tau_error": {
+        "before": 0.04667795115801377,
+        "after": -0.011061160347109106
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "event": "delay",
+      "n": 30,
+      "delta_bias": -0.7426175437472171,
+      "delta_rmse": 1.0745322470874716,
+      "median_absolute_delta_error": 0.5717386824532962,
+      "median_log_tau_error": {
+        "before": 0.03645881667522681,
+        "after": -0.6552666991881301
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "strong_input",
+      "event": "null",
+      "n": 30,
+      "delta_bias": -0.057818530110763586,
+      "delta_rmse": 0.17432984379994124,
+      "median_absolute_delta_error": 0.12597815762118225,
+      "median_log_tau_error": {
+        "before": 0.01054702782312709,
+        "after": -0.005320340202200206
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "strong_input",
+      "event": "true",
+      "n": 30,
+      "delta_bias": -0.048452309723575296,
+      "delta_rmse": 0.1882449079520869,
+      "median_absolute_delta_error": 0.11412783393059112,
+      "median_log_tau_error": {
+        "before": 0.03460470785043889,
+        "after": -0.04574845928355092
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "strong_input",
+      "event": "driver",
+      "n": 30,
+      "delta_bias": -0.033768937278955496,
+      "delta_rmse": 0.21053023714266286,
+      "median_absolute_delta_error": 0.13280963963829,
+      "median_log_tau_error": {
+        "before": 0.06866596493646691,
+        "after": -0.0036435359649258903
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "strong_input",
+      "event": "feedback",
+      "n": 30,
+      "delta_bias": 0.03871754548283994,
+      "delta_rmse": 0.13533449606224388,
+      "median_absolute_delta_error": 0.09378880220147427,
+      "median_log_tau_error": {
+        "before": -0.02844888847271056,
+        "after": 0.019621056248179565
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "strong_input",
+      "event": "co",
+      "n": 30,
+      "delta_bias": -0.013901880756479652,
+      "delta_rmse": 0.17783758596610819,
+      "median_absolute_delta_error": 0.11990065646262602,
+      "median_log_tau_error": {
+        "before": 0.013046891513263485,
+        "after": -0.01115300160403285
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "strong_input",
+      "event": "delay",
+      "n": 30,
+      "delta_bias": 0.010676648903622606,
+      "delta_rmse": 0.14283781172550047,
+      "median_absolute_delta_error": 0.08138352094435422,
+      "median_log_tau_error": {
+        "before": -0.042395929843116936,
+        "after": -0.030980474749308706
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "closed",
+      "event": "null",
+      "n": 30,
+      "delta_bias": -0.05568797389220538,
+      "delta_rmse": 0.6942505007098401,
+      "median_absolute_delta_error": 0.5298184592086432,
+      "median_log_tau_error": {
+        "before": -0.2614349052251278,
+        "after": -0.2715772289521854
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "closed",
+      "event": "true",
+      "n": 30,
+      "delta_bias": -0.09539206371265134,
+      "delta_rmse": 0.829403537246904,
+      "median_absolute_delta_error": 0.4602073129861577,
+      "median_log_tau_error": {
+        "before": -0.1856064797443262,
+        "after": -0.30418713387464935
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "closed",
+      "event": "driver",
+      "n": 30,
+      "delta_bias": 0.05674231789212414,
+      "delta_rmse": 0.7773021831472479,
+      "median_absolute_delta_error": 0.4724693114138217,
+      "median_log_tau_error": {
+        "before": -0.04691584621243157,
+        "after": -0.09792871239858189
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "closed",
+      "event": "feedback",
+      "n": 30,
+      "delta_bias": -0.16695780094227153,
+      "delta_rmse": 0.6294066197151544,
+      "median_absolute_delta_error": 0.4207713055539709,
+      "median_log_tau_error": {
+        "before": 0.06860063736721767,
+        "after": -0.20048235441347106
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "closed",
+      "event": "co",
+      "n": 30,
+      "delta_bias": 0.2428609123487333,
+      "delta_rmse": 0.6605031505770647,
+      "median_absolute_delta_error": 0.4275005123728802,
+      "median_log_tau_error": {
+        "before": -0.2846809428551269,
+        "after": -0.03285508072156868
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "closed",
+      "event": "delay",
+      "n": 30,
+      "delta_bias": -0.05731576724457912,
+      "delta_rmse": 0.6791204373375762,
+      "median_absolute_delta_error": 0.4920565189905129,
+      "median_log_tau_error": {
+        "before": -0.2817616835483154,
+        "after": -0.39456772168867715
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "combined",
+      "event": "null",
+      "n": 30,
+      "delta_bias": -0.1062515060482511,
+      "delta_rmse": 0.8800529175614862,
+      "median_absolute_delta_error": 0.5698159762864068,
+      "median_log_tau_error": {
+        "before": -0.10156271539784818,
+        "after": -0.29514929518655597
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "combined",
+      "event": "true",
+      "n": 30,
+      "delta_bias": -0.2388942412564993,
+      "delta_rmse": 1.0789447742224096,
+      "median_absolute_delta_error": 0.643679449559708,
+      "median_log_tau_error": {
+        "before": -0.1089521484683711,
+        "after": -0.4989647977595037
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "combined",
+      "event": "driver",
+      "n": 30,
+      "delta_bias": -0.08595813056607492,
+      "delta_rmse": 1.1093321261980569,
+      "median_absolute_delta_error": 0.787111399616796,
+      "median_log_tau_error": {
+        "before": -0.061300691114333075,
+        "after": -0.005776184830238193
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "combined",
+      "event": "feedback",
+      "n": 30,
+      "delta_bias": -0.3064539642875061,
+      "delta_rmse": 0.9679945266311051,
+      "median_absolute_delta_error": 0.6671078306860678,
+      "median_log_tau_error": {
+        "before": -0.20433668015497852,
+        "after": -0.407353574484806
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "combined",
+      "event": "co",
+      "n": 30,
+      "delta_bias": 0.2991222795632804,
+      "delta_rmse": 1.46205045478618,
+      "median_absolute_delta_error": 0.8773259950692693,
+      "median_log_tau_error": {
+        "before": -0.1749459412349091,
+        "after": 0.08770272439714212
+      }
+    },
+    {
+      "variable": "hr",
+      "tau_minutes": 60,
+      "regime": "combined",
+      "event": "delay",
+      "n": 30,
+      "delta_bias": -0.8207155290792687,
+      "delta_rmse": 1.1406257737980885,
+      "median_absolute_delta_error": 0.8937894097675458,
+      "median_log_tau_error": {
+        "before": -0.24357753531051957,
+        "after": -1.163295142978137
+      }
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "event": "null",
+      "n": 30,
+      "delta_bias": -0.0026324038618436353,
+      "delta_rmse": 0.11201876283336652,
+      "median_absolute_delta_error": 0.0806899058352914,
+      "median_log_tau_error": {
+        "before": -0.028054159949778595,
+        "after": -0.033176419520763
+      }
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "event": "true",
+      "n": 30,
+      "delta_bias": 0.0012498418627025646,
+      "delta_rmse": 0.12485076328592391,
+      "median_absolute_delta_error": 0.09472231281533966,
+      "median_log_tau_error": {
+        "before": -0.022056075554619525,
+        "after": -0.041349468606833265
+      }
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "event": "driver",
+      "n": 30,
+      "delta_bias": 0.015262530871550606,
+      "delta_rmse": 0.129502104597517,
+      "median_absolute_delta_error": 0.07727327768019981,
+      "median_log_tau_error": {
+        "before": -0.01982783794021656,
+        "after": 0.014445931703268456
+      }
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "event": "feedback",
+      "n": 30,
+      "delta_bias": -0.009719738324006143,
+      "delta_rmse": 0.12031570086874559,
+      "median_absolute_delta_error": 0.08234896583843883,
+      "median_log_tau_error": {
+        "before": 0.013674549375917963,
+        "after": 0.008364191615614375
+      }
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "event": "co",
+      "n": 30,
+      "delta_bias": 0.012670421019019907,
+      "delta_rmse": 0.1571329924737967,
+      "median_absolute_delta_error": 0.12107363199901819,
+      "median_log_tau_error": {
+        "before": -0.03173551168673436,
+        "after": -0.022593488882946322
+      }
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "strong_input",
+      "event": "delay",
+      "n": 30,
+      "delta_bias": 0.007563599074106042,
+      "delta_rmse": 0.13225284034510504,
+      "median_absolute_delta_error": 0.10048536599695285,
+      "median_log_tau_error": {
+        "before": -0.027103675752450807,
+        "after": -0.03717846496813733
+      }
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "event": "null",
+      "n": 30,
+      "delta_bias": 0.018728117523708027,
+      "delta_rmse": 0.5677598188780565,
+      "median_absolute_delta_error": 0.26643107581341996,
+      "median_log_tau_error": {
+        "before": -0.07401102895318769,
+        "after": -0.10630136709707935
+      }
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "event": "true",
+      "n": 30,
+      "delta_bias": 0.14629441244964256,
+      "delta_rmse": 0.5754866316861215,
+      "median_absolute_delta_error": 0.4307302902023663,
+      "median_log_tau_error": {
+        "before": -0.16916663651867997,
+        "after": -0.03240417426286528
+      }
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "event": "driver",
+      "n": 30,
+      "delta_bias": 0.061945938742796545,
+      "delta_rmse": 0.5201411522712467,
+      "median_absolute_delta_error": 0.2682560877512833,
+      "median_log_tau_error": {
+        "before": -0.14647925494188133,
+        "after": -0.13808169304895013
+      }
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "event": "feedback",
+      "n": 30,
+      "delta_bias": 0.03975961756348442,
+      "delta_rmse": 0.44783178458335254,
+      "median_absolute_delta_error": 0.31729506139078845,
+      "median_log_tau_error": {
+        "before": -0.09556813801029745,
+        "after": -0.06044604734665823
+      }
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "event": "co",
+      "n": 30,
+      "delta_bias": 0.05411140110142639,
+      "delta_rmse": 0.45617777664935283,
+      "median_absolute_delta_error": 0.2668952530398599,
+      "median_log_tau_error": {
+        "before": -0.14972182597103745,
+        "after": -0.052267898594578296
+      }
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "closed",
+      "event": "delay",
+      "n": 30,
+      "delta_bias": 0.10814573379483071,
+      "delta_rmse": 0.5775084942158798,
+      "median_absolute_delta_error": 0.28894411763562766,
+      "median_log_tau_error": {
+        "before": -0.19118305777707736,
+        "after": -0.0026369240091911293
+      }
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "event": "null",
+      "n": 30,
+      "delta_bias": 0.004835637211563063,
+      "delta_rmse": 0.36828561727387277,
+      "median_absolute_delta_error": 0.21574406983204258,
+      "median_log_tau_error": {
+        "before": -0.018080685302769496,
+        "after": -0.03900703289969385
+      }
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "event": "true",
+      "n": 30,
+      "delta_bias": 0.06371355157261463,
+      "delta_rmse": 0.604237390255813,
+      "median_absolute_delta_error": 0.24786125365104938,
+      "median_log_tau_error": {
+        "before": -0.0185606674564581,
+        "after": -0.07137791041467197
+      }
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "event": "driver",
+      "n": 30,
+      "delta_bias": 0.08882144765885876,
+      "delta_rmse": 0.5095439224987633,
+      "median_absolute_delta_error": 0.19627320769926523,
+      "median_log_tau_error": {
+        "before": -0.03388604049888516,
+        "after": 0.04761491498659001
+      }
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "event": "feedback",
+      "n": 30,
+      "delta_bias": -0.3096851601167702,
+      "delta_rmse": 0.6484064130847698,
+      "median_absolute_delta_error": 0.42648062815010157,
+      "median_log_tau_error": {
+        "before": -0.028925572626158295,
+        "after": -0.15897233872162467
+      }
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "event": "co",
+      "n": 30,
+      "delta_bias": 0.13024860450927617,
+      "delta_rmse": 0.6998448686716916,
+      "median_absolute_delta_error": 0.40254671533593406,
+      "median_log_tau_error": {
+        "before": -0.14967735252331257,
+        "after": -0.02645358980388372
+      }
+    },
+    {
+      "variable": "map",
+      "tau_minutes": 30,
+      "regime": "combined",
+      "event": "delay",
+      "n": 30,
+      "delta_bias": -0.43713127879196156,
+      "delta_rmse": 0.8510294924827292,
+      "median_absolute_delta_error": 0.41114397307189343,
+      "median_log_tau_error": {
+        "before": -0.10582298404626884,
+        "after": -0.514655962381755
+      }
+    }
+  ],
+  "matched_w3_changed_decisions": 0,
+  "matched_w3_n": 540,
+  "numerical_flags": [],
+  "clock_audit": {
+    "fitted_shifts_minutes": [
+      -30,
+      -15,
+      0,
+      15,
+      30
+    ],
+    "delay_events": {
+      "strong_input": {
+        "n": 90,
+        "true_delays_before_after": [
+          [
+            0,
+            30
+          ]
+        ]
+      },
+      "closed": {
+        "n": 90,
+        "true_delays_before_after": [
+          [
+            0,
+            30
+          ]
+        ]
+      },
+      "combined": {
+        "n": 90,
+        "true_delays_before_after": [
+          [
+            30,
+            60
+          ]
+        ]
+      }
+    },
+    "interpretation": "Combined delay event reaches 60min recorded lag after the change, outside the fitted +/-30min clock range; documented model mismatch, not a posthoc exclusion."
+  },
+  "paired": [
+    {
+      "variable": "hr",
+      "tau": 0.5,
+      "regime": "strong_input",
+      "method": "M1",
+      "baseline": "M0-R",
+      "event_group": "false",
+      "n": 150,
+      "eligibility_gain": 0.04,
+      "eligibility_gain_patient95": [
+        0.006666666666666667,
+        0.08
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "hr",
+      "tau": 0.5,
+      "regime": "strong_input",
+      "method": "M1",
+      "baseline": "M0-R",
+      "event_group": "true",
+      "n": 30,
+      "eligibility_gain": 0.1,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.3
+      ],
+      "alarm_difference": 0.1,
+      "alarm_difference_patient95": [
+        0.0,
+        0.3
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "hr",
+      "tau": 0.5,
+      "regime": "strong_input",
+      "method": "M1-W3",
+      "baseline": "M0-R",
+      "event_group": "false",
+      "n": 150,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "hr",
+      "tau": 0.5,
+      "regime": "strong_input",
+      "method": "M1-W3",
+      "baseline": "M0-R",
+      "event_group": "true",
+      "n": 30,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "hr",
+      "tau": 0.5,
+      "regime": "closed",
+      "method": "M1",
+      "baseline": "M0-R",
+      "event_group": "false",
+      "n": 150,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "hr",
+      "tau": 0.5,
+      "regime": "closed",
+      "method": "M1",
+      "baseline": "M0-R",
+      "event_group": "true",
+      "n": 30,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "hr",
+      "tau": 0.5,
+      "regime": "closed",
+      "method": "M1-W3",
+      "baseline": "M0-R",
+      "event_group": "false",
+      "n": 150,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "hr",
+      "tau": 0.5,
+      "regime": "closed",
+      "method": "M1-W3",
+      "baseline": "M0-R",
+      "event_group": "true",
+      "n": 30,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "hr",
+      "tau": 0.5,
+      "regime": "combined",
+      "method": "M1",
+      "baseline": "M0-R",
+      "event_group": "false",
+      "n": 150,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "hr",
+      "tau": 0.5,
+      "regime": "combined",
+      "method": "M1",
+      "baseline": "M0-R",
+      "event_group": "true",
+      "n": 30,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "hr",
+      "tau": 0.5,
+      "regime": "combined",
+      "method": "M1-W3",
+      "baseline": "M0-R",
+      "event_group": "false",
+      "n": 150,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "hr",
+      "tau": 0.5,
+      "regime": "combined",
+      "method": "M1-W3",
+      "baseline": "M0-R",
+      "event_group": "true",
+      "n": 30,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "hr",
+      "tau": 1.0,
+      "regime": "strong_input",
+      "method": "M1",
+      "baseline": "M0-R",
+      "event_group": "false",
+      "n": 150,
+      "eligibility_gain": 0.13333333333333333,
+      "eligibility_gain_patient95": [
+        0.02,
+        0.2866666666666667
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "hr",
+      "tau": 1.0,
+      "regime": "strong_input",
+      "method": "M1",
+      "baseline": "M0-R",
+      "event_group": "true",
+      "n": 30,
+      "eligibility_gain": 0.4,
+      "eligibility_gain_patient95": [
+        0.16666666666666666,
+        0.6666666666666666
+      ],
+      "alarm_difference": 0.23333333333333334,
+      "alarm_difference_patient95": [
+        0.13333333333333333,
+        0.3333333333333333
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "hr",
+      "tau": 1.0,
+      "regime": "strong_input",
+      "method": "M1-W3",
+      "baseline": "M0-R",
+      "event_group": "false",
+      "n": 150,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "hr",
+      "tau": 1.0,
+      "regime": "strong_input",
+      "method": "M1-W3",
+      "baseline": "M0-R",
+      "event_group": "true",
+      "n": 30,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "hr",
+      "tau": 1.0,
+      "regime": "closed",
+      "method": "M1",
+      "baseline": "M0-R",
+      "event_group": "false",
+      "n": 150,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "hr",
+      "tau": 1.0,
+      "regime": "closed",
+      "method": "M1",
+      "baseline": "M0-R",
+      "event_group": "true",
+      "n": 30,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "hr",
+      "tau": 1.0,
+      "regime": "closed",
+      "method": "M1-W3",
+      "baseline": "M0-R",
+      "event_group": "false",
+      "n": 150,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "hr",
+      "tau": 1.0,
+      "regime": "closed",
+      "method": "M1-W3",
+      "baseline": "M0-R",
+      "event_group": "true",
+      "n": 30,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "hr",
+      "tau": 1.0,
+      "regime": "combined",
+      "method": "M1",
+      "baseline": "M0-R",
+      "event_group": "false",
+      "n": 150,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "hr",
+      "tau": 1.0,
+      "regime": "combined",
+      "method": "M1",
+      "baseline": "M0-R",
+      "event_group": "true",
+      "n": 30,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "hr",
+      "tau": 1.0,
+      "regime": "combined",
+      "method": "M1-W3",
+      "baseline": "M0-R",
+      "event_group": "false",
+      "n": 150,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "hr",
+      "tau": 1.0,
+      "regime": "combined",
+      "method": "M1-W3",
+      "baseline": "M0-R",
+      "event_group": "true",
+      "n": 30,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "map",
+      "tau": 0.5,
+      "regime": "strong_input",
+      "method": "M1",
+      "baseline": "M0-R",
+      "event_group": "false",
+      "n": 150,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "map",
+      "tau": 0.5,
+      "regime": "strong_input",
+      "method": "M1",
+      "baseline": "M0-R",
+      "event_group": "true",
+      "n": 30,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "map",
+      "tau": 0.5,
+      "regime": "strong_input",
+      "method": "M1-W3",
+      "baseline": "M0-R",
+      "event_group": "false",
+      "n": 150,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "map",
+      "tau": 0.5,
+      "regime": "strong_input",
+      "method": "M1-W3",
+      "baseline": "M0-R",
+      "event_group": "true",
+      "n": 30,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "map",
+      "tau": 0.5,
+      "regime": "closed",
+      "method": "M1",
+      "baseline": "M0-R",
+      "event_group": "false",
+      "n": 150,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "map",
+      "tau": 0.5,
+      "regime": "closed",
+      "method": "M1",
+      "baseline": "M0-R",
+      "event_group": "true",
+      "n": 30,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "map",
+      "tau": 0.5,
+      "regime": "closed",
+      "method": "M1-W3",
+      "baseline": "M0-R",
+      "event_group": "false",
+      "n": 150,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "map",
+      "tau": 0.5,
+      "regime": "closed",
+      "method": "M1-W3",
+      "baseline": "M0-R",
+      "event_group": "true",
+      "n": 30,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "map",
+      "tau": 0.5,
+      "regime": "combined",
+      "method": "M1",
+      "baseline": "M0-R",
+      "event_group": "false",
+      "n": 150,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "map",
+      "tau": 0.5,
+      "regime": "combined",
+      "method": "M1",
+      "baseline": "M0-R",
+      "event_group": "true",
+      "n": 30,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "map",
+      "tau": 0.5,
+      "regime": "combined",
+      "method": "M1-W3",
+      "baseline": "M0-R",
+      "event_group": "false",
+      "n": 150,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    },
+    {
+      "variable": "map",
+      "tau": 0.5,
+      "regime": "combined",
+      "method": "M1-W3",
+      "baseline": "M0-R",
+      "event_group": "true",
+      "n": 30,
+      "eligibility_gain": 0.0,
+      "eligibility_gain_patient95": [
+        0.0,
+        0.0
+      ],
+      "alarm_difference": 0.0,
+      "alarm_difference_patient95": [
+        0.0,
+        0.0
+      ],
+      "interpretation": "Not an efficacy estimate if either alarm calibration is unavailable; pilot only"
+    }
+  ],
+  "calibration": {
+    "hr|strong_input|M0": {
+      "threshold": 0.5662589477554573,
+      "available": true,
+      "transferred": true,
+      "new_calibration_sufficient": true,
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 58,
+          "eligible_patients": 6,
+          "passed": true
+        }
+      ]
+    },
+    "hr|strong_input|M0-R": {
+      "threshold": 0.5019588189249529,
+      "available": true,
+      "transferred": false,
+      "new_calibration_sufficient": true,
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 55,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 54,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 58,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 55,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 54,
+          "eligible_patients": 6,
+          "passed": true
+        }
+      ]
+    },
+    "hr|strong_input|M1": {
+      "threshold": 0.8536483489789964,
+      "available": true,
+      "transferred": false,
+      "new_calibration_sufficient": true,
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        }
+      ]
+    },
+    "hr|strong_input|M1-W3": {
+      "threshold": 0.8536483489789964,
+      "available": true,
+      "transferred": false,
+      "new_calibration_sufficient": true,
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 55,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 54,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 58,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 55,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 54,
+          "eligible_patients": 6,
+          "passed": true
+        }
+      ]
+    },
+    "hr|closed|M0": {
+      "threshold": 0.5662589477554573,
+      "available": true,
+      "transferred": true,
+      "new_calibration_sufficient": false,
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 1,
+          "eligible_patients": 1,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 4,
+          "eligible_patients": 3,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 2,
+          "eligible_patients": 2,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        }
+      ]
+    },
+    "hr|closed|M0-R": {
+      "threshold": null,
+      "available": false,
+      "transferred": false,
+      "new_calibration_sufficient": false,
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        }
+      ]
+    },
+    "hr|closed|M1": {
+      "threshold": null,
+      "available": false,
+      "transferred": false,
+      "new_calibration_sufficient": false,
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 20,
+          "eligible_patients": 4,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 5,
+          "eligible_patients": 4,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 15,
+          "eligible_patients": 5,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 31,
+          "eligible_patients": 5,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 21,
+          "eligible_patients": 6,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 1,
+          "eligible_patients": 1,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 1,
+          "eligible_patients": 1,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 6,
+          "eligible_patients": 2,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 10,
+          "eligible_patients": 4,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 3,
+          "eligible_patients": 2,
+          "passed": false
+        }
+      ]
+    },
+    "hr|closed|M1-W3": {
+      "threshold": null,
+      "available": false,
+      "transferred": false,
+      "new_calibration_sufficient": false,
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        }
+      ]
+    },
+    "hr|combined|M0": {
+      "threshold": 0.5662589477554573,
+      "available": true,
+      "transferred": true,
+      "new_calibration_sufficient": false,
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 26,
+          "eligible_patients": 5,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 28,
+          "eligible_patients": 5,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 22,
+          "eligible_patients": 5,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        }
+      ]
+    },
+    "hr|combined|M0-R": {
+      "threshold": null,
+      "available": false,
+      "transferred": false,
+      "new_calibration_sufficient": false,
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 16,
+          "eligible_patients": 4,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 16,
+          "eligible_patients": 4,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 10,
+          "eligible_patients": 2,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        }
+      ]
+    },
+    "hr|combined|M1": {
+      "threshold": null,
+      "available": false,
+      "transferred": false,
+      "new_calibration_sufficient": false,
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 42,
+          "eligible_patients": 5,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 38,
+          "eligible_patients": 5,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 13,
+          "eligible_patients": 5,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 34,
+          "eligible_patients": 5,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 6,
+          "eligible_patients": 2,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        }
+      ]
+    },
+    "hr|combined|M1-W3": {
+      "threshold": null,
+      "available": false,
+      "transferred": false,
+      "new_calibration_sufficient": false,
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 16,
+          "eligible_patients": 4,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 16,
+          "eligible_patients": 4,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 10,
+          "eligible_patients": 2,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 1.0,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        }
+      ]
+    },
+    "map|strong_input|M0": {
+      "threshold": 0.7047658688597659,
+      "available": true,
+      "transferred": true,
+      "new_calibration_sufficient": true,
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        }
+      ]
+    },
+    "map|strong_input|M0-R": {
+      "threshold": 0.7996772059222261,
+      "available": true,
+      "transferred": false,
+      "new_calibration_sufficient": true,
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        }
+      ]
+    },
+    "map|strong_input|M1": {
+      "threshold": 0.920556104436352,
+      "available": true,
+      "transferred": false,
+      "new_calibration_sufficient": true,
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 59,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        }
+      ]
+    },
+    "map|strong_input|M1-W3": {
+      "threshold": 0.920556104436352,
+      "available": true,
+      "transferred": false,
+      "new_calibration_sufficient": true,
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 59,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 60,
+          "eligible_patients": 6,
+          "passed": true
+        }
+      ]
+    },
+    "map|closed|M0": {
+      "threshold": 0.7047658688597659,
+      "available": true,
+      "transferred": true,
+      "new_calibration_sufficient": false,
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 4,
+          "eligible_patients": 3,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 1,
+          "eligible_patients": 1,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 3,
+          "eligible_patients": 2,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 7,
+          "eligible_patients": 6,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 7,
+          "eligible_patients": 5,
+          "passed": false
+        }
+      ]
+    },
+    "map|closed|M0-R": {
+      "threshold": null,
+      "available": false,
+      "transferred": false,
+      "new_calibration_sufficient": false,
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 2,
+          "eligible_patients": 2,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 1,
+          "eligible_patients": 1,
+          "passed": false
+        }
+      ]
+    },
+    "map|closed|M1": {
+      "threshold": null,
+      "available": false,
+      "transferred": false,
+      "new_calibration_sufficient": false,
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 30,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 12,
+          "eligible_patients": 6,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 32,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 46,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 39,
+          "eligible_patients": 6,
+          "passed": true
+        }
+      ]
+    },
+    "map|closed|M1-W3": {
+      "threshold": null,
+      "available": false,
+      "transferred": false,
+      "new_calibration_sufficient": false,
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 2,
+          "eligible_patients": 2,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 1,
+          "eligible_patients": 1,
+          "passed": false
+        }
+      ]
+    },
+    "map|combined|M0": {
+      "threshold": 0.7047658688597659,
+      "available": true,
+      "transferred": true,
+      "new_calibration_sufficient": false,
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 39,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 39,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 9,
+          "eligible_patients": 4,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 30,
+          "eligible_patients": 5,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 1,
+          "eligible_patients": 1,
+          "passed": false
+        }
+      ]
+    },
+    "map|combined|M0-R": {
+      "threshold": null,
+      "available": false,
+      "transferred": false,
+      "new_calibration_sufficient": false,
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 25,
+          "eligible_patients": 6,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 22,
+          "eligible_patients": 4,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 24,
+          "eligible_patients": 3,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        }
+      ]
+    },
+    "map|combined|M1": {
+      "threshold": null,
+      "available": false,
+      "transferred": false,
+      "new_calibration_sufficient": false,
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 49,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 47,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 29,
+          "eligible_patients": 6,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 45,
+          "eligible_patients": 6,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 8,
+          "eligible_patients": 4,
+          "passed": false
+        }
+      ]
+    },
+    "map|combined|M1-W3": {
+      "threshold": null,
+      "available": false,
+      "transferred": false,
+      "new_calibration_sufficient": false,
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "attempts": 60,
+          "eligible": 25,
+          "eligible_patients": 6,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "attempts": 60,
+          "eligible": 22,
+          "eligible_patients": 4,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "attempts": 60,
+          "eligible": 24,
+          "eligible_patients": 3,
+          "passed": false
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "attempts": 60,
+          "eligible": 0,
+          "eligible_patients": 0,
+          "passed": false
+        }
+      ]
+    }
+  },
+  "interval_calibration": {
+    "hr|strong_input": {
+      "marginal_cutoff": 10.955107816186342,
+      "delta_cutoff": 8.39955020577645,
+      "available": {
+        "marginal": true,
+        "delta": true
+      },
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.728058004503964,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "null",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 10.955107816186342,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "null",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 7.851606425085038,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "true",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 8.932201859691304,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "true",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 6.113663594006766,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "true",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 8.39955020577645,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.027385189156462,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.192137694765961,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.854618473003711,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.406061957666111,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.417239327655238,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 6.8773489766686,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 3.1988874526297195,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 6.901600035437468,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.409487150522409,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 3.772207327365777,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.1856724317772205,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 6.2136023831412786,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "null",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.757634491261683,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "null",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 3.69832217204862,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "null",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.8984023415500815,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "true",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 6.919293726527712,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "true",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.109097869088146,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "true",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 6.052980438923441,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "driver",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.302936524309189,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "driver",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 8.619595558983974,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "driver",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 7.660545711162285,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "feedback",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 3.8617017836369314,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "feedback",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.96891049912756,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "feedback",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 3.7744924052126407,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "co",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.831396026387665,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "co",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.171426634756472,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "co",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.493243801492895,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "delay",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.398051408340507,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "delay",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 3.5431469238689033,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "delay",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.182298016417917,
+          "passed": true
+        }
+      ]
+    },
+    "hr|closed": {
+      "marginal_cutoff": 16.78256863969034,
+      "delta_cutoff": 9.043673545183083,
+      "available": {
+        "marginal": true,
+        "delta": true
+      },
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 7.118606917949137,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "null",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.17043347167521,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "null",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 6.11086390352375,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "true",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.232426720662033,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "true",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 16.78256863969034,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "true",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.434470901043824,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.400399383872809,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 7.607328254836602,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 9.043673545183083,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.293188498062364,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 8.629149630159418,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 3.3740487052484696,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 6.958327711054039,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.931712647164545,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 6.456704429780075,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.526048313363049,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.992092942500676,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.117819666937521,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "null",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.5936392330354465,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "null",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.885801265353507,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "null",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.161321163005141,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "true",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 3.2361626607109883,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "true",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 7.380802509403679,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "true",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.73008092096461,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "driver",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.737444760999438,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "driver",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 8.353377760512444,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "driver",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 7.165401985417475,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "feedback",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 6.1427828427908935,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "feedback",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.824068691219281,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "feedback",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 3.9852020554624232,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "co",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 7.364126807037223,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "co",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.453107968618724,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "co",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.435023195128679,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "delay",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 8.218339773735465,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "delay",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 11.378060266239117,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "delay",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 8.212361542794952,
+          "passed": true
+        }
+      ]
+    },
+    "hr|combined": {
+      "marginal_cutoff": 11.801391960127603,
+      "delta_cutoff": 11.224519428232497,
+      "available": {
+        "marginal": true,
+        "delta": true
+      },
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.509084182658171,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "null",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.975727544285633,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "null",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.832552842190125,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "true",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.2519215732158955,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "true",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.9689583440689375,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "true",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.245692199402129,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 3.6110927020795316,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.643713765206485,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 3.290114599014032,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 6.6804292211813845,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 7.537745468588923,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 7.500736765012562,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.123518245132118,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.7139074682351065,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.781022377244426,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 7.207615790959494,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 9.329915294642547,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 11.224519428232497,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "null",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 6.317894345403033,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "null",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.39591509758759,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "null",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.84599384893545,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "true",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.624438459943519,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "true",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.287845537680823,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "true",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.371236056299949,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "driver",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 6.370617058308994,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "driver",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.239454227805879,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "driver",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 3.0715909209526444,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "feedback",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.313901190649517,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "feedback",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 8.491836029611932,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "feedback",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 9.22273157466816,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "co",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 9.290293272665053,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "co",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 6.834170174344081,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "co",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.54735097126445,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "delay",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 6.431026841507787,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "delay",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 11.801391960127603,
+          "passed": true
+        },
+        {
+          "tau": 1.0,
+          "event": "delay",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 9.399632480945229,
+          "passed": true
+        }
+      ]
+    },
+    "map|strong_input": {
+      "marginal_cutoff": 5.0326519793995885,
+      "delta_cutoff": 7.7683133490429555,
+      "available": {
+        "marginal": true,
+        "delta": true
+      },
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.139030641749855,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "null",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.043338721626128,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "null",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.923386972420303,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "true",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 2.952668595901855,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "true",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.389730260348074,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "true",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 3.8136618456328506,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.7364148719212835,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 3.4771200666723416,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 7.7683133490429555,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 1.741038753769999,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 3.7897836708262957,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.241704901228786,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.581216335083809,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 2.5308729091589157,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 3.4710002697452182,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.0326519793995885,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.042989009978669,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.708799086719637,
+          "passed": true
+        }
+      ]
+    },
+    "map|closed": {
+      "marginal_cutoff": 8.419703182470812,
+      "delta_cutoff": 8.587037773455904,
+      "available": {
+        "marginal": true,
+        "delta": true
+      },
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.770849042332884,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "null",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 6.989831580531359,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "null",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 3.8377747924516825,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "true",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.785767485658994,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "true",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.82530363540036,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "true",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.960756968947408,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 8.419703182470812,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.794926782455377,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 8.587037773455904,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 6.007124948707428,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.482071828839594,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.38960951367153,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.536790352047433,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 6.042781782384623,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.222794854372523,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 7.6383345921302634,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 6.410327224182652,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.707758286697754,
+          "passed": true
+        }
+      ]
+    },
+    "map|combined": {
+      "marginal_cutoff": 9.773215899328079,
+      "delta_cutoff": 10.644853528703834,
+      "available": {
+        "marginal": true,
+        "delta": true
+      },
+      "counts": [
+        {
+          "tau": 0.5,
+          "event": "null",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 2.710996794408402,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "null",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.709022008934198,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "null",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 8.209450414402681,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "true",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.129270344927704,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "true",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 2.457356246059817,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "true",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 1.964893216518476,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.534038172695432,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.261584123541638,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "driver",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.883269279501292,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 3.110363565767102,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 6.449119955223296,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "feedback",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 7.339806341032272,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 3.72618044293165,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 4.1224751033495295,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "co",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.10481823120017,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "side": "before",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 5.564666526161545,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "side": "after",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 9.773215899328079,
+          "passed": true
+        },
+        {
+          "tau": 0.5,
+          "event": "delay",
+          "side": "joint",
+          "attempts": 40,
+          "patients": 8,
+          "valid": 40,
+          "q95": 10.644853528703834,
+          "passed": true
+        }
+      ]
+    }
+  },
+  "clinical_validation": false,
+  "formal_validation": false,
+  "posthoc_analysis": "Raw profiles/scores and scientific rules unchanged; pre-rule precision eligibility, clock-range audit and point-error diagnostics added descriptively; no posthoc width/rule selection."
+}

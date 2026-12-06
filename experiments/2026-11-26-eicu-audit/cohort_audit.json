@@ -1,0 +1,93 @@
+{
+  "source": {
+    "stays": 200859,
+    "patients": 139367,
+    "hospitalizations": 166355,
+    "hospitals": 208
+  },
+  "age_groups": [
+    {
+      "age_group": "90+",
+      "stays": 7081
+    },
+    {
+      "age_group": "adult_numeric",
+      "stays": 193153
+    },
+    {
+      "age_group": "under18",
+      "stays": 530
+    },
+    {
+      "age_group": "missing_or_invalid",
+      "stays": 95
+    }
+  ],
+  "unit_types": [
+    {
+      "unit_type": "Med-Surg ICU",
+      "stays": 113222
+    },
+    {
+      "unit_type": "MICU",
+      "stays": 17465
+    },
+    {
+      "unit_type": "CCU-CTICU",
+      "stays": 15290
+    },
+    {
+      "unit_type": "Neuro ICU",
+      "stays": 14451
+    },
+    {
+      "unit_type": "Cardiac ICU",
+      "stays": 12467
+    },
+    {
+      "unit_type": "SICU",
+      "stays": 12181
+    },
+    {
+      "unit_type": "CSICU",
+      "stays": 9625
+    },
+    {
+      "unit_type": "CTICU",
+      "stays": 6158
+    }
+  ],
+  "groups": [
+    {
+      "cohort_group": "all_adult",
+      "stays": 199028,
+      "patients": 138811,
+      "hospitalizations": 165726,
+      "hospitals": 208,
+      "stays_without_hourly_anchor": 66533
+    },
+    {
+      "cohort_group": "first_hospital",
+      "stays": 165290,
+      "patients": 138485,
+      "hospitalizations": 165290,
+      "hospitals": 208,
+      "stays_without_hourly_anchor": 49349
+    },
+    {
+      "cohort_group": "patient_representative",
+      "stays": 138434,
+      "patients": 138434,
+      "hospitalizations": 138434,
+      "hospitals": 208,
+      "stays_without_hourly_anchor": 41905
+    }
+  ],
+  "selection_quality": {
+    "nonadult_or_unknown": 625,
+    "adult_invalid_exit": 1206,
+    "first_hospital_offset_ties": 290,
+    "first_hospital_visit_number_not_one": 7913,
+    "first_selected_excluded_no_replacement": 1065
+  }
+}
