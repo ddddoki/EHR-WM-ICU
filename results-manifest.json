@@ -1,5 +1,5 @@
 {
-  "experiment_directories": 53,
+  "experiment_directories": 54,
   "file_hash_basis": "Git blob bytes (LF for normalized text)",
   "files": [
     {
@@ -1256,6 +1256,21 @@
       "file": "experiments/2026-12-05-full-revision/typed_m2_results.json",
       "bytes": 21199,
       "sha256": "fe8f9dc612c02c07a56a891c5c44a3003d03b11454f2c1aa898b7cc3aa130903"
+    },
+    {
+      "file": "experiments/2026-12-06-m4-192-m5-e-validation/README.md",
+      "bytes": 4587,
+      "sha256": "fd2916d39d6f74b3417d8ec7853a18db041ce1060d654fa57958822c5e1baa41"
+    },
+    {
+      "file": "experiments/2026-12-06-m4-192-m5-e-validation/m4_scores.json",
+      "bytes": 3712,
+      "sha256": "3e4563cc60c0809be59a5d9585d0449cb0cd0238a37981ff762976664c548a72"
+    },
+    {
+      "file": "experiments/2026-12-06-m4-192-m5-e-validation/m5_scores.json",
+      "bytes": 7133,
+      "sha256": "f99015416481ad25f065d9f414783c9da7c61603c70deb6a134773593b9ff809"
     },
     {
       "file": "experiments/2026-12-06-m5-cem/README.md",
