@@ -1,0 +1,377 @@
+{
+  "calibration_87": {
+    "patients": 87,
+    "ordinary_n": 1044,
+    "equivalent_n": 1044,
+    "models": {
+      "A": {
+        "ordinary": {
+          "value": 0.02490421455938697,
+          "ci": [
+            0.013409961685823753,
+            0.03735632183908046
+          ]
+        },
+        "equivalent": {
+          "value": 0.021072796934865898,
+          "ci": [
+            0.009578544061302681,
+            0.034482758620689655
+          ]
+        },
+        "brier": {
+          "value": 0.22193875578062014,
+          "ci": [
+            0.2174016611885406,
+            0.22645423809356566
+          ]
+        },
+        "ordinary_high": 26,
+        "equivalent_high": 22,
+        "ordinary_high_correct": 24,
+        "ordinary_high_wrong": 2,
+        "AUROC": 0.6927122326448526,
+        "point_pass": false,
+        "bounds_pass": false
+      },
+      "B": {
+        "ordinary": {
+          "value": 0.05938697318007662,
+          "ci": [
+            0.042145593869731796,
+            0.07854406130268198
+          ]
+        },
+        "equivalent": {
+          "value": 0.04022988505747126,
+          "ci": [
+            0.022988505747126436,
+            0.05938697318007662
+          ]
+        },
+        "brier": {
+          "value": 0.2221621028830473,
+          "ci": [
+            0.21711200251556778,
+            0.22727915287188305
+          ]
+        },
+        "ordinary_high": 62,
+        "equivalent_high": 42,
+        "ordinary_high_correct": 56,
+        "ordinary_high_wrong": 6,
+        "AUROC": 0.6927122326448526,
+        "point_pass": true,
+        "bounds_pass": false
+      }
+    },
+    "paired_B_minus_A": {
+      "ordinary": {
+        "value": 0.034482758620689655,
+        "ci": [
+          0.024880268199233717,
+          0.045019157088122604
+        ]
+      },
+      "equivalent": {
+        "value": 0.019157088122605366,
+        "ci": [
+          0.007662835249042145,
+          0.032567049808429116
+        ]
+      },
+      "brier": {
+        "value": 0.0002233471024272096,
+        "ci": [
+          -0.00035777653319132445,
+          0.0008274523425461167
+        ]
+      }
+    }
+  },
+  "prior_213": {
+    "patients": 213,
+    "ordinary_n": 2556,
+    "equivalent_n": 2556,
+    "models": {
+      "A": {
+        "ordinary": {
+          "value": 0.027386541471048513,
+          "ci": [
+            0.01995305164319249,
+            0.03599374021909233
+          ]
+        },
+        "equivalent": {
+          "value": 0.010954616588419404,
+          "ci": [
+            0.005477308294209702,
+            0.017996870109546165
+          ]
+        },
+        "brier": {
+          "value": 0.21938065248171096,
+          "ci": [
+            0.21617454475809206,
+            0.22243217946840102
+          ]
+        },
+        "ordinary_high": 70,
+        "equivalent_high": 28,
+        "ordinary_high_correct": 60,
+        "ordinary_high_wrong": 10,
+        "AUROC": 0.7024424411186297,
+        "point_pass": false,
+        "bounds_pass": false
+      },
+      "B": {
+        "ordinary": {
+          "value": 0.06338028169014084,
+          "ci": [
+            0.05125195618153364,
+            0.07746478873239436
+          ]
+        },
+        "equivalent": {
+          "value": 0.033646322378716745,
+          "ci": [
+            0.023474178403755867,
+            0.045383411580594675
+          ]
+        },
+        "brier": {
+          "value": 0.21924861362954853,
+          "ci": [
+            0.21570768558998363,
+            0.22268390958797055
+          ]
+        },
+        "ordinary_high": 162,
+        "equivalent_high": 86,
+        "ordinary_high_correct": 131,
+        "ordinary_high_wrong": 31,
+        "AUROC": 0.7024424411186297,
+        "point_pass": true,
+        "bounds_pass": true
+      }
+    },
+    "paired_B_minus_A": {
+      "ordinary": {
+        "value": 0.03599374021909233,
+        "ci": [
+          0.028560250391236303,
+          0.04460093896713614
+        ]
+      },
+      "equivalent": {
+        "value": 0.022691705790297338,
+        "ci": [
+          0.014084507042253521,
+          0.03208137715179969
+        ]
+      },
+      "brier": {
+        "value": -0.00013203885216244723,
+        "ci": [
+          -0.0005259354944661461,
+          0.00027466180061526445
+        ]
+      }
+    }
+  },
+  "prior_81": {
+    "patients": 81,
+    "ordinary_n": 972,
+    "equivalent_n": 972,
+    "models": {
+      "A": {
+        "ordinary": {
+          "value": 0.029835390946502057,
+          "ci": [
+            0.01646090534979424,
+            0.04526748971193415
+          ]
+        },
+        "equivalent": {
+          "value": 0.006172839506172839,
+          "ci": [
+            0.0,
+            0.014403292181069957
+          ]
+        },
+        "brier": {
+          "value": 0.22068261385224014,
+          "ci": [
+            0.21610387554522473,
+            0.2250945187452075
+          ]
+        },
+        "ordinary_high": 29,
+        "equivalent_high": 6,
+        "ordinary_high_correct": 24,
+        "ordinary_high_wrong": 5,
+        "AUROC": 0.6997832308760521,
+        "point_pass": false,
+        "bounds_pass": false
+      },
+      "B": {
+        "ordinary": {
+          "value": 0.06790123456790123,
+          "ci": [
+            0.04835390946502058,
+            0.0895061728395062
+          ]
+        },
+        "equivalent": {
+          "value": 0.03497942386831275,
+          "ci": [
+            0.018518518518518517,
+            0.053497942386831275
+          ]
+        },
+        "brier": {
+          "value": 0.22101887122953487,
+          "ci": [
+            0.21591251764252137,
+            0.22597841663016172
+          ]
+        },
+        "ordinary_high": 66,
+        "equivalent_high": 34,
+        "ordinary_high_correct": 55,
+        "ordinary_high_wrong": 11,
+        "AUROC": 0.6997832308760521,
+        "point_pass": true,
+        "bounds_pass": false
+      }
+    },
+    "paired_B_minus_A": {
+      "ordinary": {
+        "value": 0.03806584362139917,
+        "ci": [
+          0.0257201646090535,
+          0.05246913580246913
+        ]
+      },
+      "equivalent": {
+        "value": 0.028806584362139915,
+        "ci": [
+          0.016460905349794237,
+          0.043209876543209874
+        ]
+      },
+      "brier": {
+        "value": 0.0003362573772947033,
+        "ci": [
+          -0.00025697575462968366,
+          0.0009197214291857376
+        ]
+      }
+    }
+  },
+  "replication_213": {
+    "patients": 213,
+    "ordinary_n": 2556,
+    "equivalent_n": 2556,
+    "models": {
+      "A": {
+        "ordinary": {
+          "value": 0.026212832550860724,
+          "ci": [
+            0.01917057902973396,
+            0.03403755868544601
+          ]
+        },
+        "equivalent": {
+          "value": 0.010172143974960876,
+          "ci": [
+            0.004694835680751174,
+            0.01643192488262911
+          ]
+        },
+        "brier": {
+          "value": 0.2200098563739948,
+          "ci": [
+            0.21701131424936695,
+            0.22289915462835055
+          ]
+        },
+        "ordinary_high": 67,
+        "equivalent_high": 26,
+        "ordinary_high_correct": 60,
+        "ordinary_high_wrong": 7,
+        "AUROC": 0.6998155250403482,
+        "point_pass": false,
+        "bounds_pass": false
+      },
+      "B": {
+        "ordinary": {
+          "value": 0.057902973395931145,
+          "ci": [
+            0.0461658841940532,
+            0.0704323161189357
+          ]
+        },
+        "equivalent": {
+          "value": 0.025821596244131457,
+          "ci": [
+            0.017214397496087636,
+            0.035211267605633804
+          ]
+        },
+        "brier": {
+          "value": 0.21992458094027237,
+          "ci": [
+            0.2165820662098416,
+            0.22316831591719596
+          ]
+        },
+        "ordinary_high": 148,
+        "equivalent_high": 66,
+        "ordinary_high_correct": 122,
+        "ordinary_high_wrong": 26,
+        "AUROC": 0.6998155250403482,
+        "point_pass": true,
+        "bounds_pass": false
+      }
+    },
+    "paired_B_minus_A": {
+      "ordinary": {
+        "value": 0.03169014084507042,
+        "ci": [
+          0.024256651017214404,
+          0.0395148669796557
+        ]
+      },
+      "equivalent": {
+        "value": 0.015649452269170576,
+        "ci": [
+          0.00860719874804382,
+          0.022691705790297338
+        ]
+      },
+      "brier": {
+        "value": -8.527543372242398e-05,
+        "ci": [
+          -0.00047144074101100456,
+          0.00030424657756592666
+        ]
+      }
+    }
+  },
+  "calibration_sha256": "8fd27f0befa88ed06c2a3fd4165a84099f060c9cfcfddeb65d5d49c73ee8c5c2",
+  "verification": {
+    "source": "fresh_verified",
+    "replication_patients": 213,
+    "all_pairwise_patient_intersections": 0,
+    "reference_replay_rows": 96,
+    "max_probability_difference": {
+      "1203": 0.001366451382637024,
+      "1204": 0.001102358102798462,
+      "1205": 0.0014334022998809814
+    },
+    "device": "cpu",
+    "identical_equivalent_twin_probabilities": true,
+    "temperature_locked_before_replication_sha256": "8fd27f0befa88ed06c2a3fd4165a84099f060c9cfcfddeb65d5d49c73ee8c5c2"
+  }
+}

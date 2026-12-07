@@ -1,0 +1,27 @@
+{
+  "arm": "zero",
+  "seeds": [
+    1203,
+    1204,
+    1205
+  ],
+  "high_confidence": 0.8,
+  "raw_confidence_cut": 0.7759071514010429,
+  "temperature": 0.8958937069601952,
+  "calibration_ordinary": 0.05938697318007667,
+  "calibration_equivalent": 0.040229885057471285,
+  "min_margin": 0.009386973180076669,
+  "fit_patients": 87,
+  "fit_ordinary": 1044,
+  "fit_equivalent": 1044,
+  "checkpoints": {
+    "1203": "54208e883763c1e8eadac1b555b73a70565a3ca952478ac96d5e02e8352e070f",
+    "1204": "23c749104c499edad43f75b604f2c82ec8b5421e0cb37eb81078d649e2d6d5aa",
+    "1205": "d129037fe1055dd944f085f3685358b0eb1cbbcacbfec095d0c15e30d240b5d1"
+  },
+  "calibration_scores": {
+    "1203": "07a9645448a6da5249fd55d377ffa56d6a0d5425044eb8cdbe6f7c2553e6bda8",
+    "1204": "d65fdd56eda3832c8a6b82d14222c8ee8aa474add45863462a220e588245a3bb",
+    "1205": "8f2d5bde5d00e8e01e6d9077d6a33ec005461d11554339929531bc5e24da5991"
+  }
+}

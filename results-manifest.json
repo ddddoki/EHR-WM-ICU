@@ -1,5 +1,5 @@
 {
-  "experiment_directories": 54,
+  "experiment_directories": 55,
   "file_hash_basis": "Git blob bytes (LF for normalized text)",
   "files": [
     {
@@ -1411,6 +1411,31 @@
       "file": "experiments/2026-12-06-world-clinical/results.json",
       "bytes": 22711,
       "sha256": "6f28981436b4cfe11aebcfe170d5a72e5f0d893d942fb79ca1f7dba2c46dfb4e"
+    },
+    {
+      "file": "experiments/2026-12-07-m5-e-confidence-calibration/PROTOCOL.md",
+      "bytes": 1862,
+      "sha256": "566a185552cdf4867986d53ee6a476566137e653b5f393a6f37e5d30b6aa054e"
+    },
+    {
+      "file": "experiments/2026-12-07-m5-e-confidence-calibration/README.md",
+      "bytes": 4758,
+      "sha256": "e4926b71e48b2144989b52a26858fe7814c81bcd35ddf46605620d4b7c98516c"
+    },
+    {
+      "file": "experiments/2026-12-07-m5-e-confidence-calibration/calibration.json",
+      "bytes": 913,
+      "sha256": "8fd27f0befa88ed06c2a3fd4165a84099f060c9cfcfddeb65d5d49c73ee8c5c2"
+    },
+    {
+      "file": "experiments/2026-12-07-m5-e-confidence-calibration/confidence.py",
+      "bytes": 1717,
+      "sha256": "81695c958401d2a7082706181616c1f58d962fb645c124ee87665f5f9d68f9f8"
+    },
+    {
+      "file": "experiments/2026-12-07-m5-e-confidence-calibration/results.json",
+      "bytes": 9100,
+      "sha256": "4e5507a364da0c3b8bc05e4f1a9f47ab209cf7501d0b9aee3e4ff5322549738a"
     }
   ]
 }
