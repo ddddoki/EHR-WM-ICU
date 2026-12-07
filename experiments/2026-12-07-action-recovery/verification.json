@@ -1,0 +1,8 @@
+{
+  "raw_MAP_and_dose_replay_verified_true_scorable_events": 7,
+  "matched_denominators_verified": true,
+  "trajectory_recorded_MAP_MAE_absolute_replay_gap_mmHg": 4.999723154952562e-05,
+  "recovery_readout_fit": false,
+  "reason": "5 development and 2 reserved patients with scorable reductions",
+  "dense_repeatability_evaluable_events": 0
+}

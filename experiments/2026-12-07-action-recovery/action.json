@@ -1,0 +1,124 @@
+{
+  "rows": 23060,
+  "unknown_start": 0,
+  "identical_actions_rows": 184,
+  "changed_input_rows": 22876,
+  "HR": {
+    "all": {
+      "patients": 1690,
+      "episodes": 21877,
+      "recorded": 8.605316836487042,
+      "held": 8.619809923901652,
+      "held_minus_recorded": {
+        "delta": 0.014493087414611309,
+        "ci": [
+          -0.02316786463673098,
+          0.051926624103196074
+        ]
+      },
+      "absolute_prediction_change": 0.5880021962949641
+    },
+    "increases": {
+      "patients": 1397,
+      "episodes": 9186,
+      "recorded": 8.885869369551237,
+      "held": 8.84281466270226,
+      "held_minus_recorded": {
+        "delta": -0.043054706848977775,
+        "ci": [
+          -0.08773615131065021,
+          0.0012087690181653257
+        ]
+      },
+      "absolute_prediction_change": 0.660803890678692
+    },
+    "reductions": {
+      "patients": 1478,
+      "episodes": 10766,
+      "recorded": 8.213181091203767,
+      "held": 8.258815245751446,
+      "held_minus_recorded": {
+        "delta": 0.04563415454767824,
+        "ci": [
+          0.009660784486586641,
+          0.08348786734499306
+        ]
+      },
+      "absolute_prediction_change": 0.5426359345660589
+    },
+    "stops": {
+      "patients": 1012,
+      "episodes": 1925,
+      "recorded": 9.077303711459438,
+      "held": 9.104751004551082,
+      "held_minus_recorded": {
+        "delta": 0.027447293091645744,
+        "ci": [
+          -0.016658748638575676,
+          0.07174424724565498
+        ]
+      },
+      "absolute_prediction_change": 0.3306638330252411
+    },
+    "archived_recorded_MAE": 8.605258066938662
+  },
+  "MAP": {
+    "all": {
+      "patients": 1707,
+      "episodes": 22789,
+      "recorded": 8.074525072337726,
+      "held": 8.095575599524569,
+      "held_minus_recorded": {
+        "delta": 0.021050527186843485,
+        "ci": [
+          0.00437548963559659,
+          0.037163046090843414
+        ]
+      },
+      "absolute_prediction_change": 0.2740970602146471
+    },
+    "increases": {
+      "patients": 1410,
+      "episodes": 9507,
+      "recorded": 7.854992769934042,
+      "held": 7.868151966803196,
+      "held_minus_recorded": {
+        "delta": 0.01315919686915346,
+        "ci": [
+          -0.0071227955429435975,
+          0.03232358432069323
+        ]
+      },
+      "absolute_prediction_change": 0.30263222810327195
+    },
+    "reductions": {
+      "patients": 1498,
+      "episodes": 11282,
+      "recorded": 7.799485313559352,
+      "held": 7.822013577777178,
+      "held_minus_recorded": {
+        "delta": 0.022528264217824986,
+        "ci": [
+          0.007128260911008747,
+          0.038959737729369906
+        ]
+      },
+      "absolute_prediction_change": 0.2661090080744314
+    },
+    "stops": {
+      "patients": 1036,
+      "episodes": 2000,
+      "recorded": 9.114310759579753,
+      "held": 9.113130659007302,
+      "held_minus_recorded": {
+        "delta": -0.0011801005724521095,
+        "ci": [
+          -0.021489854913032527,
+          0.018694959939146678
+        ]
+      },
+      "absolute_prediction_change": 0.15725225160542378
+    },
+    "archived_recorded_MAE": 8.074575069569276
+  }
+}

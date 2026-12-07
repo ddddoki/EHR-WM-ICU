@@ -1,0 +1,253 @@
+{
+  "drop_cutoff_mmHg": 14.0,
+  "recovered_fraction_cutoff": 0.5,
+  "development_controls_used": 193,
+  "development": {
+    "true_all": {
+      "origins": 9880,
+      "patients": 2826,
+      "status": {
+        "other_change": 6050,
+        "escalation": 2663,
+        "insufficient": 1123,
+        "observed": 37,
+        "exit": 4,
+        "unknown": 3
+      },
+      "unsupported_or_interrupted": 9843,
+      "observable": 37,
+      "discernible": 5,
+      "score_patients": 5,
+      "recovered": 1,
+      "recovered_all": 0.00010121457489878542,
+      "recovered_observable": 0.02702702702702703,
+      "recovered_discernible": 0.2
+    },
+    "pseudo_all": {
+      "origins": 27141,
+      "patients": 3500,
+      "status": {
+        "other_change": 14094,
+        "escalation": 6876,
+        "insufficient": 5921,
+        "observed": 193,
+        "exit": 38,
+        "unknown": 19
+      },
+      "unsupported_or_interrupted": 26948,
+      "observable": 193,
+      "discernible": 21,
+      "score_patients": 19,
+      "recovered": 13,
+      "recovered_all": 0.00047898014074647215,
+      "recovered_observable": 0.06735751295336788,
+      "recovered_discernible": 0.6190476190476191
+    },
+    "true_matched": {
+      "origins": 9663,
+      "patients": 2802,
+      "status": {
+        "other_change": 5906,
+        "escalation": 2600,
+        "insufficient": 1115,
+        "observed": 35,
+        "exit": 4,
+        "unknown": 3
+      },
+      "unsupported_or_interrupted": 9628,
+      "observable": 35,
+      "discernible": 5,
+      "score_patients": 5,
+      "recovered": 1,
+      "recovered_all": 0.0001034875297526648,
+      "recovered_observable": 0.02857142857142857,
+      "recovered_discernible": 0.2
+    },
+    "pseudo_matched": {
+      "origins": 9663,
+      "patients": 2515,
+      "status": {
+        "other_change": 5245,
+        "escalation": 2535,
+        "insufficient": 1800,
+        "observed": 69,
+        "exit": 12,
+        "unknown": 2
+      },
+      "unsupported_or_interrupted": 9594,
+      "observable": 69,
+      "discernible": 5,
+      "score_patients": 5,
+      "recovered": 3,
+      "recovered_all": 0.0003104625892579944,
+      "recovered_observable": 0.043478260869565216,
+      "recovered_discernible": 0.6
+    },
+    "true_both_supported": {
+      "origins": 0,
+      "patients": 0,
+      "status": {},
+      "unsupported_or_interrupted": 0,
+      "observable": 0,
+      "discernible": 0,
+      "score_patients": 0,
+      "recovered": 0,
+      "recovered_all": null,
+      "recovered_observable": null,
+      "recovered_discernible": null
+    },
+    "pseudo_both_supported": {
+      "origins": 0,
+      "patients": 0,
+      "status": {},
+      "unsupported_or_interrupted": 0,
+      "observable": 0,
+      "discernible": 0,
+      "score_patients": 0,
+      "recovered": 0,
+      "recovered_all": null,
+      "recovered_observable": null,
+      "recovered_discernible": null
+    },
+    "same_patient_pairs": 2599,
+    "pairs": 9663,
+    "balance_SMD_median_imputed": {
+      "base": 0.01632634868132743,
+      "trend": 0.00908672083201944,
+      "density": 0.023130344507583774,
+      "dose": 0.041498358435862776,
+      "time": -0.0012212330055135167
+    },
+    "dense_repeatability": {
+      "cohort": 0,
+      "retained": 0,
+      "median_abs_difference": null
+    }
+  },
+  "reserved": {
+    "true_all": {
+      "origins": 3879,
+      "patients": 1137,
+      "status": {
+        "other_change": 2409,
+        "escalation": 996,
+        "insufficient": 451,
+        "observed": 17,
+        "unknown": 3,
+        "exit": 3
+      },
+      "unsupported_or_interrupted": 3862,
+      "observable": 17,
+      "discernible": 2,
+      "score_patients": 2,
+      "recovered": 1,
+      "recovered_all": 0.0002577984016499098,
+      "recovered_observable": 0.058823529411764705,
+      "recovered_discernible": 0.5
+    },
+    "pseudo_all": {
+      "origins": 11034,
+      "patients": 1448,
+      "status": {
+        "other_change": 5707,
+        "escalation": 2841,
+        "insufficient": 2407,
+        "observed": 58,
+        "unknown": 12,
+        "exit": 9
+      },
+      "unsupported_or_interrupted": 10976,
+      "observable": 58,
+      "discernible": 5,
+      "score_patients": 5,
+      "recovered": 4,
+      "recovered_all": 0.00036251586006887804,
+      "recovered_observable": 0.06896551724137931,
+      "recovered_discernible": 0.8
+    },
+    "true_matched": {
+      "origins": 3806,
+      "patients": 1126,
+      "status": {
+        "other_change": 2360,
+        "escalation": 976,
+        "insufficient": 447,
+        "observed": 17,
+        "exit": 3,
+        "unknown": 3
+      },
+      "unsupported_or_interrupted": 3789,
+      "observable": 17,
+      "discernible": 2,
+      "score_patients": 2,
+      "recovered": 1,
+      "recovered_all": 0.0002627430373095113,
+      "recovered_observable": 0.058823529411764705,
+      "recovered_discernible": 0.5
+    },
+    "pseudo_matched": {
+      "origins": 3806,
+      "patients": 1034,
+      "status": {
+        "other_change": 2041,
+        "escalation": 1009,
+        "insufficient": 730,
+        "observed": 23,
+        "unknown": 2,
+        "exit": 1
+      },
+      "unsupported_or_interrupted": 3783,
+      "observable": 23,
+      "discernible": 3,
+      "score_patients": 3,
+      "recovered": 2,
+      "recovered_all": 0.0005254860746190226,
+      "recovered_observable": 0.08695652173913043,
+      "recovered_discernible": 0.6666666666666666
+    },
+    "true_both_supported": {
+      "origins": 1,
+      "patients": 1,
+      "status": {
+        "observed": 1
+      },
+      "unsupported_or_interrupted": 0,
+      "observable": 1,
+      "discernible": 0,
+      "score_patients": 0,
+      "recovered": 0,
+      "recovered_all": 0.0,
+      "recovered_observable": 0.0,
+      "recovered_discernible": null
+    },
+    "pseudo_both_supported": {
+      "origins": 1,
+      "patients": 1,
+      "status": {
+        "observed": 1
+      },
+      "unsupported_or_interrupted": 0,
+      "observable": 1,
+      "discernible": 0,
+      "score_patients": 0,
+      "recovered": 0,
+      "recovered_all": 0.0,
+      "recovered_observable": 0.0,
+      "recovered_discernible": null
+    },
+    "same_patient_pairs": 1541,
+    "pairs": 3806,
+    "balance_SMD_median_imputed": {
+      "base": 0.03457693460553909,
+      "trend": 0.0061008106261461244,
+      "density": 0.02357925819323569,
+      "dose": 0.06086860823649118,
+      "time": -0.005567444350901765
+    },
+    "dense_repeatability": {
+      "cohort": 0,
+      "retained": 0,
+      "median_abs_difference": null
+    }
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "experiment_directories": 57,
+  "experiment_directories": 58,
   "file_hash_basis": "Git blob bytes (LF for normalized text)",
   "files": [
     {
@@ -1411,6 +1411,41 @@
       "file": "experiments/2026-12-06-world-clinical/results.json",
       "bytes": 22711,
       "sha256": "6f28981436b4cfe11aebcfe170d5a72e5f0d893d942fb79ca1f7dba2c46dfb4e"
+    },
+    {
+      "file": "experiments/2026-12-07-action-recovery/PROTOCOL.md",
+      "bytes": 2997,
+      "sha256": "87ba33207cac885f765d7844a97e4e3404949d0a04601daaae4e81514d00171b"
+    },
+    {
+      "file": "experiments/2026-12-07-action-recovery/README.md",
+      "bytes": 4524,
+      "sha256": "fca181291921a17612cd0e808831bf3f5edd8ed35b3a5a90f2653e782cfde4d7"
+    },
+    {
+      "file": "experiments/2026-12-07-action-recovery/action.json",
+      "bytes": 3155,
+      "sha256": "6c16efc526f19750591f147e9b2d5952bb388d13036467fb5dff71d6b72f5eb0"
+    },
+    {
+      "file": "experiments/2026-12-07-action-recovery/enumeration.json",
+      "bytes": 121,
+      "sha256": "37896695de01f2568ff76045299eb8c28c7fc4577ae00dcbf31667d0a2f3a968"
+    },
+    {
+      "file": "experiments/2026-12-07-action-recovery/measurement.json",
+      "bytes": 6558,
+      "sha256": "95d90a6e5fc547d4080d6dc7a0d41d91947ed6d7a465833988efd0c5d48e102b"
+    },
+    {
+      "file": "experiments/2026-12-07-action-recovery/measurement_audit.json",
+      "bytes": 882,
+      "sha256": "a9224f091666eb90fc437fbcd4830e71c817f5989477d190dcab128290d78ea9"
+    },
+    {
+      "file": "experiments/2026-12-07-action-recovery/verification.json",
+      "bytes": 343,
+      "sha256": "2df49ec8bc7df73597797d2ba0d321133419c619b31e79d5f1ec32b4380514c2"
     },
     {
       "file": "experiments/2026-12-07-eicu-map-clinical-transport/PROTOCOL.md",

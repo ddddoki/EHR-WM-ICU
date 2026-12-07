@@ -1,0 +1,46 @@
+{
+  "development": {
+    "eligible_events": 9880,
+    "eligible_patients": 2826,
+    "sufficient_on_original_schedule": 37,
+    "drop_sensitivity": {
+      "5": {
+        "events": 15,
+        "patients": 14,
+        "half_regained": 6
+      },
+      "10": {
+        "events": 11,
+        "patients": 11,
+        "half_regained": 5
+      },
+      "14": {
+        "events": 5,
+        "patients": 5,
+        "half_regained": 1
+      }
+    }
+  },
+  "reserved": {
+    "eligible_events": 3879,
+    "eligible_patients": 1137,
+    "sufficient_on_original_schedule": 17,
+    "drop_sensitivity": {
+      "5": {
+        "events": 8,
+        "patients": 8,
+        "half_regained": 4
+      },
+      "10": {
+        "events": 5,
+        "patients": 5,
+        "half_regained": 2
+      },
+      "14": {
+        "events": 2,
+        "patients": 2,
+        "half_regained": 1
+      }
+    }
+  }
+}
