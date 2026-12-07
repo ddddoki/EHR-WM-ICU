@@ -1,0 +1,97 @@
+{
+  "D6": {
+    "patients": 218,
+    "events": 52,
+    "origins": 3339,
+    "sites": 35,
+    "days": 138.3298611111111,
+    "old_replay_max_abs": {
+      "M4_192": 5.193054676055908e-05,
+      "EHR": 7.575750350952148e-05,
+      "Health": 7.374584674835205e-05
+    },
+    "frozen": {
+      "metrics": {
+        "M4_192": {
+          "early": 4,
+          "any_detection": 8,
+          "false": 12,
+          "false_per_100_days": 8.674916539069757
+        },
+        "EHR": {
+          "early": 3,
+          "any_detection": 5,
+          "false": 16,
+          "false_per_100_days": 11.566555385426343
+        },
+        "Health": {
+          "early": 5,
+          "any_detection": 8,
+          "false": 18,
+          "false_per_100_days": 13.012374808604635
+        }
+      },
+      "paired": {
+        "EHR": {
+          "delta": 0.019230769230769232,
+          "ci": [
+            -0.03636363636363636,
+            0.08475477821853583
+          ]
+        },
+        "Health": {
+          "delta": -0.019230769230769232,
+          "ci": [
+            -0.07550798258345427,
+            0.03773584905660377
+          ]
+        }
+      }
+    },
+    "local": {
+      "metrics": {
+        "M4_192": {
+          "early": 4,
+          "any_detection": 7,
+          "false": 13,
+          "false_per_100_days": 9.397826250658904
+        },
+        "EHR": {
+          "early": 3,
+          "any_detection": 5,
+          "false": 15,
+          "false_per_100_days": 10.843645673837196
+        },
+        "Health": {
+          "early": 3,
+          "any_detection": 5,
+          "false": 14,
+          "false_per_100_days": 10.120735962248052
+        }
+      },
+      "paired": {
+        "EHR": {
+          "delta": 0.019230769230769232,
+          "ci": [
+            -0.03636363636363636,
+            0.08475477821853583
+          ]
+        },
+        "Health": {
+          "delta": 0.019230769230769232,
+          "ci": [
+            -0.0392156862745098,
+            0.08333333333333333
+          ]
+        }
+      }
+    }
+  },
+  "R24": {
+    "patients": 102,
+    "origins": 175,
+    "sites": 15,
+    "positive_patients": 13,
+    "positive_origins": 19
+  }
+}

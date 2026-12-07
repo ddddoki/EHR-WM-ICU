@@ -1,0 +1,3250 @@
+{
+  "all": {
+    "patients": 69,
+    "episodes": 768,
+    "sites": 5,
+    "gated_origins": 705,
+    "persistent_origins": 417,
+    "persistent_patients": 61,
+    "patients_gated": 65,
+    "patient_weighted_gated": 0.8813399242757294,
+    "MAE": {
+      "M2": 8.346412620309932,
+      "candidate": 8.118074178272046,
+      "reference_only_when_eligible": 8.55370999126489,
+      "GRU": 8.570540714788416,
+      "TFT": 8.653651390575527,
+      "GRU_anchor": 8.170416974343286,
+      "TFT_anchor": 8.324617453691136,
+      "old_cotherapy_mix": 8.424454618970017,
+      "stable_candidate": 8.200497664521881,
+      "stable_GRU": 8.388958719544666,
+      "stable_TFT": 8.454941251148034,
+      "common_M2": 8.415161720106973,
+      "common_M2_anchor": 8.118663143890638,
+      "common_M2_stable": 8.248408593415407,
+      "common_EHR": 9.877932954302615,
+      "common_EHR_anchor": 8.790603384306308,
+      "common_EHR_stable": 9.01393870624894,
+      "common_Health": 8.73834936174486,
+      "common_Health_anchor": 8.218827076534414,
+      "common_Health_stable": 8.451637740552817
+    },
+    "paired": {
+      "candidate_minus_M2": {
+        "delta": -0.22833844203789,
+        "ci95": [
+          -0.5423224859509808,
+          0.09437998873757476
+        ]
+      },
+      "candidate_minus_GRU": {
+        "delta": -0.4524665365163727,
+        "ci95": [
+          -0.954559079232924,
+          0.05559636149071213
+        ]
+      },
+      "candidate_minus_TFT": {
+        "delta": -0.5355772123034839,
+        "ci95": [
+          -1.2065866342097737,
+          0.09158056144682046
+        ]
+      },
+      "candidate_minus_old_cotherapy_mix": {
+        "delta": -0.3063804406979755,
+        "ci95": [
+          -0.5938373250770933,
+          -0.007441325558040182
+        ]
+      },
+      "candidate_minus_GRU_anchor": {
+        "delta": -0.05234279607124237,
+        "ci95": [
+          -0.32798170863744885,
+          0.2266032885174783
+        ]
+      },
+      "candidate_minus_TFT_anchor": {
+        "delta": -0.20654327541909517,
+        "ci95": [
+          -0.541471626361401,
+          0.12043710246621664
+        ]
+      },
+      "candidate_minus_reference_only_when_eligible": {
+        "delta": -0.43563581299284815,
+        "ci95": [
+          -0.7288071535841251,
+          -0.16448024487460755
+        ]
+      },
+      "old_cotherapy_mix_minus_M2": {
+        "delta": 0.07804199866008538,
+        "ci95": [
+          -0.019176933812046316,
+          0.2326719977498269
+        ]
+      },
+      "old_cotherapy_mix_minus_GRU": {
+        "delta": -0.14608609581839715,
+        "ci95": [
+          -0.5249640294756814,
+          0.24516508303369927
+        ]
+      },
+      "old_cotherapy_mix_minus_TFT": {
+        "delta": -0.22919677160550844,
+        "ci95": [
+          -0.747472926704788,
+          0.26274203126538925
+        ]
+      },
+      "stable_candidate_minus_M2": {
+        "delta": -0.14591495578805183,
+        "ci95": [
+          -0.33514385871061947,
+          0.05735710016985907
+        ]
+      },
+      "stable_candidate_minus_candidate": {
+        "delta": 0.08242348624983828,
+        "ci95": [
+          -0.16582220508224518,
+          0.32654564931684105
+        ]
+      },
+      "stable_candidate_minus_GRU": {
+        "delta": -0.3700430502665344,
+        "ci95": [
+          -0.7680534908866516,
+          0.03536674856916174
+        ]
+      },
+      "stable_candidate_minus_TFT": {
+        "delta": -0.4531537260536457,
+        "ci95": [
+          -1.018989250558606,
+          0.08370112965200105
+        ]
+      },
+      "stable_candidate_minus_stable_GRU": {
+        "delta": -0.18846105502278476,
+        "ci95": [
+          -0.5287608545278412,
+          0.1588160669038295
+        ]
+      },
+      "stable_candidate_minus_stable_TFT": {
+        "delta": -0.25444358662615163,
+        "ci95": [
+          -0.7335236119176838,
+          0.19643911182385335
+        ]
+      },
+      "stable_candidate_minus_old_cotherapy_mix": {
+        "delta": -0.22395695444813718,
+        "ci95": [
+          -0.38409866126865344,
+          -0.05204104323531332
+        ]
+      },
+      "common_M2_stable_minus_common_M2": {
+        "delta": -0.16675312669156517,
+        "ci95": [
+          -0.35967698597289455,
+          0.04211565366049656
+        ]
+      },
+      "common_M2_stable_minus_common_EHR": {
+        "delta": -1.629524360887207,
+        "ci95": [
+          -2.000223641694811,
+          -1.2693555511929935
+        ]
+      },
+      "common_M2_stable_minus_common_Health": {
+        "delta": -0.4899407683294512,
+        "ci95": [
+          -0.9465386311666644,
+          -0.009526310104263608
+        ]
+      },
+      "common_M2_stable_minus_common_EHR_stable": {
+        "delta": -0.7655301128335317,
+        "ci95": [
+          -1.0901373275594153,
+          -0.4578101098987488
+        ]
+      },
+      "common_M2_stable_minus_common_Health_stable": {
+        "delta": -0.20322914713741105,
+        "ci95": [
+          -0.5885588220806002,
+          0.2002798579338828
+        ]
+      },
+      "common_M2_anchor_minus_common_M2": {
+        "delta": -0.29649857621633524,
+        "ci95": [
+          -0.6156932946839594,
+          0.028254905257019867
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR": {
+        "delta": -1.759269810411977,
+        "ci95": [
+          -2.2630187955217793,
+          -1.2912985451535235
+        ]
+      },
+      "common_M2_anchor_minus_common_Health": {
+        "delta": -0.6196862178542214,
+        "ci95": [
+          -1.160679053560463,
+          -0.04899524237544322
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR_anchor": {
+        "delta": -0.6719402404156718,
+        "ci95": [
+          -0.9241611004899168,
+          -0.42680941423834556
+        ]
+      },
+      "common_M2_anchor_minus_common_Health_anchor": {
+        "delta": -0.10016393264377835,
+        "ci95": [
+          -0.4000350220010021,
+          0.2410980960238947
+        ]
+      }
+    },
+    "equal_hospital_candidate_minus_M2": -0.9738111419183022,
+    "patients_improved": 35,
+    "patients_worsened": 30,
+    "equal_hospital_stable_minus_M2": -1.1167777820167326,
+    "within_eligible_patient_weighted": {
+      "actual_mean_change_from_reference": 1.0993882925902474,
+      "M2_mean_change_from_reference": -0.6944156036486456,
+      "opposite_direction_fraction": 0.32758225762289434
+    }
+  },
+  "stop": {
+    "patients": 17,
+    "episodes": 31,
+    "sites": 3,
+    "gated_origins": 30,
+    "persistent_origins": 21,
+    "persistent_patients": 14,
+    "patients_gated": 17,
+    "patient_weighted_gated": 0.9705882352941176,
+    "MAE": {
+      "M2": 8.047348629065658,
+      "candidate": 7.623454233489052,
+      "reference_only_when_eligible": 8.152429664469828,
+      "GRU": 7.962748259890314,
+      "TFT": 7.825561129579357,
+      "GRU_anchor": 7.65761661529541,
+      "TFT_anchor": 7.776608093112124,
+      "old_cotherapy_mix": 8.164532637801262,
+      "stable_candidate": 7.568750269678413,
+      "stable_GRU": 7.605752451279585,
+      "stable_TFT": 7.546174296210794,
+      "common_M2": 8.21347474732776,
+      "common_M2_anchor": 7.623409310576532,
+      "common_M2_stable": 7.719553277580489,
+      "common_EHR": 8.243705959280343,
+      "common_EHR_anchor": 7.781967612691432,
+      "common_EHR_stable": 7.828319382883543,
+      "common_Health": 8.298607006853231,
+      "common_Health_anchor": 7.760555102157423,
+      "common_Health_stable": 7.739285239849941
+    },
+    "paired": {
+      "candidate_minus_M2": {
+        "delta": -0.42389439557660546,
+        "ci95": [
+          -0.9772142532289274,
+          0.12828351125924664
+        ]
+      },
+      "candidate_minus_GRU": {
+        "delta": -0.3392940264012603,
+        "ci95": [
+          -1.0250746877999755,
+          0.25802415505048504
+        ]
+      },
+      "candidate_minus_TFT": {
+        "delta": -0.2021068960903041,
+        "ci95": [
+          -1.1753354264642228,
+          0.6204433152290824
+        ]
+      },
+      "candidate_minus_old_cotherapy_mix": {
+        "delta": -0.5410784043122097,
+        "ci95": [
+          -1.057613651441515,
+          -0.02555713469487828
+        ]
+      },
+      "candidate_minus_GRU_anchor": {
+        "delta": -0.034162381806357264,
+        "ci95": [
+          -0.43639883219402065,
+          0.2517743956708489
+        ]
+      },
+      "candidate_minus_TFT_anchor": {
+        "delta": -0.1531538596230698,
+        "ci95": [
+          -0.46076660817604187,
+          0.1313975089975588
+        ]
+      },
+      "candidate_minus_reference_only_when_eligible": {
+        "delta": -0.528975430980774,
+        "ci95": [
+          -1.304956809623867,
+          0.23386416148130765
+        ]
+      },
+      "old_cotherapy_mix_minus_M2": {
+        "delta": 0.11718400873560414,
+        "ci95": [
+          -0.09211940156097388,
+          0.46948169302659687
+        ]
+      },
+      "old_cotherapy_mix_minus_GRU": {
+        "delta": 0.2017843779109493,
+        "ci95": [
+          -0.33457914764618574,
+          0.6444492155309731
+        ]
+      },
+      "old_cotherapy_mix_minus_TFT": {
+        "delta": 0.3389715082219055,
+        "ci95": [
+          -0.33615616012857263,
+          0.9757123743406414
+        ]
+      },
+      "stable_candidate_minus_M2": {
+        "delta": -0.47859835938724493,
+        "ci95": [
+          -0.9684361077453373,
+          -0.05085437200996047
+        ]
+      },
+      "stable_candidate_minus_candidate": {
+        "delta": -0.05470396381063953,
+        "ci95": [
+          -0.347786831194888,
+          0.25869724574470976
+        ]
+      },
+      "stable_candidate_minus_GRU": {
+        "delta": -0.39399799021189985,
+        "ci95": [
+          -1.0698069982791187,
+          0.12772525972739898
+        ]
+      },
+      "stable_candidate_minus_TFT": {
+        "delta": -0.25681085990094366,
+        "ci95": [
+          -1.175543691332878,
+          0.4765055868107424
+        ]
+      },
+      "stable_candidate_minus_stable_GRU": {
+        "delta": -0.037002181601170955,
+        "ci95": [
+          -0.4495885295827873,
+          0.23967975381868697
+        ]
+      },
+      "stable_candidate_minus_stable_TFT": {
+        "delta": 0.022575973467619505,
+        "ci95": [
+          -0.36766301293137293,
+          0.38085461519061214
+        ]
+      },
+      "stable_candidate_minus_old_cotherapy_mix": {
+        "delta": -0.5957823681228492,
+        "ci95": [
+          -1.0493555063976843,
+          -0.18466734539881735
+        ]
+      },
+      "common_M2_stable_minus_common_M2": {
+        "delta": -0.49392146974727175,
+        "ci95": [
+          -0.983032108445998,
+          -0.035998941088320094
+        ]
+      },
+      "common_M2_stable_minus_common_EHR": {
+        "delta": -0.5241526816998539,
+        "ci95": [
+          -1.1147361420098592,
+          0.026849296873249624
+        ]
+      },
+      "common_M2_stable_minus_common_Health": {
+        "delta": -0.5790537292727445,
+        "ci95": [
+          -1.4872570096219848,
+          0.14168461745149355
+        ]
+      },
+      "common_M2_stable_minus_common_EHR_stable": {
+        "delta": -0.1087661053030557,
+        "ci95": [
+          -0.5450631678271667,
+          0.26849995204052
+        ]
+      },
+      "common_M2_stable_minus_common_Health_stable": {
+        "delta": -0.019731962269454794,
+        "ci95": [
+          -0.5219418691535157,
+          0.34814916334457185
+        ]
+      },
+      "common_M2_anchor_minus_common_M2": {
+        "delta": -0.5900654367512267,
+        "ci95": [
+          -1.1221159199203252,
+          -0.05049801194042768
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR": {
+        "delta": -0.6202966487038087,
+        "ci95": [
+          -1.3230771518455404,
+          0.06141939080942307
+        ]
+      },
+      "common_M2_anchor_minus_common_Health": {
+        "delta": -0.6751976962766995,
+        "ci95": [
+          -1.598657993026469,
+          0.09101694059911274
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR_anchor": {
+        "delta": -0.15855830211489907,
+        "ci95": [
+          -0.5304937217747172,
+          0.155349024687729
+        ]
+      },
+      "common_M2_anchor_minus_common_Health_anchor": {
+        "delta": -0.1371457915808914,
+        "ci95": [
+          -0.6273458680193389,
+          0.20655090090811373
+        ]
+      }
+    },
+    "equal_hospital_candidate_minus_M2": 0.16350723284011204,
+    "patients_improved": 11,
+    "patients_worsened": 6,
+    "equal_hospital_stable_minus_M2": -0.2301547626610986,
+    "within_eligible_patient_weighted": {
+      "actual_mean_change_from_reference": 1.0406862745098042,
+      "M2_mean_change_from_reference": 0.028448751211497585,
+      "opposite_direction_fraction": 0.5196078431372549
+    }
+  },
+  "increase": {
+    "patients": 64,
+    "episodes": 338,
+    "sites": 5,
+    "gated_origins": 303,
+    "persistent_origins": 177,
+    "persistent_patients": 47,
+    "patients_gated": 59,
+    "patient_weighted_gated": 0.8616411988828823,
+    "MAE": {
+      "M2": 8.25380353692048,
+      "candidate": 7.949682958987346,
+      "reference_only_when_eligible": 8.330774382776308,
+      "GRU": 8.3117975215235,
+      "TFT": 8.265968099354655,
+      "GRU_anchor": 7.915860478234298,
+      "TFT_anchor": 7.979649950056714,
+      "old_cotherapy_mix": 8.280974173224152,
+      "stable_candidate": 8.166859870503156,
+      "stable_GRU": 8.195204936764949,
+      "stable_TFT": 8.234022977838496,
+      "common_M2": 8.274035496228995,
+      "common_M2_anchor": 7.929100649809091,
+      "common_M2_stable": 8.183445921817162,
+      "common_EHR": 10.944810475715153,
+      "common_EHR_anchor": 9.244573351448537,
+      "common_EHR_stable": 9.554740943045903,
+      "common_Health": 8.3127721011059,
+      "common_Health_anchor": 7.876052640734237,
+      "common_Health_stable": 8.130477568221249
+    },
+    "paired": {
+      "candidate_minus_M2": {
+        "delta": -0.3041205779331332,
+        "ci95": [
+          -0.7278717552029,
+          0.08936819471341537
+        ]
+      },
+      "candidate_minus_GRU": {
+        "delta": -0.3621145625361548,
+        "ci95": [
+          -0.9330051925303792,
+          0.1971105203079874
+        ]
+      },
+      "candidate_minus_TFT": {
+        "delta": -0.31628514036730987,
+        "ci95": [
+          -1.0701667761301836,
+          0.3295215887068315
+        ]
+      },
+      "candidate_minus_old_cotherapy_mix": {
+        "delta": -0.3312912142368065,
+        "ci95": [
+          -0.697651264702623,
+          0.02671681042455535
+        ]
+      },
+      "candidate_minus_GRU_anchor": {
+        "delta": 0.03382248075304707,
+        "ci95": [
+          -0.2816538162695174,
+          0.35406194710655164
+        ]
+      },
+      "candidate_minus_TFT_anchor": {
+        "delta": -0.029966991069370105,
+        "ci95": [
+          -0.39464861647110333,
+          0.33262508995774415
+        ]
+      },
+      "candidate_minus_reference_only_when_eligible": {
+        "delta": -0.3810914237889634,
+        "ci95": [
+          -0.7319253461703098,
+          -0.034939924604361634
+        ]
+      },
+      "old_cotherapy_mix_minus_M2": {
+        "delta": 0.027170636303673362,
+        "ci95": [
+          -0.09250865900570597,
+          0.1900715308508672
+        ]
+      },
+      "old_cotherapy_mix_minus_GRU": {
+        "delta": -0.030823348299348373,
+        "ci95": [
+          -0.4684563548558539,
+          0.4037078036511488
+        ]
+      },
+      "old_cotherapy_mix_minus_TFT": {
+        "delta": 0.015006073869496733,
+        "ci95": [
+          -0.5794194446745103,
+          0.56358939474139
+        ]
+      },
+      "stable_candidate_minus_M2": {
+        "delta": -0.08694366641732346,
+        "ci95": [
+          -0.27023671824411344,
+          0.12343665063365425
+        ]
+      },
+      "stable_candidate_minus_candidate": {
+        "delta": 0.2171769115158097,
+        "ci95": [
+          -0.10582015033165997,
+          0.5851766387355688
+        ]
+      },
+      "stable_candidate_minus_GRU": {
+        "delta": -0.14493765102034517,
+        "ci95": [
+          -0.6097385314214138,
+          0.3255554780931487
+        ]
+      },
+      "stable_candidate_minus_TFT": {
+        "delta": -0.09910822885150014,
+        "ci95": [
+          -0.7279998763250373,
+          0.48641148881323987
+        ]
+      },
+      "stable_candidate_minus_stable_GRU": {
+        "delta": -0.02834506626179422,
+        "ci95": [
+          -0.42691106689434893,
+          0.37656206678206333
+        ]
+      },
+      "stable_candidate_minus_stable_TFT": {
+        "delta": -0.06716310733534081,
+        "ci95": [
+          -0.6482680487728837,
+          0.4636130204014561
+        ]
+      },
+      "stable_candidate_minus_old_cotherapy_mix": {
+        "delta": -0.11411430272099682,
+        "ci95": [
+          -0.27764220384767074,
+          0.07205723358767448
+        ]
+      },
+      "common_M2_stable_minus_common_M2": {
+        "delta": -0.09058957441183343,
+        "ci95": [
+          -0.28333390949181037,
+          0.12568760291729833
+        ]
+      },
+      "common_M2_stable_minus_common_EHR": {
+        "delta": -2.761364553897992,
+        "ci95": [
+          -3.2600356342073513,
+          -2.2799688959993034
+        ]
+      },
+      "common_M2_stable_minus_common_Health": {
+        "delta": -0.12932617928873646,
+        "ci95": [
+          -0.6217170935447205,
+          0.3992941675609381
+        ]
+      },
+      "common_M2_stable_minus_common_EHR_stable": {
+        "delta": -1.3712950212287405,
+        "ci95": [
+          -1.796358319058672,
+          -0.9688759780366396
+        ]
+      },
+      "common_M2_stable_minus_common_Health_stable": {
+        "delta": 0.052968353595913883,
+        "ci95": [
+          -0.37900218296408333,
+          0.5190138626283578
+        ]
+      },
+      "common_M2_anchor_minus_common_M2": {
+        "delta": -0.3449348464199036,
+        "ci95": [
+          -0.7591101769181784,
+          0.043681997999815765
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR": {
+        "delta": -3.0157098259060624,
+        "ci95": [
+          -3.6180370684569487,
+          -2.450496394148509
+        ]
+      },
+      "common_M2_anchor_minus_common_Health": {
+        "delta": -0.38367145129680663,
+        "ci95": [
+          -0.9807358313988035,
+          0.21628362025784414
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR_anchor": {
+        "delta": -1.315472701639444,
+        "ci95": [
+          -1.6610060763237946,
+          -0.988045931596316
+        ]
+      },
+      "common_M2_anchor_minus_common_Health_anchor": {
+        "delta": 0.05304800907485418,
+        "ci95": [
+          -0.271982559558495,
+          0.43777803451921277
+        ]
+      }
+    },
+    "equal_hospital_candidate_minus_M2": -0.8667050093766836,
+    "patients_improved": 34,
+    "patients_worsened": 25,
+    "equal_hospital_stable_minus_M2": -1.0584072197145533,
+    "within_eligible_patient_weighted": {
+      "actual_mean_change_from_reference": 2.0454739830163557,
+      "M2_mean_change_from_reference": -0.3158710168649373,
+      "opposite_direction_fraction": 0.31333575318856316
+    }
+  },
+  "decrease": {
+    "patients": 57,
+    "episodes": 399,
+    "sites": 5,
+    "gated_origins": 372,
+    "persistent_origins": 219,
+    "persistent_patients": 48,
+    "patients_gated": 56,
+    "patient_weighted_gated": 0.9359518177746529,
+    "MAE": {
+      "M2": 6.744478542755279,
+      "candidate": 6.633926115592499,
+      "reference_only_when_eligible": 7.050909130440588,
+      "GRU": 6.979928871642263,
+      "TFT": 7.028833635213177,
+      "GRU_anchor": 6.810757214031691,
+      "TFT_anchor": 6.917950276780659,
+      "old_cotherapy_mix": 6.804131662795065,
+      "stable_candidate": 6.59037035869375,
+      "stable_GRU": 6.856443119353966,
+      "stable_TFT": 6.829345219345268,
+      "common_M2": 6.8677877511948155,
+      "common_M2_anchor": 6.677530103083019,
+      "common_M2_stable": 6.670888630186946,
+      "common_EHR": 7.296578844138185,
+      "common_EHR_anchor": 6.860418429828519,
+      "common_EHR_stable": 6.92567005019191,
+      "common_Health": 7.189835413548541,
+      "common_Health_anchor": 6.864365121472903,
+      "common_Health_stable": 6.9473393645672905
+    },
+    "paired": {
+      "candidate_minus_M2": {
+        "delta": -0.11055242716278008,
+        "ci95": [
+          -0.3455674678255624,
+          0.14040112749108102
+        ]
+      },
+      "candidate_minus_GRU": {
+        "delta": -0.3460027560497647,
+        "ci95": [
+          -0.7747773368425918,
+          0.0804275204051558
+        ]
+      },
+      "candidate_minus_TFT": {
+        "delta": -0.3949075196206764,
+        "ci95": [
+          -0.9475953545313771,
+          0.06370710982084835
+        ]
+      },
+      "candidate_minus_old_cotherapy_mix": {
+        "delta": -0.17020554720256492,
+        "ci95": [
+          -0.4155615828002571,
+          0.08991950257661589
+        ]
+      },
+      "candidate_minus_GRU_anchor": {
+        "delta": -0.17683109843919023,
+        "ci95": [
+          -0.43043834464873515,
+          0.013453376646139137
+        ]
+      },
+      "candidate_minus_TFT_anchor": {
+        "delta": -0.2840241611881589,
+        "ci95": [
+          -0.5963049664466363,
+          -0.031224605449874987
+        ]
+      },
+      "candidate_minus_reference_only_when_eligible": {
+        "delta": -0.41698301484808714,
+        "ci95": [
+          -0.6545342044449547,
+          -0.19414117570071027
+        ]
+      },
+      "old_cotherapy_mix_minus_M2": {
+        "delta": 0.05965312003978488,
+        "ci95": [
+          -0.0039392939678399,
+          0.12849060039552104
+        ]
+      },
+      "old_cotherapy_mix_minus_GRU": {
+        "delta": -0.17579720884719982,
+        "ci95": [
+          -0.4888864745455172,
+          0.10898616885830711
+        ]
+      },
+      "old_cotherapy_mix_minus_TFT": {
+        "delta": -0.22470197241811143,
+        "ci95": [
+          -0.6970494900243355,
+          0.17817059793508583
+        ]
+      },
+      "stable_candidate_minus_M2": {
+        "delta": -0.15410818406152965,
+        "ci95": [
+          -0.2958763521195554,
+          0.016031910780411312
+        ]
+      },
+      "stable_candidate_minus_candidate": {
+        "delta": -0.043555756898749576,
+        "ci95": [
+          -0.2125450416225299,
+          0.12597370172886657
+        ]
+      },
+      "stable_candidate_minus_GRU": {
+        "delta": -0.3895585129485143,
+        "ci95": [
+          -0.7501820777945198,
+          -0.038578011990411956
+        ]
+      },
+      "stable_candidate_minus_TFT": {
+        "delta": -0.4384632765194259,
+        "ci95": [
+          -0.9757225043297748,
+          0.0036548653986886114
+        ]
+      },
+      "stable_candidate_minus_stable_GRU": {
+        "delta": -0.2660727606602157,
+        "ci95": [
+          -0.556104578956464,
+          -0.0071067841618347866
+        ]
+      },
+      "stable_candidate_minus_stable_TFT": {
+        "delta": -0.23897486065151813,
+        "ci95": [
+          -0.5794931361315195,
+          0.060244419291309186
+        ]
+      },
+      "stable_candidate_minus_old_cotherapy_mix": {
+        "delta": -0.21376130410131455,
+        "ci95": [
+          -0.36654725376336217,
+          -0.02784170088296775
+        ]
+      },
+      "common_M2_stable_minus_common_M2": {
+        "delta": -0.1968991210078702,
+        "ci95": [
+          -0.3493938403103567,
+          -0.019405916987766135
+        ]
+      },
+      "common_M2_stable_minus_common_EHR": {
+        "delta": -0.6256902139512396,
+        "ci95": [
+          -1.0023174792781493,
+          -0.2690497855176718
+        ]
+      },
+      "common_M2_stable_minus_common_Health": {
+        "delta": -0.5189467833615956,
+        "ci95": [
+          -0.9780677355704067,
+          -0.08229529787544539
+        ]
+      },
+      "common_M2_stable_minus_common_EHR_stable": {
+        "delta": -0.2547814200049661,
+        "ci95": [
+          -0.47701071394044164,
+          -0.030872798977354305
+        ]
+      },
+      "common_M2_stable_minus_common_Health_stable": {
+        "delta": -0.2764507343803454,
+        "ci95": [
+          -0.6342491015762873,
+          0.04467551152389279
+        ]
+      },
+      "common_M2_anchor_minus_common_M2": {
+        "delta": -0.19025764811179582,
+        "ci95": [
+          -0.42769841650592794,
+          0.05826618632853953
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR": {
+        "delta": -0.619048741055165,
+        "ci95": [
+          -1.0565688551412833,
+          -0.21313476688312025
+        ]
+      },
+      "common_M2_anchor_minus_common_Health": {
+        "delta": -0.5123053104655212,
+        "ci95": [
+          -0.979650632332985,
+          -0.08479408528956943
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR_anchor": {
+        "delta": -0.1828883267454998,
+        "ci95": [
+          -0.36323903599274115,
+          -0.01014568407328402
+        ]
+      },
+      "common_M2_anchor_minus_common_Health_anchor": {
+        "delta": -0.18683501838988328,
+        "ci95": [
+          -0.42574400374633364,
+          0.026936105718102496
+        ]
+      }
+    },
+    "equal_hospital_candidate_minus_M2": -0.9502087111622156,
+    "patients_improved": 29,
+    "patients_worsened": 27,
+    "equal_hospital_stable_minus_M2": -1.0995067297771706,
+    "within_eligible_patient_weighted": {
+      "actual_mean_change_from_reference": 0.1984622735457818,
+      "M2_mean_change_from_reference": -0.6595418324231319,
+      "opposite_direction_fraction": 0.3501905424174332
+    }
+  },
+  "eligible": {
+    "patients": 65,
+    "episodes": 705,
+    "sites": 5,
+    "gated_origins": 705,
+    "persistent_origins": 417,
+    "persistent_patients": 61,
+    "patients_gated": 65,
+    "patient_weighted_gated": 1.0,
+    "MAE": {
+      "M2": 6.955857966737043,
+      "candidate": 6.665366147875228,
+      "reference_only_when_eligible": 7.119552676545299,
+      "GRU": 7.354143531365538,
+      "TFT": 7.295144239162691,
+      "GRU_anchor": 6.869641606568757,
+      "TFT_anchor": 6.884312119241221,
+      "old_cotherapy_mix": 7.052110219621156,
+      "stable_candidate": 6.777004443313004,
+      "stable_GRU": 7.143326094637598,
+      "stable_TFT": 7.0496302732884075,
+      "common_M2": 7.046734077062412,
+      "common_M2_anchor": 6.674567702504664,
+      "common_M2_stable": 6.84162547434634,
+      "common_EHR": 8.688690762172127,
+      "common_EHR_anchor": 7.456373724360344,
+      "common_EHR_stable": 7.737931091624951,
+      "common_Health": 7.391514674850012,
+      "common_Health_anchor": 6.788042091198677,
+      "common_Health_stable": 7.0717967841967
+    },
+    "paired": {
+      "candidate_minus_M2": {
+        "delta": -0.29049181886181485,
+        "ci95": [
+          -0.6668112044632442,
+          0.07609220059917979
+        ]
+      },
+      "candidate_minus_GRU": {
+        "delta": -0.6887773834903091,
+        "ci95": [
+          -1.2314845729804405,
+          -0.17274187172535335
+        ]
+      },
+      "candidate_minus_TFT": {
+        "delta": -0.6297780912874638,
+        "ci95": [
+          -1.3305036519774454,
+          -0.011450399464881328
+        ]
+      },
+      "candidate_minus_old_cotherapy_mix": {
+        "delta": -0.38674407174592784,
+        "ci95": [
+          -0.7550098479550381,
+          -0.02765926203690237
+        ]
+      },
+      "candidate_minus_GRU_anchor": {
+        "delta": -0.2042754586935291,
+        "ci95": [
+          -0.4437341378879613,
+          0.006650763832757262
+        ]
+      },
+      "candidate_minus_TFT_anchor": {
+        "delta": -0.21894597136599298,
+        "ci95": [
+          -0.48933156948784007,
+          0.02565042521221308
+        ]
+      },
+      "candidate_minus_reference_only_when_eligible": {
+        "delta": -0.4541865286700723,
+        "ci95": [
+          -0.7762363597329994,
+          -0.1504911035073016
+        ]
+      },
+      "old_cotherapy_mix_minus_M2": {
+        "delta": 0.09625225288411295,
+        "ci95": [
+          -0.008420793935529905,
+          0.24711238230771465
+        ]
+      },
+      "old_cotherapy_mix_minus_GRU": {
+        "delta": -0.3020333117443815,
+        "ci95": [
+          -0.6813483127689272,
+          0.07691632934251182
+        ]
+      },
+      "old_cotherapy_mix_minus_TFT": {
+        "delta": -0.24303401954153606,
+        "ci95": [
+          -0.7885830103859621,
+          0.29585159335785494
+        ]
+      },
+      "stable_candidate_minus_M2": {
+        "delta": -0.17885352342403937,
+        "ci95": [
+          -0.38369306387387464,
+          0.04454264337286497
+        ]
+      },
+      "stable_candidate_minus_candidate": {
+        "delta": 0.11163829543777551,
+        "ci95": [
+          -0.16620020944079972,
+          0.4109746222762498
+        ]
+      },
+      "stable_candidate_minus_GRU": {
+        "delta": -0.5771390880525338,
+        "ci95": [
+          -0.9525993420120468,
+          -0.20103379350431663
+        ]
+      },
+      "stable_candidate_minus_TFT": {
+        "delta": -0.5181397958496883,
+        "ci95": [
+          -1.1104566923511032,
+          0.0491394978398647
+        ]
+      },
+      "stable_candidate_minus_stable_GRU": {
+        "delta": -0.3663216513245949,
+        "ci95": [
+          -0.6890492691436059,
+          -0.05752556173491151
+        ]
+      },
+      "stable_candidate_minus_stable_TFT": {
+        "delta": -0.27262582997540474,
+        "ci95": [
+          -0.7539893272477468,
+          0.1991864946347236
+        ]
+      },
+      "stable_candidate_minus_old_cotherapy_mix": {
+        "delta": -0.2751057763081523,
+        "ci95": [
+          -0.4538126109295341,
+          -0.07882911584011959
+        ]
+      },
+      "common_M2_stable_minus_common_M2": {
+        "delta": -0.20510860271607284,
+        "ci95": [
+          -0.41871851272502963,
+          0.02728939526819704
+        ]
+      },
+      "common_M2_stable_minus_common_EHR": {
+        "delta": -1.8470652878257885,
+        "ci95": [
+          -2.216026163668676,
+          -1.4865226892371879
+        ]
+      },
+      "common_M2_stable_minus_common_Health": {
+        "delta": -0.5498892005036715,
+        "ci95": [
+          -0.9940886193474144,
+          -0.09451718952533308
+        ]
+      },
+      "common_M2_stable_minus_common_EHR_stable": {
+        "delta": -0.8963056172786108,
+        "ci95": [
+          -1.214181830826786,
+          -0.6195731631219515
+        ]
+      },
+      "common_M2_stable_minus_common_Health_stable": {
+        "delta": -0.23017130985036097,
+        "ci95": [
+          -0.5965296526973866,
+          0.13199202135956817
+        ]
+      },
+      "common_M2_anchor_minus_common_M2": {
+        "delta": -0.3721663745577492,
+        "ci95": [
+          -0.7436445422366164,
+          -0.008302396309611111
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR": {
+        "delta": -2.014123059667465,
+        "ci95": [
+          -2.5828170803937303,
+          -1.5053790525289061
+        ]
+      },
+      "common_M2_anchor_minus_common_Health": {
+        "delta": -0.716946972345348,
+        "ci95": [
+          -1.2421770065483642,
+          -0.19910737911492488
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR_anchor": {
+        "delta": -0.7818060218556804,
+        "ci95": [
+          -0.9987854267862382,
+          -0.591193734672454
+        ]
+      },
+      "common_M2_anchor_minus_common_Health_anchor": {
+        "delta": -0.11347438869401431,
+        "ci95": [
+          -0.3513222094422456,
+          0.11255418287095467
+        ]
+      }
+    },
+    "equal_hospital_candidate_minus_M2": -0.9512544324937633,
+    "patients_improved": 35,
+    "patients_worsened": 30,
+    "equal_hospital_stable_minus_M2": -1.1066301600953254,
+    "within_eligible_patient_weighted": {
+      "actual_mean_change_from_reference": 1.0993882925902474,
+      "M2_mean_change_from_reference": -0.6944156036486456,
+      "opposite_direction_fraction": 0.32758225762289434
+    }
+  },
+  "ineligible": {
+    "patients": 23,
+    "episodes": 63,
+    "sites": 4,
+    "gated_origins": 0,
+    "persistent_origins": 0,
+    "persistent_patients": 0,
+    "patients_gated": 0,
+    "patient_weighted_gated": 0.0,
+    "MAE": {
+      "M2": 12.974464564041558,
+      "candidate": 12.974464564041558,
+      "reference_only_when_eligible": 12.974464564041558,
+      "GRU": 12.541910353950831,
+      "TFT": 14.016862787284714,
+      "GRU_anchor": 12.541910356715107,
+      "TFT_anchor": 14.016862837197126,
+      "old_cotherapy_mix": 12.893075916612588,
+      "stable_candidate": 12.974464564041558,
+      "stable_GRU": 12.541910356715107,
+      "stable_TFT": 14.016862837197126,
+      "common_M2": 13.059976217313633,
+      "common_M2_anchor": 13.059976217313633,
+      "common_M2_stable": 13.059976217313633,
+      "common_EHR": 13.58327494819706,
+      "common_EHR_anchor": 13.58327494819706,
+      "common_EHR_stable": 13.58327494819706,
+      "common_Health": 14.095055799950552,
+      "common_Health_anchor": 14.095055799950552,
+      "common_Health_stable": 14.095055799950552
+    },
+    "paired": {
+      "candidate_minus_M2": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "candidate_minus_GRU": {
+        "delta": 0.4325542100907265,
+        "ci95": [
+          -0.30987012881512643,
+          1.2885953211832841
+        ]
+      },
+      "candidate_minus_TFT": {
+        "delta": -1.0423982232431543,
+        "ci95": [
+          -2.3513926407588954,
+          0.18919944541693143
+        ]
+      },
+      "candidate_minus_old_cotherapy_mix": {
+        "delta": 0.08138864742896967,
+        "ci95": [
+          -0.014118639090630627,
+          0.2467601929452562
+        ]
+      },
+      "candidate_minus_GRU_anchor": {
+        "delta": 0.43255420732645333,
+        "ci95": [
+          -0.3098700026908343,
+          1.2885953036517441
+        ]
+      },
+      "candidate_minus_TFT_anchor": {
+        "delta": -1.0423982731555654,
+        "ci95": [
+          -2.3513926951623887,
+          0.18919930205696234
+        ]
+      },
+      "candidate_minus_reference_only_when_eligible": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "old_cotherapy_mix_minus_M2": {
+        "delta": -0.08138864742896967,
+        "ci95": [
+          -0.2467601929452562,
+          0.014118639090630627
+        ]
+      },
+      "old_cotherapy_mix_minus_GRU": {
+        "delta": 0.35116556266175675,
+        "ci95": [
+          -0.3415947633334693,
+          1.1765152826083016
+        ]
+      },
+      "old_cotherapy_mix_minus_TFT": {
+        "delta": -1.123786870672124,
+        "ci95": [
+          -2.4927299258965228,
+          0.13905153148663688
+        ]
+      },
+      "stable_candidate_minus_M2": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "stable_candidate_minus_candidate": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "stable_candidate_minus_GRU": {
+        "delta": 0.4325542100907265,
+        "ci95": [
+          -0.30987012881512643,
+          1.2885953211832841
+        ]
+      },
+      "stable_candidate_minus_TFT": {
+        "delta": -1.0423982232431543,
+        "ci95": [
+          -2.3513926407588954,
+          0.18919944541693143
+        ]
+      },
+      "stable_candidate_minus_stable_GRU": {
+        "delta": 0.43255420732645333,
+        "ci95": [
+          -0.3098700026908343,
+          1.2885953036517441
+        ]
+      },
+      "stable_candidate_minus_stable_TFT": {
+        "delta": -1.0423982731555654,
+        "ci95": [
+          -2.3513926951623887,
+          0.18919930205696234
+        ]
+      },
+      "stable_candidate_minus_old_cotherapy_mix": {
+        "delta": 0.08138864742896967,
+        "ci95": [
+          -0.014118639090630627,
+          0.2467601929452562
+        ]
+      },
+      "common_M2_stable_minus_common_M2": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "common_M2_stable_minus_common_EHR": {
+        "delta": -0.5232987308834275,
+        "ci95": [
+          -1.5091632639830797,
+          0.4028161824773356
+        ]
+      },
+      "common_M2_stable_minus_common_Health": {
+        "delta": -1.0350795826369212,
+        "ci95": [
+          -2.06479169055511,
+          0.13952605469093923
+        ]
+      },
+      "common_M2_stable_minus_common_EHR_stable": {
+        "delta": -0.5232987308834275,
+        "ci95": [
+          -1.5091632639830797,
+          0.4028161824773356
+        ]
+      },
+      "common_M2_stable_minus_common_Health_stable": {
+        "delta": -1.0350795826369212,
+        "ci95": [
+          -2.06479169055511,
+          0.13952605469093923
+        ]
+      },
+      "common_M2_anchor_minus_common_M2": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR": {
+        "delta": -0.5232987308834275,
+        "ci95": [
+          -1.5091632639830797,
+          0.4028161824773356
+        ]
+      },
+      "common_M2_anchor_minus_common_Health": {
+        "delta": -1.0350795826369212,
+        "ci95": [
+          -2.06479169055511,
+          0.13952605469093923
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR_anchor": {
+        "delta": -0.5232987308834275,
+        "ci95": [
+          -1.5091632639830797,
+          0.4028161824773356
+        ]
+      },
+      "common_M2_anchor_minus_common_Health_anchor": {
+        "delta": -1.0350795826369212,
+        "ci95": [
+          -2.06479169055511,
+          0.13952605469093923
+        ]
+      }
+    },
+    "equal_hospital_candidate_minus_M2": 0.0,
+    "patients_improved": 0,
+    "patients_worsened": 0,
+    "equal_hospital_stable_minus_M2": 0.0
+  },
+  "persistent": {
+    "patients": 61,
+    "episodes": 417,
+    "sites": 5,
+    "gated_origins": 417,
+    "persistent_origins": 417,
+    "persistent_patients": 61,
+    "patients_gated": 61,
+    "patient_weighted_gated": 1.0,
+    "MAE": {
+      "M2": 7.15773782862267,
+      "candidate": 6.861940529675205,
+      "reference_only_when_eligible": 6.989158908672688,
+      "GRU": 7.4997141356953545,
+      "TFT": 7.395074436851997,
+      "GRU_anchor": 7.051762215667455,
+      "TFT_anchor": 6.993896966801148,
+      "old_cotherapy_mix": 7.325192228998542,
+      "stable_candidate": 6.861940529675205,
+      "stable_GRU": 7.051762215667455,
+      "stable_TFT": 6.993896966801148,
+      "common_M2": 7.1392813100427315,
+      "common_M2_anchor": 6.828670541152615,
+      "common_M2_stable": 6.828670541152615,
+      "common_EHR": 8.89627336309256,
+      "common_EHR_anchor": 7.645491603071623,
+      "common_EHR_stable": 7.645491603071623,
+      "common_Health": 7.4941634323155935,
+      "common_Health_anchor": 6.942047959551889,
+      "common_Health_stable": 6.942047959551889
+    },
+    "paired": {
+      "candidate_minus_M2": {
+        "delta": -0.2957972989474652,
+        "ci95": [
+          -0.6126728712374145,
+          0.03779376741553631
+        ]
+      },
+      "candidate_minus_GRU": {
+        "delta": -0.6377736060201505,
+        "ci95": [
+          -1.1391410342256927,
+          -0.16513555861179874
+        ]
+      },
+      "candidate_minus_TFT": {
+        "delta": -0.533133907176793,
+        "ci95": [
+          -1.1009035988103786,
+          -0.026662707945098583
+        ]
+      },
+      "candidate_minus_old_cotherapy_mix": {
+        "delta": -0.4632516993233374,
+        "ci95": [
+          -0.7785784663544738,
+          -0.14664243483613879
+        ]
+      },
+      "candidate_minus_GRU_anchor": {
+        "delta": -0.1898216859922506,
+        "ci95": [
+          -0.4753805034614002,
+          0.05852227207696016
+        ]
+      },
+      "candidate_minus_TFT_anchor": {
+        "delta": -0.13195643712594313,
+        "ci95": [
+          -0.3927920443769661,
+          0.07709808554281238
+        ]
+      },
+      "candidate_minus_reference_only_when_eligible": {
+        "delta": -0.12721837899748353,
+        "ci95": [
+          -0.47491377013304165,
+          0.2042605594408704
+        ]
+      },
+      "old_cotherapy_mix_minus_M2": {
+        "delta": 0.16745440037587223,
+        "ci95": [
+          0.02714926318736053,
+          0.3525974172160778
+        ]
+      },
+      "old_cotherapy_mix_minus_GRU": {
+        "delta": -0.17452190669681322,
+        "ci95": [
+          -0.5842428585559116,
+          0.22717632694942907
+        ]
+      },
+      "old_cotherapy_mix_minus_TFT": {
+        "delta": -0.06988220785345567,
+        "ci95": [
+          -0.5026270347642436,
+          0.31613698066228285
+        ]
+      },
+      "stable_candidate_minus_M2": {
+        "delta": -0.2957972989474652,
+        "ci95": [
+          -0.6126728712374145,
+          0.03779376741553631
+        ]
+      },
+      "stable_candidate_minus_candidate": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "stable_candidate_minus_GRU": {
+        "delta": -0.6377736060201505,
+        "ci95": [
+          -1.1391410342256927,
+          -0.16513555861179874
+        ]
+      },
+      "stable_candidate_minus_TFT": {
+        "delta": -0.533133907176793,
+        "ci95": [
+          -1.1009035988103786,
+          -0.026662707945098583
+        ]
+      },
+      "stable_candidate_minus_stable_GRU": {
+        "delta": -0.1898216859922506,
+        "ci95": [
+          -0.4753805034614002,
+          0.05852227207696016
+        ]
+      },
+      "stable_candidate_minus_stable_TFT": {
+        "delta": -0.13195643712594313,
+        "ci95": [
+          -0.3927920443769661,
+          0.07709808554281238
+        ]
+      },
+      "stable_candidate_minus_old_cotherapy_mix": {
+        "delta": -0.4632516993233374,
+        "ci95": [
+          -0.7785784663544738,
+          -0.14664243483613879
+        ]
+      },
+      "common_M2_stable_minus_common_M2": {
+        "delta": -0.31061076889011735,
+        "ci95": [
+          -0.6421001677851126,
+          0.03707853005104005
+        ]
+      },
+      "common_M2_stable_minus_common_EHR": {
+        "delta": -2.067602821939945,
+        "ci95": [
+          -2.579728846009127,
+          -1.6085572054018116
+        ]
+      },
+      "common_M2_stable_minus_common_Health": {
+        "delta": -0.6654928911629794,
+        "ci95": [
+          -1.1576253319347107,
+          -0.19027503217499675
+        ]
+      },
+      "common_M2_stable_minus_common_EHR_stable": {
+        "delta": -0.8168210619190078,
+        "ci95": [
+          -1.10149744235787,
+          -0.5733518950217047
+        ]
+      },
+      "common_M2_stable_minus_common_Health_stable": {
+        "delta": -0.11337741839927604,
+        "ci95": [
+          -0.386937549199841,
+          0.1237000980165671
+        ]
+      },
+      "common_M2_anchor_minus_common_M2": {
+        "delta": -0.31061076889011735,
+        "ci95": [
+          -0.6421001677851126,
+          0.03707853005104005
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR": {
+        "delta": -2.067602821939945,
+        "ci95": [
+          -2.579728846009127,
+          -1.6085572054018116
+        ]
+      },
+      "common_M2_anchor_minus_common_Health": {
+        "delta": -0.6654928911629794,
+        "ci95": [
+          -1.1576253319347107,
+          -0.19027503217499675
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR_anchor": {
+        "delta": -0.8168210619190078,
+        "ci95": [
+          -1.10149744235787,
+          -0.5733518950217047
+        ]
+      },
+      "common_M2_anchor_minus_common_Health_anchor": {
+        "delta": -0.11337741839927604,
+        "ci95": [
+          -0.386937549199841,
+          0.1237000980165671
+        ]
+      }
+    },
+    "equal_hospital_candidate_minus_M2": -1.1033998719559708,
+    "patients_improved": 36,
+    "patients_worsened": 25,
+    "equal_hospital_stable_minus_M2": -1.1033998719559708,
+    "within_eligible_patient_weighted": {
+      "actual_mean_change_from_reference": 2.355430711224295,
+      "M2_mean_change_from_reference": -0.3054494773377189,
+      "opposite_direction_fraction": 0.38173923602437027
+    }
+  },
+  "nonpersistent_eligible": {
+    "patients": 50,
+    "episodes": 288,
+    "sites": 4,
+    "gated_origins": 288,
+    "persistent_origins": 0,
+    "persistent_patients": 0,
+    "patients_gated": 50,
+    "patient_weighted_gated": 1.0,
+    "MAE": {
+      "M2": 6.730063719254358,
+      "candidate": 6.396614294596105,
+      "reference_only_when_eligible": 7.108188306662377,
+      "GRU": 7.091241517258891,
+      "TFT": 6.76192936403211,
+      "GRU_anchor": 6.498365629878038,
+      "TFT_anchor": 6.441014869152276,
+      "old_cotherapy_mix": 6.648505548165981,
+      "stable_candidate": 6.730063719254358,
+      "stable_GRU": 7.091241488181971,
+      "stable_TFT": 6.761929368398983,
+      "common_M2": 6.873931918731852,
+      "common_M2_anchor": 6.416865407343535,
+      "common_M2_stable": 6.873931918731852,
+      "common_EHR": 7.111409676612932,
+      "common_EHR_anchor": 6.463727034824818,
+      "common_EHR_stable": 7.111409676612932,
+      "common_Health": 6.861477019021097,
+      "common_Health_anchor": 6.299677992992921,
+      "common_Health_stable": 6.861477019021097
+    },
+    "paired": {
+      "candidate_minus_M2": {
+        "delta": -0.333449424658252,
+        "ci95": [
+          -0.9524259977768839,
+          0.23844969726584042
+        ]
+      },
+      "candidate_minus_GRU": {
+        "delta": -0.6946272226627846,
+        "ci95": [
+          -1.466102047976476,
+          0.01900337375161012
+        ]
+      },
+      "candidate_minus_TFT": {
+        "delta": -0.3653150694360045,
+        "ci95": [
+          -1.3423208092312657,
+          0.41534635114581137
+        ]
+      },
+      "candidate_minus_old_cotherapy_mix": {
+        "delta": -0.25189125356987346,
+        "ci95": [
+          -0.856532852699011,
+          0.3050633633875543
+        ]
+      },
+      "candidate_minus_GRU_anchor": {
+        "delta": -0.10175133528193307,
+        "ci95": [
+          -0.3139834814517804,
+          0.11409981882273049
+        ]
+      },
+      "candidate_minus_TFT_anchor": {
+        "delta": -0.04440057455616982,
+        "ci95": [
+          -0.3859320490651975,
+          0.3261363709193425
+        ]
+      },
+      "candidate_minus_reference_only_when_eligible": {
+        "delta": -0.7115740120662717,
+        "ci95": [
+          -1.1365517272320595,
+          -0.2702988535925186
+        ]
+      },
+      "old_cotherapy_mix_minus_M2": {
+        "delta": -0.08155817108837843,
+        "ci95": [
+          -0.300217751319079,
+          0.0682144953332132
+        ]
+      },
+      "old_cotherapy_mix_minus_GRU": {
+        "delta": -0.44273596909291113,
+        "ci95": [
+          -0.8676756605264947,
+          -0.013110579911502662
+        ]
+      },
+      "old_cotherapy_mix_minus_TFT": {
+        "delta": -0.11342381586613091,
+        "ci95": [
+          -0.9163793349089182,
+          0.8177594423633998
+        ]
+      },
+      "stable_candidate_minus_M2": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "stable_candidate_minus_candidate": {
+        "delta": 0.333449424658252,
+        "ci95": [
+          -0.23844969726584067,
+          0.9524259977768827
+        ]
+      },
+      "stable_candidate_minus_GRU": {
+        "delta": -0.36117779800453287,
+        "ci95": [
+          -0.8454793950097456,
+          0.1485440159860184
+        ]
+      },
+      "stable_candidate_minus_TFT": {
+        "delta": -0.031865644777752535,
+        "ci95": [
+          -0.860547425043032,
+          0.9529605517446537
+        ]
+      },
+      "stable_candidate_minus_stable_GRU": {
+        "delta": -0.36117776892761294,
+        "ci95": [
+          -0.845479234948942,
+          0.14854403756116122
+        ]
+      },
+      "stable_candidate_minus_stable_TFT": {
+        "delta": -0.03186564914462422,
+        "ci95": [
+          -0.8605474480833184,
+          0.952960569420039
+        ]
+      },
+      "stable_candidate_minus_old_cotherapy_mix": {
+        "delta": 0.08155817108837843,
+        "ci95": [
+          -0.06821449533321321,
+          0.3002177513190789
+        ]
+      },
+      "common_M2_stable_minus_common_M2": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "common_M2_stable_minus_common_EHR": {
+        "delta": -0.23747775788108008,
+        "ci95": [
+          -0.6869458862979223,
+          0.17970789038316637
+        ]
+      },
+      "common_M2_stable_minus_common_Health": {
+        "delta": 0.012454899710755578,
+        "ci95": [
+          -0.6038712212943406,
+          0.6940767402975132
+        ]
+      },
+      "common_M2_stable_minus_common_EHR_stable": {
+        "delta": -0.23747775788108008,
+        "ci95": [
+          -0.6869458862979223,
+          0.17970789038316637
+        ]
+      },
+      "common_M2_stable_minus_common_Health_stable": {
+        "delta": 0.012454899710755578,
+        "ci95": [
+          -0.6038712212943406,
+          0.6940767402975132
+        ]
+      },
+      "common_M2_anchor_minus_common_M2": {
+        "delta": -0.45706651138831694,
+        "ci95": [
+          -1.053803743298524,
+          0.091152962704021
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR": {
+        "delta": -0.694544269269397,
+        "ci95": [
+          -1.4502748185272012,
+          -0.013453345252715595
+        ]
+      },
+      "common_M2_anchor_minus_common_Health": {
+        "delta": -0.4446116116775613,
+        "ci95": [
+          -1.1241529122952587,
+          0.18015274630685715
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR_anchor": {
+        "delta": -0.046861627481282815,
+        "ci95": [
+          -0.2517932119953382,
+          0.15254233906691864
+        ]
+      },
+      "common_M2_anchor_minus_common_Health_anchor": {
+        "delta": 0.11718741435061379,
+        "ci95": [
+          -0.14003043736554105,
+          0.3973386252563771
+        ]
+      }
+    },
+    "equal_hospital_candidate_minus_M2": 0.2552862889287183,
+    "patients_improved": 26,
+    "patients_worsened": 24,
+    "equal_hospital_stable_minus_M2": 0.0,
+    "within_eligible_patient_weighted": {
+      "actual_mean_change_from_reference": 0.09499758078350956,
+      "M2_mean_change_from_reference": -1.2179140856189983,
+      "opposite_direction_fraction": 0.2635094065377347
+    }
+  },
+  "cotherapy": {
+    "patients": 19,
+    "episodes": 159,
+    "sites": 2,
+    "gated_origins": 152,
+    "persistent_origins": 106,
+    "persistent_patients": 17,
+    "patients_gated": 19,
+    "patient_weighted_gated": 0.9380688563514048,
+    "MAE": {
+      "M2": 7.840017662709744,
+      "candidate": 8.034561436309888,
+      "reference_only_when_eligible": 8.790774964929142,
+      "GRU": 8.700599594151958,
+      "TFT": 8.286879261540468,
+      "GRU_anchor": 8.414185240253717,
+      "TFT_anchor": 8.386185548932717,
+      "old_cotherapy_mix": 8.098943384021288,
+      "stable_candidate": 7.942864246994899,
+      "stable_GRU": 8.37743539991246,
+      "stable_TFT": 8.018914481654766,
+      "common_M2": 7.901499633111006,
+      "common_M2_anchor": 8.078678701673926,
+      "common_M2_stable": 7.985366125663124,
+      "common_EHR": 8.576603423268859,
+      "common_EHR_anchor": 8.374736254804713,
+      "common_EHR_stable": 8.251132958280849,
+      "common_Health": 8.010864870424168,
+      "common_Health_anchor": 8.136805669972347,
+      "common_Health_stable": 7.904266298041573
+    },
+    "paired": {
+      "candidate_minus_M2": {
+        "delta": 0.1945437736001439,
+        "ci95": [
+          -0.6600280603868858,
+          1.1759055619926209
+        ]
+      },
+      "candidate_minus_GRU": {
+        "delta": -0.6660381578420701,
+        "ci95": [
+          -1.7168186425275713,
+          0.4001649975741303
+        ]
+      },
+      "candidate_minus_TFT": {
+        "delta": -0.2523178252305809,
+        "ci95": [
+          -1.3834995606246965,
+          0.9163415720728328
+        ]
+      },
+      "candidate_minus_old_cotherapy_mix": {
+        "delta": -0.06438194771140002,
+        "ci95": [
+          -0.8149360397362666,
+          0.834171763037546
+        ]
+      },
+      "candidate_minus_GRU_anchor": {
+        "delta": -0.3796238039438283,
+        "ci95": [
+          -1.0548717427233196,
+          0.05854511212181419
+        ]
+      },
+      "candidate_minus_TFT_anchor": {
+        "delta": -0.35162411262283094,
+        "ci95": [
+          -1.0717273403952154,
+          0.19066651739042753
+        ]
+      },
+      "candidate_minus_reference_only_when_eligible": {
+        "delta": -0.7562135286192536,
+        "ci95": [
+          -1.6611723120321766,
+          -0.01705408817204455
+        ]
+      },
+      "old_cotherapy_mix_minus_M2": {
+        "delta": 0.2589257213115439,
+        "ci95": [
+          -0.1575887088880074,
+          0.8145551234251402
+        ]
+      },
+      "old_cotherapy_mix_minus_GRU": {
+        "delta": -0.60165621013067,
+        "ci95": [
+          -1.3002087245707068,
+          -0.13423729968231735
+        ]
+      },
+      "old_cotherapy_mix_minus_TFT": {
+        "delta": -0.187935877519181,
+        "ci95": [
+          -1.2068303382470906,
+          0.7766201304322676
+        ]
+      },
+      "stable_candidate_minus_M2": {
+        "delta": 0.10284658428515443,
+        "ci95": [
+          -0.21464827435978825,
+          0.5672027112084947
+        ]
+      },
+      "stable_candidate_minus_candidate": {
+        "delta": -0.09169718931498949,
+        "ci95": [
+          -1.0067729204295044,
+          0.677898409665146
+        ]
+      },
+      "stable_candidate_minus_GRU": {
+        "delta": -0.7577353471570597,
+        "ci95": [
+          -1.5569575797638555,
+          -0.16519780371497136
+        ]
+      },
+      "stable_candidate_minus_TFT": {
+        "delta": -0.34401501454557043,
+        "ci95": [
+          -1.3209931838177094,
+          0.5655874550851057
+        ]
+      },
+      "stable_candidate_minus_stable_GRU": {
+        "delta": -0.4345711529175602,
+        "ci95": [
+          -1.1710296776752622,
+          0.11250751867211564
+        ]
+      },
+      "stable_candidate_minus_stable_TFT": {
+        "delta": -0.07605023465987036,
+        "ci95": [
+          -0.9141883915289633,
+          0.7264786746430647
+        ]
+      },
+      "stable_candidate_minus_old_cotherapy_mix": {
+        "delta": -0.1560791370263895,
+        "ci95": [
+          -0.41009645433981096,
+          0.1542582210131511
+        ]
+      },
+      "common_M2_stable_minus_common_M2": {
+        "delta": 0.08386649255211774,
+        "ci95": [
+          -0.2535649849822001,
+          0.5469616200190964
+        ]
+      },
+      "common_M2_stable_minus_common_EHR": {
+        "delta": -0.5912372976057343,
+        "ci95": [
+          -1.2385445340426664,
+          -0.027000921025759822
+        ]
+      },
+      "common_M2_stable_minus_common_Health": {
+        "delta": -0.02549874476104566,
+        "ci95": [
+          -0.8393216890833165,
+          0.8213347916144824
+        ]
+      },
+      "common_M2_stable_minus_common_EHR_stable": {
+        "delta": -0.26576683261772627,
+        "ci95": [
+          -0.8917723889744484,
+          0.2513318047084794
+        ]
+      },
+      "common_M2_stable_minus_common_Health_stable": {
+        "delta": 0.0810998276215505,
+        "ci95": [
+          -0.6558926708943505,
+          0.8142375944770454
+        ]
+      },
+      "common_M2_anchor_minus_common_M2": {
+        "delta": 0.1771790685629211,
+        "ci95": [
+          -0.6781052349600337,
+          1.1818958244921667
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR": {
+        "delta": -0.4979247215949312,
+        "ci95": [
+          -1.4841402053215478,
+          0.5844243108237428
+        ]
+      },
+      "common_M2_anchor_minus_common_Health": {
+        "delta": 0.06781383124975762,
+        "ci95": [
+          -0.8276721115493268,
+          1.0810435804401148
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR_anchor": {
+        "delta": -0.2960575531307857,
+        "ci95": [
+          -0.8949152462881714,
+          0.15056923535440092
+        ]
+      },
+      "common_M2_anchor_minus_common_Health_anchor": {
+        "delta": -0.05812696829841958,
+        "ci95": [
+          -0.6717921403442104,
+          0.41244068761697544
+        ]
+      }
+    },
+    "equal_hospital_candidate_minus_M2": 0.20217899656838206,
+    "patients_improved": 10,
+    "patients_worsened": 9,
+    "equal_hospital_stable_minus_M2": 0.15378325776324875,
+    "within_eligible_patient_weighted": {
+      "actual_mean_change_from_reference": 0.5608346270534633,
+      "M2_mean_change_from_reference": -1.8502998609801893,
+      "opposite_direction_fraction": 0.33820370963926444
+    }
+  },
+  "without_cotherapy": {
+    "patients": 62,
+    "episodes": 609,
+    "sites": 5,
+    "gated_origins": 553,
+    "persistent_origins": 311,
+    "persistent_patients": 52,
+    "patients_gated": 57,
+    "patient_weighted_gated": 0.8658746773955595,
+    "MAE": {
+      "M2": 8.067367698960874,
+      "candidate": 7.78929757831739,
+      "reference_only_when_eligible": 8.14215543723097,
+      "GRU": 8.024879756309128,
+      "TFT": 8.280158506235972,
+      "GRU_anchor": 7.731691634095154,
+      "TFT_anchor": 7.909806699474264,
+      "old_cotherapy_mix": 8.067367698960874,
+      "stable_candidate": 7.835047764133394,
+      "stable_GRU": 7.902109115225423,
+      "stable_TFT": 8.104927029412858,
+      "common_M2": 8.143778293553568,
+      "common_M2_anchor": 7.781103522638968,
+      "common_M2_stable": 7.880670308802013,
+      "common_EHR": 9.655608951751837,
+      "common_EHR_anchor": 8.51564643806951,
+      "common_EHR_stable": 8.714264597670889,
+      "common_Health": 8.443620781853987,
+      "common_Health_anchor": 7.858827108114873,
+      "common_Health_stable": 8.117193197026284
+    },
+    "paired": {
+      "candidate_minus_M2": {
+        "delta": -0.278070120643484,
+        "ci95": [
+          -0.5734423010962633,
+          0.03835969315626631
+        ]
+      },
+      "candidate_minus_GRU": {
+        "delta": -0.23558217799173742,
+        "ci95": [
+          -0.7402918683879041,
+          0.269789280654879
+        ]
+      },
+      "candidate_minus_TFT": {
+        "delta": -0.49086092791858316,
+        "ci95": [
+          -1.2300977540896352,
+          0.1805353759225194
+        ]
+      },
+      "candidate_minus_old_cotherapy_mix": {
+        "delta": -0.278070120643484,
+        "ci95": [
+          -0.5734423010962633,
+          0.03835969315626631
+        ]
+      },
+      "candidate_minus_GRU_anchor": {
+        "delta": 0.057605944222236395,
+        "ci95": [
+          -0.1897303468599374,
+          0.33245281824812
+        ]
+      },
+      "candidate_minus_TFT_anchor": {
+        "delta": -0.12050912115687411,
+        "ci95": [
+          -0.44779982199931256,
+          0.22972348175786064
+        ]
+      },
+      "candidate_minus_reference_only_when_eligible": {
+        "delta": -0.35285785891358035,
+        "ci95": [
+          -0.6391331418607741,
+          -0.09106524528383705
+        ]
+      },
+      "old_cotherapy_mix_minus_M2": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "old_cotherapy_mix_minus_GRU": {
+        "delta": 0.04248794265174664,
+        "ci95": [
+          -0.34520850048210977,
+          0.4511855603947739
+        ]
+      },
+      "old_cotherapy_mix_minus_TFT": {
+        "delta": -0.21279080727509903,
+        "ci95": [
+          -0.752890777947203,
+          0.29285497662530385
+        ]
+      },
+      "stable_candidate_minus_M2": {
+        "delta": -0.23231993482748162,
+        "ci95": [
+          -0.40248240186669115,
+          -0.03974897062437924
+        ]
+      },
+      "stable_candidate_minus_candidate": {
+        "delta": 0.045750185816002445,
+        "ci95": [
+          -0.18476302044578713,
+          0.28131548327264627
+        ]
+      },
+      "stable_candidate_minus_GRU": {
+        "delta": -0.189831992175735,
+        "ci95": [
+          -0.5655378499645323,
+          0.21108924064435575
+        ]
+      },
+      "stable_candidate_minus_TFT": {
+        "delta": -0.44511074210258067,
+        "ci95": [
+          -1.0391903826698983,
+          0.10738171885939957
+        ]
+      },
+      "stable_candidate_minus_stable_GRU": {
+        "delta": -0.06706135109202994,
+        "ci95": [
+          -0.3961929459587184,
+          0.275780383058684
+        ]
+      },
+      "stable_candidate_minus_stable_TFT": {
+        "delta": -0.26987926527946443,
+        "ci95": [
+          -0.7612692562220659,
+          0.19147986993010496
+        ]
+      },
+      "stable_candidate_minus_old_cotherapy_mix": {
+        "delta": -0.23231993482748162,
+        "ci95": [
+          -0.40248240186669115,
+          -0.03974897062437924
+        ]
+      },
+      "common_M2_stable_minus_common_M2": {
+        "delta": -0.26310798475155556,
+        "ci95": [
+          -0.4421338340464382,
+          -0.06540300672473313
+        ]
+      },
+      "common_M2_stable_minus_common_EHR": {
+        "delta": -1.7749386429498244,
+        "ci95": [
+          -2.1980879331191954,
+          -1.3629299846533656
+        ]
+      },
+      "common_M2_stable_minus_common_Health": {
+        "delta": -0.5629504730519759,
+        "ci95": [
+          -1.01529571370817,
+          -0.061274355309623926
+        ]
+      },
+      "common_M2_stable_minus_common_EHR_stable": {
+        "delta": -0.8335942888688758,
+        "ci95": [
+          -1.2155963908981708,
+          -0.49074231923541534
+        ]
+      },
+      "common_M2_stable_minus_common_Health_stable": {
+        "delta": -0.23652288822427295,
+        "ci95": [
+          -0.6120303156604935,
+          0.19506290180082983
+        ]
+      },
+      "common_M2_anchor_minus_common_M2": {
+        "delta": -0.3626747709145984,
+        "ci95": [
+          -0.6673232499400795,
+          -0.04765311251046743
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR": {
+        "delta": -1.874505429112867,
+        "ci95": [
+          -2.437757869122223,
+          -1.3554000251676404
+        ]
+      },
+      "common_M2_anchor_minus_common_Health": {
+        "delta": -0.6625172592150186,
+        "ci95": [
+          -1.2361468598825072,
+          -0.051841482314873955
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR_anchor": {
+        "delta": -0.7345429154305403,
+        "ci95": [
+          -1.0516828868349197,
+          -0.4442709114192182
+        ]
+      },
+      "common_M2_anchor_minus_common_Health_anchor": {
+        "delta": -0.07772358547590412,
+        "ci95": [
+          -0.37143161168397704,
+          0.30295901303614076
+        ]
+      }
+    },
+    "equal_hospital_candidate_minus_M2": -1.0082660357706843,
+    "patients_improved": 33,
+    "patients_worsened": 24,
+    "equal_hospital_stable_minus_M2": -1.1508595192286044,
+    "within_eligible_patient_weighted": {
+      "actual_mean_change_from_reference": 1.0871099416845085,
+      "M2_mean_change_from_reference": -0.11971961804498664,
+      "opposite_direction_fraction": 0.3400587970405414
+    }
+  },
+  "NE_VAS": {
+    "patients": 13,
+    "episodes": 112,
+    "sites": 2,
+    "gated_origins": 107,
+    "persistent_origins": 76,
+    "persistent_patients": 11,
+    "patients_gated": 13,
+    "patient_weighted_gated": 0.9351262772315404,
+    "MAE": {
+      "M2": 7.330607131450122,
+      "candidate": 8.147374195750645,
+      "reference_only_when_eligible": 9.432353762354406,
+      "GRU": 8.35152049258203,
+      "TFT": 8.646256412802957,
+      "GRU_anchor": 8.686531729286758,
+      "TFT_anchor": 8.83403883953627,
+      "old_cotherapy_mix": 7.640662709825708,
+      "stable_candidate": 7.651872604693185,
+      "stable_GRU": 8.186701348835358,
+      "stable_TFT": 8.2998382091408,
+      "common_M2": 7.373201438435242,
+      "common_M2_anchor": 8.182763958086275,
+      "common_M2_stable": 7.68173978082145,
+      "common_EHR": 8.449733692462393,
+      "common_EHR_anchor": 8.74946610153802,
+      "common_EHR_stable": 8.2160960956782,
+      "common_Health": 8.090877139013802,
+      "common_Health_anchor": 8.507381565424582,
+      "common_Health_stable": 7.955295447284608
+    },
+    "paired": {
+      "candidate_minus_M2": {
+        "delta": 0.8167670643005228,
+        "ci95": [
+          -0.12542406055022487,
+          2.000855875098337
+        ]
+      },
+      "candidate_minus_GRU": {
+        "delta": -0.20414629683138596,
+        "ci95": [
+          -1.6475270572544103,
+          1.1234765765346928
+        ]
+      },
+      "candidate_minus_TFT": {
+        "delta": -0.4988822170523123,
+        "ci95": [
+          -2.0962747380381117,
+          1.1037280302244643
+        ]
+      },
+      "candidate_minus_old_cotherapy_mix": {
+        "delta": 0.5067114859249373,
+        "ci95": [
+          -0.2647612366474433,
+          1.5663965573044085
+        ]
+      },
+      "candidate_minus_GRU_anchor": {
+        "delta": -0.5391575335361114,
+        "ci95": [
+          -1.4837457617985497,
+          0.04228726063438555
+        ]
+      },
+      "candidate_minus_TFT_anchor": {
+        "delta": -0.686664643785625,
+        "ci95": [
+          -1.6693110907470086,
+          -0.034836108357538344
+        ]
+      },
+      "candidate_minus_reference_only_when_eligible": {
+        "delta": -1.284979566603759,
+        "ci95": [
+          -2.445986361867563,
+          -0.40687432177518573
+        ]
+      },
+      "old_cotherapy_mix_minus_M2": {
+        "delta": 0.31005557837558556,
+        "ci95": [
+          -0.24059008573617777,
+          1.0823189739811696
+        ]
+      },
+      "old_cotherapy_mix_minus_GRU": {
+        "delta": -0.7108577827563233,
+        "ci95": [
+          -1.665442938477529,
+          -0.11570743943680738
+        ]
+      },
+      "old_cotherapy_mix_minus_TFT": {
+        "delta": -1.0055937029772495,
+        "ci95": [
+          -2.2423786638650416,
+          -0.05113284834084889
+        ]
+      },
+      "stable_candidate_minus_M2": {
+        "delta": 0.32126547324306437,
+        "ci95": [
+          -0.054231809913628214,
+          0.9308845062857979
+        ]
+      },
+      "stable_candidate_minus_candidate": {
+        "delta": -0.49550159105745845,
+        "ci95": [
+          -1.633801575274242,
+          0.32890144051346454
+        ]
+      },
+      "stable_candidate_minus_GRU": {
+        "delta": -0.6996478878888445,
+        "ci95": [
+          -1.8000097344597739,
+          0.03524972443499693
+        ]
+      },
+      "stable_candidate_minus_TFT": {
+        "delta": -0.9943838081097708,
+        "ci95": [
+          -2.1832325054021875,
+          -0.11998556340617617
+        ]
+      },
+      "stable_candidate_minus_stable_GRU": {
+        "delta": -0.5348287441421729,
+        "ci95": [
+          -1.5043548026447913,
+          0.1081192587240764
+        ]
+      },
+      "stable_candidate_minus_stable_TFT": {
+        "delta": -0.6479656044476138,
+        "ci95": [
+          -1.6250524002362923,
+          0.019491918470486737
+        ]
+      },
+      "stable_candidate_minus_old_cotherapy_mix": {
+        "delta": 0.011209894867478844,
+        "ci95": [
+          -0.29774250673455616,
+          0.41211963033859195
+        ]
+      },
+      "common_M2_stable_minus_common_M2": {
+        "delta": 0.3085383423862084,
+        "ci95": [
+          -0.07232842404063068,
+          0.922463639526465
+        ]
+      },
+      "common_M2_stable_minus_common_EHR": {
+        "delta": -0.7679939116409442,
+        "ci95": [
+          -1.6048753631724562,
+          -0.1677785640994158
+        ]
+      },
+      "common_M2_stable_minus_common_Health": {
+        "delta": -0.4091373581923551,
+        "ci95": [
+          -1.2896127096075103,
+          0.21751567468815125
+        ]
+      },
+      "common_M2_stable_minus_common_EHR_stable": {
+        "delta": -0.5343563148567507,
+        "ci95": [
+          -1.340214057917149,
+          0.0060087592648565315
+        ]
+      },
+      "common_M2_stable_minus_common_Health_stable": {
+        "delta": -0.2735556664631594,
+        "ci95": [
+          -1.125099873916496,
+          0.2957527043236745
+        ]
+      },
+      "common_M2_anchor_minus_common_M2": {
+        "delta": 0.8095625196510348,
+        "ci95": [
+          -0.1506358019279679,
+          2.0332866042537154
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR": {
+        "delta": -0.26696973437611776,
+        "ci95": [
+          -1.5183392138503224,
+          1.1150141478055469
+        ]
+      },
+      "common_M2_anchor_minus_common_Health": {
+        "delta": 0.09188681907247141,
+        "ci95": [
+          -1.1345775144272232,
+          1.4231883077656824
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR_anchor": {
+        "delta": -0.5667021434517453,
+        "ci95": [
+          -1.373322676002262,
+          -0.021181247468226368
+        ]
+      },
+      "common_M2_anchor_minus_common_Health_anchor": {
+        "delta": -0.3246176073383073,
+        "ci95": [
+          -1.146596563764939,
+          0.19928548679339742
+        ]
+      }
+    },
+    "equal_hospital_candidate_minus_M2": 0.5389920469830018,
+    "patients_improved": 5,
+    "patients_worsened": 8,
+    "equal_hospital_stable_minus_M2": 0.27059535182687855,
+    "within_eligible_patient_weighted": {
+      "actual_mean_change_from_reference": 0.584580163426317,
+      "M2_mean_change_from_reference": -1.5958965500312288,
+      "opposite_direction_fraction": 0.26383520953656703
+    }
+  },
+  "largest": {
+    "patients": 53,
+    "episodes": 721,
+    "sites": 1,
+    "gated_origins": 661,
+    "persistent_origins": 393,
+    "persistent_patients": 50,
+    "patients_gated": 51,
+    "patient_weighted_gated": 0.8856123542457609,
+    "MAE": {
+      "M2": 9.05090736021589,
+      "candidate": 8.858471015978015,
+      "reference_only_when_eligible": 9.227931421808162,
+      "GRU": 9.252679495685943,
+      "TFT": 9.386977070062718,
+      "GRU_anchor": 8.898815512742239,
+      "TFT_anchor": 9.079945387823354,
+      "old_cotherapy_mix": 9.143965206332151,
+      "stable_candidate": 8.991957956422276,
+      "stable_GRU": 9.08936876833601,
+      "stable_TFT": 9.161969939318228,
+      "common_M2": 9.122881335553807,
+      "common_M2_anchor": 8.869900305539009,
+      "common_M2_stable": 9.02504166412773,
+      "common_EHR": 9.423808216628778,
+      "common_EHR_anchor": 8.98007330006502,
+      "common_EHR_stable": 9.162546432106653,
+      "common_Health": 9.231723090841708,
+      "common_Health_anchor": 8.821968663009274,
+      "common_Health_stable": 9.007191066499479
+    },
+    "paired": {
+      "candidate_minus_M2": {
+        "delta": -0.19243634423787143,
+        "ci95": [
+          -0.5252019435944927,
+          0.14772671307573967
+        ]
+      },
+      "candidate_minus_GRU": {
+        "delta": -0.39420847970792683,
+        "ci95": [
+          -0.885946030348078,
+          0.08207391713376407
+        ]
+      },
+      "candidate_minus_TFT": {
+        "delta": -0.5285060540847034,
+        "ci95": [
+          -1.2072454068082263,
+          0.09281390112135729
+        ]
+      },
+      "candidate_minus_old_cotherapy_mix": {
+        "delta": -0.285494190354134,
+        "ci95": [
+          -0.5846842138086291,
+          0.011858271900229495
+        ]
+      },
+      "candidate_minus_GRU_anchor": {
+        "delta": -0.0403444967642231,
+        "ci95": [
+          -0.3766852637153207,
+          0.27436643568119173
+        ]
+      },
+      "candidate_minus_TFT_anchor": {
+        "delta": -0.22147437184533805,
+        "ci95": [
+          -0.6227710544874056,
+          0.17047289443877536
+        ]
+      },
+      "candidate_minus_reference_only_when_eligible": {
+        "delta": -0.3694604058301453,
+        "ci95": [
+          -0.7024127130007846,
+          -0.0546889167871379
+        ]
+      },
+      "old_cotherapy_mix_minus_M2": {
+        "delta": 0.0930578461162625,
+        "ci95": [
+          -0.03330016667680549,
+          0.2913066982144237
+        ]
+      },
+      "old_cotherapy_mix_minus_GRU": {
+        "delta": -0.10871428935379293,
+        "ci95": [
+          -0.5217120634921986,
+          0.31369914918628633
+        ]
+      },
+      "old_cotherapy_mix_minus_TFT": {
+        "delta": -0.24301186373056954,
+        "ci95": [
+          -0.7969778929539626,
+          0.2830127243196221
+        ]
+      },
+      "stable_candidate_minus_M2": {
+        "delta": -0.05894940379361155,
+        "ci95": [
+          -0.295473690015433,
+          0.20252268276378194
+        ]
+      },
+      "stable_candidate_minus_candidate": {
+        "delta": 0.1334869404442599,
+        "ci95": [
+          -0.05676259561821321,
+          0.34949693984992897
+        ]
+      },
+      "stable_candidate_minus_GRU": {
+        "delta": -0.26072153926366703,
+        "ci95": [
+          -0.7146313913716351,
+          0.18818470895031536
+        ]
+      },
+      "stable_candidate_minus_TFT": {
+        "delta": -0.3950191136404435,
+        "ci95": [
+          -1.056144656310264,
+          0.21579966088963032
+        ]
+      },
+      "stable_candidate_minus_stable_GRU": {
+        "delta": -0.09741081191373376,
+        "ci95": [
+          -0.48233360050880675,
+          0.2795593650741193
+        ]
+      },
+      "stable_candidate_minus_stable_TFT": {
+        "delta": -0.17001198289595337,
+        "ci95": [
+          -0.6642063614557872,
+          0.30568901103033563
+        ]
+      },
+      "stable_candidate_minus_old_cotherapy_mix": {
+        "delta": -0.15200724990987405,
+        "ci95": [
+          -0.35511493277850076,
+          0.06406706300301067
+        ]
+      },
+      "common_M2_stable_minus_common_M2": {
+        "delta": -0.09783967142607748,
+        "ci95": [
+          -0.3387518460443365,
+          0.16423957482996138
+        ]
+      },
+      "common_M2_stable_minus_common_EHR": {
+        "delta": -0.3987665525010478,
+        "ci95": [
+          -0.8129124322440759,
+          0.00398113326134001
+        ]
+      },
+      "common_M2_stable_minus_common_Health": {
+        "delta": -0.20668142671397902,
+        "ci95": [
+          -0.7542464232337311,
+          0.35983815703435307
+        ]
+      },
+      "common_M2_stable_minus_common_EHR_stable": {
+        "delta": -0.13750476797892155,
+        "ci95": [
+          -0.4687510880817024,
+          0.19517039981409054
+        ]
+      },
+      "common_M2_stable_minus_common_Health_stable": {
+        "delta": 0.017850597628250895,
+        "ci95": [
+          -0.4146856758232295,
+          0.48681395630347635
+        ]
+      },
+      "common_M2_anchor_minus_common_M2": {
+        "delta": -0.2529810300147998,
+        "ci95": [
+          -0.5804536851146117,
+          0.08202711265251067
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR": {
+        "delta": -0.5539079110897703,
+        "ci95": [
+          -1.0046635652791196,
+          -0.11108280118521963
+        ]
+      },
+      "common_M2_anchor_minus_common_Health": {
+        "delta": -0.36182278530270134,
+        "ci95": [
+          -0.9155824112081413,
+          0.22284400732961704
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR_anchor": {
+        "delta": -0.11017299452601083,
+        "ci95": [
+          -0.4137406296262301,
+          0.19086855979153747
+        ]
+      },
+      "common_M2_anchor_minus_common_Health_anchor": {
+        "delta": 0.04793164252973334,
+        "ci95": [
+          -0.3092694092778504,
+          0.458570279238636
+        ]
+      }
+    },
+    "equal_hospital_candidate_minus_M2": -0.19243634423787143,
+    "patients_improved": 29,
+    "patients_worsened": 22,
+    "equal_hospital_stable_minus_M2": -0.05894940379361155,
+    "within_eligible_patient_weighted": {
+      "actual_mean_change_from_reference": 1.2791431298907192,
+      "M2_mean_change_from_reference": -0.7914450068141499,
+      "opposite_direction_fraction": 0.37061774027737526
+    }
+  },
+  "without_largest": {
+    "patients": 16,
+    "episodes": 47,
+    "sites": 4,
+    "gated_origins": 44,
+    "persistent_origins": 24,
+    "persistent_patients": 11,
+    "patients_gated": 14,
+    "patient_weighted_gated": 0.8671875,
+    "MAE": {
+      "M2": 6.012773794371465,
+      "candidate": 5.6655096533710125,
+      "reference_only_when_eligible": 6.320351502590314,
+      "GRU": 6.310956003065362,
+      "TFT": 6.224510077274207,
+      "GRU_anchor": 5.757596815896756,
+      "TFT_anchor": 5.822593671878178,
+      "old_cotherapy_mix": 6.0410757983329635,
+      "stable_candidate": 5.578785447601829,
+      "stable_GRU": 6.0688504329233455,
+      "stable_TFT": 6.112908721584262,
+      "common_M2": 6.070840493939333,
+      "common_M2_anchor": 5.630190045930412,
+      "common_M2_stable": 5.675811546680839,
+      "common_EHR": 11.382221147847197,
+      "common_EHR_anchor": 8.162984288355585,
+      "common_EHR_stable": 8.521675614345266,
+      "common_Health": 7.104048884111542,
+      "common_Health_anchor": 6.220920571336446,
+      "common_Health_stable": 6.611367348354506
+    },
+    "paired": {
+      "candidate_minus_M2": {
+        "delta": -0.34726414100045183,
+        "ci95": [
+          -1.1826119177017953,
+          0.4738016402827036
+        ]
+      },
+      "candidate_minus_GRU": {
+        "delta": -0.6454463496943492,
+        "ci95": [
+          -2.239503922693215,
+          0.7559370754617227
+        ]
+      },
+      "candidate_minus_TFT": {
+        "delta": -0.559000423903194,
+        "ci95": [
+          -2.7199739071949685,
+          0.8672666161792454
+        ]
+      },
+      "candidate_minus_old_cotherapy_mix": {
+        "delta": -0.37556614496195045,
+        "ci95": [
+          -1.2110862265112476,
+          0.4496114946903321
+        ]
+      },
+      "candidate_minus_GRU_anchor": {
+        "delta": -0.09208716252574375,
+        "ci95": [
+          -0.6230335877510491,
+          0.43575781002022257
+        ]
+      },
+      "candidate_minus_TFT_anchor": {
+        "delta": -0.15708401850716594,
+        "ci95": [
+          -0.8508100528980521,
+          0.3964075049429899
+        ]
+      },
+      "candidate_minus_reference_only_when_eligible": {
+        "delta": -0.6548418492193013,
+        "ci95": [
+          -1.2706233935517335,
+          -0.1327458463695859
+        ]
+      },
+      "old_cotherapy_mix_minus_M2": {
+        "delta": 0.028302003961498623,
+        "ci95": [
+          0.0,
+          0.056604007922997246
+        ]
+      },
+      "old_cotherapy_mix_minus_GRU": {
+        "delta": -0.26988020473239877,
+        "ci95": [
+          -1.2418919611285983,
+          0.5917650316714966
+        ]
+      },
+      "old_cotherapy_mix_minus_TFT": {
+        "delta": -0.18343427894124353,
+        "ci95": [
+          -1.739828823849809,
+          0.9503535412852239
+        ]
+      },
+      "stable_candidate_minus_M2": {
+        "delta": -0.43398834676963527,
+        "ci95": [
+          -0.6183532765967535,
+          -0.2777965640309653
+        ]
+      },
+      "stable_candidate_minus_candidate": {
+        "delta": -0.08672420576918344,
+        "ci95": [
+          -0.8921106916769215,
+          0.749001640464084
+        ]
+      },
+      "stable_candidate_minus_GRU": {
+        "delta": -0.7321705554635327,
+        "ci95": [
+          -1.6193462476425415,
+          0.09382619137726943
+        ]
+      },
+      "stable_candidate_minus_TFT": {
+        "delta": -0.6457246296723775,
+        "ci95": [
+          -2.1514281311155785,
+          0.40550173148861807
+        ]
+      },
+      "stable_candidate_minus_stable_GRU": {
+        "delta": -0.4900649853215162,
+        "ci95": [
+          -1.3309825535447883,
+          0.2677244043717962
+        ]
+      },
+      "stable_candidate_minus_stable_TFT": {
+        "delta": -0.5341232739824329,
+        "ci95": [
+          -2.0564283006839705,
+          0.5045296747784392
+        ]
+      },
+      "stable_candidate_minus_old_cotherapy_mix": {
+        "delta": -0.4622903507311339,
+        "ci95": [
+          -0.6497187412852831,
+          -0.30494692865785106
+        ]
+      },
+      "common_M2_stable_minus_common_M2": {
+        "delta": -0.3950289472584932,
+        "ci95": [
+          -0.6224240027442693,
+          -0.20076248725730222
+        ]
+      },
+      "common_M2_stable_minus_common_EHR": {
+        "delta": -5.706409601166358,
+        "ci95": [
+          -6.625411216481164,
+          -5.037766329207653
+        ]
+      },
+      "common_M2_stable_minus_common_Health": {
+        "delta": -1.4282373374307034,
+        "ci95": [
+          -2.341164322860101,
+          -0.5780748636643196
+        ]
+      },
+      "common_M2_stable_minus_common_EHR_stable": {
+        "delta": -2.8458640676644276,
+        "ci95": [
+          -3.815362945768811,
+          -2.202509591179469
+        ]
+      },
+      "common_M2_stable_minus_common_Health_stable": {
+        "delta": -0.9355558016736661,
+        "ci95": [
+          -1.8653533700032563,
+          -0.12966864008347
+        ]
+      },
+      "common_M2_anchor_minus_common_M2": {
+        "delta": -0.4406504480089213,
+        "ci95": [
+          -1.315331716321461,
+          0.3509571073103309
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR": {
+        "delta": -5.752031101916787,
+        "ci95": [
+          -7.4889590277879075,
+          -4.470005382514831
+        ]
+      },
+      "common_M2_anchor_minus_common_Health": {
+        "delta": -1.4738588381811313,
+        "ci95": [
+          -3.0863691288239177,
+          -0.07179247354218282
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR_anchor": {
+        "delta": -2.5327942424251737,
+        "ci95": [
+          -3.005410212888136,
+          -2.1438716688749504
+        ]
+      },
+      "common_M2_anchor_minus_common_Health_anchor": {
+        "delta": -0.5907305254060358,
+        "ci95": [
+          -1.1091995408476372,
+          -0.06265414882424475
+        ]
+      }
+    },
+    "equal_hospital_candidate_minus_M2": -1.1691548413384099,
+    "patients_improved": 6,
+    "patients_worsened": 8,
+    "equal_hospital_stable_minus_M2": -1.3812348765725129,
+    "within_eligible_patient_weighted": {
+      "actual_mean_change_from_reference": 0.4445670995670999,
+      "M2_mean_change_from_reference": -0.3409513492600226,
+      "opposite_direction_fraction": 0.17081014223871366
+    }
+  },
+  "known_sites": {
+    "patients": 66,
+    "episodes": 762,
+    "sites": 3,
+    "gated_origins": 700,
+    "persistent_origins": 413,
+    "persistent_patients": 59,
+    "patients_gated": 63,
+    "patient_weighted_gated": 0.8910977996215959,
+    "MAE": {
+      "M2": 8.401795614404934,
+      "candidate": 8.248770555778723,
+      "reference_only_when_eligible": 8.73944987151058,
+      "GRU": 8.771182853592023,
+      "TFT": 8.874308431285769,
+      "GRU_anchor": 8.36616819893625,
+      "TFT_anchor": 8.544860365521687,
+      "old_cotherapy_mix": 8.476523884771021,
+      "stable_candidate": 8.334251126639485,
+      "stable_GRU": 8.591987120065738,
+      "stable_TFT": 8.675136703020668,
+      "common_M2": 8.473432143813344,
+      "common_M2_anchor": 8.2446172417172,
+      "common_M2_stable": 8.37785675044963,
+      "common_EHR": 8.970771887268194,
+      "common_EHR_anchor": 8.463307582317462,
+      "common_EHR_stable": 8.695305209386696,
+      "common_Health": 8.869974405040669,
+      "common_Health_anchor": 8.38215734546807,
+      "common_Health_stable": 8.621821860746461
+    },
+    "paired": {
+      "candidate_minus_M2": {
+        "delta": -0.15302505862621302,
+        "ci95": [
+          -0.4766037024374889,
+          0.19173618060382164
+        ]
+      },
+      "candidate_minus_GRU": {
+        "delta": -0.5224122978133017,
+        "ci95": [
+          -1.0651353491447968,
+          -0.009899214532189131
+        ]
+      },
+      "candidate_minus_TFT": {
+        "delta": -0.6255378755070492,
+        "ci95": [
+          -1.3437338588526646,
+          0.022780070896799287
+        ]
+      },
+      "candidate_minus_old_cotherapy_mix": {
+        "delta": -0.22775332899230258,
+        "ci95": [
+          -0.5299353402092666,
+          0.08001543126303687
+        ]
+      },
+      "candidate_minus_GRU_anchor": {
+        "delta": -0.11739764315752955,
+        "ci95": [
+          -0.4159803563360856,
+          0.16463640840620292
+        ]
+      },
+      "candidate_minus_TFT_anchor": {
+        "delta": -0.29608980974296717,
+        "ci95": [
+          -0.6391671348117727,
+          0.057787231825746854
+        ]
+      },
+      "candidate_minus_reference_only_when_eligible": {
+        "delta": -0.4906793157318618,
+        "ci95": [
+          -0.8050135679787598,
+          -0.2110589558053612
+        ]
+      },
+      "old_cotherapy_mix_minus_M2": {
+        "delta": 0.0747282703660896,
+        "ci95": [
+          -0.02698848335475971,
+          0.23818920905825197
+        ]
+      },
+      "old_cotherapy_mix_minus_GRU": {
+        "delta": -0.2946589688209992,
+        "ci95": [
+          -0.6978828013826965,
+          0.09702769171478302
+        ]
+      },
+      "old_cotherapy_mix_minus_TFT": {
+        "delta": -0.3977845465147468,
+        "ci95": [
+          -0.9349624692775492,
+          0.12138289280222277
+        ]
+      },
+      "stable_candidate_minus_M2": {
+        "delta": -0.0675444877654503,
+        "ci95": [
+          -0.2596835647500138,
+          0.1522550059531003
+        ]
+      },
+      "stable_candidate_minus_candidate": {
+        "delta": 0.08548057086076269,
+        "ci95": [
+          -0.16708402599506814,
+          0.34020617770604045
+        ]
+      },
+      "stable_candidate_minus_GRU": {
+        "delta": -0.4369317269525391,
+        "ci95": [
+          -0.8500849866665954,
+          -0.026805209782795974
+        ]
+      },
+      "stable_candidate_minus_TFT": {
+        "delta": -0.5400573046462868,
+        "ci95": [
+          -1.1349735142282655,
+          0.025046445350079365
+        ]
+      },
+      "stable_candidate_minus_stable_GRU": {
+        "delta": -0.2577359934262563,
+        "ci95": [
+          -0.6196201178626708,
+          0.0906935622396985
+        ]
+      },
+      "stable_candidate_minus_stable_TFT": {
+        "delta": -0.3408855763811837,
+        "ci95": [
+          -0.8355539111061001,
+          0.13684558524016743
+        ]
+      },
+      "stable_candidate_minus_old_cotherapy_mix": {
+        "delta": -0.1422727581315399,
+        "ci95": [
+          -0.3121328885950327,
+          0.04034673959545336
+        ]
+      },
+      "common_M2_stable_minus_common_M2": {
+        "delta": -0.09557539336371619,
+        "ci95": [
+          -0.2919065323773097,
+          0.12875429486767467
+        ]
+      },
+      "common_M2_stable_minus_common_EHR": {
+        "delta": -0.5929151368185666,
+        "ci95": [
+          -0.9815226554629333,
+          -0.22668247030636982
+        ]
+      },
+      "common_M2_stable_minus_common_Health": {
+        "delta": -0.49211765459104073,
+        "ci95": [
+          -0.9680535393123676,
+          0.0021497195380930623
+        ]
+      },
+      "common_M2_stable_minus_common_EHR_stable": {
+        "delta": -0.31744845893706813,
+        "ci95": [
+          -0.6602405554406354,
+          -0.0017839499127651896
+        ]
+      },
+      "common_M2_stable_minus_common_Health_stable": {
+        "delta": -0.24396511029683393,
+        "ci95": [
+          -0.6438169381298846,
+          0.18633424351930003
+        ]
+      },
+      "common_M2_anchor_minus_common_M2": {
+        "delta": -0.2288149020961438,
+        "ci95": [
+          -0.5491825903526891,
+          0.11741770352935253
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR": {
+        "delta": -0.7261546455509941,
+        "ci95": [
+          -1.2625673326790885,
+          -0.24331107469816765
+        ]
+      },
+      "common_M2_anchor_minus_common_Health": {
+        "delta": -0.6253571633234684,
+        "ci95": [
+          -1.1952419074141991,
+          -0.04444666652883357
+        ]
+      },
+      "common_M2_anchor_minus_common_EHR_anchor": {
+        "delta": -0.2186903406002627,
+        "ci95": [
+          -0.47870641309350204,
+          0.03740323570495502
+        ]
+      },
+      "common_M2_anchor_minus_common_Health_anchor": {
+        "delta": -0.13754010375086975,
+        "ci95": [
+          -0.45043583797590464,
+          0.21875386671804695
+        ]
+      }
+    },
+    "equal_hospital_candidate_minus_M2": 0.27804299272200983,
+    "patients_improved": 34,
+    "patients_worsened": 29,
+    "equal_hospital_stable_minus_M2": 0.03218144681987539,
+    "within_eligible_patient_weighted": {
+      "actual_mean_change_from_reference": 1.098046121984647,
+      "M2_mean_change_from_reference": -0.5454578559411509,
+      "opposite_direction_fraction": 0.33004518643631947
+    }
+  },
+  "coverage": {
+    "hospitals": 5,
+    "largest_hospital_patients": 53,
+    "new_site_patients": 3
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "eicu": {
+    "patients": 120,
+    "episodes": 1519,
+    "sites": 5,
+    "largest_site_patients": 105,
+    "age_quartiles": [
+      55.0,
+      65.0,
+      75.25
+    ],
+    "cardiac_unit_patients": 59,
+    "patients_age65": 62,
+    "actions": {
+      "0": {
+        "patients": 100,
+        "episodes": 559
+      },
+      "1": {
+        "patients": 96,
+        "episodes": 786
+      },
+      "2": {
+        "patients": 106,
+        "episodes": 174
+      }
+    },
+    "new_hospitals_vs_original": 0,
+    "patients_in_new_hospitals_vs_original": 0,
+    "new_hospitals_vs_first_two": 0,
+    "patients_in_new_hospitals_vs_first_two": 0
+  },
+  "prefix": {
+    "patients": 69,
+    "episodes": 768,
+    "sites": 5,
+    "largest_site_patients": 53,
+    "age_quartiles": [
+      54.0,
+      64.0,
+      75.0
+    ],
+    "cardiac_unit_patients": 22,
+    "patients_age65": 34,
+    "actions": {
+      "0": {
+        "patients": 64,
+        "episodes": 338
+      },
+      "1": {
+        "patients": 57,
+        "episodes": 399
+      },
+      "2": {
+        "patients": 17,
+        "episodes": 31
+      }
+    },
+    "new_hospitals_vs_original": 2,
+    "patients_in_new_hospitals_vs_original": 3,
+    "new_hospitals_vs_first_two": 0,
+    "patients_in_new_hospitals_vs_first_two": 0
+  },
+  "absolute": {
+    "patients": 180,
+    "episodes": 1748,
+    "sites": 30,
+    "largest_site_patients": 42,
+    "age_quartiles": [
+      58.0,
+      68.0,
+      77.0
+    ],
+    "cardiac_unit_patients": 47,
+    "patients_age65": 107,
+    "actions": {
+      "0": {
+        "patients": 142,
+        "episodes": 623
+      },
+      "1": {
+        "patients": 145,
+        "episodes": 878
+      },
+      "2": {
+        "patients": 154,
+        "episodes": 247
+      }
+    },
+    "new_hospitals_vs_original": 27,
+    "patients_in_new_hospitals_vs_original": 160,
+    "new_hospitals_vs_first_two": 25,
+    "patients_in_new_hospitals_vs_first_two": 147,
+    "admission_kg_quartiles": [
+      69.07499999999999,
+      81.41499999999999,
+      99.85
+    ],
+    "patients_with_paired_infusion_weight": 0,
+    "positive_charts_with_paired_weight": 0
+  },
+  "total_distinct_patients": 369
+}

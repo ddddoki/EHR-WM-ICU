@@ -1,0 +1,22 @@
+{
+  "dmeta": {
+    "rows": 2063,
+    "largest_absolute_difference": 0.0
+  },
+  "dpat": {
+    "rows": 139,
+    "largest_absolute_difference": 0.0
+  },
+  "rmeta": {
+    "rows": 33,
+    "largest_absolute_difference": 0.0
+  },
+  "dh": {
+    "rows": 2063,
+    "largest_absolute_difference": 0.0
+  },
+  "rh": {
+    "rows": 33,
+    "largest_absolute_difference": 0.0
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "experiment_directories": 55,
+  "experiment_directories": 56,
   "file_hash_basis": "Git blob bytes (LF for normalized text)",
   "files": [
     {
@@ -1411,6 +1411,71 @@
       "file": "experiments/2026-12-06-world-clinical/results.json",
       "bytes": 22711,
       "sha256": "6f28981436b4cfe11aebcfe170d5a72e5f0d893d942fb79ca1f7dba2c46dfb4e"
+    },
+    {
+      "file": "experiments/2026-12-07-eicu-map-clinical-transport/PROTOCOL.md",
+      "bytes": 4566,
+      "sha256": "0567c69769e9c8cb299b10ab9de77509267fa69ae8fcb27e9bec0e6ecf13fea4"
+    },
+    {
+      "file": "experiments/2026-12-07-eicu-map-clinical-transport/README.md",
+      "bytes": 7004,
+      "sha256": "cde35b6a688fb0b43d1e899a2aaeb56b96a0af733e5153be8cb7e074feec9d77"
+    },
+    {
+      "file": "experiments/2026-12-07-eicu-map-clinical-transport/absolute.json",
+      "bytes": 108126,
+      "sha256": "09127ae684757d8ce3618877cc206bd3d87df112611d79f51c595b67130b29a1"
+    },
+    {
+      "file": "experiments/2026-12-07-eicu-map-clinical-transport/absolute_inference_checks.json",
+      "bytes": 601,
+      "sha256": "e4ce266a2ffe2d33359ffa0798538e3dc1a7efa5f3e81c24c0d7756850a9f30b"
+    },
+    {
+      "file": "experiments/2026-12-07-eicu-map-clinical-transport/case_mix.json",
+      "bytes": 2152,
+      "sha256": "7b98d51812d5e9bef8367aa15e6d4386c9d4f8b575d9d813f58f7eb6a763df26"
+    },
+    {
+      "file": "experiments/2026-12-07-eicu-map-clinical-transport/clinical_absolute.json",
+      "bytes": 2151,
+      "sha256": "ee869970c1cbb24c69ee4c180674d41dd7e57d580e4416da4388b5bcd9a9a179"
+    },
+    {
+      "file": "experiments/2026-12-07-eicu-map-clinical-transport/eicu.json",
+      "bytes": 88564,
+      "sha256": "3f5d46486752b83e3c65942c6ffa55a91b0750d3ca39d48fbe207f2addb8bc70"
+    },
+    {
+      "file": "experiments/2026-12-07-eicu-map-clinical-transport/inference_checks.json",
+      "bytes": 601,
+      "sha256": "e4ce266a2ffe2d33359ffa0798538e3dc1a7efa5f3e81c24c0d7756850a9f30b"
+    },
+    {
+      "file": "experiments/2026-12-07-eicu-map-clinical-transport/label_replay.json",
+      "bytes": 365,
+      "sha256": "19fe126fb02979241001135516ca3562051732e177f334dd57f679e5106e1506"
+    },
+    {
+      "file": "experiments/2026-12-07-eicu-map-clinical-transport/prefix.json",
+      "bytes": 88523,
+      "sha256": "704be52eefb9a7609d62608520bbe20631f461a0781d8ab47edb82cc93ab696c"
+    },
+    {
+      "file": "experiments/2026-12-07-eicu-map-clinical-transport/r24_absolute.json",
+      "bytes": 2171,
+      "sha256": "08ea0122ff2950d7cd894ce0ecafb11952714d1b0e6bd9cbcb862d26dcd2061a"
+    },
+    {
+      "file": "experiments/2026-12-07-eicu-map-clinical-transport/readout.py",
+      "bytes": 1231,
+      "sha256": "4502f771341b6ccd454fb8aaf485c5890ba07849cb7c07781ff62bd480eda063"
+    },
+    {
+      "file": "experiments/2026-12-07-eicu-map-clinical-transport/reserved.json",
+      "bytes": 46849,
+      "sha256": "488248702643fd0d802603bd98202200750e2ae915c186f478d57c40cb9aaadb"
     },
     {
       "file": "experiments/2026-12-07-m5-e-confidence-calibration/PROTOCOL.md",
