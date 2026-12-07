@@ -1,0 +1,6 @@
+{
+  "registry_development_reserved_subject_overlap": 0,
+  "r24_training_calibration_subjects_verified": 1499,
+  "verified_reserved_source_stays": 19585,
+  "partition_key": "subject_id in source registry; array row codes are partition-local"
+}

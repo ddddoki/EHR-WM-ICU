@@ -1,0 +1,57 @@
+{
+  "clinical_development_calibration_overlap_with_reserved": 0,
+  "original_scores_reproduced": true,
+  "feature_block_fraction_with_any_measurement": {
+    "reserved": {
+      "r": [
+        0.9574944071588367,
+        0.2110365398956003,
+        0.1070096942580164
+      ],
+      "d": [
+        0.8873312699192739,
+        0.05227219822569382,
+        0.013038592740116161
+      ]
+    },
+    "eicu": {
+      "r": [
+        1.0,
+        0.9090909090909091,
+        1.0
+      ],
+      "d": [
+        0.9995152690256908,
+        0.9985458070770722,
+        0.9985458070770722
+      ]
+    },
+    "absolute": {
+      "r": [
+        1.0,
+        0.96,
+        1.0
+      ],
+      "d": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "feature_block_order": [
+    "lag_variability",
+    "excursion_return",
+    "dose_adjusted"
+  ],
+  "raw_input_inference_max_abs_probability_error": {
+    "r24": 0.0,
+    "d6": 1.4171643247795629e-08,
+    "m5": 0.0
+  },
+  "private_checkpoint_sha256": {
+    "r24": "051bbf4ac0140b0c6be8e3001e5f64b12cfe14e3edf994dcea5cd1d867170383",
+    "d6": "4ca5ba4946cfde1c267fddbda88bf36b16ad4d0bab3519c7f85d86ba62a89a69",
+    "m5": "fe1569037715f1e3971ac6fa0b1bf61e0be8272fe6ff37273825e32a54294d36"
+  }
+}

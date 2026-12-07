@@ -1,5 +1,5 @@
 {
-  "experiment_directories": 56,
+  "experiment_directories": 57,
   "file_hash_basis": "Git blob bytes (LF for normalized text)",
   "files": [
     {
@@ -1501,6 +1501,46 @@
       "file": "experiments/2026-12-07-m5-e-confidence-calibration/results.json",
       "bytes": 9100,
       "sha256": "4e5507a364da0c3b8bc05e4f1a9f47ab209cf7501d0b9aee3e4ff5322549738a"
+    },
+    {
+      "file": "experiments/2026-12-07-resilience-readouts/PROTOCOL.md",
+      "bytes": 2636,
+      "sha256": "7dd88789dee1073d4a9ad9134dbf1b2a1b4dfc75799e7c306d371cf81d8a2c9a"
+    },
+    {
+      "file": "experiments/2026-12-07-resilience-readouts/README.md",
+      "bytes": 7755,
+      "sha256": "d5af5cb71702374e65be6b8f43e78abb81e896468be0aa12f0d11e48eb72667d"
+    },
+    {
+      "file": "experiments/2026-12-07-resilience-readouts/d6.json",
+      "bytes": 16547,
+      "sha256": "4b77982778ec54d1b4d3767c3a092df683e5b1faaa4542943cb6c458464ee1ab"
+    },
+    {
+      "file": "experiments/2026-12-07-resilience-readouts/fixed.json",
+      "bytes": 2098,
+      "sha256": "c6994cd6ed265fc058b2a033302013d5c99cfe3ca9027c7064ce428620f6bdeb"
+    },
+    {
+      "file": "experiments/2026-12-07-resilience-readouts/m5.json",
+      "bytes": 7459,
+      "sha256": "831189fa463602d03602c7d0708f14fb8785358cecd188ea0c6c423c96383161"
+    },
+    {
+      "file": "experiments/2026-12-07-resilience-readouts/r24.json",
+      "bytes": 11551,
+      "sha256": "cd23f5e9004a7cdaa2e9392086598315cba128f4e28e50338f218ddde40800b8"
+    },
+    {
+      "file": "experiments/2026-12-07-resilience-readouts/registry.json",
+      "bytes": 242,
+      "sha256": "b696c259c7d55b8056812ef42bcc7855848b9678bf265cbe2f84dcc48acab739"
+    },
+    {
+      "file": "experiments/2026-12-07-resilience-readouts/verification.json",
+      "bytes": 1233,
+      "sha256": "834d63891197336ba68807d2285f45732c4d349b5cace884e648d73ff30d6567"
     }
   ]
 }

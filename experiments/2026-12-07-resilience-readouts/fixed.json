@@ -1,0 +1,81 @@
+{
+  "patients": 213,
+  "ordinary": 852,
+  "metrics": {
+    "lag_variability": {
+      "AUROC": 0.5704748837311822,
+      "Brier": 0.2600449110779534,
+      "ordinary_high": 0.07629107981220658,
+      "equivalent_high": 0.07042253521126761,
+      "twin_max_gap": 0.0
+    },
+    "excursion_return": {
+      "AUROC": 0.5046011593819568,
+      "Brier": 0.3314445278412267,
+      "ordinary_high": 0.05046948356807512,
+      "equivalent_high": 0.04929577464788732,
+      "twin_max_gap": 0.0
+    },
+    "dose_adjusted": {
+      "AUROC": 0.4999724481474134,
+      "Brier": 0.26142422222010686,
+      "ordinary_high": 0.04107981220657277,
+      "equivalent_high": 0.04929577464788732,
+      "twin_max_gap": 0.0
+    },
+    "candidate": {
+      "AUROC": 0.7387698648857149,
+      "Brier": 0.20995591917496884,
+      "ordinary_high": 0.07746478873239436,
+      "equivalent_high": 0.03755868544600939,
+      "twin_max_gap": 0.0
+    },
+    "E_random": {
+      "AUROC": 0.731496175802861,
+      "Brier": 0.21116525412458426,
+      "ordinary_high": 0.07276995305164319,
+      "equivalent_high": 0.018779342723004695,
+      "twin_max_gap": 0.0
+    },
+    "EHR_fixed": {
+      "AUROC": 0.7137500275518526,
+      "Brier": 0.21486538002567154,
+      "ordinary_high": 0.04812206572769953,
+      "equivalent_high": 0.04225352112676056,
+      "twin_max_gap": 0.0
+    },
+    "statistics_fixed": {
+      "AUROC": 0.6054464502193128,
+      "Brier": 0.24242307173438432,
+      "ordinary_high": 0.008215962441314555,
+      "equivalent_high": 0.018779342723004695,
+      "twin_max_gap": 0.0
+    }
+  },
+  "paired_AUROC": {
+    "lag_variability": [
+      0.14753445359165954,
+      0.18817205856421787
+    ],
+    "excursion_return": [
+      0.21201185005179748,
+      0.25660018404637536
+    ],
+    "dose_adjusted": [
+      0.2196517721351583,
+      0.25961697414534146
+    ],
+    "E_random": [
+      0.0013661586105049028,
+      0.013451778747603053
+    ],
+    "EHR_fixed": [
+      0.010983821552161174,
+      0.041749253344794915
+    ],
+    "statistics_fixed": [
+      0.11561253278670451,
+      0.15114174877118736
+    ]
+  }
+}

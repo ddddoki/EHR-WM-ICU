@@ -1,0 +1,676 @@
+{
+  "steps": 79,
+  "validation": {
+    "31": 0.11935179052820907,
+    "79": 0.11896323934125375
+  },
+  "training_patients": 28789,
+  "training_rows": 173072,
+  "dev_patients": 9583,
+  "intercepts": {
+    "lag_variability": -0.06511119915240388,
+    "excursion_return": -0.05671890362754769,
+    "dose_adjusted": -0.0564377590537259,
+    "candidate": -0.2051877933728254
+  },
+  "cutoffs": {
+    "lag_variability": 0.14990585135715181,
+    "excursion_return": 0.14237186614625033,
+    "dose_adjusted": 0.11070095187145759,
+    "candidate": 0.28492474211908914,
+    "M4_192": 0.3054135839144389,
+    "M4": 0.34872280557950336,
+    "EHR": 0.34527063369750977,
+    "Health": 0.3237103223800659
+  },
+  "calibration_patients": 326,
+  "weighted_early_rows": 4515,
+  "eicu": {
+    "patients": 139,
+    "origins": 2063,
+    "events": 38,
+    "patient_days": 85.5340277777778,
+    "risk": {
+      "M4_192": {
+        "Brier": 0.10843061255413429,
+        "AUPRC": 0.28058995407806286
+      },
+      "EHR": {
+        "Brier": 0.11682482784598872,
+        "AUPRC": 0.2717799618471677
+      },
+      "Health": {
+        "Brier": 0.11115699093763172,
+        "AUPRC": 0.2595958222766508
+      },
+      "lag_variability": {
+        "Brier": 0.11886357772193816,
+        "AUPRC": 0.143274976996156
+      },
+      "excursion_return": {
+        "Brier": 0.12078720047862063,
+        "AUPRC": 0.12533080290407794
+      },
+      "dose_adjusted": {
+        "Brier": 0.12765674067419977,
+        "AUPRC": 0.13218234600247866
+      },
+      "candidate": {
+        "Brier": 0.10878503771293749,
+        "AUPRC": 0.2851477886534978
+      }
+    },
+    "local": {
+      "metrics": {
+        "M4_192": {
+          "early": 1,
+          "any_detection": 3,
+          "false": 10,
+          "false_per_100_days": 11.691253480989532
+        },
+        "EHR": {
+          "early": 1,
+          "any_detection": 4,
+          "false": 12,
+          "false_per_100_days": 14.02950417718744
+        },
+        "Health": {
+          "early": 2,
+          "any_detection": 3,
+          "false": 6,
+          "false_per_100_days": 7.01475208859372
+        },
+        "lag_variability": {
+          "early": 2,
+          "any_detection": 2,
+          "false": 10,
+          "false_per_100_days": 11.691253480989532
+        },
+        "excursion_return": {
+          "early": 2,
+          "any_detection": 3,
+          "false": 22,
+          "false_per_100_days": 25.72075765817697
+        },
+        "dose_adjusted": {
+          "early": 0,
+          "any_detection": 0,
+          "false": 8,
+          "false_per_100_days": 9.353002784791626
+        },
+        "candidate": {
+          "early": 1,
+          "any_detection": 2,
+          "false": 8,
+          "false_per_100_days": 9.353002784791626
+        }
+      },
+      "paired_early": {
+        "M4_192": {
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "EHR": {
+          "delta": 0.0,
+          "ci": [
+            -0.06451612903225806,
+            0.07692307692307693
+          ]
+        },
+        "Health": {
+          "delta": -0.02631578947368421,
+          "ci": [
+            -0.125,
+            0.06060606060606061
+          ]
+        },
+        "lag_variability": {
+          "delta": -0.02631578947368421,
+          "ci": [
+            -0.125,
+            0.0625
+          ]
+        },
+        "excursion_return": {
+          "delta": -0.02631578947368421,
+          "ci": [
+            -0.11764705882352941,
+            0.06060606060606061
+          ]
+        },
+        "dose_adjusted": {
+          "delta": 0.02631578947368421,
+          "ci": [
+            0.0,
+            0.08823529411764706
+          ]
+        }
+      }
+    },
+    "frozen": {
+      "metrics": {
+        "M4_192": {
+          "early": 1,
+          "any_detection": 2,
+          "false": 7,
+          "false_per_100_days": 8.183877436692672
+        },
+        "EHR": {
+          "early": 4,
+          "any_detection": 6,
+          "false": 23,
+          "false_per_100_days": 26.889883006275923
+        },
+        "Health": {
+          "early": 2,
+          "any_detection": 3,
+          "false": 23,
+          "false_per_100_days": 26.889883006275923
+        },
+        "lag_variability": {
+          "early": 11,
+          "any_detection": 19,
+          "false": 357,
+          "false_per_100_days": 417.3777492713263
+        },
+        "excursion_return": {
+          "early": 9,
+          "any_detection": 15,
+          "false": 280,
+          "false_per_100_days": 327.3550974677069
+        },
+        "dose_adjusted": {
+          "early": 3,
+          "any_detection": 6,
+          "false": 161,
+          "false_per_100_days": 188.22918104393148
+        },
+        "candidate": {
+          "early": 1,
+          "any_detection": 3,
+          "false": 9,
+          "false_per_100_days": 10.522128132890579
+        }
+      },
+      "paired_early": {
+        "M4_192": {
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "EHR": {
+          "delta": -0.07894736842105263,
+          "ci": [
+            -0.16666666666666666,
+            0.0
+          ]
+        },
+        "Health": {
+          "delta": -0.02631578947368421,
+          "ci": [
+            -0.08571428571428572,
+            0.0
+          ]
+        },
+        "lag_variability": {
+          "delta": -0.2631578947368421,
+          "ci": [
+            -0.4090909090909091,
+            -0.13333333333333333
+          ]
+        },
+        "excursion_return": {
+          "delta": -0.21052631578947367,
+          "ci": [
+            -0.35003378378378375,
+            -0.09090909090909091
+          ]
+        },
+        "dose_adjusted": {
+          "delta": -0.05263157894736842,
+          "ci": [
+            -0.1515316205533597,
+            0.04446969696969683
+          ]
+        }
+      }
+    }
+  },
+  "absolute": {
+    "patients": 218,
+    "origins": 3339,
+    "events": 52,
+    "patient_days": 138.3298611111111,
+    "risk": {
+      "M4_192": {
+        "Brier": 0.09249879270794029,
+        "AUPRC": 0.3360873579012165
+      },
+      "EHR": {
+        "Brier": 0.10164805875416752,
+        "AUPRC": 0.2851648440638255
+      },
+      "Health": {
+        "Brier": 0.09561594485981355,
+        "AUPRC": 0.3051784750243671
+      },
+      "lag_variability": {
+        "Brier": 0.10738502268687238,
+        "AUPRC": 0.1444453922499535
+      },
+      "excursion_return": {
+        "Brier": 0.10987584053612195,
+        "AUPRC": 0.12474345889183985
+      },
+      "dose_adjusted": {
+        "Brier": 0.11490675009663603,
+        "AUPRC": 0.10885233864264084
+      },
+      "candidate": {
+        "Brier": 0.09292455048932328,
+        "AUPRC": 0.35286498072440425
+      }
+    },
+    "local": {
+      "metrics": {
+        "M4_192": {
+          "early": 4,
+          "any_detection": 7,
+          "false": 13,
+          "false_per_100_days": 9.397826250658904
+        },
+        "EHR": {
+          "early": 3,
+          "any_detection": 5,
+          "false": 15,
+          "false_per_100_days": 10.843645673837196
+        },
+        "Health": {
+          "early": 3,
+          "any_detection": 5,
+          "false": 14,
+          "false_per_100_days": 10.12073596224805
+        },
+        "lag_variability": {
+          "early": 0,
+          "any_detection": 0,
+          "false": 12,
+          "false_per_100_days": 8.674916539069757
+        },
+        "excursion_return": {
+          "early": 1,
+          "any_detection": 2,
+          "false": 11,
+          "false_per_100_days": 7.952006827480611
+        },
+        "dose_adjusted": {
+          "early": 0,
+          "any_detection": 0,
+          "false": 12,
+          "false_per_100_days": 8.674916539069757
+        },
+        "candidate": {
+          "early": 4,
+          "any_detection": 8,
+          "false": 11,
+          "false_per_100_days": 7.952006827480611
+        }
+      },
+      "paired_early": {
+        "M4_192": {
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "EHR": {
+          "delta": 0.019230769230769232,
+          "ci": [
+            -0.03636363636363636,
+            0.08475477821853583
+          ]
+        },
+        "Health": {
+          "delta": 0.019230769230769232,
+          "ci": [
+            -0.0392156862745098,
+            0.08333333333333333
+          ]
+        },
+        "lag_variability": {
+          "delta": 0.07692307692307693,
+          "ci": [
+            0.017849310776942354,
+            0.15688854489164072
+          ]
+        },
+        "excursion_return": {
+          "delta": 0.057692307692307696,
+          "ci": [
+            -0.01786525974025974,
+            0.14035087719298245
+          ]
+        },
+        "dose_adjusted": {
+          "delta": 0.07692307692307693,
+          "ci": [
+            0.017849310776942354,
+            0.15688854489164072
+          ]
+        }
+      }
+    },
+    "frozen": {
+      "metrics": {
+        "M4_192": {
+          "early": 4,
+          "any_detection": 8,
+          "false": 12,
+          "false_per_100_days": 8.674916539069757
+        },
+        "EHR": {
+          "early": 3,
+          "any_detection": 5,
+          "false": 16,
+          "false_per_100_days": 11.566555385426343
+        },
+        "Health": {
+          "early": 5,
+          "any_detection": 8,
+          "false": 18,
+          "false_per_100_days": 13.012374808604637
+        },
+        "lag_variability": {
+          "early": 28,
+          "any_detection": 38,
+          "false": 557,
+          "false_per_100_days": 402.66070935515455
+        },
+        "excursion_return": {
+          "early": 22,
+          "any_detection": 31,
+          "false": 493,
+          "false_per_100_days": 356.3944878134492
+        },
+        "dose_adjusted": {
+          "early": 13,
+          "any_detection": 20,
+          "false": 267,
+          "false_per_100_days": 193.0168929943021
+        },
+        "candidate": {
+          "early": 5,
+          "any_detection": 9,
+          "false": 16,
+          "false_per_100_days": 11.566555385426343
+        }
+      },
+      "paired_early": {
+        "M4_192": {
+          "delta": 0.019230769230769232,
+          "ci": [
+            0.0,
+            0.061224489795918366
+          ]
+        },
+        "EHR": {
+          "delta": 0.038461538461538464,
+          "ci": [
+            -0.02084441489361702,
+            0.1111111111111111
+          ]
+        },
+        "Health": {
+          "delta": 0.0,
+          "ci": [
+            -0.04446969696969697,
+            0.05
+          ]
+        },
+        "lag_variability": {
+          "delta": -0.4423076923076923,
+          "ci": [
+            -0.5686274509803921,
+            -0.3181818181818182
+          ]
+        },
+        "excursion_return": {
+          "delta": -0.3269230769230769,
+          "ci": [
+            -0.4666666666666667,
+            -0.19228723404255332
+          ]
+        },
+        "dose_adjusted": {
+          "delta": -0.15384615384615385,
+          "ci": [
+            -0.2857142857142857,
+            -0.020397959183673525
+          ]
+        }
+      }
+    }
+  },
+  "reserved": {
+    "patients": 13911,
+    "origins": 347967,
+    "events": 3157,
+    "patient_days": 14331.017106481482,
+    "risk": {
+      "M4_192": {
+        "Brier": 0.07762948972486503,
+        "AUPRC": 0.35097945521753116
+      },
+      "EHR": {
+        "Brier": 0.07975863782960232,
+        "AUPRC": 0.32302288360499476
+      },
+      "Health": {
+        "Brier": 0.07936631819527179,
+        "AUPRC": 0.32854550382994724
+      },
+      "lag_variability": {
+        "Brier": 0.09187955409303528,
+        "AUPRC": 0.1208136747995036
+      },
+      "excursion_return": {
+        "Brier": 0.09196981886850747,
+        "AUPRC": 0.11178164224377332
+      },
+      "dose_adjusted": {
+        "Brier": 0.09219806637024847,
+        "AUPRC": 0.1054640712558936
+      },
+      "candidate": {
+        "Brier": 0.0778956035692258,
+        "AUPRC": 0.3539864349064291
+      }
+    },
+    "local": {
+      "metrics": {
+        "M4_192": {
+          "early": 160,
+          "any_detection": 455,
+          "false": 1436,
+          "false_per_100_days": 10.020223891509703
+        },
+        "EHR": {
+          "early": 120,
+          "any_detection": 375,
+          "false": 1442,
+          "false_per_100_days": 10.062091122254172
+        },
+        "Health": {
+          "early": 128,
+          "any_detection": 411,
+          "false": 1430,
+          "false_per_100_days": 9.978356660765233
+        },
+        "lag_variability": {
+          "early": 36,
+          "any_detection": 68,
+          "false": 1432,
+          "false_per_100_days": 9.992312404346723
+        },
+        "excursion_return": {
+          "early": 33,
+          "any_detection": 64,
+          "false": 1433,
+          "false_per_100_days": 9.999290276137469
+        },
+        "dose_adjusted": {
+          "early": 22,
+          "any_detection": 44,
+          "false": 1072,
+          "false_per_100_days": 7.480278559678553
+        },
+        "candidate": {
+          "early": 163,
+          "any_detection": 466,
+          "false": 1412,
+          "false_per_100_days": 9.852754968531825
+        }
+      },
+      "paired_early": {
+        "M4_192": {
+          "delta": 0.0009502692429521698,
+          "ci": [
+            -0.0025609632361791126,
+            0.004678002279489608
+          ]
+        },
+        "EHR": {
+          "delta": 0.013620525815647768,
+          "ci": [
+            0.006587047184541529,
+            0.020670532264542078
+          ]
+        },
+        "Health": {
+          "delta": 0.011086474501108648,
+          "ci": [
+            0.0047213239617296485,
+            0.017356025715771817
+          ]
+        },
+        "lag_variability": {
+          "delta": 0.04022806461830852,
+          "ci": [
+            0.03203069252532253,
+            0.048580505498154514
+          ]
+        },
+        "excursion_return": {
+          "delta": 0.04117833386126069,
+          "ci": [
+            0.03289648292258869,
+            0.04930281428469313
+          ]
+        },
+        "dose_adjusted": {
+          "delta": 0.04466265441875198,
+          "ci": [
+            0.03633431663397459,
+            0.05266597833835994
+          ]
+        }
+      }
+    },
+    "frozen": {
+      "metrics": {
+        "M4_192": {
+          "early": 194,
+          "any_detection": 550,
+          "false": 1966,
+          "false_per_100_days": 13.718495940604509
+        },
+        "EHR": {
+          "early": 115,
+          "any_detection": 370,
+          "false": 1397,
+          "false_per_100_days": 9.748086891670651
+        },
+        "Health": {
+          "early": 145,
+          "any_detection": 449,
+          "false": 1603,
+          "false_per_100_days": 11.185528480564104
+        },
+        "lag_variability": {
+          "early": 33,
+          "any_detection": 60,
+          "false": 1283,
+          "false_per_100_days": 8.95260950752573
+        },
+        "excursion_return": {
+          "early": 37,
+          "any_detection": 71,
+          "false": 1636,
+          "false_per_100_days": 11.415798249658687
+        },
+        "dose_adjusted": {
+          "early": 21,
+          "any_detection": 43,
+          "false": 1055,
+          "false_per_100_days": 7.361654739235889
+        },
+        "candidate": {
+          "early": 193,
+          "any_detection": 536,
+          "false": 1842,
+          "false_per_100_days": 12.85323983855214
+        }
+      },
+      "paired_early": {
+        "M4_192": {
+          "delta": -0.0003167564143173899,
+          "ci": [
+            -0.004039057310988647,
+            0.0032585765793030695
+          ]
+        },
+        "EHR": {
+          "delta": 0.024707000316756416,
+          "ci": [
+            0.017181193279687382,
+            0.03271563507303678
+          ]
+        },
+        "Health": {
+          "delta": 0.015204307887234716,
+          "ci": [
+            0.008284177091953226,
+            0.022009404683243753
+          ]
+        },
+        "lag_variability": {
+          "delta": 0.05068102629078239,
+          "ci": [
+            0.042021445738000235,
+            0.05993892993326977
+          ]
+        },
+        "excursion_return": {
+          "delta": 0.04941400063351283,
+          "ci": [
+            0.040780299837593584,
+            0.05830812451080265
+          ]
+        },
+        "dose_adjusted": {
+          "delta": 0.05448210326259107,
+          "ci": [
+            0.045585806678195125,
+            0.06342566083580534
+          ]
+        }
+      }
+    }
+  }
+}

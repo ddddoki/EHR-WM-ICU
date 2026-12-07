@@ -1,0 +1,274 @@
+{
+  "steps": 79,
+  "validation": {
+    "31": 0.6422033681870081,
+    "79": 0.645844600685055
+  },
+  "temperatures": {
+    "lag_variability": 0.0829868994690866,
+    "excursion_return": 0.0019751359629528718,
+    "dose_adjusted": 0.004010136699605188,
+    "candidate": 0.555950347678572
+  },
+  "blind": {
+    "patients": 81,
+    "metrics": {
+      "lag_variability": {
+        "AUROC": 0.5583688970177311,
+        "Brier": 0.2628344026068576,
+        "ordinary_high": 0.08950617283950617,
+        "equivalent_high": 0.06995884773662552,
+        "correct_high": 49,
+        "ordinary": 972
+      },
+      "excursion_return": {
+        "AUROC": 0.5030504326914934,
+        "Brier": 0.32808720896228766,
+        "ordinary_high": 0.027777777777777776,
+        "equivalent_high": 0.026748971193415638,
+        "correct_high": 15,
+        "ordinary": 972
+      },
+      "dose_adjusted": {
+        "AUROC": 0.4999936493420719,
+        "Brier": 0.2572887908601319,
+        "ordinary_high": 0.029835390946502057,
+        "equivalent_high": 0.02880658436213992,
+        "correct_high": 15,
+        "ordinary": 972
+      },
+      "candidate": {
+        "AUROC": 0.7044954190587478,
+        "Brier": 0.21920028566737879,
+        "ordinary_high": 0.07613168724279835,
+        "equivalent_high": 0.030864197530864196,
+        "correct_high": 64,
+        "ordinary": 972
+      },
+      "E": {
+        "AUROC": 0.6997832308760521,
+        "Brier": 0.22101887038434118,
+        "ordinary_high": 0.06790123456790123,
+        "equivalent_high": 0.03497942386831276,
+        "correct_high": 55,
+        "ordinary": 972
+      },
+      "EHR": {
+        "AUROC": 0.6926874290843197,
+        "Brier": 0.22219619023437873,
+        "ordinary_high": 0.023662551440329218,
+        "equivalent_high": 0.006172839506172839,
+        "correct_high": 22,
+        "ordinary": 972
+      },
+      "statistics": {
+        "AUROC": 0.602055072905553,
+        "Brier": 0.24365892254549687,
+        "ordinary_high": 0.012345679012345678,
+        "equivalent_high": 0.0102880658436214,
+        "correct_high": 8,
+        "ordinary": 972
+      }
+    },
+    "paired_AUROC": {
+      "lag_variability": [
+        0.1305308938339345,
+        0.16137323451709595
+      ],
+      "excursion_return": [
+        0.18783706116953724,
+        0.21893057037375738
+      ],
+      "dose_adjusted": [
+        0.19035710807973047,
+        0.221591496045657
+      ],
+      "E": [
+        0.00034621670138361156,
+        0.009572875916611589
+      ],
+      "EHR": [
+        0.0020755008552219983,
+        0.022567909702111786
+      ],
+      "statistics": [
+        0.08713684821080801,
+        0.11988824958932415
+      ]
+    }
+  },
+  "prior": {
+    "patients": 213,
+    "metrics": {
+      "lag_variability": {
+        "AUROC": 0.5674968345982695,
+        "Brier": 0.2595282493385863,
+        "ordinary_high": 0.07003129890453834,
+        "equivalent_high": 0.07042253521126761,
+        "correct_high": 98,
+        "ordinary": 2556
+      },
+      "excursion_return": {
+        "AUROC": 0.5042166579725265,
+        "Brier": 0.32964802143164257,
+        "ordinary_high": 0.046948356807511735,
+        "equivalent_high": 0.051643192488262914,
+        "correct_high": 66,
+        "ordinary": 2556
+      },
+      "dose_adjusted": {
+        "AUROC": 0.503076317407138,
+        "Brier": 0.2596068499073078,
+        "ordinary_high": 0.04303599374021909,
+        "equivalent_high": 0.04381846635367762,
+        "correct_high": 58,
+        "ordinary": 2556
+      },
+      "candidate": {
+        "AUROC": 0.7091387658239474,
+        "Brier": 0.2172555583700817,
+        "ordinary_high": 0.0594679186228482,
+        "equivalent_high": 0.03755868544600939,
+        "correct_high": 132,
+        "ordinary": 2556
+      },
+      "E": {
+        "AUROC": 0.7024424411186297,
+        "Brier": 0.21924861231321238,
+        "ordinary_high": 0.06338028169014084,
+        "equivalent_high": 0.033646322378716745,
+        "correct_high": 131,
+        "ordinary": 2556
+      },
+      "EHR": {
+        "AUROC": 0.692681738142295,
+        "Brier": 0.22195592604442932,
+        "ordinary_high": 0.01995305164319249,
+        "equivalent_high": 0.01486697965571205,
+        "correct_high": 44,
+        "ordinary": 2556
+      },
+      "statistics": {
+        "AUROC": 0.6010338679617262,
+        "Brier": 0.24297765785778827,
+        "ordinary_high": 0.005868544600938967,
+        "equivalent_high": 0.00782472613458529,
+        "correct_high": 10,
+        "ordinary": 2556
+      }
+    },
+    "paired_AUROC": {
+      "lag_variability": [
+        0.1290592067882867,
+        0.15390196989623361
+      ],
+      "excursion_return": [
+        0.19374838515530668,
+        0.21789632880748233
+      ],
+      "dose_adjusted": [
+        0.19500444350155885,
+        0.21810736069171066
+      ],
+      "E": [
+        0.003405822257488625,
+        0.010282749356511226
+      ],
+      "EHR": [
+        0.009908258453520597,
+        0.023814535622708646
+      ],
+      "statistics": [
+        0.09668598663796367,
+        0.11926139299717624
+      ]
+    }
+  },
+  "replication": {
+    "patients": 213,
+    "metrics": {
+      "lag_variability": {
+        "AUROC": 0.5537726445615092,
+        "Brier": 0.2655876308646123,
+        "ordinary_high": 0.09233176838810642,
+        "equivalent_high": 0.09076682316118936,
+        "correct_high": 131,
+        "ordinary": 2556
+      },
+      "excursion_return": {
+        "AUROC": 0.5049878037132549,
+        "Brier": 0.3320257480579684,
+        "ordinary_high": 0.07355242566510173,
+        "equivalent_high": 0.08763693270735524,
+        "correct_high": 101,
+        "ordinary": 2556
+      },
+      "dose_adjusted": {
+        "AUROC": 0.5080273853169442,
+        "Brier": 0.27013686989511715,
+        "ordinary_high": 0.09937402190923318,
+        "equivalent_high": 0.09780907668231612,
+        "correct_high": 137,
+        "ordinary": 2556
+      },
+      "candidate": {
+        "AUROC": 0.7010167858131224,
+        "Brier": 0.2194640735526694,
+        "ordinary_high": 0.061815336463223784,
+        "equivalent_high": 0.028951486697965573,
+        "correct_high": 140,
+        "ordinary": 2556
+      },
+      "E": {
+        "AUROC": 0.6998155250403482,
+        "Brier": 0.21992458094027242,
+        "ordinary_high": 0.057902973395931145,
+        "equivalent_high": 0.025821596244131457,
+        "correct_high": 122,
+        "ordinary": 2556
+      },
+      "EHR": {
+        "AUROC": 0.6917905887769671,
+        "Brier": 0.22219261979110727,
+        "ordinary_high": 0.016823161189358372,
+        "equivalent_high": 0.014084507042253521,
+        "correct_high": 38,
+        "ordinary": 2556
+      },
+      "statistics": {
+        "AUROC": 0.5905681436908706,
+        "Brier": 0.2438675970467896,
+        "ordinary_high": 0.004694835680751174,
+        "equivalent_high": 0.008607198748043818,
+        "correct_high": 8,
+        "ordinary": 2556
+      }
+    },
+    "paired_AUROC": {
+      "lag_variability": [
+        0.13517651400491287,
+        0.15997799525373416
+      ],
+      "excursion_return": [
+        0.18378629344314884,
+        0.20839435303352016
+      ],
+      "dose_adjusted": [
+        0.18090228031377276,
+        0.2060650581895126
+      ],
+      "E": [
+        -0.002027035714548114,
+        0.0046686461142090765
+      ],
+      "EHR": [
+        0.002433073488750337,
+        0.01668396310745713
+      ],
+      "statistics": [
+        0.10018358717773519,
+        0.12131524584824198
+      ]
+    }
+  }
+}
