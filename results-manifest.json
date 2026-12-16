@@ -1,5 +1,5 @@
 {
-  "experiment_directories": 60,
+  "experiment_directories": 61,
   "file_hash_basis": "Git blob bytes (LF for normalized text)",
   "files": [
     {
@@ -1591,6 +1591,71 @@
       "file": "experiments/2026-12-12-three-dose-plans/horizons.csv",
       "bytes": 801,
       "sha256": "a1ae5c3cb0bd092b30fa779433a8010337ef39a1be291b4cc53641d3527c1002"
+    },
+    {
+      "file": "experiments/2026-12-16-identifiability-regions/PROTOCOL.md",
+      "bytes": 3203,
+      "sha256": "be12322ae9ace72bb8ebc57969a9c5797cfbc7c9fc5c8f84f9853c583d676a0d"
+    },
+    {
+      "file": "experiments/2026-12-16-identifiability-regions/README.md",
+      "bytes": 5627,
+      "sha256": "581f9b9e2fafb266f7183be2472c436ef330f78328011f7feac76058e438c363"
+    },
+    {
+      "file": "experiments/2026-12-16-identifiability-regions/contrast.json",
+      "bytes": 375320,
+      "sha256": "beadfed84cb7950c86861d95976fd22a570b8f7c189141d73dfc58fb5882d193"
+    },
+    {
+      "file": "experiments/2026-12-16-identifiability-regions/contrast.py",
+      "bytes": 1087,
+      "sha256": "61abc04ad96ed463a51a82ff1a05feba77eb09da9c53406bcdac6c26c1b49535"
+    },
+    {
+      "file": "experiments/2026-12-16-identifiability-regions/ehr.json",
+      "bytes": 7005,
+      "sha256": "ecd7e97b7b49e5dfc69da0be7e5f659df6aa9dd28dd8dabb5b6c9b12b99b19a2"
+    },
+    {
+      "file": "experiments/2026-12-16-identifiability-regions/history.csv",
+      "bytes": 1162,
+      "sha256": "370cbd9b75f6df5bd5ae84720b250a9c9e1bb3d9acf53b5fa03dbbe487fdcec3"
+    },
+    {
+      "file": "experiments/2026-12-16-identifiability-regions/region-II.csv",
+      "bytes": 11421,
+      "sha256": "9a27e17a693f7cbde9bc94b09e2cc7476fde1b69ff7c6795c23b70a4dbd8bc54"
+    },
+    {
+      "file": "experiments/2026-12-16-identifiability-regions/regions.pdf",
+      "bytes": 33952,
+      "sha256": "6a9c51940744b1ef7e4716168fcbe09cfd13048584696169fdc7118768a65bfa"
+    },
+    {
+      "file": "experiments/2026-12-16-identifiability-regions/regions.png",
+      "bytes": 207256,
+      "sha256": "e28c924c8db9abe11af732b9d7d045beb14e99fc7d51738c4508128c8955b145"
+    },
+    {
+      "file": "experiments/2026-12-16-identifiability-regions/replicate.json",
+      "bytes": 340735,
+      "sha256": "9260f37f98d3804a3387e93e021d1974f8c12ebc2f50062918890669f2dff6d1"
+    },
+    {
+      "file": "experiments/2026-12-16-identifiability-regions/report.py",
+      "bytes": 5485,
+      "sha256": "a2a4967a1a7bc48b64513c257d3ab8a3eb56b577c02d07728565f32f41bdb914"
+    },
+    {
+      "file": "experiments/2026-12-16-identifiability-regions/screen.json",
+      "bytes": 410673,
+      "sha256": "b7b15236d47fddbe97cd675fbee3b6f1c730b145acf202b27643c00201299662"
+    },
+    {
+      "file": "experiments/2026-12-16-identifiability-regions/sweep.py",
+      "bytes": 5072,
+      "sha256": "3c06a3dc47f23aee928101b45713319fa286e706394356364af1bd72469405db"
     },
     {
       "file": "experiments/2026-12-16-resiworld/README.md",
