@@ -1,5 +1,5 @@
 {
-  "experiment_directories": 61,
+  "experiment_directories": 62,
   "file_hash_basis": "Git blob bytes (LF for normalized text)",
   "files": [
     {
@@ -1916,6 +1916,126 @@
       "file": "experiments/2026-12-16-resiworld/verify.py",
       "bytes": 2033,
       "sha256": "f306d9352e3980d64ee2362187ef9e7b07d16b6b697ad23f104bb19b6634a5ae"
+    },
+    {
+      "file": "experiments/2026-12-17-resilience-feedback/PROTOCOL.md",
+      "bytes": 3738,
+      "sha256": "ef3b10f96fe911707abc5e245f1655ebac78621010d0dfb63f24fbd85da91df0"
+    },
+    {
+      "file": "experiments/2026-12-17-resilience-feedback/README.md",
+      "bytes": 7799,
+      "sha256": "5ec2ca9719cded8a4490d879d2d7c7cc631b927d182aadf5ebcf63681e0bf529"
+    },
+    {
+      "file": "experiments/2026-12-17-resilience-feedback/clinical.csv",
+      "bytes": 2880,
+      "sha256": "ef41a610db6cae4e7f75423ee0d818d58b54728e0cfe3862e100aa086b080be2"
+    },
+    {
+      "file": "experiments/2026-12-17-resilience-feedback/clinical.json",
+      "bytes": 61504,
+      "sha256": "4e119548f61add05753a2a2363d8d6cef8f68e6146e3a96f8414384550a60f9d"
+    },
+    {
+      "file": "experiments/2026-12-17-resilience-feedback/discovery.json",
+      "bytes": 899708,
+      "sha256": "c4e9aebb35f35f096634d82551eafc9ede2b8234f7321f6264709646863d511b"
+    },
+    {
+      "file": "experiments/2026-12-17-resilience-feedback/feedback.py",
+      "bytes": 1081,
+      "sha256": "8dc89da6329aeb09ba7d67d0218bfa9173c0618fa56a0a75a04ef6c11c2ff38d"
+    },
+    {
+      "file": "experiments/2026-12-17-resilience-feedback/matched1203.json",
+      "bytes": 19182,
+      "sha256": "7797f63a7fe801d6a23492cf48051d31014d43564a4d201243d761196c18349a"
+    },
+    {
+      "file": "experiments/2026-12-17-resilience-feedback/matched1204.json",
+      "bytes": 19197,
+      "sha256": "d677572b1050e082862497ce6f8fe3f78c62cde9441fa5a7956767edcc86d5dc"
+    },
+    {
+      "file": "experiments/2026-12-17-resilience-feedback/matched1205.json",
+      "bytes": 19195,
+      "sha256": "2ce70b06d43d710dbc6ca12cb898566135232b7121dff7428eefbe33424d26e2"
+    },
+    {
+      "file": "experiments/2026-12-17-resilience-feedback/recovery.pdf",
+      "bytes": 32405,
+      "sha256": "75553f414dd542c0ec710a84ef74ef29a2bca2b776f88196a30d63388a495865"
+    },
+    {
+      "file": "experiments/2026-12-17-resilience-feedback/recovery.png",
+      "bytes": 106924,
+      "sha256": "2192effeecdf404c161dec5160d8c135710f0511d7d6ac4e28eb57aac5a98b2c"
+    },
+    {
+      "file": "experiments/2026-12-17-resilience-feedback/replication.json",
+      "bytes": 902603,
+      "sha256": "28e8ce4e6028212de0ac4b4b358790dc3b0ce7a683dc0dc2d51e697890681b55"
+    },
+    {
+      "file": "experiments/2026-12-17-resilience-feedback/report.py",
+      "bytes": 4715,
+      "sha256": "5cd2d6e22168111e0e1a2ee3707cdd19f8ed4b7805536f7593ac53425a021ee6"
+    },
+    {
+      "file": "experiments/2026-12-17-resilience-feedback/resilience.py",
+      "bytes": 5742,
+      "sha256": "5e5515a35ace83b188c48ccc6269423cf95bcf462bf2c85176d8959cc21d3da0"
+    },
+    {
+      "file": "experiments/2026-12-17-resilience-feedback/sensitivity.py",
+      "bytes": 1467,
+      "sha256": "cdf0704beaddf2104c0f13ee1db4b1a9f58435db7b1a293632a03f2a4fafa2ed"
+    },
+    {
+      "file": "experiments/2026-12-17-resilience-feedback/sensitivity1.json",
+      "bytes": 274098,
+      "sha256": "63a0c5796d6a50118599b18f04a437bb75f86bfb502f00e6b5c2124463547cec"
+    },
+    {
+      "file": "experiments/2026-12-17-resilience-feedback/sensitivity2.json",
+      "bytes": 274198,
+      "sha256": "c5d5f71362cfc522b052897e6f90885eb535c79f7b4666a99d32c5fa09241282"
+    },
+    {
+      "file": "experiments/2026-12-17-resilience-feedback/sim_models.csv",
+      "bytes": 9619,
+      "sha256": "8d0bb68822cc3b8aecb2c4970ed2cab729ebced5c41221e21f1649ddc74e6bc7"
+    },
+    {
+      "file": "experiments/2026-12-17-resilience-feedback/status_check.py",
+      "bytes": 1434,
+      "sha256": "6388c04c67f101de1fe078e9f11a99d9b1ea3bef3b20add69a0262baca7f0c6b"
+    },
+    {
+      "file": "experiments/2026-12-17-resilience-feedback/syn1203.json",
+      "bytes": 19284,
+      "sha256": "292047a821859c385b23d8858fb1d7e26d1743a3c16d4daf0a26254b4160b9dc"
+    },
+    {
+      "file": "experiments/2026-12-17-resilience-feedback/syn1204.json",
+      "bytes": 19282,
+      "sha256": "8e9f4805f520f909aaaf54365b057ef0012263f805c2bb859e62751962484e9b"
+    },
+    {
+      "file": "experiments/2026-12-17-resilience-feedback/syn1205.json",
+      "bytes": 19299,
+      "sha256": "2b62abd2bf8a764b993b23373927afbb67a01d2ceb499ed229e1d030dbb2aeb3"
+    },
+    {
+      "file": "experiments/2026-12-17-resilience-feedback/withdrawal.csv",
+      "bytes": 1866,
+      "sha256": "e3becde245477cfd258e07860f394ef03f464932f26f8a6a4852271a85dfb969"
+    },
+    {
+      "file": "experiments/2026-12-17-resilience-feedback/withdrawal.json",
+      "bytes": 4559,
+      "sha256": "5b5041122f7782557ba17d50b721c868418496c3d7b7a933550360271527eb75"
     }
   ]
 }

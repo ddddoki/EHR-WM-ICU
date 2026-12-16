@@ -4,6 +4,10 @@
 
 [论文阶段总结](experiments/2026-12-05-full-revision/ICU%E5%BE%AA%E7%8E%AF%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B_%E9%98%B6%E6%AE%B5%E6%80%BB%E7%BB%93%E4%B8%8E%E5%9F%BA%E7%BA%BF%E5%AF%B9%E7%85%A7_2026-12-05.md) 记录当前 M1–M5 设计、各阶段主结果与论文结论。[M1–M5 基线报告](BASELINE_REPORT.md) 汇总各基线覆盖的任务、MIMIC 与 eICU 主指标、患者配对区间及 M5 的模拟对照。
 
+## 12 月 17 日 · 恢复力表型与代偿反馈
+
+原模拟网格 270 个条件中，3 个通过合并判据，均未通过逐方案检查。另 144 个探索性条件中发现 7 个有混合停药结局的候选。MIMIC-IV 减停药后，代偿分支使回升 Brier 从 0.21023 升至 0.21301，保留原模型。[实验报告和数据](experiments/2026-12-17-resilience-feedback/) · [恢复时间与配对区间](experiments/2026-12-17-resilience-feedback/recovery.png)
+
 ## 12 月 16 日 · 机制辨识与个体化预测
 
 双时间尺度模拟中，270 个有历史扰动和中间信号的条件里，15 个在两轮中均表现出机制难分、轨迹误差较低、个体化收益有限。另用新样本检验方案差值，仅 8 个条件达到相同的合并误差标准。真实队列没有机制标签，单独报告历史分层。[实验设计、复现代码与结果](experiments/2026-12-16-identifiability-regions/) · [结果图](experiments/2026-12-16-identifiability-regions/regions.png)
