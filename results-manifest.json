@@ -1,5 +1,5 @@
 {
-  "experiment_directories": 62,
+  "experiment_directories": 63,
   "file_hash_basis": "Git blob bytes (LF for normalized text)",
   "files": [
     {
@@ -1916,6 +1916,71 @@
       "file": "experiments/2026-12-16-resiworld/verify.py",
       "bytes": 2033,
       "sha256": "f306d9352e3980d64ee2362187ef9e7b07d16b6b697ad23f104bb19b6634a5ae"
+    },
+    {
+      "file": "experiments/2026-12-17-rebound-discrimination/PROTOCOL.md",
+      "bytes": 2112,
+      "sha256": "3b90c0bf25b006275ab1f5ec9300e8bacd7b3501fb19a47aaefba9317f100b5c"
+    },
+    {
+      "file": "experiments/2026-12-17-rebound-discrimination/README.md",
+      "bytes": 6976,
+      "sha256": "cf5934ed30566093e3e89326b990317a9ba1c360560a36b81adacebfc2308c8b"
+    },
+    {
+      "file": "experiments/2026-12-17-rebound-discrimination/checks.json",
+      "bytes": 22223,
+      "sha256": "1893cd3d8d19499a9759855f929df978b293b8e0ccb63036771b08420b7e633d"
+    },
+    {
+      "file": "experiments/2026-12-17-rebound-discrimination/diagnostic.py",
+      "bytes": 2769,
+      "sha256": "8bd0d9f6f2e8c9a9cdc24f18c0851893c6179acb5f270853d96ec800e238ef3a"
+    },
+    {
+      "file": "experiments/2026-12-17-rebound-discrimination/diagnostic_net.py",
+      "bytes": 3117,
+      "sha256": "85f11e98c42bd35e2369abb693818d5d3aa008eb0413b1278b1dc228c0cb1bce"
+    },
+    {
+      "file": "experiments/2026-12-17-rebound-discrimination/discrimination.pdf",
+      "bytes": 32279,
+      "sha256": "25c75d9a6262c5461b824990c6651070cc5a4f0cc0ad931cbfd0dc501c77d099"
+    },
+    {
+      "file": "experiments/2026-12-17-rebound-discrimination/discrimination.png",
+      "bytes": 100746,
+      "sha256": "02d2c8b94aefacb65ce3280e8cad51c98d88fa09996cfb3d18c82e607d162d41"
+    },
+    {
+      "file": "experiments/2026-12-17-rebound-discrimination/fit_models.py",
+      "bytes": 2269,
+      "sha256": "3538cc19868357f448371c3fd3b910609bcbdc140c871a0c52caa2bd06b19523"
+    },
+    {
+      "file": "experiments/2026-12-17-rebound-discrimination/metrics.json",
+      "bytes": 76308,
+      "sha256": "782006b462fd6cf1306a6624f9c92d5628119385f8a9c63cd04781f3e59d122e"
+    },
+    {
+      "file": "experiments/2026-12-17-rebound-discrimination/paired.py",
+      "bytes": 2162,
+      "sha256": "9edb9fd00f925a0864ec90bc40521d4a788f010643cca404bbf8386b6473a381"
+    },
+    {
+      "file": "experiments/2026-12-17-rebound-discrimination/rebound.py",
+      "bytes": 3097,
+      "sha256": "d7dda428ca25f2dc5f6d12c2c39739238655f1ad7c52d8e2589984bcb21121fb"
+    },
+    {
+      "file": "experiments/2026-12-17-rebound-discrimination/scores.csv",
+      "bytes": 29175,
+      "sha256": "d589ca36e94e0e130e941b39c060f3d739dc2d8c83ec75e0d0353b2d91f4cb7c"
+    },
+    {
+      "file": "experiments/2026-12-17-rebound-discrimination/tables.py",
+      "bytes": 2900,
+      "sha256": "2a02bc15769070423988f4a731815c956eba4fc7706c004dcdc49f61fc32af76"
     },
     {
       "file": "experiments/2026-12-17-resilience-feedback/PROTOCOL.md",
