@@ -4,6 +4,10 @@
 
 [论文阶段总结](experiments/2026-12-05-full-revision/ICU%E5%BE%AA%E7%8E%AF%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B_%E9%98%B6%E6%AE%B5%E6%80%BB%E7%BB%93%E4%B8%8E%E5%9F%BA%E7%BA%BF%E5%AF%B9%E7%85%A7_2026-12-05.md) 记录当前 M1–M5 设计、各阶段主结果与论文结论。[M1–M5 基线报告](BASELINE_REPORT.md) 汇总各基线覆盖的任务、MIMIC 与 eICU 主指标、患者配对区间及 M5 的模拟对照。
 
+## 12 月 17 日 · 患者内恢复状态纵向更新
+
+在三变量逻辑回归基础上加入既往调药反应，总体 AUROC 从 0.73227 升至 0.73429，严格匹配判别率从 73.29% 降至 71.57%。仅用历史背景的对照 AUROC 为 0.73446。尚未发现纵向血压响应的独立增益。[方法与结果](experiments/2026-12-17-longitudinal-recovery/) · [模型对照表](experiments/2026-12-17-longitudinal-recovery/scorecard.csv)
+
 ## 12 月 17 日 · 患者内动态恢复力排序
 
 在严格匹配的 188 名患者、657 对事件上，加入排序损失的动态模型判别率为 72.82%，关闭排序为 72.64%，三变量逻辑回归为 73.29%。排序损失尚未显示稳定收益。[结果和方法](experiments/2026-12-17-within-patient-ranking/) · [配对判别图](experiments/2026-12-17-within-patient-ranking/rank.png)

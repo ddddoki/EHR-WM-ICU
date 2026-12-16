@@ -1,5 +1,5 @@
 {
-  "experiment_directories": 64,
+  "experiment_directories": 65,
   "file_hash_basis": "Git blob bytes (LF for normalized text)",
   "files": [
     {
@@ -1916,6 +1916,81 @@
       "file": "experiments/2026-12-16-resiworld/verify.py",
       "bytes": 2033,
       "sha256": "f306d9352e3980d64ee2362187ef9e7b07d16b6b697ad23f104bb19b6634a5ae"
+    },
+    {
+      "file": "experiments/2026-12-17-longitudinal-recovery/PROTOCOL.md",
+      "bytes": 2286,
+      "sha256": "c5f5b10f809b66c4139255e5f3f6008f235720b052c6f2944d6560611537667c"
+    },
+    {
+      "file": "experiments/2026-12-17-longitudinal-recovery/README.md",
+      "bytes": 6432,
+      "sha256": "db665f377a2ccad197406a1d323d3d7e40da497b5dea31a14845712243bb3309"
+    },
+    {
+      "file": "experiments/2026-12-17-longitudinal-recovery/diagnose.py",
+      "bytes": 1309,
+      "sha256": "8c186fb8abaf7e90d6148d7fa491b3fd72b1c2b7ec985529f589ba0cfebf84a4"
+    },
+    {
+      "file": "experiments/2026-12-17-longitudinal-recovery/evaluate.py",
+      "bytes": 3185,
+      "sha256": "6fd16a395b69ace40fe912692dedcd58832197e9d77592a9af088141eff9dfce"
+    },
+    {
+      "file": "experiments/2026-12-17-longitudinal-recovery/extract.py",
+      "bytes": 1402,
+      "sha256": "898cedc03ba137d0bf9641c055e5e2cbabeb74ae6c800e322bf470ac5170dc5c"
+    },
+    {
+      "file": "experiments/2026-12-17-longitudinal-recovery/fit.py",
+      "bytes": 4083,
+      "sha256": "255b35ce02437a55b3a3c732b8187709c7f2c08f2386bd3403887df54f41fd2c"
+    },
+    {
+      "file": "experiments/2026-12-17-longitudinal-recovery/memory.py",
+      "bytes": 2719,
+      "sha256": "7830c4eb65d5024731d9ee7ebf2d1ff338972607c93d60f9dd8c265d958f31be"
+    },
+    {
+      "file": "experiments/2026-12-17-longitudinal-recovery/past.py",
+      "bytes": 1657,
+      "sha256": "a0e60d069060c7282668aa498d9ab6cbe5fe78766c77932e4c55b798a343094b"
+    },
+    {
+      "file": "experiments/2026-12-17-longitudinal-recovery/predict.py",
+      "bytes": 1529,
+      "sha256": "f9a88f3d05da6214ca9fc4dd87c054dc86914d5f9752208183853fb25050a594"
+    },
+    {
+      "file": "experiments/2026-12-17-longitudinal-recovery/response_only.json",
+      "bytes": 7625,
+      "sha256": "c32de508ab035ba52b9e3ced36368e2986a5f7fb916b0f06b9dda6da39a790e9"
+    },
+    {
+      "file": "experiments/2026-12-17-longitudinal-recovery/results.json",
+      "bytes": 55489,
+      "sha256": "7f3a136b456790513f31a8b53c114524e75b198128154af3f53100c2116f8199"
+    },
+    {
+      "file": "experiments/2026-12-17-longitudinal-recovery/scorecard.csv",
+      "bytes": 2411,
+      "sha256": "209057c1a0776713dca2400f09b82727592feca525859e34d723cc454b2ddcff"
+    },
+    {
+      "file": "experiments/2026-12-17-longitudinal-recovery/selection.json",
+      "bytes": 1736,
+      "sha256": "c309e996ede7208dcb28ad41ccc32174a7cf54cc2cd14a510b8fa4d2fbec210b"
+    },
+    {
+      "file": "experiments/2026-12-17-longitudinal-recovery/table.py",
+      "bytes": 734,
+      "sha256": "127d1be04f561d4c7a7469f21484abf4ecc4648434e93183ce902ebabffafd8c"
+    },
+    {
+      "file": "experiments/2026-12-17-longitudinal-recovery/validate.py",
+      "bytes": 767,
+      "sha256": "ee1ec4379eb01742dbac813b06b63c8d70279bbbbac1678b0ec3696687669a42"
     },
     {
       "file": "experiments/2026-12-17-rebound-discrimination/PROTOCOL.md",
