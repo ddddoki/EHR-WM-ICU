@@ -1,5 +1,5 @@
 {
-  "experiment_directories": 63,
+  "experiment_directories": 64,
   "file_hash_basis": "Git blob bytes (LF for normalized text)",
   "files": [
     {
@@ -2101,6 +2101,96 @@
       "file": "experiments/2026-12-17-resilience-feedback/withdrawal.json",
       "bytes": 4559,
       "sha256": "5b5041122f7782557ba17d50b721c868418496c3d7b7a933550360271527eb75"
+    },
+    {
+      "file": "experiments/2026-12-17-within-patient-ranking/PROTOCOL.md",
+      "bytes": 3048,
+      "sha256": "a7991e29a6e410cfd9a87e5a93d1de1c71f3603bb66d3b1b1b47753b701584c2"
+    },
+    {
+      "file": "experiments/2026-12-17-within-patient-ranking/README.md",
+      "bytes": 6540,
+      "sha256": "8bb3b8bc8360119fcfd42f845c1b02db181ed057dceaddcd1b7caf06289b94fc"
+    },
+    {
+      "file": "experiments/2026-12-17-within-patient-ranking/concordance.py",
+      "bytes": 1150,
+      "sha256": "91d511eb9da86b4b54b1d37ed9c0b1a9548dc5f88a63c8b6d63ec502b623134d"
+    },
+    {
+      "file": "experiments/2026-12-17-within-patient-ranking/counts.json",
+      "bytes": 2453,
+      "sha256": "952b3934cf4f7a43bc95c61891834ab6a219a2fd63a60635a598e50db1034e56"
+    },
+    {
+      "file": "experiments/2026-12-17-within-patient-ranking/more.py",
+      "bytes": 1610,
+      "sha256": "7d12725abb03f8b9578fc7010479bf047438e6a2cd330c0ee88d53930276950a"
+    },
+    {
+      "file": "experiments/2026-12-17-within-patient-ranking/paired.csv",
+      "bytes": 7345,
+      "sha256": "67b22a3c7a8416beace7734f8e61af8aee9a3341e8c039dee6455349c66d0caa"
+    },
+    {
+      "file": "experiments/2026-12-17-within-patient-ranking/paired.py",
+      "bytes": 2162,
+      "sha256": "9edb9fd00f925a0864ec90bc40521d4a788f010643cca404bbf8386b6473a381"
+    },
+    {
+      "file": "experiments/2026-12-17-within-patient-ranking/pairing.py",
+      "bytes": 1522,
+      "sha256": "0fa7bb8a5698aca1107309559fceb469415db8263bd0702be2cb507097e1b5b6"
+    },
+    {
+      "file": "experiments/2026-12-17-within-patient-ranking/rank.pdf",
+      "bytes": 28278,
+      "sha256": "38219023d48b458d25065b595589f6e17622ef3c9324fe14f57e99d88c94125f"
+    },
+    {
+      "file": "experiments/2026-12-17-within-patient-ranking/rank.png",
+      "bytes": 114274,
+      "sha256": "db846c219ca487c8001a9ee248000a5473420e0ccdeab83bfd40ad6e8fb9019d"
+    },
+    {
+      "file": "experiments/2026-12-17-within-patient-ranking/rank.py",
+      "bytes": 1909,
+      "sha256": "41dd5ce827b64a7df5fa311e5ca8fa1c1fa5a558bccf80ba27aff0c7f09c50be"
+    },
+    {
+      "file": "experiments/2026-12-17-within-patient-ranking/report.py",
+      "bytes": 2924,
+      "sha256": "22538deba1caf4e9ce72e5a425f0956257e25eb6d922c0d6dbfc10d39df35c47"
+    },
+    {
+      "file": "experiments/2026-12-17-within-patient-ranking/results.json",
+      "bytes": 64496,
+      "sha256": "b904020617503113bdae3b1a2d2109d276073454096ad945535e55b5037ca8f5"
+    },
+    {
+      "file": "experiments/2026-12-17-within-patient-ranking/scorecard.csv",
+      "bytes": 2920,
+      "sha256": "b537df88d2b1f69bb2e84c226ec94cb820d13b6ce2f5cab9e03e8e5e0f98b46c"
+    },
+    {
+      "file": "experiments/2026-12-17-within-patient-ranking/select_dev.py",
+      "bytes": 1271,
+      "sha256": "b7906b1be0f895df669289f5c8f8999db1f68cbff87d01ccdc9823ccf24d4f4c"
+    },
+    {
+      "file": "experiments/2026-12-17-within-patient-ranking/selection.json",
+      "bytes": 3261,
+      "sha256": "4e882d84a7312d582f65d3c398ca339751bdcc8039aed4efcc76d23e68cc4051"
+    },
+    {
+      "file": "experiments/2026-12-17-within-patient-ranking/sensitivity.json",
+      "bytes": 37674,
+      "sha256": "f8d8317dc195b4362958a7a1e33a0d2ba3146c02c57b828f676841f232000415"
+    },
+    {
+      "file": "experiments/2026-12-17-within-patient-ranking/train.py",
+      "bytes": 2589,
+      "sha256": "9c8aa3bc5c4d814bd313c1e59ecb9f1a730c2d6d9e4aebe6e9b3e2e09f170ca6"
     }
   ]
 }

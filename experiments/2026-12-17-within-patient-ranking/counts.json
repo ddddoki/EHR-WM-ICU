@@ -1,0 +1,132 @@
+{
+  "dev": {
+    "all": {
+      "patients": 742,
+      "pairs": 6031,
+      "events": 3735,
+      "candidates": 13557,
+      "maximum": 210
+    },
+    "separate": {
+      "patients": 688,
+      "pairs": 5607,
+      "events": 3514,
+      "candidates": 12215,
+      "maximum": 210
+    },
+    "same": {
+      "patients": 585,
+      "pairs": 4367,
+      "events": 2967,
+      "candidates": 9544,
+      "maximum": 200
+    },
+    "matched": {
+      "patients": 368,
+      "pairs": 1313,
+      "events": 1478,
+      "candidates": 3056,
+      "maximum": 65
+    },
+    "one_use": {
+      "patients": 311,
+      "pairs": 425,
+      "events": 850,
+      "candidates": 1034,
+      "maximum": 8
+    },
+    "long": {
+      "patients": 515,
+      "pairs": 4381,
+      "events": 2799,
+      "candidates": 9443,
+      "maximum": 203
+    },
+    "matched_long": {
+      "patients": 247,
+      "pairs": 960,
+      "events": 1064,
+      "candidates": 2171,
+      "maximum": 62
+    },
+    "clean": {
+      "patients": 54,
+      "pairs": 74,
+      "events": 128,
+      "candidates": 174,
+      "maximum": 4
+    },
+    "overlap": {
+      "patients": 257,
+      "pairs": 424,
+      "events": 698,
+      "candidates": 1342,
+      "maximum": 12
+    }
+  },
+  "reserved": {
+    "all": {
+      "patients": 387,
+      "pairs": 3188,
+      "events": 1950,
+      "candidates": 6932,
+      "maximum": 120
+    },
+    "separate": {
+      "patients": 362,
+      "pairs": 2997,
+      "events": 1862,
+      "candidates": 6371,
+      "maximum": 119
+    },
+    "same": {
+      "patients": 321,
+      "pairs": 2401,
+      "events": 1612,
+      "candidates": 5137,
+      "maximum": 119
+    },
+    "matched": {
+      "patients": 188,
+      "pairs": 657,
+      "events": 773,
+      "candidates": 1540,
+      "maximum": 26
+    },
+    "one_use": {
+      "patients": 161,
+      "pairs": 209,
+      "events": 418,
+      "candidates": 526,
+      "maximum": 5
+    },
+    "long": {
+      "patients": 270,
+      "pairs": 2278,
+      "events": 1478,
+      "candidates": 4886,
+      "maximum": 115
+    },
+    "matched_long": {
+      "patients": 133,
+      "pairs": 443,
+      "events": 558,
+      "candidates": 1089,
+      "maximum": 23
+    },
+    "clean": {
+      "patients": 35,
+      "pairs": 50,
+      "events": 85,
+      "candidates": 113,
+      "maximum": 4
+    },
+    "overlap": {
+      "patients": 108,
+      "pairs": 191,
+      "events": 305,
+      "candidates": 561,
+      "maximum": 17
+    }
+  }
+}
