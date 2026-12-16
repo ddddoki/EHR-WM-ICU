@@ -1,0 +1,110 @@
+{
+  "raw": {
+    "correctness_auc": 0.6242803780414022,
+    "brier": 0.24782802405581064,
+    "coverage": {
+      "0.05": {
+        "matched_error": 0.1171875,
+        "fixed_kept": 105,
+        "fixed_error": 0.12380952380952381,
+        "equivalent_kept": 40
+      },
+      "0.1": {
+        "matched_error": 0.1484375,
+        "fixed_kept": 205,
+        "fixed_error": 0.13658536585365855,
+        "equivalent_kept": 116
+      },
+      "0.2": {
+        "matched_error": 0.1761252446183953,
+        "fixed_kept": 439,
+        "fixed_error": 0.15945330296127558,
+        "equivalent_kept": 320
+      },
+      "0.5": {
+        "matched_error": 0.2777777777777778,
+        "fixed_kept": 1154,
+        "fixed_error": 0.25823223570190645,
+        "equivalent_kept": 1078
+      }
+    }
+  },
+  "margin": {
+    "correctness_auc": 0.6242803780414022,
+    "brier": 0.2419025222184775,
+    "coverage": {
+      "0.05": {
+        "matched_error": 0.1171875,
+        "fixed_kept": 105,
+        "fixed_error": 0.12380952380952381,
+        "equivalent_kept": 40
+      },
+      "0.1": {
+        "matched_error": 0.1484375,
+        "fixed_kept": 205,
+        "fixed_error": 0.13658536585365855,
+        "equivalent_kept": 116
+      },
+      "0.2": {
+        "matched_error": 0.1761252446183953,
+        "fixed_kept": 439,
+        "fixed_error": 0.15945330296127558,
+        "equivalent_kept": 320
+      },
+      "0.5": {
+        "matched_error": 0.2777777777777778,
+        "fixed_kept": 1154,
+        "fixed_error": 0.25823223570190645,
+        "equivalent_kept": 1078
+      }
+    }
+  },
+  "selector": {
+    "correctness_auc": 0.619560857362932,
+    "brier": 0.24244828830803683,
+    "coverage": {
+      "0.05": {
+        "matched_error": 0.125,
+        "fixed_kept": 138,
+        "fixed_error": 0.1376811594202898,
+        "equivalent_kept": 38
+      },
+      "0.1": {
+        "matched_error": 0.15625,
+        "fixed_kept": 228,
+        "fixed_error": 0.14035087719298245,
+        "equivalent_kept": 142
+      },
+      "0.2": {
+        "matched_error": 0.20743639921722112,
+        "fixed_kept": 489,
+        "fixed_error": 0.20449897750511248,
+        "equivalent_kept": 374
+      },
+      "0.5": {
+        "matched_error": 0.2801251956181534,
+        "fixed_kept": 1202,
+        "fixed_error": 0.2653910149750416,
+        "equivalent_kept": 1114
+      }
+    }
+  },
+  "paired_ci": {
+    "0.05": [
+      -0.0390625,
+      0.0625
+    ],
+    "0.1": [
+      -0.02734375,
+      0.03515625
+    ],
+    "0.2": [
+      0.0019569471624266144,
+      0.050880626223091974
+    ],
+    "0.5": [
+      -0.010954616588419452,
+      0.016431924882629123
+    ]
+  }
+}

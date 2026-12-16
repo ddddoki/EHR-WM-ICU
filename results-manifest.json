@@ -1,5 +1,5 @@
 {
-  "experiment_directories": 58,
+  "experiment_directories": 60,
   "file_hash_basis": "Git blob bytes (LF for normalized text)",
   "files": [
     {
@@ -1576,6 +1576,281 @@
       "file": "experiments/2026-12-07-resilience-readouts/verification.json",
       "bytes": 1233,
       "sha256": "834d63891197336ba68807d2285f45732c4d349b5cace884e648d73ff30d6567"
+    },
+    {
+      "file": "experiments/2026-12-12-three-dose-plans/README.md",
+      "bytes": 4386,
+      "sha256": "f5a479d1ff9e2191ff19513e1976dde0ea77f9f78cb603e97c588b9eedbee568"
+    },
+    {
+      "file": "experiments/2026-12-12-three-dose-plans/cohort_zh.png",
+      "bytes": 561027,
+      "sha256": "b9ed8c17138169abce702471b795b5c6df39e10dd9e6509652473087f44c757a"
+    },
+    {
+      "file": "experiments/2026-12-12-three-dose-plans/horizons.csv",
+      "bytes": 801,
+      "sha256": "a1ae5c3cb0bd092b30fa779433a8010337ef39a1be291b4cc53641d3527c1002"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/README.md",
+      "bytes": 2283,
+      "sha256": "d1aed1dcaba32945d853a15578b14e104999a49f05dcddad994545fddb1b7bf4"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/feedback/README.md",
+      "bytes": 7300,
+      "sha256": "9980d6ee9ddfa4ca0423b081ba47c3dd1b46f80ffe22b6bd3beb58d41784bff1"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/feedback/check_map.json",
+      "bytes": 21955,
+      "sha256": "8d95deabe8fbf008a8c736301f466ab6c6fb45c49cf00b9ff58ac1142cb68e11"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/feedback/check_recovery.json",
+      "bytes": 12702,
+      "sha256": "f9abbdb28b2c351eb0e453d9865299b05f32e4fd71ad4c0ebc4cc47633749801"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/feedback/equal_recovery.json",
+      "bytes": 20179,
+      "sha256": "e6b191eb59b9ac0d44dc4b798cdf23bb89d0fbe9b895fb89fe74669567c67ac1"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/feedback/map.json",
+      "bytes": 41423,
+      "sha256": "b2bdb47d898934f43aba2b1e103b20d3d3623468ae4684335d9318c83b784140"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/feedback/recovery.json",
+      "bytes": 32146,
+      "sha256": "c27bfcd9353036715e3870a630cff50d66758f4129e57606af19d6dd9e0a36d6"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/feedback/risk.json",
+      "bytes": 36293,
+      "sha256": "fb1af95c72363c2acaff4e13db4a77c15354dfb3fcaf2d007abb799e09a5569c"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/feedback/routed.json",
+      "bytes": 10917,
+      "sha256": "97bb65e312dfa9ab08ecda9308d01ba7de99171d339174503e616fc4b3108845"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/feedback/transfer.json",
+      "bytes": 8384,
+      "sha256": "400e46533830d37b6d63a13666b24be1835984262fc5ed24d82fef47844cd3ee"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/five-directions/README.md",
+      "bytes": 9707,
+      "sha256": "9a052c688173bced2c45c1a3e337a5ad0c1a66b32483f277f999b9ef493fe37a"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/five-directions/d_scores.json",
+      "bytes": 1941,
+      "sha256": "6166ae3dcfcd3868b4102718b0e6c90ffcdd8cdbcb1315e853b3274113be9809"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/five-directions/phase.json",
+      "bytes": 11324,
+      "sha256": "573db6cb1f24e55ff26e14153568fbfb285cde5cf9780ace309da082d1f244ec"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/five-directions/plot.py",
+      "bytes": 3695,
+      "sha256": "6775310a3c57ad23bc74bde5de0d571ca73909ef0cb9e2b3d60ad65ab6907c06"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/five-directions/r_scores.json",
+      "bytes": 1060,
+      "sha256": "1fa0b2a6a7563acbb0ed3514f4389f7b05d2b51bc0ec16abbf887b6eeb7a32c6"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/five-directions/reliability.pdf",
+      "bytes": 43111,
+      "sha256": "5d831737bdac552b93af68ec990d1f1b060ab6c822a0ce67dc8c4ecce3b40848"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/five-directions/reliability.png",
+      "bytes": 274804,
+      "sha256": "b43b279f48f45fcf2dd8debf4f151e7c8fe74e2e8e761d8196a372a15890d7a0"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/five-directions/scores.json",
+      "bytes": 283263,
+      "sha256": "a0f07c5648d07dcb85ce9aa8fccb43ce2a60b8ac89f90f2b3c2ad35f48c05fb7"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/five-directions/selector.json",
+      "bytes": 2635,
+      "sha256": "841868c3d4670bdb11468975296a9059e0dbb2f4c07b0d8240c2252c5a4f12c2"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/hierarchical/README.md",
+      "bytes": 7034,
+      "sha256": "a5eaed6ee84511501af0d0255623c53b078bb46373be7bbe7f15f5cee9102ecb"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/hierarchical/auc_delta.json",
+      "bytes": 367,
+      "sha256": "31229dbba40cd945edc3773bbcf420a09f7f549b35b60671e007107f65d9115a"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/hierarchical/audit.json",
+      "bytes": 8870,
+      "sha256": "1dfa5451db1b0987e6df74b8b53a343337e90952bc7b6741669fe3a8ad4ccfcd"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/hierarchical/delta.json",
+      "bytes": 8706,
+      "sha256": "7881becaa2225bc4eb9e8f3fe96ab916291d396cf28f709a4179f36e6f19dfb9"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/hierarchical/direct.json",
+      "bytes": 22880,
+      "sha256": "7bdefdfe784729b8ae8b01b88a8312f66875ed1bfca9a28d1e8830c6e5dc09ac"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/hierarchical/drop.json",
+      "bytes": 10682,
+      "sha256": "cdf9855f7f72ef931e6017b67c76529eaedd818e828413e073dd304a15502b1a"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/hierarchical/late.json",
+      "bytes": 12342,
+      "sha256": "195887ed749da0cd65013564ffa264cc733cda10c8eb894a9edb57ee5720b686"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/hierarchical/map.json",
+      "bytes": 17631,
+      "sha256": "6deee9a763ec664a3c4de56f770f0fb0f83dfd5e1530b65cb2e83984a896f290"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/hierarchical/recover.json",
+      "bytes": 15126,
+      "sha256": "f5284dac3eaabf2a1cc3a1b6fee71f56e15e2c604c8933d397dafb5d8d450647"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/hierarchical/risk.json",
+      "bytes": 21668,
+      "sha256": "80452c36088348e15b64b604b1ddbeb660ce4c9b2387e055b12e6dec16747e77"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/path-audit/README.md",
+      "bytes": 4231,
+      "sha256": "fa10a13a12b67c4f622c5440f71e4588df9db46193bec25b12ad2467ffcd39d7"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/path-audit/coverage.json",
+      "bytes": 7102,
+      "sha256": "9fd3dedfdc3b85b3ae1e2f4c1140898ed95c3b8522417c7b214310cd8c58324c"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/path-audit/oracle.json",
+      "bytes": 356928,
+      "sha256": "2b4c8df20625fbc987e638788896aa660f45f25afa4bf6d94e89cd288230fa85"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/path-audit/summary.json",
+      "bytes": 52377,
+      "sha256": "7458148a201ef9d0c2b23917b0fc8a67e1fdbe402ca846c7e8ebbe18752cd87a"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/response/README.md",
+      "bytes": 7957,
+      "sha256": "3d7ec8e46472be86bf3da3569f416171873e02ea7ec9e031878bd89efbe5ff99"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/response/d_early.json",
+      "bytes": 10536,
+      "sha256": "a7303c566ccf2311351c221c92470ca8287bad35eb639fc1333b974a2b2dea8d"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/response/d_scores.json",
+      "bytes": 17794,
+      "sha256": "70c818c4565c783f7e9cfbb0c368abee7ea4cb5299d38294836c64fa01c50b97"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/response/map_scores.json",
+      "bytes": 96741,
+      "sha256": "3929a4a11706aba872f4f748e2d7a8df1cc49cf7fa8e459a129438788284668b"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/response/proximal.json",
+      "bytes": 19582,
+      "sha256": "017f2319865c584d11237aa7ce1f3066a60c7b38f453f348a11ebd5f387ac7cd"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/response/proximal_strong.json",
+      "bytes": 26063,
+      "sha256": "664de916dfa5218f94315816a9312f4a5ba323a678b1e8d839d93c356b46835a"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/response/r_direct.json",
+      "bytes": 2054,
+      "sha256": "56405ec75352ed3064db3de98f54912d7c5a4d873c6b1080b4f324defa4b0dda"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/response/r_scores.json",
+      "bytes": 9612,
+      "sha256": "9b25e6b7b92dade020303b19071cab71ae2c3d22e46b4c92c0493416c0c6d9ad"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/response/robust_scores.json",
+      "bytes": 147766,
+      "sha256": "8002d88cbdfb700099310ee6a30e5ec2fd9b9ee0830962c5afdc92417c3d13bf"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/triad/README.md",
+      "bytes": 6347,
+      "sha256": "c162e79c707657eff404909974186a17ee14dead823791ccec46e14241181ec1"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/triad/ap_ci.json",
+      "bytes": 552,
+      "sha256": "0a356b67dce9ce6693db0b448c1029fc03f823aeccad1c5f1177b57668f57af0"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/triad/delta_eval.json",
+      "bytes": 3890,
+      "sha256": "f4dbe6bf800f96771c39c3d4580662123536da17848a5c1db69c1dcdb6798406"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/triad/drop_eval.json",
+      "bytes": 4893,
+      "sha256": "efb2663b1ea56fd34549e0c1f9700bcc16e8c22cc3b5dfebba8197be70a2e25e"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/triad/map_eval.json",
+      "bytes": 13365,
+      "sha256": "25d8117eed0cbcf980ab8524a1275237d41d0f2d5b9041db2b0dd59fe75e75d4"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/triad/recovery_eval.json",
+      "bytes": 4861,
+      "sha256": "b892444929c68f6fca0ce2a9d091378058401d3b429b9ee414637e5a256d70ab"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/triad/recovery_orig_eval.json",
+      "bytes": 4869,
+      "sha256": "d6c350c28fae04da93e76f80bcfda7972389bfe9399cf97e94b8797f4beea09f"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/triad/risk_eval.json",
+      "bytes": 9850,
+      "sha256": "b26db32c697657a1cd5b22bfbc1c18a723587f302ac14a863a68f227ae3dd050"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/triad/shrink.json",
+      "bytes": 13119,
+      "sha256": "717b0499c215bcc343eb0bd57d79419923b13f743c10cf9cfb04abb96c418eb3"
+    },
+    {
+      "file": "experiments/2026-12-16-resiworld/verify.py",
+      "bytes": 2033,
+      "sha256": "f306d9352e3980d64ee2362187ef9e7b07d16b6b697ad23f104bb19b6634a5ae"
     }
   ]
 }
