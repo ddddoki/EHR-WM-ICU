@@ -1,5 +1,5 @@
 {
-  "experiment_directories": 65,
+  "experiment_directories": 66,
   "file_hash_basis": "Git blob bytes (LF for normalized text)",
   "files": [
     {
@@ -1916,6 +1916,66 @@
       "file": "experiments/2026-12-16-resiworld/verify.py",
       "bytes": 2033,
       "sha256": "f306d9352e3980d64ee2362187ef9e7b07d16b6b697ad23f104bb19b6634a5ae"
+    },
+    {
+      "file": "experiments/2026-12-17-intervention-aware-recovery/PROTOCOL.md",
+      "bytes": 2430,
+      "sha256": "0ff47d6ddecbb91adf384094c7891721b6c6e377f529caa4030e3094712e7343"
+    },
+    {
+      "file": "experiments/2026-12-17-intervention-aware-recovery/README.md",
+      "bytes": 5466,
+      "sha256": "18e522b75315d233d65a82cbb795a4a51d3e4a5fd724fb1731f43590a7e3b284"
+    },
+    {
+      "file": "experiments/2026-12-17-intervention-aware-recovery/matched.png",
+      "bytes": 68575,
+      "sha256": "0b039e9879a09e982288e36f387abc92b687b7582203fbbe362190fa66211bfe"
+    },
+    {
+      "file": "experiments/2026-12-17-intervention-aware-recovery/offsets.py",
+      "bytes": 589,
+      "sha256": "ed4269061cd6845da2d99c4d2b8051d8fbd2113ded519e6c36a2ae1d5d1892b2"
+    },
+    {
+      "file": "experiments/2026-12-17-intervention-aware-recovery/rebuild.py",
+      "bytes": 3250,
+      "sha256": "3761b9ffff87edb12077a192c886b5c249f6826b4ffe0c61a552d342b24fd5e2"
+    },
+    {
+      "file": "experiments/2026-12-17-intervention-aware-recovery/replay.py",
+      "bytes": 4099,
+      "sha256": "8f5059eb4cb5bba12dda8da8c05455275b12efb7424392d6516f011e1bf02713"
+    },
+    {
+      "file": "experiments/2026-12-17-intervention-aware-recovery/report.py",
+      "bytes": 2332,
+      "sha256": "a015b342fde13d8b0d0fe060ddd33e40cf18993065da3edbf8c113bdc5505c9b"
+    },
+    {
+      "file": "experiments/2026-12-17-intervention-aware-recovery/results.json",
+      "bytes": 52733,
+      "sha256": "851898e2bc57082a6d5a22d50d81776ffd2fc73906b5dbc9e843224cedac6a27"
+    },
+    {
+      "file": "experiments/2026-12-17-intervention-aware-recovery/scorecard.csv",
+      "bytes": 2459,
+      "sha256": "ac00118f6895cca83148931fcfb44fe628379b8ca268acb4525aab613855dc94"
+    },
+    {
+      "file": "experiments/2026-12-17-intervention-aware-recovery/sensitivity.json",
+      "bytes": 7518,
+      "sha256": "264631b2cfec90ee56c15849deae9ab2dded144b71644c086b186cc7f1df8825"
+    },
+    {
+      "file": "experiments/2026-12-17-intervention-aware-recovery/sensitivity.py",
+      "bytes": 2147,
+      "sha256": "783ec1c464a9192d9bd5b62182ed1ae8dcdb4658386c1a2aabace7999af26a09"
+    },
+    {
+      "file": "experiments/2026-12-17-intervention-aware-recovery/study.py",
+      "bytes": 5105,
+      "sha256": "ec2dfb211cd2be2e4889fa9f62a5c0f798e8e94e7a6c2bb035cb50ffeb386f90"
     },
     {
       "file": "experiments/2026-12-17-longitudinal-recovery/PROTOCOL.md",
