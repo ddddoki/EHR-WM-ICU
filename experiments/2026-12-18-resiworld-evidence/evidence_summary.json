@@ -1,0 +1,76 @@
+{
+  "stable_drift": [
+    -1.776528500265102,
+    -3.357155553831837,
+    0.15771956443679006,
+    -1.6739568553569033,
+    1.1774180349114078,
+    1.1511052246559903
+  ],
+  "noise_pool": 6.841812055964116,
+  "log_dose_gain": 5.207179463451599,
+  "train_stable_pairs": 265831,
+  "train_episodes": 94021,
+  "partitions": {
+    "train": {
+      "origins": 43433,
+      "sigma_q": [
+        5.131191668135599,
+        6.851531511664511,
+        12.355092624796818
+      ],
+      "stable_three_plus": 35749,
+      "recent_any": 8763,
+      "recent_paired": 9434,
+      "rounded_collision": 1384,
+      "n_positive": 31728,
+      "two_plus": 16897,
+      "large": 8951,
+      "chosen_pairs": 54734,
+      "per_origin_mean": 1.2601938618101443,
+      "delayed_med": 30412,
+      "delayed_map": 53391,
+      "mean_tv_proxy": 0.06043262779712677
+    },
+    "selection": {
+      "origins": 782,
+      "sigma_q": [
+        5.15986391110881,
+        6.698006548325446,
+        11.074085986055778
+      ],
+      "stable_three_plus": 705,
+      "recent_any": 159,
+      "recent_paired": 175,
+      "rounded_collision": 26,
+      "n_positive": 588,
+      "two_plus": 328,
+      "large": 200,
+      "chosen_pairs": 1069,
+      "per_origin_mean": 1.367007672634271,
+      "delayed_med": 616,
+      "delayed_map": 1035,
+      "mean_tv_proxy": 0.07166855782270432
+    },
+    "reserved_before_mask": {
+      "origins": 23060,
+      "sigma_q": [
+        5.0798246780391905,
+        6.841812055964116,
+        12.247696763377578
+      ],
+      "stable_three_plus": 19041,
+      "recent_any": 4611,
+      "recent_paired": 4970,
+      "rounded_collision": 703,
+      "n_positive": 17164,
+      "two_plus": 9240,
+      "large": 4792,
+      "chosen_pairs": 29591,
+      "per_origin_mean": 1.2832176929748482,
+      "delayed_med": 16525,
+      "delayed_map": 28773,
+      "mean_tv_proxy": 0.06071823835372925
+    }
+  }
+}

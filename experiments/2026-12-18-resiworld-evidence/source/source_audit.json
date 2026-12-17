@@ -1,0 +1,36 @@
+{
+  "matched": 67275,
+  "aligned_latest_map": 67273,
+  "by_partition": {
+    "train": {
+      "origins": 43433,
+      "has_map": 43432,
+      "has_drug_change": 41638,
+      "ne_known": 43026,
+      "co_any": 15669,
+      "co_changed": 15148
+    },
+    "selection": {
+      "origins": 782,
+      "has_map": 782,
+      "has_drug_change": 743,
+      "ne_known": 778,
+      "co_any": 222,
+      "co_changed": 215
+    },
+    "test": {
+      "origins": 23060,
+      "has_map": 23059,
+      "has_drug_change": 22172,
+      "ne_known": 22850,
+      "co_any": 8286,
+      "co_changed": 7989
+    }
+  },
+  "events": {
+    "map": 1002349,
+    "drug": 556863,
+    "delayed_map": 975124,
+    "delayed_drug": 294539
+  }
+}
