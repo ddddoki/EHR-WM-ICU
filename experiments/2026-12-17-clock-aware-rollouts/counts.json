@@ -1,0 +1,12 @@
+{
+  "dev": {
+    "total": 43433,
+    "late": 14374,
+    "patients": 3135
+  },
+  "reserved": {
+    "total": 23060,
+    "late": 7710,
+    "patients": 1709
+  }
+}

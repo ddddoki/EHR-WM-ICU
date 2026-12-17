@@ -1,5 +1,5 @@
 {
-  "experiment_directories": 68,
+  "experiment_directories": 69,
   "file_hash_basis": "Git blob bytes (LF for normalized text)",
   "files": [
     {
@@ -2001,6 +2001,116 @@
       "file": "experiments/2026-12-17-action-response-gain/train.py",
       "bytes": 2176,
       "sha256": "98450d7f657a688726841326c5592dfb6c0e546f766ef9681c6b3a0980291dde"
+    },
+    {
+      "file": "experiments/2026-12-17-clock-aware-rollouts/PROTOCOL.md",
+      "bytes": 2019,
+      "sha256": "488d38db6b6f3f63668e3bc3b6a07f10c1cb1591db299b8aef15c6c4ce66fe47"
+    },
+    {
+      "file": "experiments/2026-12-17-clock-aware-rollouts/README.md",
+      "bytes": 7221,
+      "sha256": "aaf1bdd409cbc959dcc37b301541c297e5ba8876b78acf3b72849a03ed67cd44"
+    },
+    {
+      "file": "experiments/2026-12-17-clock-aware-rollouts/action.json",
+      "bytes": 84826,
+      "sha256": "1c6b3cc899d633317e02123ca444b5c44ac824b4e2ca6cf307f5be6554ea3b7d"
+    },
+    {
+      "file": "experiments/2026-12-17-clock-aware-rollouts/clock.pdf",
+      "bytes": 37407,
+      "sha256": "f48905c01844a9dcc0f4dc4b3ed47a62c1589073e3d0336713d6b63dcf2000c3"
+    },
+    {
+      "file": "experiments/2026-12-17-clock-aware-rollouts/clock.png",
+      "bytes": 104699,
+      "sha256": "2a3457b982dafccac472b041ae9416b17c2869b8f1b096da0ad1cf52033fb688"
+    },
+    {
+      "file": "experiments/2026-12-17-clock-aware-rollouts/counts.json",
+      "bytes": 158,
+      "sha256": "e3f3880bef190b4ebce4ca04fac7ea6b64abf4487117a14ed26c8e4da1f4c5da"
+    },
+    {
+      "file": "experiments/2026-12-17-clock-aware-rollouts/diagnostics.json",
+      "bytes": 11967,
+      "sha256": "1669ca2252c889927a786424da42f800761abc5c4d10fbbfb6838e10e93899f7"
+    },
+    {
+      "file": "experiments/2026-12-17-clock-aware-rollouts/diagnostics.py",
+      "bytes": 1410,
+      "sha256": "8f08a6030220439d67faebadec4f786d1c30707bfee7cf258f6fe8d397cffb67"
+    },
+    {
+      "file": "experiments/2026-12-17-clock-aware-rollouts/evaluate_clock.py",
+      "bytes": 6066,
+      "sha256": "2ea6f70746f39bebe3bf854cf11cdd8f872ea97d53229394a36fc4c7fa9c4bb3"
+    },
+    {
+      "file": "experiments/2026-12-17-clock-aware-rollouts/model.py",
+      "bytes": 2308,
+      "sha256": "b88f7d1ab55d7bdc4a839c0353bac4c4747a665a6a1f8962d5648db57e691868"
+    },
+    {
+      "file": "experiments/2026-12-17-clock-aware-rollouts/pack.py",
+      "bytes": 1844,
+      "sha256": "db93314663afd3ebbb9cefb0c88eac04e94199f27856b1bc7c77f4cc285c8c25"
+    },
+    {
+      "file": "experiments/2026-12-17-clock-aware-rollouts/pick.py",
+      "bytes": 1444,
+      "sha256": "e89f4553527f4edd78ff6007aaadd9c78dc4bda49b293af3dc07f706509ff8f6"
+    },
+    {
+      "file": "experiments/2026-12-17-clock-aware-rollouts/rebuild.py",
+      "bytes": 718,
+      "sha256": "e040d1d42f911b5e676f2d96d20576e48a9c67747b1ab4c46e987b4c0238cdfb"
+    },
+    {
+      "file": "experiments/2026-12-17-clock-aware-rollouts/recovery.json",
+      "bytes": 22301,
+      "sha256": "1801f01919d249ae33a22c41a6e968a2079193616f12d25e5b91392f9571899f"
+    },
+    {
+      "file": "experiments/2026-12-17-clock-aware-rollouts/report.py",
+      "bytes": 3561,
+      "sha256": "baea653a52f5e94d0bab4affed1c12a2dc1fa427c5b937e4be42af56ce77dcab"
+    },
+    {
+      "file": "experiments/2026-12-17-clock-aware-rollouts/scorecard.csv",
+      "bytes": 2022,
+      "sha256": "d59328aedc794b9dfde9af8cf486c7ed964f3f572dc01588e35dea01f3cd0719"
+    },
+    {
+      "file": "experiments/2026-12-17-clock-aware-rollouts/selection.json",
+      "bytes": 1360,
+      "sha256": "04cebc5da66b91d7ad4ae01e803e8a57d5822fee97f6e7938982722855bbd818"
+    },
+    {
+      "file": "experiments/2026-12-17-clock-aware-rollouts/stage.json",
+      "bytes": 6655,
+      "sha256": "9b76da5710622a670327be3572eef521c261ebb9e165613b46a9ccb60ef75e5d"
+    },
+    {
+      "file": "experiments/2026-12-17-clock-aware-rollouts/stage_eval.py",
+      "bytes": 2424,
+      "sha256": "c95cd4c3af08e7589ca363ec2a44c7976d423adf898f02c670d4fc32199cfef8"
+    },
+    {
+      "file": "experiments/2026-12-17-clock-aware-rollouts/staged.py",
+      "bytes": 2336,
+      "sha256": "ec284e6740e1fded1bf2b4ee3a01021c6055f964ea4ec1692888bc212d654aaf"
+    },
+    {
+      "file": "experiments/2026-12-17-clock-aware-rollouts/state.json",
+      "bytes": 15938,
+      "sha256": "93e46941798ee117fdcc7a4ed3f4a9d72ec6cbdba3edf84ec3c8dd4ed15b2886"
+    },
+    {
+      "file": "experiments/2026-12-17-clock-aware-rollouts/train.py",
+      "bytes": 1806,
+      "sha256": "ecd6ca2145ad0b3a0b1f79541cf51e86a656d35b63989327943435e411c17d9c"
     },
     {
       "file": "experiments/2026-12-17-intervention-aware-recovery/PROTOCOL.md",
