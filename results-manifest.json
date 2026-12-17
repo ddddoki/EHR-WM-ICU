@@ -1,5 +1,5 @@
 {
-  "experiment_directories": 69,
+  "experiment_directories": 70,
   "file_hash_basis": "Git blob bytes (LF for normalized text)",
   "files": [
     {
@@ -2431,6 +2431,286 @@
       "file": "experiments/2026-12-17-resilience-feedback/withdrawal.json",
       "bytes": 4559,
       "sha256": "5b5041122f7782557ba17d50b721c868418496c3d7b7a933550360271527eb75"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/README.md",
+      "bytes": 5883,
+      "sha256": "a08c1072689049f7585f13c207f0fd56edf2d980a7519daa675f9ef8511fe7d6"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/audit/PROTOCOL.md",
+      "bytes": 2144,
+      "sha256": "548821a1a008fc0bac6ebb8f61e2d0a9241f7a1407d50841b521927947ed760c"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/audit/README.md",
+      "bytes": 6369,
+      "sha256": "0e83776a053cc3a0812226b1911cce944d214976b3318a1244d817b3af1d2f8e"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/audit/audit_sensitivity.py",
+      "bytes": 11161,
+      "sha256": "18a8403b987ce549b3f97f20f92aee25a669aa581078f44aed5a5aea91f70c6f"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/audit/calibrate_controls.py",
+      "bytes": 2973,
+      "sha256": "bc226dfa27d63b9dda7af73e95b1192dfaee883f374196a157b2621c5518a645"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/audit/checks.json",
+      "bytes": 869,
+      "sha256": "2d77f165991c94d34ff86dfec81d4df1f9b229a81922ff5cae7189dbbefec9a5"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/audit/early_resolution.py",
+      "bytes": 2642,
+      "sha256": "85b98df4a95286fbe2ef2fdfa8868429ee7e80ca7b7ac892f733f2aa45e5e1ee"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/audit/early_times.csv",
+      "bytes": 158,
+      "sha256": "bd0229fe8495c45b0a7855fc4b03cc62f12dfb1afecf1117f4d5c0b963b8df1b"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/audit/early_window.csv",
+      "bytes": 287,
+      "sha256": "26eb923dbcf0d9a704c50f1bd210f512eae4affbd41501f7e0a89ac97c1431e5"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/audit/grid.csv",
+      "bytes": 63657,
+      "sha256": "a9c68dd92e17ca8b5a6b227467ebdbc65f6c48090aec271425e7d5921159ed11"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/audit/recalibrated.csv",
+      "bytes": 295,
+      "sha256": "e83051ea4bde059c41b3bc5c49b2d069440f7f7ef20f125145f4287012f84986"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/audit/selected.csv",
+      "bytes": 5198,
+      "sha256": "53114d12fe2eccb4759947ce8b7aa2626d332562552f1efc70076957c65ac0ce"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/audit/stages.csv",
+      "bytes": 15424,
+      "sha256": "76ce1c8e90c9f10aad0e73e48d82e8d2d708b6486931dc22d12490546355a3ae"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/delay/README.md",
+      "bytes": 7088,
+      "sha256": "15997c1efdcff0f19f36bcd34fa9371d587931ec654a1809dfaa2b171ac21056"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/delay/checks.json",
+      "bytes": 508,
+      "sha256": "301d7ee190aa7e78b8dbb234d2498b5fc0b74336e4bace0cbcf9193785071849"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/delay/delay_action.csv",
+      "bytes": 187051,
+      "sha256": "a15bef7123a323f34aae1d46381adf56b2e9b0a9b8426a0b0953cd9ee61421a8"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/delay/delay_action.py",
+      "bytes": 11781,
+      "sha256": "5eca460ba49216bf389d4b5dca340209343d051f469d901c0cefef557b8e3baa"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/delay/frozen.csv",
+      "bytes": 25109,
+      "sha256": "0836392f9c87d412dbdf6405f065412652029188abc2003718fe61a69a1b1257"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/delay/frozen_check.py",
+      "bytes": 5272,
+      "sha256": "5e47506ec69271fe41bfe8c2a7f01b75bdd4cb01b3c7655167ecc7d60de7c725"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/delay/frozen_checks.json",
+      "bytes": 328,
+      "sha256": "1044708f53fd2df7d180da411ff9dd7572a450becbdf516a90ce91063fe8f468"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/delay/partition.json",
+      "bytes": 146,
+      "sha256": "59238f16a6d202372030d3e1951d761ea186d8ec99bbf727def28019531c637c"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/delay/verify_partition.py",
+      "bytes": 859,
+      "sha256": "c05e28a31cf802ccd3af1b42593ed9e5c118112258d4391bbeff1648e6349c5b"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/eicu/.gitignore",
+      "bytes": 22,
+      "sha256": "d6264d542ded48a135dc5a8e714837c201b880be2cc58cc7ee49a6676209f1ec"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/eicu/PLAN.md",
+      "bytes": 1311,
+      "sha256": "6027dfb5716a31d2e71d7d341d07e5f77e96ddddd240b41c59414241c0cf6022"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/eicu/README.md",
+      "bytes": 5609,
+      "sha256": "9c382c04cb753469f59b4a2962562d486dd536a1fac0c9442f8c7d999c28042e"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/eicu/cohort.py",
+      "bytes": 7750,
+      "sha256": "5d1dc71c04a1e0c4cfeadc6617f9c729db0a84238eb08df68262f4818cd7adfc"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/eicu/infer.py",
+      "bytes": 3516,
+      "sha256": "06887049db6c8ffb7453427a5bb41b92a9d7cca086540192b257c5a7728bc93f"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/eicu/prepare_inputs.py",
+      "bytes": 2178,
+      "sha256": "cfdb76dd887831dc0e2f0efffe4417b2d9466fb1c1a2ba2325a14f29fb12dddd"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/eicu/report.py",
+      "bytes": 6361,
+      "sha256": "fe5ff35e7729c7ba3b26f38b76293caa76517d5f804e66faf3511da97a89e61f"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/eicu/results.json",
+      "bytes": 53032,
+      "sha256": "efc464bbd4871f77cb460f7e821a197e5d1aef74075f3f753882fd4bad8a9610"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/eicu/score.py",
+      "bytes": 6687,
+      "sha256": "ff24a18073c8a38c5266e4b42fbabf5fdba23ead79e71e7ef284e2ff1094211d"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/eicu/screen.json",
+      "bytes": 684,
+      "sha256": "6f4e153a06202c16c9a06fd9aca30cae53683174e65cf50d95049ff8c1006faa"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/sim/README.md",
+      "bytes": 8456,
+      "sha256": "cc2820d12739e8133d40a246112b7ff86f07b22d44b6ce14497a69ed4fca54b0"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/sim/cells.csv",
+      "bytes": 287,
+      "sha256": "6bd538fdb314ff2b4ebf03a788deda1aee64c5838d415c0693c8f4c42815b467"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/sim/fit1203.json",
+      "bytes": 3066,
+      "sha256": "9a67f3a1a5110ed8976a6dafac76b0d173a1cb6169d2f3ae3dfcd62f52ee7a0c"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/sim/fit1204.json",
+      "bytes": 3074,
+      "sha256": "582fd51a07c7e05e4157bb8f8fe834e31e61180b1f884154b188c1ea161746af"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/sim/fit1205.json",
+      "bytes": 3075,
+      "sha256": "e663ed65a647ceb410a80359aa788f47f937fc78e036ee1d10d9a44d3fd4ac56"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/sim/gain_control.csv",
+      "bytes": 49344,
+      "sha256": "7dda289941b307e051348bbfa1b4dd6e35eb1b12601491cc3d2e5fd922bcc626"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/sim/gain_control.py",
+      "bytes": 2537,
+      "sha256": "c398c598f692757c4ada7dc49b1f91498cc1e0915ea19180591b2a76878635d6"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/sim/info.csv",
+      "bytes": 132176,
+      "sha256": "18504160e56508c833ecb50d6975c7a91f576439f2be4c88a78b22463e09c622"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/sim/info_paired.csv",
+      "bytes": 59410,
+      "sha256": "db5ff44bb240da4b081361fc7eb0adea3d4d24c7d7c8e9563284878926aba14b"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/sim/information.py",
+      "bytes": 6301,
+      "sha256": "462c4838c03a8138bdd98b79b30e92ea3d9c4728ba8481b56296358502603891"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/sim/learned.csv",
+      "bytes": 6814,
+      "sha256": "4d9462ab16e95ece7af526b3bf2e4169366b51d6fa514326d394c8cf1ef0dcb9"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/sim/learned_delta.csv",
+      "bytes": 1796,
+      "sha256": "d7c48ee7ebe8ccf45c216aa9271a672dd9af1109b6434417914efc446f1bff8e"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/sim/paired.csv",
+      "bytes": 18393,
+      "sha256": "ff9355e5ef6c4d74bd2a2ad6cffd505cb320eda8894a326e8f61862e1d254832"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/sim/paired_bank.py",
+      "bytes": 4329,
+      "sha256": "89a9410e33c276f8bfb10a46dce9ae0e46b8db0f79abf9957b6ebb4ab02409bf"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/sim/percell.csv",
+      "bytes": 83436,
+      "sha256": "f9f9acb4481c7223a4dbe6d239d319e31d5b9121a4a2d2c436c25dce7b4292a0"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/sim/plot.py",
+      "bytes": 3437,
+      "sha256": "5991d82ca7a0f07de215c21a3d56160061f84de1e452971aeecaf644f3ea5bc6"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/sim/pooled.csv",
+      "bytes": 23534,
+      "sha256": "e912e97f86062d8d76e1b3b50032203f5d426493d089f0c16299ed8d1822a6d7"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/sim/score.py",
+      "bytes": 2595,
+      "sha256": "0a3c95254195237ac50d5db0ff98daa45a763d51c9f84d0e6d832f57c8f3b874"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/sim/simulation.png",
+      "bytes": 293232,
+      "sha256": "c2098c95663e39e3a907e8040e95def49445436bee4c7608d84277a12e4265e5"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/sim/simulation.svg",
+      "bytes": 38229,
+      "sha256": "55dfc5475fb875eb619b15f4d0475c3cad002330a9e535ec25a680576f666753"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/sim/stress.csv",
+      "bytes": 11535,
+      "sha256": "9430ad48cad4cf799fc7a10f70e0a745b325e1c4430603ab86458e1fa7dac8ff"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/sim/swap.csv",
+      "bytes": 640,
+      "sha256": "2b0752de020592e132912359264f519341e23d2c6c1bed7c862f808441189e2d"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/sim/thresholds.csv",
+      "bytes": 5507,
+      "sha256": "76aea05b1ab4ab68d55b08e3f50a1f0b2dad650137f64d77456530a3f65a94fd"
+    },
+    {
+      "file": "experiments/2026-12-17-resiworld-review6/sim/train.py",
+      "bytes": 7573,
+      "sha256": "12db832ebe6dfd3bb4eee2b55569fbbd6e444aec1fae9ea9f68935f174f201f9"
     },
     {
       "file": "experiments/2026-12-17-response-identifiability/PROTOCOL.md",

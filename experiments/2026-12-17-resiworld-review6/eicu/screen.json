@@ -1,0 +1,42 @@
+{
+  "screened": 2241,
+  "seen_MAP_sites": 32,
+  "seen_all_sites": 46,
+  "uniform": {
+    "n_patients": 709,
+    "n_sites": 49,
+    "events": 6877
+  },
+  "new_map": {
+    "n_patients": 61,
+    "n_sites": 17,
+    "events": 360
+  },
+  "new_all": {
+    "n_patients": 39,
+    "n_sites": 10,
+    "events": 193
+  },
+  "by_archive": {
+    "eicu": {
+      "n_patients": 120,
+      "n_sites": 5,
+      "events": 1518
+    },
+    "prefix": {
+      "n_patients": 69,
+      "n_sites": 5,
+      "events": 768
+    },
+    "absolute": {
+      "n_patients": 180,
+      "n_sites": 30,
+      "events": 1748
+    },
+    "new": {
+      "n_patients": 340,
+      "n_sites": 42,
+      "events": 2843
+    }
+  }
+}

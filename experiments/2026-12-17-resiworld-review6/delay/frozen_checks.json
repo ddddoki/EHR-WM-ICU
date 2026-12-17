@@ -1,0 +1,13 @@
+{
+  "max_absolute_forecast_difference_mmHg": {
+    "0_ridge": 0.0,
+    "0_hgb": 0.0,
+    "0_extra": 2.842170943040401e-14,
+    "1_ridge": 0.0,
+    "1_hgb": 0.0,
+    "1_extra": 1.4210854715202004e-14
+  },
+  "code_hash": "5e47506ec69271fe41bfe8c2a7f01b75bdd4cb01b3c7655167ecc7d60de7c725",
+  "cpu_threads": 1,
+  "bootstrap": 5000
+}

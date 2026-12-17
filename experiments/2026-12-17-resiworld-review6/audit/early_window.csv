@@ -1,0 +1,7 @@
+arm,origins,early_bin_minutes,end_early_minutes,supported,scorable,both_scorable,scorable_patients
+reduction,3806,30,60,17,2,0,2
+control,3806,30,60,23,3,0,3
+reduction,3806,45,90,225,42,2,40
+control,3806,45,90,441,34,2,30
+reduction,3806,60,120,434,74,5,66
+control,3806,60,120,715,56,5,50

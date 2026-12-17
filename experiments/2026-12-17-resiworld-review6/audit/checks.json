@@ -1,0 +1,29 @@
+{
+  "pairs": 3806,
+  "patients_reduction": 1126,
+  "patients_control": 1034,
+  "exact_status_matches": 7612,
+  "verified_raw_triplets": 40,
+  "drop_thresholds": [
+    14,
+    10,
+    5
+  ],
+  "designs_at_one_cutoff": 115,
+  "cluster_draws": 2000,
+  "seed": 193780,
+  "versions": {
+    "python": "3.14.0",
+    "duckdb": "2.0.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "sha256": {
+    "measurement.py": "d0d77ed24b53b3785b0e5736618000be4eaf76bf2cbe74eecbcce9ed05ea22e9",
+    "prepare.py": "fa7ae2dead38c504dbe7b2741aafaa2ef38e24aa5d1ad1546b69102d6d3c7ae4",
+    "measurement.json": "62a85c3a9a5a8d7a50e45ea404f940947bb0fcf60779237ecdf25130fd728967",
+    "PROTOCOL.md": "548821a1a008fc0bac6ebb8f61e2d0a9241f7a1407d50841b521927947ed760c",
+    "audit_sensitivity.py": "18a8403b987ce549b3f97f20f92aee25a669aa581078f44aed5a5aea91f70c6f"
+  }
+}

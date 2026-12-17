@@ -1,0 +1,17 @@
+{
+  "development_events": 11966,
+  "dev_patients": 2545,
+  "reserved_events": 6484,
+  "reserved_patients": 1410,
+  "visible_count": 5021,
+  "delayed_count": 1463,
+  "strictly_new_measurement": 1462,
+  "bootstrap": 5000,
+  "seed": 20261217,
+  "numpy": "1.26.4",
+  "sklearn": "1.7.2",
+  "generator_sha256": "5eca460ba49216bf389d4b5dca340209343d051f469d901c0cefef557b8e3baa",
+  "cpu_threads": 1,
+  "checks": "six archival metrics verified, timestamps aligned, each within-pair event used once",
+  "rows": 1532
+}
