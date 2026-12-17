@@ -1,0 +1,131 @@
+{
+  "seeds": [
+    1203,
+    1204,
+    1205
+  ],
+  "tie_seed": 20261218,
+  "calibration_per_cell": 512,
+  "test_per_cell": 2048,
+  "test_patients": 32768,
+  "n_strata": 384,
+  "cells": [
+    [
+      0,
+      "old",
+      0.2,
+      0.15
+    ],
+    [
+      0,
+      "old",
+      0.2,
+      0.35
+    ],
+    [
+      0,
+      "old",
+      0.6,
+      0.15
+    ],
+    [
+      0,
+      "old",
+      0.6,
+      0.35
+    ],
+    [
+      0,
+      "recent",
+      0.2,
+      0.15
+    ],
+    [
+      0,
+      "recent",
+      0.2,
+      0.35
+    ],
+    [
+      0,
+      "recent",
+      0.6,
+      0.15
+    ],
+    [
+      0,
+      "recent",
+      0.6,
+      0.35
+    ],
+    [
+      4,
+      "old",
+      0.2,
+      0.15
+    ],
+    [
+      4,
+      "old",
+      0.2,
+      0.35
+    ],
+    [
+      4,
+      "old",
+      0.6,
+      0.15
+    ],
+    [
+      4,
+      "old",
+      0.6,
+      0.35
+    ],
+    [
+      4,
+      "recent",
+      0.2,
+      0.15
+    ],
+    [
+      4,
+      "recent",
+      0.2,
+      0.35
+    ],
+    [
+      4,
+      "recent",
+      0.6,
+      0.15
+    ],
+    [
+      4,
+      "recent",
+      0.6,
+      0.35
+    ]
+  ],
+  "pairs": [
+    "hold-taper",
+    "hold-stop",
+    "taper-stop"
+  ],
+  "horizons": [
+    30,
+    60,
+    90,
+    120,
+    150,
+    180,
+    210,
+    240
+  ],
+  "n_kept_per_stratum": {
+    "50": 1024,
+    "80": 1638,
+    "100": 2048
+  },
+  "interval": "95% pointwise, patient-level stratified influence function, conditional on fit and calibration"
+}

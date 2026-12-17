@@ -1,0 +1,15 @@
+mode,early_bins,origins,eligible_templates,eligible_pct,patients_with_eligible_templates
+dense,2,3806,3806,100.0,1126
+dense,1,3806,3806,100.0,1126
+dense_followup,2,3806,3792,99.63215975,1119
+dense_followup,1,3806,3792,99.63215975,1119
+dense_stable,2,3806,464,12.19127693,311
+dense_stable,1,3806,464,12.19127693,311
+sparse_clock,2,3806,307,8.06621125,223
+sparse_clock,1,3806,3670,96.42669469,1103
+sparse_followup,2,3806,306,8.03993694,222
+sparse_followup,1,3806,3669,96.40042039,1102
+sparse_before_stop,2,3806,20,0.52548607,20
+sparse_before_stop,1,3806,563,14.792433,368
+sparse_stable,2,3806,17,0.44666316,17
+sparse_stable,1,3806,443,11.63951655,301

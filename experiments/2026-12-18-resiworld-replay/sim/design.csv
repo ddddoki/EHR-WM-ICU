@@ -1,0 +1,17 @@
+cell,k,pulse,sd,gain_cv,N
+cell0,0,old,0.2,0.15,2048
+cell1,0,old,0.2,0.35,2048
+cell2,0,old,0.6,0.15,2048
+cell3,0,old,0.6,0.35,2048
+cell4,0,recent,0.2,0.15,2048
+cell5,0,recent,0.2,0.35,2048
+cell6,0,recent,0.6,0.15,2048
+cell7,0,recent,0.6,0.35,2048
+cell8,4,old,0.2,0.15,2048
+cell9,4,old,0.2,0.35,2048
+cell10,4,old,0.6,0.15,2048
+cell11,4,old,0.6,0.35,2048
+cell12,4,recent,0.2,0.15,2048
+cell13,4,recent,0.2,0.35,2048
+cell14,4,recent,0.6,0.15,2048
+cell15,4,recent,0.6,0.35,2048
