@@ -1,5 +1,5 @@
 {
-  "experiment_directories": 67,
+  "experiment_directories": 68,
   "file_hash_basis": "Git blob bytes (LF for normalized text)",
   "files": [
     {
@@ -2321,6 +2321,121 @@
       "file": "experiments/2026-12-17-resilience-feedback/withdrawal.json",
       "bytes": 4559,
       "sha256": "5b5041122f7782557ba17d50b721c868418496c3d7b7a933550360271527eb75"
+    },
+    {
+      "file": "experiments/2026-12-17-response-identifiability/PROTOCOL.md",
+      "bytes": 2359,
+      "sha256": "f18eecb3379cd29a08c7c27b1367970b683e08d5f585d340b56c1ef2d10655a4"
+    },
+    {
+      "file": "experiments/2026-12-17-response-identifiability/README.md",
+      "bytes": 8163,
+      "sha256": "01298557e730abfa90b1aac221eaac17b75887d10d5b9665a587307626dd916d"
+    },
+    {
+      "file": "experiments/2026-12-17-response-identifiability/associations.json",
+      "bytes": 20565,
+      "sha256": "49a4451e6e76104c1afdd16cd4f9030ecc3369656665e2a8f7c65ee761857a52"
+    },
+    {
+      "file": "experiments/2026-12-17-response-identifiability/audit.json",
+      "bytes": 38445,
+      "sha256": "2bb9539464099f7f28710bd96b4c757b58431261802f707866396a592418fd1b"
+    },
+    {
+      "file": "experiments/2026-12-17-response-identifiability/audit.py",
+      "bytes": 4242,
+      "sha256": "e1c894cf6fa32217f49c11747bc6e0ac3f22c1343af95a5341b4e8d473b35f82"
+    },
+    {
+      "file": "experiments/2026-12-17-response-identifiability/blind.json",
+      "bytes": 1731,
+      "sha256": "9cb2aaec74767239779c56c353057a26c5660b89fe4eac1a6e616cf6a5db6224"
+    },
+    {
+      "file": "experiments/2026-12-17-response-identifiability/blind.py",
+      "bytes": 1983,
+      "sha256": "cb315bd26a601f666fe302779f36c77cd72bfce5348314152e3960b12d003370"
+    },
+    {
+      "file": "experiments/2026-12-17-response-identifiability/calibration.json",
+      "bytes": 4987,
+      "sha256": "3416c97b74357261d1af9ccf2393e6f17fd10a942e977900fa9d73b2537aafd0"
+    },
+    {
+      "file": "experiments/2026-12-17-response-identifiability/design.py",
+      "bytes": 3024,
+      "sha256": "533bcfc82b30ef45fb20f9ca14cf9121c47cf96f8ce6af3fbdb3fcfbc808c04d"
+    },
+    {
+      "file": "experiments/2026-12-17-response-identifiability/diagnostics.pdf",
+      "bytes": 38251,
+      "sha256": "81f6b64978dc0eb966ce53d81052e49b117e226647bfe85adfd2e4f93761a8e2"
+    },
+    {
+      "file": "experiments/2026-12-17-response-identifiability/diagnostics.png",
+      "bytes": 118122,
+      "sha256": "348641514789bc98b6434bacf084328a03841359e1064c5ed4809d4cbf154b83"
+    },
+    {
+      "file": "experiments/2026-12-17-response-identifiability/injection.json",
+      "bytes": 6006,
+      "sha256": "70d6d7b6a5c8066c26929e8b9b3798d69de37f4d01d810e761611abe347626a9"
+    },
+    {
+      "file": "experiments/2026-12-17-response-identifiability/probe.py",
+      "bytes": 4167,
+      "sha256": "d75014ae9b00747ad4c83027b33a033a4f8b7c974aaeaa8392cb1ae7cc98d7fd"
+    },
+    {
+      "file": "experiments/2026-12-17-response-identifiability/random_gain.json",
+      "bytes": 1297,
+      "sha256": "614d02ebc8a1e1288afd79dde0a05c4916cd8730c6ac0143a496578705aed661"
+    },
+    {
+      "file": "experiments/2026-12-17-response-identifiability/random_gain.py",
+      "bytes": 439,
+      "sha256": "200ff6385e79be38297062fee940b44bf445545ccb8d437e0f75be08869ebc04"
+    },
+    {
+      "file": "experiments/2026-12-17-response-identifiability/reconstruct.py",
+      "bytes": 1857,
+      "sha256": "8687ac52a0cca1dbdb76732711b5e7f41668ccd62946fb5418d67e91d6da04f1"
+    },
+    {
+      "file": "experiments/2026-12-17-response-identifiability/repeat.json",
+      "bytes": 1395,
+      "sha256": "517a73d2dd42b82eaf6b6883eebe19b63b26f2333ae300c640e668a50b07eccf"
+    },
+    {
+      "file": "experiments/2026-12-17-response-identifiability/repeat.py",
+      "bytes": 1681,
+      "sha256": "6786dc8da3cd6caab7cf190a126cc5c3a832a16dce71403053eb08a3d92ab78e"
+    },
+    {
+      "file": "experiments/2026-12-17-response-identifiability/report.py",
+      "bytes": 3264,
+      "sha256": "4b0e8772387de94d637816d93a68b912b24257f80c0fb28b06e748ba02a12673"
+    },
+    {
+      "file": "experiments/2026-12-17-response-identifiability/select_rows.py",
+      "bytes": 359,
+      "sha256": "ddd51f539fc4a889b3d82eec16f6612f593d40098897913164c8046bff84fece"
+    },
+    {
+      "file": "experiments/2026-12-17-response-identifiability/summary.csv",
+      "bytes": 35419,
+      "sha256": "1cf82a04fb9860807f84949b4b5c9ab8b21041c528848dfc115a112f01f57f99"
+    },
+    {
+      "file": "experiments/2026-12-17-response-identifiability/timing.json",
+      "bytes": 3671,
+      "sha256": "73db8aff02d3bc2d9fd25af9c6b5caeb24523b3c2657d1337548872a04ef022a"
+    },
+    {
+      "file": "experiments/2026-12-17-response-identifiability/timing.py",
+      "bytes": 1368,
+      "sha256": "ddc4cbce92df26e3b920f132b45be927afe31528439c3c9197e937e6f96c123a"
     },
     {
       "file": "experiments/2026-12-17-within-patient-ranking/PROTOCOL.md",
