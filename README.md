@@ -4,6 +4,10 @@
 
 [论文阶段总结](experiments/2026-12-05-full-revision/ICU%E5%BE%AA%E7%8E%AF%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B_%E9%98%B6%E6%AE%B5%E6%80%BB%E7%BB%93%E4%B8%8E%E5%9F%BA%E7%BA%BF%E5%AF%B9%E7%85%A7_2026-12-05.md) 记录当前 M1–M5 设计、各阶段主结果与论文结论。[M1–M5 基线报告](BASELINE_REPORT.md) 汇总各基线覆盖的任务、MIMIC 与 eICU 主指标、患者配对区间及 M5 的模拟对照。
 
+## 12 月 17 日 · 调药响应差异监督与患者特异性药物敏感性
+
+联合模型的 2–4 小时预测方案差从 0.268 增至 0.384 mmHg。患者内响应差 MAE 从 8.871 变为 8.866 mmHg，严格恢复判别率为 73.01%，三变量参照为 73.29%。[完整比较](experiments/2026-12-17-action-response-gain/) · [指标图](experiments/2026-12-17-action-response-gain/action_gain.png)
+
 ## 12 月 17 日 · 四路径药效扣除与恢复状态判别
 
 在 188 名患者的 657 对严格匹配事件中，扣除历史复调的模型估计影响后，纵向模型排序逐对不变，判别率为 71.57%。三变量逻辑回归为 73.29%。[方法与结果](experiments/2026-12-17-intervention-aware-recovery/) · [配对比较图](experiments/2026-12-17-intervention-aware-recovery/matched.png)

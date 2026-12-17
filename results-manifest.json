@@ -1,5 +1,5 @@
 {
-  "experiment_directories": 66,
+  "experiment_directories": 67,
   "file_hash_basis": "Git blob bytes (LF for normalized text)",
   "files": [
     {
@@ -1916,6 +1916,91 @@
       "file": "experiments/2026-12-16-resiworld/verify.py",
       "bytes": 2033,
       "sha256": "f306d9352e3980d64ee2362187ef9e7b07d16b6b697ad23f104bb19b6634a5ae"
+    },
+    {
+      "file": "experiments/2026-12-17-action-response-gain/PROTOCOL.md",
+      "bytes": 2834,
+      "sha256": "453cd53f19c6a74fba0101d638521b61975a779d6d8651c24e9ba2681ad23265"
+    },
+    {
+      "file": "experiments/2026-12-17-action-response-gain/README.md",
+      "bytes": 7168,
+      "sha256": "51285873e5c317fe78ab98bfbaa4f67a7a5700d9e6cfdb4fc601a550dbd51c32"
+    },
+    {
+      "file": "experiments/2026-12-17-action-response-gain/action.json",
+      "bytes": 54561,
+      "sha256": "bd24412353f17c9673766798b7243b2000272b342b6f06cf64e89a91a4536c40"
+    },
+    {
+      "file": "experiments/2026-12-17-action-response-gain/action_gain.pdf",
+      "bytes": 36999,
+      "sha256": "24d52bf769194931bd90b53266133cfa90524b3fe9006c931f764aa93ba75278"
+    },
+    {
+      "file": "experiments/2026-12-17-action-response-gain/action_gain.png",
+      "bytes": 106357,
+      "sha256": "25d65c7494a534625d4b486ac7af94ada110f9727ae10a19a31a4e75fb0120f1"
+    },
+    {
+      "file": "experiments/2026-12-17-action-response-gain/direction.json",
+      "bytes": 55543,
+      "sha256": "9d09522d1e290742c79b0fc7957b4ae3f58fc96d7868d3aa38184a926470cb84"
+    },
+    {
+      "file": "experiments/2026-12-17-action-response-gain/direction.py",
+      "bytes": 2166,
+      "sha256": "c9441463845f9b93ad4a1d8e72df0be44513d367b73d4abcb0d918b81136f0ba"
+    },
+    {
+      "file": "experiments/2026-12-17-action-response-gain/gain.py",
+      "bytes": 1745,
+      "sha256": "6ece4d419f02e46ff8fd0434fd75f461544d6f6485074b12b5b1a2c5475b190f"
+    },
+    {
+      "file": "experiments/2026-12-17-action-response-gain/hold.py",
+      "bytes": 419,
+      "sha256": "ef4256736238080b381d00b3b7ba857ba171b645bf48ce71257c2f9d74d875df"
+    },
+    {
+      "file": "experiments/2026-12-17-action-response-gain/metrics.py",
+      "bytes": 6256,
+      "sha256": "3b3c3ba469d3ba27bb895b3e9fe0a91565f60c9eb7b778515e43c553128b6257"
+    },
+    {
+      "file": "experiments/2026-12-17-action-response-gain/panel.py",
+      "bytes": 4434,
+      "sha256": "1a3e946bb48bbda43acf246e303b15c6e85dbe1b92182f91aed9301386d0a37d"
+    },
+    {
+      "file": "experiments/2026-12-17-action-response-gain/recovery.json",
+      "bytes": 20244,
+      "sha256": "674c7ac2346541d7261cb0bfcdb230b1c81e589dae6ae7c8bf730fd13f6efea9"
+    },
+    {
+      "file": "experiments/2026-12-17-action-response-gain/report.py",
+      "bytes": 3368,
+      "sha256": "ed5a8dfe0786fb8fe914ae47da97e6895a200dd2b9a753d318ceeb1d04e1a8f2"
+    },
+    {
+      "file": "experiments/2026-12-17-action-response-gain/scorecard.csv",
+      "bytes": 1992,
+      "sha256": "7f2d4507d1ba15df0819d2f7a7e58f78114f5bcde457f10b70f6c2632b0191d5"
+    },
+    {
+      "file": "experiments/2026-12-17-action-response-gain/select_epoch.py",
+      "bytes": 1022,
+      "sha256": "bfff29a9285f42a7ee96fde5a7c3f18114dfe24010d14bd6b0121b4036124a5e"
+    },
+    {
+      "file": "experiments/2026-12-17-action-response-gain/selection.json",
+      "bytes": 1801,
+      "sha256": "02c9f4faf9c6870589c9d79bc9b6b9eef8eada66607f032aae40366e68c01064"
+    },
+    {
+      "file": "experiments/2026-12-17-action-response-gain/train.py",
+      "bytes": 2176,
+      "sha256": "98450d7f657a688726841326c5592dfb6c0e546f766ef9681c6b3a0980291dde"
     },
     {
       "file": "experiments/2026-12-17-intervention-aware-recovery/PROTOCOL.md",
