@@ -1,0 +1,16 @@
+{
+  "seeds": [
+    1203,
+    1204,
+    1205
+  ],
+  "draws": 5000,
+  "seed": 181223,
+  "patients": 709,
+  "hospitals": 49,
+  "origins": 6877,
+  "nonempty_history": 4325,
+  "selected_pairs": 9873,
+  "mimic_replay_max_abs_difference": 0.0,
+  "checked": "original patient, site, signal, dose, target and comparator alignment"
+}
