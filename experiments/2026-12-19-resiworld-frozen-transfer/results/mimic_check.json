@@ -1,0 +1,217 @@
+{
+  "rows": 8956,
+  "checks": [
+    {
+      "seed": 1203,
+      "key": "rw",
+      "avg_mmHg": 3.460635866758821e-07,
+      "max_mmHg": 1.430511474609375e-05
+    },
+    {
+      "seed": 1203,
+      "key": "rw_simple",
+      "avg_mmHg": 3.534415213835018e-07,
+      "max_mmHg": 1.430511474609375e-05
+    },
+    {
+      "seed": 1203,
+      "key": "rw_online",
+      "avg_mmHg": 3.909088093223545e-07,
+      "max_mmHg": 2.1457672119140625e-05
+    },
+    {
+      "seed": 1203,
+      "key": "same_no_path",
+      "avg_mmHg": 3.5573739864958043e-07,
+      "max_mmHg": 1.430511474609375e-05
+    },
+    {
+      "seed": 1203,
+      "key": "rw_level",
+      "avg_mmHg": 3.5095544603791495e-07,
+      "max_mmHg": 1.430511474609375e-05
+    },
+    {
+      "seed": 1203,
+      "key": "gru",
+      "avg_mmHg": 0.0,
+      "max_mmHg": 0.0
+    },
+    {
+      "seed": 1203,
+      "key": "gru_simple",
+      "avg_mmHg": 0.0,
+      "max_mmHg": 0.0
+    },
+    {
+      "seed": 1203,
+      "key": "gru_adapt",
+      "avg_mmHg": 0.0,
+      "max_mmHg": 0.0
+    },
+    {
+      "seed": 1203,
+      "key": "ehr",
+      "avg_mmHg": 0.0,
+      "max_mmHg": 0.0
+    },
+    {
+      "seed": 1203,
+      "key": "ehr_simple",
+      "avg_mmHg": 0.0,
+      "max_mmHg": 0.0
+    },
+    {
+      "seed": 1203,
+      "key": "ehr_adapt",
+      "avg_mmHg": 0.0,
+      "max_mmHg": 0.0
+    },
+    {
+      "seed": 1204,
+      "key": "rw",
+      "avg_mmHg": 4.2233443764416734e-07,
+      "max_mmHg": 1.0728836059570312e-05
+    },
+    {
+      "seed": 1204,
+      "key": "rw_simple",
+      "avg_mmHg": 4.3255013792986574e-07,
+      "max_mmHg": 1.430511474609375e-05
+    },
+    {
+      "seed": 1204,
+      "key": "rw_online",
+      "avg_mmHg": 4.674706133300788e-07,
+      "max_mmHg": 1.7881393432617188e-05
+    },
+    {
+      "seed": 1204,
+      "key": "same_no_path",
+      "avg_mmHg": 4.3253220383121516e-07,
+      "max_mmHg": 1.430511474609375e-05
+    },
+    {
+      "seed": 1204,
+      "key": "rw_level",
+      "avg_mmHg": 4.3021415763178084e-07,
+      "max_mmHg": 1.430511474609375e-05
+    },
+    {
+      "seed": 1204,
+      "key": "gru",
+      "avg_mmHg": 0.0,
+      "max_mmHg": 0.0
+    },
+    {
+      "seed": 1204,
+      "key": "gru_simple",
+      "avg_mmHg": 0.0,
+      "max_mmHg": 0.0
+    },
+    {
+      "seed": 1204,
+      "key": "gru_adapt",
+      "avg_mmHg": 0.0,
+      "max_mmHg": 0.0
+    },
+    {
+      "seed": 1204,
+      "key": "ehr",
+      "avg_mmHg": 0.0,
+      "max_mmHg": 0.0
+    },
+    {
+      "seed": 1204,
+      "key": "ehr_simple",
+      "avg_mmHg": 0.0,
+      "max_mmHg": 0.0
+    },
+    {
+      "seed": 1204,
+      "key": "ehr_adapt",
+      "avg_mmHg": 0.0,
+      "max_mmHg": 0.0
+    },
+    {
+      "seed": 1205,
+      "key": "rw",
+      "avg_mmHg": 4.7521373858216975e-07,
+      "max_mmHg": 1.430511474609375e-05
+    },
+    {
+      "seed": 1205,
+      "key": "rw_simple",
+      "avg_mmHg": 4.786362524100696e-07,
+      "max_mmHg": 1.430511474609375e-05
+    },
+    {
+      "seed": 1205,
+      "key": "rw_online",
+      "avg_mmHg": 5.169329142518109e-07,
+      "max_mmHg": 2.1457672119140625e-05
+    },
+    {
+      "seed": 1205,
+      "key": "same_no_path",
+      "avg_mmHg": 4.829148565477226e-07,
+      "max_mmHg": 1.430511474609375e-05
+    },
+    {
+      "seed": 1205,
+      "key": "rw_level",
+      "avg_mmHg": 4.801452178071486e-07,
+      "max_mmHg": 1.430511474609375e-05
+    },
+    {
+      "seed": 1205,
+      "key": "gru",
+      "avg_mmHg": 0.0,
+      "max_mmHg": 0.0
+    },
+    {
+      "seed": 1205,
+      "key": "gru_simple",
+      "avg_mmHg": 0.0,
+      "max_mmHg": 0.0
+    },
+    {
+      "seed": 1205,
+      "key": "gru_adapt",
+      "avg_mmHg": 0.0,
+      "max_mmHg": 0.0
+    },
+    {
+      "seed": 1205,
+      "key": "ehr",
+      "avg_mmHg": 0.0,
+      "max_mmHg": 0.0
+    },
+    {
+      "seed": 1205,
+      "key": "ehr_simple",
+      "avg_mmHg": 0.0,
+      "max_mmHg": 0.0
+    },
+    {
+      "seed": 1205,
+      "key": "ehr_adapt",
+      "avg_mmHg": 0.0,
+      "max_mmHg": 0.0
+    }
+  ],
+  "weights": {
+    "resiworld_evidence_20261218/private/head1203_full.pt": "d234964a238f6a5bff008ee1188d4567132223ddc0a13c989110f4b773b22a4a",
+    "csd_baselines_3AkV8qXz/GRU_1203.pt": "2262aa5a76d59d5d6a63797eb0a8c3f09c6508bee3a0ff87606e8ac78b3457f0",
+    "csd_world_clinical_20261206.EM8bez0a/EHR_1203/backbone.pt": "1081046857e7155a0529e9393d189d5e098d02a8df681fa664601c237eb0b77e",
+    "resiworld_online_20261218/private/online1203.pt": "8b26bc903494f093ae352f1d7c60d87d47eec725979eb309bfcadc82d0a534a4",
+    "resiworld_evidence_20261218/private/head1204_full.pt": "4277b368e6a06a171e7893976812ae427bd80f8a01f52eaf3c38f6e2a117bf85",
+    "csd_baselines_3AkV8qXz/GRU_1204.pt": "4eac8e452049e6ce9c4d3eca49889824b035954b728ce4ea5df421e7fcd3cbb2",
+    "csd_world_clinical_20261206.EM8bez0a/EHR_1204/backbone.pt": "d868ba24250a8f9de7f4c530487b90ae41330e712e9b930bc48145f08f9726ca",
+    "resiworld_online_20261218/private/online1204.pt": "cbda7dea5c99dfc8863d6520616746d578b078e996ea047a3de537466f5907e9",
+    "resiworld_evidence_20261218/private/head1205_full.pt": "50cdc641e3f2e19f5ebd1335f03dce5c10a19e47e2c6dce5d1f02babdc5a0878",
+    "csd_baselines_3AkV8qXz/GRU_1205.pt": "ed35bd07373f17b04bd64a2fcd062d2c68073562e4c7a2b5418ed88937ca9c39",
+    "csd_world_clinical_20261206.EM8bez0a/EHR_1205/backbone.pt": "863fca8487e8395242b8b2f7b29b4561e7afeede45cb9601aa46fab10c260688",
+    "resiworld_online_20261218/private/online1205.pt": "a1092ab62201975e405d70bf3be985abe21f9dece5985a108af1c4ed297f073f"
+  }
+}

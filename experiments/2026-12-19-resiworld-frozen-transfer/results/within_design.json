@@ -1,0 +1,74 @@
+{
+  "eligible_origins": 15991,
+  "eligible_patients": 1630,
+  "candidate_pairs": 5127,
+  "strict": {
+    "pairs": 1333,
+    "patients": 601,
+    "both_decrease": 248,
+    "opposite": 988,
+    "median_gap_h": 32.98333333333335,
+    "median_abs_map_gap": 2.0000001043081284,
+    "median_action_gap": 0.47085851966876413
+  },
+  "one_use": {
+    "pairs": 1831,
+    "patients": 601,
+    "both_decrease": 312,
+    "opposite": 1379,
+    "median_gap_h": 36.86666666666666,
+    "median_abs_map_gap": 2.0000003278255463,
+    "median_action_gap": 0.4677014750769204
+  },
+  "evaluated": {
+    "onset": {
+      "panel": "onset",
+      "matched": 1333,
+      "pairs": 1277,
+      "patients": 576,
+      "shared_slots": 3254
+    },
+    "online_common": {
+      "panel": "online_common",
+      "matched": 253,
+      "pairs": 241,
+      "patients": 182,
+      "shared_slots": 642
+    },
+    "early_before_next": {
+      "panel": "early_before_next",
+      "matched": 1333,
+      "pairs": 285,
+      "patients": 209,
+      "shared_slots": 288
+    },
+    "late_before_next": {
+      "panel": "late_before_next",
+      "matched": 1333,
+      "pairs": 134,
+      "patients": 111,
+      "shared_slots": 192
+    },
+    "both_reduced": {
+      "panel": "both_reduced",
+      "matched": 248,
+      "pairs": 239,
+      "patients": 201,
+      "shared_slots": 573
+    },
+    "one_use": {
+      "panel": "one_use",
+      "matched": 1831,
+      "pairs": 1752,
+      "patients": 581,
+      "shared_slots": 4432
+    },
+    "online_one_use": {
+      "panel": "online_one_use",
+      "matched": 353,
+      "pairs": 338,
+      "patients": 211,
+      "shared_slots": 880
+    }
+  }
+}
