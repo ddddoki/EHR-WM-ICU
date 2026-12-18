@@ -1,0 +1,64 @@
+{
+  "seed": 1204,
+  "probes": {
+    "process": {
+      "d": 9,
+      "padded": 514,
+      "epochs": 16
+    },
+    "map4": {
+      "d": 40,
+      "padded": 514,
+      "epochs": 16
+    },
+    "dose4": {
+      "d": 40,
+      "padded": 514,
+      "epochs": 16
+    },
+    "both4": {
+      "d": 108,
+      "padded": 514,
+      "epochs": 16
+    },
+    "both24": {
+      "d": 494,
+      "padded": 514,
+      "epochs": 16
+    },
+    "state24": {
+      "d": 514,
+      "padded": 514,
+      "epochs": 16
+    }
+  },
+  "train_valid": 38392,
+  "dev_valid": 704,
+  "router": {
+    "direct": {
+      "epoch": 1,
+      "dev_mae": 7.984869956970215
+    },
+    "direct_free": {
+      "epoch": 0,
+      "dev_mae": 7.984952449798584
+    },
+    "eligible_free": {
+      "epoch": 15,
+      "dev_mae": 7.756758689880371
+    },
+    "privileged_free": {
+      "epoch": 9,
+      "dev_mae": 7.549853324890137
+    }
+  },
+  "proxy_mean": 0.39969906210899353,
+  "sha": {
+    "PROTOCOL.md": "f8e103550e8685bd3942b3239c2c2ab123542a4c09be03d57e729bcee3eb3850",
+    "probe.py": "1b5b4ac984012f2aeeab94989f6516ada4397acec5b683207d066f498e7e674a",
+    "locked1204.pt": "807a4ffb311c0c8e031267b66adc1ec4c38f30f9175f7613ed140a70364f6f7d",
+    "clinical_gate.py": "8708a3b953818be287b9bc3909718a278f6ebbd0fb461b6c33a0d0c32a4cc0d5",
+    "train.py": "c3a94391874acc5971aee09eb857a7ebd76b4cb0c70c117cd28054958774968c"
+  },
+  "peak_mb": 1108
+}
