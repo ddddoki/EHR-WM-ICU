@@ -1,0 +1,28 @@
+{
+  "bootstrap_draws": 5000,
+  "bootstrap_seed": 181223,
+  "bootstrap_unit": "hospital",
+  "seeds": [
+    1203,
+    1204,
+    1205
+  ],
+  "intervals": "95% pointwise percentile, conditional on frozen models",
+  "target": "MAP in mmHg, recorded dose trajectory, no calibration",
+  "metric": "Ensemble first, mean observed absolute error per event, then per patient, then equal patients",
+  "windows": {
+    "late": "2 to 4 h",
+    "early": "30 and 60 min, observed, no censoring at redosing"
+  },
+  "differences": "ref minus joint MAE, positive favors joint",
+  "groups": "Overlapping. reduced is 0 < new < old. stopped is new == 0 < old. stopped_type uses archived type 2.",
+  "stopped_type_also_reduced": 38,
+  "selected_history_events": 4325,
+  "max_replay_error_standardized": 1.430511474609375e-06,
+  "tolerance_standardized": 5e-05,
+  "archived_alignment_verified": true,
+  "archive_mae_verified": true,
+  "events": 6877,
+  "patients": 709,
+  "hospitals": 49
+}

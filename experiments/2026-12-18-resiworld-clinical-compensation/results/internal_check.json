@@ -1,0 +1,43 @@
+{
+  "seeds": [
+    1203,
+    1204,
+    1205
+  ],
+  "bootstrap_replicates": 5000,
+  "bootstrap_rng_base": 20261218,
+  "interval": "paired patient percentile, fixed fitted models, unadjusted",
+  "pair_direction": "reference MAE minus joint MAE, positive favors joint",
+  "unit": "mmHg",
+  "aggregation": "mean seed predictions, observed horizons, origins within patient, patients",
+  "shift_definition": "Metrics vs full, pairs vs joint. Ensemble shifts over the scored horizons.",
+  "changed_fraction": "patient-averaged proportion of scored horizons exceeding the numerical threshold",
+  "changed_origin_fraction": "patient-averaged proportion of origins with any scored horizon over threshold",
+  "threshold_mmhg": 0.0001,
+  "early_original": "original_new only has an ensemble archive",
+  "score": "diagnostic only, not a label, not used for selection",
+  "registry_overlap": 0,
+  "partition_labels_local": true,
+  "part_counts": [
+    43433,
+    782,
+    23060
+  ],
+  "train_late": 42898,
+  "select_late": 767,
+  "sigma_cut_train_history_median": 6.8418121337890625,
+  "sigma_low_rule": "<=",
+  "sigma_train_n": 31342,
+  "alignment": "Verified p, outcome matrix, final history vector, masks and observed doses",
+  "max_abs_error_full_normalized": {
+    "late_1203": 8.080693874035205e-07,
+    "early_1203": 1.2632823285230188e-06,
+    "late_1204": 5.783181293850248e-07,
+    "early_1204": 8.555066095539132e-07,
+    "late_1205": 6.950386897131011e-07,
+    "early_1205": 1.3027383118924263e-06
+  },
+  "metrics": 89,
+  "pairs": 80,
+  "archived_mae_checks": true
+}
