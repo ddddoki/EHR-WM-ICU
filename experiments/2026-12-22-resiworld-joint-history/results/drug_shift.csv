@@ -1,0 +1,13 @@
+site,task,group,events,patients,shift
+reserved,record,all,8956,1445,0.11718652781393049
+reserved,record,on,7842,1345,0.11670529056887907
+reserved,record,combo,1698,466,0.380003089954894
+reserved,record,hidden,678,268,0.5460897034648987
+reserved,record,unchanged,692,275,0.12683818419535528
+reserved,record,coverage_changed,643,280,0.6201234678917569
+eicu,record,all,6741,698,0.05427156880535371
+eicu,record,on,6085,667,0.05555957274677212
+eicu,record,combo,1974,231,0.1463906629482322
+eicu,record,hidden,460,106,0.30073712476175635
+eicu,record,unchanged,1442,192,0.013319854717902889
+eicu,record,coverage_changed,173,82,0.791928629510709

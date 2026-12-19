@@ -1,0 +1,6 @@
+private/
+logs/
+*.pt
+*.npz
+*.npy
+__pycache__/

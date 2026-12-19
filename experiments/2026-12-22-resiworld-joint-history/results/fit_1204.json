@@ -1,0 +1,31 @@
+{
+  "C": {
+    "epoch": 20,
+    "val": 8.164865493774414,
+    "initial": 8.220165252685547,
+    "parameters": 15941
+  },
+  "D": {
+    "epoch": 6,
+    "val": 8.176277160644531,
+    "initial": 8.220165252685547,
+    "parameters": 15941
+  },
+  "H": {
+    "epoch": 18,
+    "val": 8.106080055236816,
+    "initial": 8.220165252685547,
+    "parameters": 15941
+  },
+  "J": {
+    "epoch": 29,
+    "val": 8.078096389770508,
+    "initial": 8.220165252685547,
+    "parameters": 15941
+  },
+  "ridge": 1000.0,
+  "ridge_resid": 1000.0,
+  "basic_ridge": 1000.0,
+  "basic_ridge_resid": 10000.0,
+  "joint_shift": 100.0
+}
