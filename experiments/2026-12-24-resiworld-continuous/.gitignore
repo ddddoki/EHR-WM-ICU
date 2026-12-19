@@ -1,0 +1,11 @@
+private/
+PRIVATE/
+logs/
+__pycache__/
+*.pt
+*.npz
+*.npy
+*.parquet
+*.log
+*.pkl
+*.part

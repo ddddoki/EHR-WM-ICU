@@ -1,0 +1,24 @@
+{
+  "old": {
+    "seed": 1205,
+    "arm": "B13",
+    "epoch": 39,
+    "val": 7.951053142547607,
+    "parameter_count": 11189,
+    "node_gradient": 0.0,
+    "device": "cuda",
+    "seconds": 5.63
+  },
+  "new": {
+    "seed": 1205,
+    "arm": "B13",
+    "epoch": 38,
+    "val": 8.003734588623047,
+    "parameter_count": 11189,
+    "node_gradient": 0.0,
+    "device": "cpu",
+    "seconds": 8.71
+  },
+  "alternative_choice": "B12",
+  "dev": 8.021608034769693
+}
