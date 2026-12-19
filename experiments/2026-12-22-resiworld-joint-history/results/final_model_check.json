@@ -1,0 +1,113 @@
+{
+  "unit": "mmHg",
+  "seed_checks": {
+    "1203": {
+      "maintenance_max_error": 0.0,
+      "contrast_max_error": 3.814697265625e-06,
+      "torch_numpy_max_error": 0.0,
+      "single_batched_max_error": 0.0,
+      "analytical_control_max_error": 0.0
+    },
+    "1204": {
+      "maintenance_max_error": 0.0,
+      "contrast_max_error": 3.814697265625e-06,
+      "torch_numpy_max_error": 0.0,
+      "single_batched_max_error": 0.0,
+      "analytical_control_max_error": 0.0
+    },
+    "1205": {
+      "maintenance_max_error": 0.0,
+      "contrast_max_error": 3.814697265625e-06,
+      "torch_numpy_max_error": 0.0,
+      "single_batched_max_error": 0.0,
+      "analytical_control_max_error": 0.0
+    }
+  },
+  "cohorts": {
+    "reserved": {
+      "events": 8956,
+      "patients": 1445,
+      "clusters": 1445,
+      "per_seed": {
+        "1203": {
+          "hold": 7.624387535794226,
+          "record": 7.624340408954518
+        },
+        "1204": {
+          "hold": 7.612511298419311,
+          "record": 7.604129138585858
+        },
+        "1205": {
+          "hold": 7.6542493003327845,
+          "record": 7.654535091692529
+        }
+      },
+      "hold": {
+        "model_key": "H",
+        "mae": 7.582990816409084,
+        "original_mae": 7.629953171111933,
+        "ordinary_correction_mae": 7.578783478751897,
+        "gain": 0.04696235470284904,
+        "lo": 0.01627984948315591,
+        "hi": 0.07794489988770122
+      },
+      "record": {
+        "model_key": "H_orig_delta",
+        "mae": 7.577422229745314,
+        "original_mae": 7.624213920273946,
+        "ordinary_correction_mae": 7.5729746704467775,
+        "gain": 0.0467916905286323,
+        "lo": 0.016202570371932186,
+        "hi": 0.07803091715027369
+      },
+      "record_analytical_contrast_control_mae": 7.6042531084443254
+    },
+    "eicu": {
+      "events": 6741,
+      "patients": 698,
+      "clusters": 49,
+      "per_seed": {
+        "1203": {
+          "hold": 7.646674684272562,
+          "record": 7.649541801571994
+        },
+        "1204": {
+          "hold": 8.021797414081965,
+          "record": 8.014691659870536
+        },
+        "1205": {
+          "hold": 7.789394458021495,
+          "record": 7.797361886732956
+        }
+      },
+      "hold": {
+        "model_key": "H",
+        "mae": 7.655145342103318,
+        "original_mae": 7.7088176502934855,
+        "ordinary_correction_mae": 7.668565081825897,
+        "gain": 0.05367230819016733,
+        "lo": 0.008012054222800788,
+        "hi": 0.10215608165517587
+      },
+      "record": {
+        "model_key": "H_orig_delta",
+        "mae": 7.652351318767628,
+        "original_mae": 7.707349069556448,
+        "ordinary_correction_mae": 7.6680565687621955,
+        "gain": 0.05499775078882063,
+        "lo": 0.009764891685102505,
+        "hi": 0.10131310687300278
+      },
+      "record_analytical_contrast_control_mae": 7.665085806186407
+    }
+  },
+  "ensemble_checks": {
+    "maintenance_max_error": 0.0,
+    "contrast_max_error": 3.814697265625e-06,
+    "torch_numpy_max_error": 0.0,
+    "single_batched_max_error": 0.0,
+    "analytical_control_max_error": 0.0,
+    "order_max_error": 1.1444091796875e-05
+  },
+  "status": "passed"
+}

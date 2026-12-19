@@ -73,6 +73,10 @@ H 相对原模型降幅约 0.62% 和 0.70%。两队列各三个单种子方向�
 
 ## 3　版本与复现
 
-本轮不替换论文主模型。保留 H 的血压水平校正、原响应差组合为临床候选，逐药模型作敏感性分析，新代偿响应库作为模拟结果。复现时使用 [PROTOCOL.md](PROTOCOL.md) 和 [results](results)，运行 `python verify.py` 校验汇总表。选择性预测的补充诊断由 selection_check.py 生成。
+临床最终版采用完整历史校正的维持方案 MAP，加上原在线模型相对维持方案的预测差。可用 [final_model.py](final_model.py) 中的 final_readout 或 with_final 组合预测。维持方案取 H，指定方案取 H_orig_delta。原 H_plan 是解析响应对照，逐药模型保留作敏感性分析。该组合在比较候选结果后选定，仍需新队列复核。
+
+给定记录剂量并按各自原有规则保留 50% 患者权重时，最终版在 MIMIC-IV 相对更新 GRU 的 MAE 降低 5.22%，在 eICU 相对更新 EHR-WM 适配版的估计降幅为 4.42%。固定为同一批 ResiWorld 筛选病例后，基线减最终版的差值为 0.029 和 −0.013 mmHg，两个区间均跨零。计算过程见 [final_selection.py](final_selection.py) 和 [汇总](results/final_selection.csv)。固定开发集阈值的维持方案分析单独见 selection_check.py。
+
+复现说明见 [PROTOCOL.md](PROTOCOL.md)。运行 python verify.py 可在无患者数据时检查[汇总表](results)。完整推理依赖有权限的实验环境及模型文件。
 
 训练、原版复现与重载均已检查。三个种子的重复训练输出与首次运行相同。保存后重新加载的临床预测最大绝对偏差小于 0.00001 mmHg。推理自检验证更换后续伴随药序列时维持预测不变。未公开权重、标识、患者级数组、数据库和服务器日志。

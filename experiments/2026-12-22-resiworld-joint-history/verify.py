@@ -33,3 +33,24 @@ for x in rows('history_sim'):
     assert float(x['step_check'])<.001
     for k in ('four','single','bank','rw','gru','ehr','k2'):eq(s['archived',x['regime'],k],x[k])
 print('Verified clinical denominators, three matched seeds, simulated draws, paired gains and interactions.')
+
+# Final readout and independent versus shared selection at half coverage.
+report=json.loads((H/'final_model_check.json').read_text())
+assert report['status']=='passed'
+assert report['ensemble_checks']['contrast_max_error']<2.e-5
+z=rows('final_selection')
+assert len(z)==18
+for a in z:
+    assert int(a['draws'])==5000 and float(a['coverage'])==50
+    eq(float(a['ref_mae'])-float(a['mae']),a['gain'])
+    eq(float(a['gain'])/float(a['ref_mae'])*100,a['gain_pct'])
+    assert float(a['lo95'])<=float(a['hi95'])
+    if a['contrast'].startswith('same_'):eq(a['overlap'],1)
+for k,base,old,new in [('mimic','gru_adapt',4.89,5.22),('eicu','ehr_adapt',4.54,4.42)]:
+    site='reserved' if k=='mimic' else k
+    for mode,score in [('original_check',old),('native',new)]:
+        a,=[a for a in z if a['site']==k and a['ref']==base and a['contrast']==mode]
+        eq(a['gain_pct'],score,.005)
+    for task,key in [('hold','H'),('record','H_orig_delta')]:
+        eq(report['cohorts'][site][task]['mae'],c[site,task,'all',key])
+print('Verified final readout, coverage, paired selection and reference scores.')
