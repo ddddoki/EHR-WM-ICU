@@ -1,0 +1,5 @@
+{
+  "train_pairs": 2793,
+  "low_gap": 4.0,
+  "high_gap": 11.0
+}
