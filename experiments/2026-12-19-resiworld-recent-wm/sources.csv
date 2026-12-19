@@ -1,0 +1,4 @@
+model,source,revision,paper
+SepsisAgent-WM,https://github.com/FreedomIntelligence/SepsisAgent,06040d2388cbf7733bbf06f0f349d40ed3aacb13,https://arxiv.org/abs/2605.14723
+medDreamer,https://github.com/xuqianyi/medDreamer,50fdb2b5ef7c97fe98a3b761198f73ab8f42a3c6,https://doi.org/10.1145/3770854.3780292
+HiSAR,https://github.com/jameszhou-gl/HiSAR,2d5b092bab83f5c50e17739b2f67ec69837b7f1b,https://arxiv.org/abs/2612.09456
