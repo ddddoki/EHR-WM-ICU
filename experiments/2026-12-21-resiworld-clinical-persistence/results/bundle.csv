@@ -1,0 +1,15 @@
+site,group,n,patients,hospitals,changed30,changed180,same_fraction_180,hidden_change,unclear,entry_mismatch
+reserved,all,7842,1345,,421,1259,7199,678,0,299
+reserved,mono,6144,1162,,59,277,5829,0,0,0
+reserved,combo,1698,466,,362,982,1370,678,0,299
+reserved,vasopressin,1366,383,,246,703,1126,486,0,289
+reserved,other_changed,421,220,,421,421,251,251,0,89
+reserved,high,5881,1217,,139,499,5550,194,0,85
+reserved,low,1961,675,,282,760,1649,484,0,214
+eicu,all,6085,667,49,204,619,5912,460,0,0
+eicu,mono,4111,516,48,38,96,4010,0,0,0
+eicu,combo,1974,231,29,166,523,1902,460,0,0
+eicu,vasopressin,1664,180,22,110,362,1612,317,0,0
+eicu,other_changed,204,88,13,204,204,144,144,0,0
+eicu,high,145,109,26,0,suppressed,suppressed,0,0,0
+eicu,low,5940,660,47,204,suppressed,suppressed,460,0,0
